@@ -4,82 +4,124 @@
   {
    "id": "temples-dedicated-1983",
    "bank": "draft",
-   "display_text": "Pin an Asian country whose official language got a full Book of Mormon in the 2000s.",
-   "text_original": "Pin an Asian country whose official language got a full Book of Mormon in the 2000s.",
+   "display_text": "Pin a country with land that drains into the Baltic Sea.",
+   "text_original": "Pin a country with land that drains into the Baltic Sea.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "2000s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Baltic_Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Baltic_Sea"
    ],
-   "difficulty": 3,
-   "note": "India scores through Telugu, Tamil and Urdu, scheduled languages. China scores through simplified Chinese.",
-   "summary": "Asian languages with a first complete Book of Mormon in the 2000s: Eastern Armenian, Telugu and simplified Chinese (2000), Khmer and Mongolian (2001), Tamil (2005), Urdu (2007) and Sinhala (2008). They are official in Armenia, India, China, Cambodia, Mongolia, Singapore, Sri Lanka and Pakistan.",
+   "difficulty": 2,
+   "note": "The 14-country Baltic Sea drainage basin.",
+   "summary": "The Baltic Sea basin covers fourteen countries, nine on the coast and five inland. Rivers from Ukraine, Czechia, Slovakia, Belarus and Norway also end in the Baltic.",
    "stamp": null,
    "gems": [
-    "LKA",
-    "MNG"
+    "CZE",
+    "NOR",
+    "SVK",
+    "UKR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IND",
-     "name": "India",
+     "code": "POL",
+     "name": "Poland",
      "commonness": 5,
      "gem": false,
-     "fact": "Tamil (selections 1982) and Telugu (selections 1982) are national languages here, among others."
+     "fact": "Poland: the Vistula and Oder drain Poland"
     },
     {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "Armenian (Eastern) (2000) is official here."
+     "fact": "Germany: northeastern Germany drains to the Baltic"
     },
     {
-     "code": "CHN",
-     "name": "China",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 4,
      "gem": false,
-     "fact": "Chinese (Simplified) (selections 1983) is official here."
+     "fact": "Finland lies almost wholly in the basin."
     },
     {
-     "code": "KHM",
-     "name": "Cambodia",
+     "code": "RUS",
+     "name": "Russia",
      "commonness": 4,
      "gem": false,
-     "fact": "Khmer (selections 1982) is official here."
+     "fact": "Russia: the Neva drains to the Gulf of Finland"
     },
     {
-     "code": "PAK",
-     "name": "Pakistan",
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sweden lies almost wholly in the basin"
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "Urdu (selections 1988) is a national language here."
+     "fact": "Denmark: Danish waters and rivers drain to the Baltic"
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "EST",
+     "name": "Estonia",
      "commonness": 3,
      "gem": false,
-     "fact": "Tamil (selections 1982) and Chinese (Simplified) (selections 1983) are official here."
+     "fact": "Estonia lies wholly in the basin"
     },
     {
-     "code": "LKA",
-     "name": "Sri Lanka",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Tamil (selections 1982) and Sinhala (selections 1983) are official here."
+     "code": "LTU",
+     "name": "Lithuania",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lithuania: the Neman drains Lithuania"
     },
     {
-     "code": "MNG",
-     "name": "Mongolia",
+     "code": "LVA",
+     "name": "Latvia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Latvia: the Daugava drains Latvia"
+    },
+    {
+     "code": "BLR",
+     "name": "Belarus",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Belarus: the Neman and Western Dvina rise here"
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 1,
      "gem": true,
-     "fact": "Mongolian (2001) is official here."
+     "fact": "Czech Republic: the Oder rises in Czechia and flows to the Baltic"
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Norway: a small southeastern part drains to the Baltic"
+    },
+    {
+     "code": "SVK",
+     "name": "Slovakia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Slovakia: small northern parts drain to the Baltic"
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Ukraine: the Western Bug joins the Vistula, which flows to the Baltic"
     }
    ]
   },

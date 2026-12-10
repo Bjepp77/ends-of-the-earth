@@ -4,95 +4,128 @@
   {
    "id": "temples-africa-dedicated",
    "bank": "draft",
-   "display_text": "Pin a coastal country whose official language got a full Book of Mormon since 2010.",
-   "text_original": "Pin a coastal country whose official language got a full Book of Mormon since 2010.",
+   "display_text": "Pin a landlocked country in Europe.",
+   "text_original": "Pin a landlocked country in Europe.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "2010s to 2020s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia landlocked countries list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_landlocked_countries"
    ],
-   "difficulty": 3,
-   "note": "Only full editions since 2010 count. Singapore counts via Malay, DR Congo via Tshiluba.",
-   "summary": "A complete Book of Mormon reached Malay in 2013, Persian in 2015, Georgian in 2018, Burmese in 2019, Maltese in 2024 and Tshiluba in 2024, plus Ecuador's Quichua in 2011. All are official in a country with a coast.",
+   "difficulty": 2,
+   "note": "Kosovo counted as a country; the game map lists it. Armenia, Azerbaijan, Kazakhstan are Asia here.",
+   "summary": "Europe has 14 landlocked countries plus Kosovo. They run from the Alps to Eastern Europe and include several microstates.",
    "stamp": null,
    "gems": [
-    "MLT"
+    "MDA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "AUT",
+     "name": "Austria",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 4,
      "gem": false,
-     "fact": "Persian (Farsi) (2015) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "GEO",
-     "name": "Georgia",
+     "code": "HUN",
+     "name": "Hungary",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "AND",
+     "name": "Andorra",
      "commonness": 3,
      "gem": false,
-     "fact": "Georgian (2018) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "MMR",
-     "name": "Myanmar",
+     "code": "BLR",
+     "name": "Belarus",
      "commonness": 3,
      "gem": false,
-     "fact": "Burmese (2019) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "MYS",
-     "name": "Malaysia",
+     "code": "LUX",
+     "name": "Luxembourg",
      "commonness": 3,
      "gem": false,
-     "fact": "Malay (2013) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "SRB",
+     "name": "Serbia",
      "commonness": 3,
      "gem": false,
-     "fact": "Malay (2013) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "SVK",
+     "name": "Slovakia",
      "commonness": 3,
      "gem": false,
-     "fact": "A coastal country where an official language received a full Book of Mormon after 2010."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "BRN",
-     "name": "Brunei",
+     "code": "LIE",
+     "name": "Liechtenstein",
      "commonness": 2,
      "gem": false,
-     "fact": "Malay (2013) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "MKD",
+     "name": "North Macedonia",
      "commonness": 2,
      "gem": false,
-     "fact": "Tshiluba (2024) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "SMR",
+     "name": "San Marino",
      "commonness": 2,
      "gem": false,
-     "fact": "Quichua (Ecuador) (2011) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "MLT",
-     "name": "Malta",
+     "code": "VAT",
+     "name": "Vatican City",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "XKX",
+     "name": "Kosovo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "MDA",
+     "name": "Moldova",
      "commonness": 1,
      "gem": true,
-     "fact": "Maltese (2024) is official here."
+     "fact": "Landlocked, with no ocean coast."
     }
    ]
   },

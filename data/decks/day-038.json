@@ -371,133 +371,73 @@
   {
    "id": "global-members-1-in-40-to-1-in-10",
    "bank": "global",
-   "display_text": "Pin a country with an official Slavic language that has a Book of Mormon.",
-   "text_original": "Pin a country with an official Slavic language that has a Book of Mormon.",
-   "accepts": "country",
-   "topic": "scripture translation",
-   "era": "before 2000",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a coastal country or territory in East Asia.",
+   "text_original": "Pin a coastal country or territory in East Asia.",
+   "accepts": "country_or_territory",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: East Asia; United Nations geoscheme",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/East_Asia",
+    "https://en.wikipedia.org/wiki/United_Nations_geoscheme"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition. Croatian is official in Bosnia and Herzegovina.",
-   "summary": "Slavic languages with a Book of Mormon: Czech (1933), Croatian (1979), Bulgarian (1980), Russian and Polish (1981), Ukrainian (1997), Slovene (2002), Serbian (2008), Slovak (2013) and Macedonian (2021). Russian is also official in Belarus, Kazakhstan and Kyrgyzstan.",
+   "difficulty": 1,
+   "note": "Mongolia is the only landlocked East Asian country and is not scored. Taiwan is scored as a country.",
+   "summary": "East Asia has seven countries and territories with a sea coast. Mongolia is the only landlocked one.",
    "stamp": null,
    "gems": [
-    "BLR",
-    "KGZ",
-    "MKD",
-    "XKX"
+    "MAC"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "POL",
-     "name": "Poland",
+     "code": "CHN",
+     "name": "People's Republic of China",
      "commonness": 5,
      "gem": false,
-     "fact": "Polish (1981) is official here."
+     "fact": "Long Pacific coast with the Yellow and East China seas."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
+     "code": "JPN",
+     "name": "Japan",
      "commonness": 5,
      "gem": false,
-     "fact": "Russian (1981) is official here."
+     "fact": "Island country in the Pacific."
     },
     {
-     "code": "BGR",
-     "name": "Bulgaria",
+     "code": "KOR",
+     "name": "South Korea",
      "commonness": 4,
      "gem": false,
-     "fact": "Bulgarian (selections 1980) is official here."
+     "fact": "Peninsula coast on the Yellow Sea and Sea of Japan."
     },
     {
-     "code": "CZE",
-     "name": "Czech Republic",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Czech (1933) is official here."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Ukrainian (1997) is official here."
-    },
-    {
-     "code": "HRV",
-     "name": "Croatia",
+     "code": "PRK",
+     "name": "North Korea",
      "commonness": 3,
      "gem": false,
-     "fact": "Croatian (1979) is official here."
+     "fact": "Peninsula coast on the Yellow Sea and Sea of Japan."
     },
     {
-     "code": "SRB",
-     "name": "Serbia",
+     "code": "TWN",
+     "name": "Taiwan",
      "commonness": 3,
      "gem": false,
-     "fact": "Serbian (2008) is official here."
+     "fact": "Island between the East and South China seas."
     },
     {
-     "code": "BIH",
-     "name": "Bosnia and Herzegovina",
+     "code": "HKG",
+     "name": "Hong Kong",
      "commonness": 2,
      "gem": false,
-     "fact": "Croatian (1979) is official here."
+     "fact": "Coastal territory on the South China Sea."
     },
     {
-     "code": "KAZ",
-     "name": "Kazakhstan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Russian (1981) is official alongside Kazakh."
-    },
-    {
-     "code": "SVK",
-     "name": "Slovakia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Slovak (2013) is official here."
-    },
-    {
-     "code": "SVN",
-     "name": "Slovenia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Slovene (2002) is official here."
-    },
-    {
-     "code": "BLR",
-     "name": "Belarus",
+     "code": "MAC",
+     "name": "Macau",
      "commonness": 1,
      "gem": true,
-     "fact": "Russian (1981) is official here."
-    },
-    {
-     "code": "KGZ",
-     "name": "Kyrgyzstan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Russian (1981) is official alongside Kyrgyz."
-    },
-    {
-     "code": "MKD",
-     "name": "North Macedonia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Macedonian (2021) is official here."
-    },
-    {
-     "code": "XKX",
-     "name": "Kosovo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Serbian (2008) is official here, alongside Albanian."
+     "fact": "Coastal territory on the Pearl River estuary."
     }
    ]
   }

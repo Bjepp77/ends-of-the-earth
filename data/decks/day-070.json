@@ -358,75 +358,173 @@
   {
    "id": "pioneer-africa-first-missionaries-1978-89",
    "bank": "pioneer",
-   "display_text": "Pin a European monarchy with a Church stake.",
-   "text_original": "Pin a European monarchy with a Church stake.",
+   "display_text": "Pin a mainland African country with an Atlantic coast.",
+   "text_original": "Pin a mainland African country with an Atlantic coast.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of countries and territories bordering the Atlantic Ocean",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/List_of_countries_by_system_of_government",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_bordering_the_Atlantic_Ocean",
+    "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+    "https://en.wikipedia.org/wiki/West_Africa"
    ],
    "difficulty": 2,
-   "note": "Year-end 2025.",
-   "summary": "Europe has a dozen monarchies. Seven have a Church stake at year-end 2025, and the Church counts 41 stakes in the United Kingdom.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Western Sahara is disputed and not scored. Island nations like Cape Verde are left out.",
+   "summary": "Twenty-one mainland African countries have an Atlantic coast, from Morocco down to South Africa. The list includes tiny coasts, such as the Democratic Republic of the Congo's mouth of the Congo River.",
+   "stamp": null,
    "gems": [
-    "BEL",
-    "DNK"
+    "COD",
+    "GNB"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Atlantic coast on its west, with Cape Town."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 4,
      "gem": false,
-     "fact": "European monarchy: 41 stakes, 190,066 members."
+     "fact": "Atlantic coast on the Gulf of Guinea."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "MAR",
+     "name": "Morocco",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Atlantic coast on its west, with Casablanca and Rabat."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Atlantic coast on the Gulf of Guinea."
+    },
+    {
+     "code": "SEN",
+     "name": "Senegal",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Atlantic coast at Dakar."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
      "commonness": 3,
      "gem": false,
-     "fact": "European monarchy: 17 stakes, 72,000 members."
+     "fact": "Long Atlantic coast with Luanda."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Atlantic coast on the Gulf of Guinea."
+    },
+    {
+     "code": "CMR",
+     "name": "Cameroon",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Atlantic coast on the Gulf of Guinea."
+    },
+    {
+     "code": "GAB",
+     "name": "Gabon",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Atlantic coast with Libreville."
+    },
+    {
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Atlantic coast with Monrovia."
+    },
+    {
+     "code": "NAM",
+     "name": "Namibia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Atlantic coast along the Namib Desert."
+    },
+    {
+     "code": "SLE",
+     "name": "Sierra Leone",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Atlantic coast with Freetown."
+    },
+    {
+     "code": "BEN",
+     "name": "Benin",
      "commonness": 2,
      "gem": false,
-     "fact": "European monarchy: 3 stakes, 9,027 members."
+     "fact": "Short Atlantic coast on the Gulf of Guinea."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "COG",
+     "name": "Republic of the Congo",
      "commonness": 2,
      "gem": false,
-     "fact": "European monarchy: 2 stakes, 4,547 members."
+     "fact": "Atlantic coast near Pointe-Noire."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "GIN",
+     "name": "Guinea",
      "commonness": 2,
      "gem": false,
-     "fact": "European monarchy: 4 stakes, 9,569 members."
+     "fact": "Atlantic coast with Conakry."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "GMB",
+     "name": "The Gambia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Narrow country around the Gambia River's Atlantic mouth."
+    },
+    {
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atlantic coast around Rio Muni."
+    },
+    {
+     "code": "MRT",
+     "name": "Mauritania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atlantic coast on the Sahara edge."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Short Atlantic coast on the Gulf of Guinea."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 1,
      "gem": true,
-     "fact": "European monarchy: 2 stakes, 7,164 members."
+     "fact": "Narrow Atlantic coast at the Congo River mouth."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "GNB",
+     "name": "Guinea-Bissau",
      "commonness": 1,
      "gem": true,
-     "fact": "European monarchy: 2 stakes, 4,426 members."
+     "fact": "Atlantic coast and the Bijagos islands."
     }
    ]
   }

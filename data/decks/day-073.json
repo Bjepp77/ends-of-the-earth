@@ -260,194 +260,73 @@
   {
    "id": "scripture-chinese-scripts",
    "bank": "scripture",
-   "display_text": "Pin a country or territory whose official language first got a Book of Mormon in the 1870s.",
-   "text_original": "Pin a country or territory whose official language first got a Book of Mormon in the 1870s.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1870s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin an island country in the Indian Ocean.",
+   "text_original": "Pin an island country in the Indian Ocean.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of island countries; Indian Ocean",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_island_countries",
+    "https://en.wikipedia.org/wiki/Indian_Ocean"
    ],
-   "difficulty": 1,
-   "note": "Spanish counts from its 1875 selections. Puerto Rico and Aland count as territories.",
-   "summary": "Two languages first appeared in the 1870s: Spanish as selections in 1875 (the full book followed in 1886) and Swedish in 1878. That puts almost all of Latin America, Spain and Equatorial Guinea on the map, plus Sweden, Finland and the Aland Islands.",
+   "difficulty": 2,
+   "note": "Indonesia counts as it spans two oceans. Australia, Timor-Leste and Bahrain are not scored.",
+   "summary": "Six island countries lie wholly in the Indian Ocean, and Indonesia is listed as lying in both the Indian and Pacific oceans.",
    "stamp": null,
    "gems": [
-    "ALA",
-    "GNQ"
+    "IDN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "MDG",
+     "name": "Madagascar",
      "commonness": 5,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Large island off southeast Africa."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "LKA",
+     "name": "Sri Lanka",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Island south of India."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "MDV",
+     "name": "Maldives",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Atoll nation southwest of India."
     },
     {
-     "code": "PER",
-     "name": "Peru",
+     "code": "MUS",
+     "name": "Mauritius",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Island east of Madagascar."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "SYC",
+     "name": "Seychelles",
      "commonness": 3,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Island group north of Madagascar."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Swedish (1878) is official here."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Swedish (1878) is official here."
-    },
-    {
-     "code": "CUB",
-     "name": "Cuba",
+     "code": "COM",
+     "name": "Comoros",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Island group in the Mozambique Channel."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official alongside English."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "ALA",
-     "name": "Åland",
+     "code": "IDN",
+     "name": "Indonesia",
      "commonness": 1,
      "gem": true,
-     "fact": "Swedish (1878) is official here."
-    },
-    {
-     "code": "GNQ",
-     "name": "Equatorial Guinea",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Islands facing the Indian Ocean on the west and south."
     }
    ]
   }

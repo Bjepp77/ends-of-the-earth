@@ -4,79 +4,94 @@
   {
    "id": "temples-pending-europe",
    "bank": "draft",
-   "display_text": "Pin a country or territory outside the Americas whose first temple came under Hinckley.",
-   "text_original": "Pin a country or territory outside the Americas whose first temple came under Hinckley.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "While Gordon B. Hinckley led the Church, outside the Americas",
-   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "display_text": "Pin a country with land in the basin of the river that flows past Timbuktu.",
+   "text_original": "Pin a country with land in the basin of the river that flows past Timbuktu.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Niger_River",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Niger_River"
    ],
-   "difficulty": 2,
-   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Hinckley led the Church from 1995 to 2008.",
-   "summary": "Outside the Americas, Hinckley's years added Europe, Africa, Fiji and Hong Kong. 8 places fit, with first dedications from May 1996 to Oct 2006.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "The Niger River basin; any part counts (Wikipedia: ten countries).",
+   "summary": "The Niger is West Africa's longest river and makes a great bend near Timbuktu. Its basin covers ten countries, some with only a small part.",
+   "stamp": null,
    "gems": [
-    "NLD"
+    "DZA",
+    "TCD"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "MLI",
+     "name": "Mali",
      "commonness": 4,
      "gem": false,
-     "fact": "Madrid Spain Temple, dedicated Mar 1999."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Accra Ghana Temple, dedicated Jan 2004."
+     "fact": "Mali: the Niger runs through Bamako and Timbuktu"
     },
     {
      "code": "NGA",
      "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Nigeria: about a quarter of the basin lies in Nigeria"
+    },
+    {
+     "code": "GIN",
+     "name": "Guinea",
      "commonness": 3,
      "gem": false,
-     "fact": "Aba Nigeria Temple, dedicated Aug 2005."
+     "fact": "Guinea: the Niger rises in the Guinea highlands"
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "NER",
+     "name": "Niger",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Niger: the Niger runs through Niamey"
+    },
+    {
+     "code": "BEN",
+     "name": "Benin",
      "commonness": 2,
      "gem": false,
-     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
+     "fact": "Benin: the Niger forms the northern border"
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "BFA",
+     "name": "Burkina Faso",
      "commonness": 2,
      "gem": false,
-     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
+     "fact": "Burkina Faso: the Niger's tributaries drain western Burkina Faso"
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 2,
      "gem": false,
-     "fact": "Suva Fiji Temple, dedicated Jun 2000."
+     "fact": "Ivory Coast: the Bagoe, a Niger tributary, rises in Ivory Coast"
     },
     {
-     "code": "HKG",
-     "name": "Hong Kong",
+     "code": "CMR",
+     "name": "Cameroon",
      "commonness": 2,
      "gem": false,
-     "fact": "Hong Kong China Temple, dedicated May 1996."
+     "fact": "Cameroon: the Benue headwaters rise in Cameroon"
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "DZA",
+     "name": "Algeria",
      "commonness": 1,
      "gem": true,
-     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
+     "fact": "Algeria: the southern Hoggar drains toward the Niger"
+    },
+    {
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Chad: a small southwestern part is in the basin"
     }
    ]
   },

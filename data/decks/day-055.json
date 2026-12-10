@@ -31,110 +31,100 @@
   {
    "id": "temples-capital-mexico-central-caribbean",
    "bank": "sites-temples",
-   "display_text": "Pin a country or territory whose official language has only Book of Mormon selections.",
-   "text_original": "Pin a country or territory whose official language has only Book of Mormon selections.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "selections only",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country the Equator crosses on land.",
+   "text_original": "Pin a country the Equator crosses on land.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Equator",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Equator"
    ],
-   "difficulty": 3,
-   "note": "Counts languages with selections and no full edition on the Church list. Mexico and Guatemala score through national languages.",
-   "summary": "Some languages still have only selections of the Book of Mormon, not the whole book: Quechua, Mayan languages, Niuean, Bengali, Palauan, Chamorro and Papiamento among them. They are official or national in 12 countries and territories.",
+   "difficulty": 1,
+   "note": "Land only. Maldives, Kiribati and US waters are crossed by sea, so they are not scored.",
+   "summary": "The Equator, at 0 degrees latitude, crosses eleven countries on land: seven in Africa, three in South America and Indonesia in Asia. Several are small and easy to miss, like Sao Tome and Principe.",
    "stamp": null,
    "gems": [
-    "BES",
-    "PLW"
+    "STP"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 5,
      "gem": false,
-     "fact": "Yucatec Maya (selections 1983) and Tzotzil (selections 1994) are national languages here."
+     "fact": "The country is named for the Equator; the line runs just north of Quito and crosses the Galapagos."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Quechua (Peru) (selections 1979) is official here."
-    },
-    {
-     "code": "BGD",
-     "name": "Bangladesh",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "Bengali (selections 1985) is official here."
+     "fact": "The Equator crosses the Amazon mouth and the state of Amapa."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "IDN",
+     "name": "Indonesia",
      "commonness": 4,
      "gem": false,
-     "fact": "Quechua (Bolivia) (selections 1981) is official here."
+     "fact": "The Equator crosses Sumatra, Borneo and Sulawesi, including Pontianak."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 4,
      "gem": false,
-     "fact": "Kaqchikel (selections 1978) and K'iche' (selections 1979) are national languages here, among others."
+     "fact": "The Equator passes through Nanyuki, near Mount Kenya."
     },
     {
-     "code": "GUM",
-     "name": "Guam",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "Chamorro (selections 1989) is official here."
+     "fact": "The Equator crosses the north of the country, near Mbandaka."
     },
     {
-     "code": "ABW",
-     "name": "Aruba",
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Equator clips the far south of Colombia near the Ecuador border."
+    },
+    {
+     "code": "GAB",
+     "name": "Gabon",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Equator crosses Gabon near Mitzic and Libreville's south."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Equator crosses near Kampala and Lake Victoria."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
      "commonness": 2,
      "gem": false,
-     "fact": "Papiamento (selections 1987) is official here."
+     "fact": "The Equator crosses the north of the country, near Makoua."
     },
     {
-     "code": "CUW",
-     "name": "Curaçao",
+     "code": "SOM",
+     "name": "Somalia",
      "commonness": 2,
      "gem": false,
-     "fact": "Papiamento (selections 1987) is official here."
+     "fact": "The Equator crosses the south near Kismayo."
     },
     {
-     "code": "MNP",
-     "name": "Northern Mariana Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Chamorro (selections 1989) is official here."
-    },
-    {
-     "code": "NIU",
-     "name": "Niue",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Niuean (selections 1981) is official here."
-    },
-    {
-     "code": "BES",
-     "name": "Caribbean Netherlands",
+     "code": "STP",
+     "name": "Sao Tome and Principe",
      "commonness": 1,
      "gem": true,
-     "fact": "Papiamento (selections 1987) is official in Bonaire."
-    },
-    {
-     "code": "PLW",
-     "name": "Palau",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Palauan (selections 1988) is official here."
+     "fact": "The Equator crosses Ilheu das Rolas, a small island south of Sao Tome."
     }
    ]
   },

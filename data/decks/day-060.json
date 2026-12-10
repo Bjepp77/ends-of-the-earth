@@ -116,86 +116,102 @@
   {
    "id": "tc-latam-five-plus-any-stage",
    "bank": "sites-temples",
-   "display_text": "Pin a country or territory whose first temple was dedicated in the 2020s.",
-   "text_original": "Pin a country or territory whose first temple was dedicated in the 2020s.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "2020s",
-   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "display_text": "Pin an island country in Asia.",
+   "text_original": "Pin an island country in Asia.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of island countries",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/List_of_island_countries",
+    "https://en.wikipedia.org/wiki/Asia"
    ],
-   "difficulty": 2,
-   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Dedications through 26 Oct 2026 only.",
-   "summary": "The 2020s opened first temples in Africa, Asia, the Pacific and the Caribbean. 9 places fit, with first dedications from May 2022 to Oct 2026.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Only countries wholly on islands score, so Brunei and Timor-Leste count and Malaysia does not. Cyprus counts as Asian.",
+   "summary": "Eleven Asian countries lie entirely on islands, including countries that share an island with a neighbour. Cyprus counts as Asian in the UN grouping.",
+   "stamp": null,
    "gems": [
-    "KHM"
+    "BRN",
+    "TLS"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "PRI",
-     "name": "Puerto Rico",
-     "commonness": 4,
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 5,
      "gem": false,
-     "fact": "San Juan Puerto Rico Temple, dedicated Jan 2023."
+     "fact": "Four main islands in the Pacific."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "IDN",
+     "name": "Indonesia",
      "commonness": 4,
      "gem": false,
-     "fact": "Bangkok Thailand Temple, dedicated Oct 2023."
+     "fact": "Largest island country by area."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "LKA",
+     "name": "Sri Lanka",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Island south of India."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Archipelago in the Pacific."
+    },
+    {
+     "code": "MDV",
+     "name": "Maldives",
      "commonness": 3,
      "gem": false,
-     "fact": "Nairobi Kenya Temple, dedicated May 2025."
+     "fact": "Atoll nation in the Indian Ocean."
     },
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island city-state."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island off China's southeast coast."
+    },
+    {
+     "code": "BHR",
+     "name": "Bahrain",
      "commonness": 2,
      "gem": false,
-     "fact": "Abidjan Ivory Coast Temple, dedicated May 2025."
+     "fact": "Island in the Persian Gulf."
     },
     {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "CYP",
+     "name": "Cyprus",
      "commonness": 2,
      "gem": false,
-     "fact": "Praia Cape Verde Temple, dedicated Jun 2022."
+     "fact": "Island in the eastern Mediterranean."
     },
     {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Yigo Guam Temple, dedicated May 2022."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Managua Nicaragua Temple, dedicated Oct 2026."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Harare Zimbabwe Temple, dedicated Mar 2026."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
+     "code": "BRN",
+     "name": "Brunei",
      "commonness": 1,
      "gem": true,
-     "fact": "Phnom Penh Cambodia Temple, dedicated Aug 2026."
+     "fact": "Whole territory is on northern Borneo."
+    },
+    {
+     "code": "TLS",
+     "name": "East Timor",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Eastern half of Timor, plus Oecusse and small islands."
     }
    ]
   },

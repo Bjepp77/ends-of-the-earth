@@ -106,82 +106,107 @@
   {
    "id": "nt-old-testament-outsiders",
    "bank": "nt",
-   "display_text": "Pin a Pacific country or territory whose official language got a Book of Mormon in the 1980s.",
-   "text_original": "Pin a Pacific country or territory whose official language got a Book of Mormon in the 1980s.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1980s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a landlocked country in Asia.",
+   "text_original": "Pin a landlocked country in Asia.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia landlocked countries list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_landlocked_countries"
    ],
-   "difficulty": 3,
-   "note": "Micronesia is not scored: its local languages are official only at state level.",
-   "summary": "Pacific tongues arrived in the 1980s: Fijian (1980), Niuean (1981), Hindi (1982), Marshallese (1984), Bislama (1985), Palauan and Kiribati (1988) and Chamorro (1989). Territories such as Guam and the Northern Mariana Islands count too.",
+   "difficulty": 2,
+   "note": "Landlocked means no ocean coast. Caspian shore ignored (Wikipedia). Georgia has a Black Sea coast.",
+   "summary": "Asia has 12 landlocked countries, from the Himalayas to Central Asia. Wikipedia counts those on the Caspian Sea as landlocked, since it works like a lake.",
    "stamp": null,
    "gems": [
-    "MNP",
-    "NIU"
+    "TKM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Fijian (1980) is official here."
-    },
-    {
-     "code": "MHL",
-     "name": "Marshall Islands",
+     "code": "AFG",
+     "name": "Afghanistan",
      "commonness": 4,
      "gem": false,
-     "fact": "Marshallese (selections 1984) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "PLW",
-     "name": "Palau",
+     "code": "KAZ",
+     "name": "Kazakhstan",
      "commonness": 4,
      "gem": false,
-     "fact": "Palauan (selections 1988) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "GUM",
-     "name": "Guam",
+     "code": "MNG",
+     "name": "Mongolia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "NPL",
+     "name": "Nepal",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "ARM",
+     "name": "Armenia",
      "commonness": 3,
      "gem": false,
-     "fact": "Chamorro (selections 1989) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "KIR",
-     "name": "Kiribati",
+     "code": "BTN",
+     "name": "Bhutan",
      "commonness": 3,
      "gem": false,
-     "fact": "Kiribati (Gilbertese) (selections 1988) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "VUT",
-     "name": "Vanuatu",
+     "code": "KGZ",
+     "name": "Kyrgyzstan",
      "commonness": 3,
      "gem": false,
-     "fact": "Bislama (selections 1985) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "MNP",
-     "name": "Northern Mariana Islands",
+     "code": "LAO",
+     "name": "Laos",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "UZB",
+     "name": "Uzbekistan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "AZE",
+     "name": "Azerbaijan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "TJK",
+     "name": "Tajikistan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "TKM",
+     "name": "Turkmenistan",
      "commonness": 1,
      "gem": true,
-     "fact": "Chamorro (selections 1989) is official here."
-    },
-    {
-     "code": "NIU",
-     "name": "Niue",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Niuean (selections 1981) is official here."
+     "fact": "Landlocked, with no ocean coast."
     }
    ]
   },

@@ -113,199 +113,100 @@
   {
    "id": "global-hinckley-south-america-1996-97",
    "bank": "global",
-   "display_text": "Pin a country outside the US with more than 100,000 Church members.",
-   "text_original": "Pin a country outside the US with more than 100,000 Church members.",
+   "display_text": "Pin a country that shares an island of more than 10,000 square km with another.",
+   "text_original": "Pin a country that shares an island of more than 10,000 square km with another.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "more than 100,000 members",
-   "citation": "Church Newsroom country statistics, year-end 2025",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of divided islands",
    "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/List_of_divided_islands"
    ],
-   "difficulty": 1,
-   "note": "Year-end 2025 membership figures.",
-   "summary": "About 25 countries outside the United States each have more than 100,000 members, led by Brazil and Mexico at about 1.57 million each.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Six islands only: Ireland, Hispaniola, Borneo, New Guinea, Timor, Tierra del Fuego. Cyprus is smaller.",
+   "summary": "Six islands bigger than 10,000 square km are split between countries: New Guinea, Borneo, Ireland, Hispaniola, Tierra del Fuego and Timor. Eleven countries share them.",
+   "stamp": null,
    "gems": [
-    "SLV"
+    "BRN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 5,
-     "gem": false,
-     "fact": "1,573,360 members at year-end 2025."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "1,572,287 members at year-end 2025."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 4,
      "gem": false,
-     "fact": "506,000 members at year-end 2025."
+     "fact": "The Dominican Republic shares Hispaniola with Haiti."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 4,
      "gem": false,
-     "fact": "165,272 members at year-end 2025."
+     "fact": "Haiti shares Hispaniola with the Dominican Republic."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "IDN",
+     "name": "Indonesia",
      "commonness": 4,
      "gem": false,
-     "fact": "212,000 members at year-end 2025."
+     "fact": "Indonesia shares Borneo, New Guinea and Timor."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "IRL",
+     "name": "Ireland",
      "commonness": 4,
      "gem": false,
-     "fact": "624,203 members at year-end 2025."
+     "fact": "Ireland shares its island with Northern Ireland."
     },
     {
      "code": "GBR",
      "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "190,066 members at year-end 2025."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 4,
-     "gem": false,
-     "fact": "297,143 members at year-end 2025."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "132,000 members at year-end 2025."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 4,
-     "gem": false,
-     "fact": "121,000 members at year-end 2025."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "668,000 members at year-end 2025."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
-     "gem": false,
-     "fact": "905,082 members at year-end 2025."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "236,000 members at year-end 2025."
+     "fact": "Northern Ireland shares Ireland with the Republic."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "MYS",
+     "name": "Malaysia",
      "commonness": 3,
      "gem": false,
-     "fact": "223,090 members at year-end 2025."
+     "fact": "Malaysia shares Borneo with Indonesia and Brunei."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "PNG",
+     "name": "Papua New Guinea",
      "commonness": 3,
      "gem": false,
-     "fact": "279,046 members at year-end 2025."
+     "fact": "PNG shares New Guinea with Indonesia."
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 3,
-     "gem": false,
-     "fact": "123,000 members at year-end 2025."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "274,043 members at year-end 2025."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 3,
-     "gem": false,
-     "fact": "179,389 members at year-end 2025."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 2,
      "gem": false,
-     "fact": "160,000 members at year-end 2025."
+     "fact": "Argentina shares Tierra del Fuego with Chile."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 2,
      "gem": false,
-     "fact": "156,358 members at year-end 2025."
+     "fact": "Chile shares Tierra del Fuego with Argentina."
     },
     {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "TLS",
+     "name": "East Timor",
      "commonness": 2,
      "gem": false,
-     "fact": "197,073 members at year-end 2025."
+     "fact": "East Timor shares Timor with Indonesia."
     },
     {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "107,000 members at year-end 2025."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "106,345 members at year-end 2025."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "112,449 members at year-end 2025."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
+     "code": "BRN",
+     "name": "Brunei",
      "commonness": 1,
      "gem": true,
-     "fact": "132,399 members at year-end 2025."
+     "fact": "Brunei is a small sultanate on the north coast of Borneo."
     }
    ]
   },

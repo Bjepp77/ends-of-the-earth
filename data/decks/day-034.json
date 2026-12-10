@@ -4,118 +4,66 @@
   {
    "id": "global-central-america-dedications-1990-92",
    "bank": "global",
-   "display_text": "Pin an island country whose official language first got a Book of Mormon in the 1980s.",
-   "text_original": "Pin an island country whose official language first got a Book of Mormon in the 1980s.",
-   "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1980s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country or territory on the Arctic Ocean.",
+   "text_original": "Pin a country or territory on the Arctic Ocean.",
+   "accepts": "country_or_territory",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Arctic Ocean",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Arctic_Ocean",
+    "https://en.wikipedia.org/wiki/Greenland_Sea"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition, selections or full.",
-   "summary": "Island countries reached in the 1980s include Fijian (1980), Arabic (1980), Icelandic (1981), Sinhala (1982), Haitian Creole (1983), Marshallese (1984), Malagasy (1986), Tagalog (1987), Bislama (1985), Palauan (1988) and Kiribati (1988).",
+   "difficulty": 3,
+   "note": "Greenland scores as a territory; Iceland counts through the Greenland Sea. Finland and Sweden have no Arctic coast.",
+   "summary": "Five countries and territories are named around the Arctic Ocean, and Iceland is also counted through the Greenland Sea. Several others sit in the Arctic without touching the open ocean.",
    "stamp": null,
    "gems": [
-    "COM",
-    "MHL",
-    "PLW"
+    "ISL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 5,
      "gem": false,
-     "fact": "Fijian (1980) is official here."
+     "fact": "Northern coast and Arctic Archipelago."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "RUS",
+     "name": "Russia",
      "commonness": 5,
      "gem": false,
-     "fact": "Tagalog (Filipino) (selections 1987) is official here."
+     "fact": "Longest Arctic coast."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Arctic coast and Svalbard."
+    },
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Alaska's north coast."
+    },
+    {
+     "code": "GRL",
+     "name": "Greenland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arctic island territory of Denmark."
     },
     {
      "code": "ISL",
      "name": "Iceland",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Icelandic (1981) is official here."
-    },
-    {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Malagasy (selections 1986) is official here."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tamil (selections 1982) and Chinese (Simplified) (selections 1983) are official here."
-    },
-    {
-     "code": "LKA",
-     "name": "Sri Lanka",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Tamil (selections 1982) and Sinhala (selections 1983) are official here."
-    },
-    {
-     "code": "BHR",
-     "name": "Bahrain",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Haitian Creole (selections 1983) is official here."
-    },
-    {
-     "code": "KIR",
-     "name": "Kiribati",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kiribati (Gilbertese) (selections 1988) is official here."
-    },
-    {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Bislama (selections 1985) is official here."
-    },
-    {
-     "code": "COM",
-     "name": "Comoros",
      "commonness": 1,
      "gem": true,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "MHL",
-     "name": "Marshall Islands",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Marshallese (selections 1984) is official here."
-    },
-    {
-     "code": "PLW",
-     "name": "Palau",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Palauan (selections 1988) is official here."
+     "fact": "Faces the Greenland Sea on the north."
     }
    ]
   },

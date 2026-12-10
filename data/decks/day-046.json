@@ -4,72 +4,86 @@
   {
    "id": "congregations-500-plus",
    "bank": "draft",
-   "display_text": "Pin a present-day country holding a people in Joel's vision of the nations judged.",
-   "text_original": "Pin a present-day country holding a people in Joel's vision of the nations judged.",
+   "display_text": "Pin a country that borders DR Congo.",
+   "text_original": "Pin a country that borders DR Congo.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Prophets",
-   "citation": "Joel 3",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Joel sees the nations gathered for judgment and names Tyre, Zidon and the coasts of Palestine, Egypt and Edom, and those who bought Judah's children, the Greeks and the Sabeans. Seven present-day countries hold these peoples.",
+   "difficulty": 2,
+   "note": "Land borders only. Republic of the Congo is a separate country that also counts.",
+   "summary": "DR Congo is Africa's second-largest country and touches nine neighbours around central Africa. The Republic of the Congo is a separate country next door.",
    "stamp": null,
    "gems": [
-    "GRC"
+    "CAF"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "COG",
+     "name": "Republic of the Congo",
      "commonness": 4,
      "gem": false,
-     "fact": "Egypt shall be a desolation (Joel 3:19)."
+     "fact": "Shares a land border with DR Congo."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "RWA",
+     "name": "Rwanda",
      "commonness": 4,
      "gem": false,
-     "fact": "Joel 3:4 names the coasts of Palestine, the Philistine plain; Jehoshaphat is in Joel 3:2."
+     "fact": "Shares a land border with DR Congo."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with DR Congo."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
      "commonness": 3,
      "gem": false,
-     "fact": "Edom shall be a desolation (Joel 3:19)."
+     "fact": "Shares a land border with DR Congo."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "TZA",
+     "name": "Tanzania",
      "commonness": 3,
      "gem": false,
-     "fact": "Tyre and Zidon are charged with selling Judah's treasures (Joel 3:4-5)."
+     "fact": "Shares a land border with DR Congo."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "ZMB",
+     "name": "Zambia",
      "commonness": 3,
      "gem": false,
-     "fact": "The coasts of Palestine in Joel 3:4 include the Gaza coast."
+     "fact": "Shares a land border with DR Congo."
     },
     {
-     "code": "YEM",
-     "name": "Yemen",
+     "code": "BDI",
+     "name": "Burundi",
      "commonness": 2,
      "gem": false,
-     "fact": "Judah's children were sold to the Sabeans, a people far off (Joel 3:8)."
+     "fact": "Shares a land border with DR Congo."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "SSD",
+     "name": "South Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Shares a land border with DR Congo."
+    },
+    {
+     "code": "CAF",
+     "name": "Central African Republic",
      "commonness": 1,
      "gem": true,
-     "fact": "Judah's children were sold to the Grecians (Joel 3:6)."
+     "fact": "Shares a land border with DR Congo."
     }
    ]
   },

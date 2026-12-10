@@ -117,82 +117,87 @@
   {
    "id": "he-church-schools-1948-69",
    "bank": "sites-history",
-   "display_text": "Pin a Southeast Asian country whose official language got a Book of Mormon before 2000.",
-   "text_original": "Pin a Southeast Asian country whose official language got a Book of Mormon before 2000.",
+   "display_text": "Pin an African country with a coast on the Indian Ocean.",
+   "text_original": "Pin an African country with a coast on the Indian Ocean.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "before 2000",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Indian Ocean; Geography of Africa",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Indian_Ocean",
+    "https://en.wikipedia.org/wiki/East_Africa"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition. Brunei, Malaysia and Myanmar come after 2000.",
-   "summary": "Eleven countries make up Southeast Asia. Eight had an official language with a Book of Mormon before 2000, from English in the Philippines and Singapore to Thai (1976), Indonesian (1977), Vietnamese (1980), Khmer and Lao (1982) and Portuguese in Timor-Leste (1939). Malay (2013) and Burmese (2019) came later.",
+   "difficulty": 1,
+   "note": "Gulf of Aden and Red Sea coasts do not count, so Djibouti is not scored.",
+   "summary": "Africa's Indian Ocean coast runs from Somalia down to South Africa. Four island countries sit out in the ocean as well.",
    "stamp": null,
    "gems": [
-    "LAO",
-    "TLS"
+    "COM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IDN",
-     "name": "Indonesia",
+     "code": "MDG",
+     "name": "Madagascar",
      "commonness": 5,
      "gem": false,
-     "fact": "Indonesian (1977) is official here."
+     "fact": "Island country in the western Indian Ocean."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 5,
      "gem": false,
-     "fact": "English (1830) and Tagalog (Filipino) (selections 1987) are official here."
+     "fact": "Indian Ocean coast on its east, with Durban."
     },
     {
-     "code": "KHM",
-     "name": "Cambodia",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 4,
      "gem": false,
-     "fact": "Khmer (selections 1982) is official here."
+     "fact": "Indian Ocean coast with Mombasa."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "MOZ",
+     "name": "Mozambique",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) and Chinese (1965) are official here, among others."
+     "fact": "Long Indian Ocean coast on the east."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "TZA",
+     "name": "Tanzania",
      "commonness": 4,
      "gem": false,
-     "fact": "Thai (1976) is official here."
+     "fact": "Indian Ocean coast with Dar es Salaam and Zanzibar."
     },
     {
-     "code": "VNM",
-     "name": "Vietnam",
+     "code": "MUS",
+     "name": "Mauritius",
      "commonness": 3,
      "gem": false,
-     "fact": "Vietnamese (selections 1980) is official here."
+     "fact": "Island country in the Indian Ocean."
     },
     {
-     "code": "LAO",
-     "name": "Laos",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Lao (selections 1982) is official here."
+     "code": "SOM",
+     "name": "Somalia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Long Indian Ocean coast on the Horn of Africa."
     },
     {
-     "code": "TLS",
-     "name": "East Timor",
+     "code": "SYC",
+     "name": "Seychelles",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island country in the Indian Ocean."
+    },
+    {
+     "code": "COM",
+     "name": "Comoros",
      "commonness": 1,
      "gem": true,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Island country at the mouth of the Mozambique Channel."
     }
    ]
   },

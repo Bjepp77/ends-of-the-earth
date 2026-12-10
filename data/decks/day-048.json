@@ -114,130 +114,66 @@
   {
    "id": "nt-evil-spirits-cast-out",
    "bank": "nt",
-   "display_text": "Pin a present-day country holding a trading partner of Tyre in Ezekiel's lament.",
-   "text_original": "Pin a present-day country holding a trading partner of Tyre in Ezekiel's lament.",
+   "display_text": "Pin a country with land in the Volta River basin.",
+   "text_original": "Pin a country with land in the Volta River basin.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Exile",
-   "citation": "Ezekiel 27",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Volta_River, west-african-countries-unite-reverse-volta-basin-degradation",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/27?lang=eng",
-    "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+    "https://en.wikipedia.org/wiki/Volta_River",
+    "https://unep.org/gef/news-and-stories/press-release/west-african-countries-unite-reverse-volta-basin-degradation"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "Ezekiel 27 sings a lament over Tyre as a great ship stocked by traders from Javan to Sheba. Thirteen present-day countries hold the places he lists, from linen sellers in Egypt to wine of Helbon and horses of Togarmah.",
+   "note": "The six Volta Basin Authority states.",
+   "summary": "The Volta basin is shared by six West African countries that run a joint basin authority. Lake Volta in Ghana is one of the biggest reservoirs in the world.",
    "stamp": null,
    "gems": [
-    "ESP",
-    "YEM"
+    "MLI"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Ghana: Lake Volta fills the center of Ghana"
+    },
+    {
+     "code": "BFA",
+     "name": "Burkina Faso",
      "commonness": 4,
      "gem": false,
-     "fact": "Tyre was the port itself, with sailors from Zidon and caulkers of Gebal (Ezekiel 27:8-9)."
+     "fact": "Burkina Faso: the Black and White Volta rise in Burkina Faso"
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "TGO",
+     "name": "Togo",
      "commonness": 3,
      "gem": false,
-     "fact": "Fine embroidered linen from Egypt made Tyre's sail (Ezekiel 27:7)."
+     "fact": "Togo: the Oti River drains northern Togo"
     },
     {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Javan, the Greeks, traded slaves and vessels of brass (Ezekiel 27:13)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Judah and Israel sold wheat, honey, oil and balm (Ezekiel 27:17)."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
+     "code": "BEN",
+     "name": "Benin",
      "commonness": 2,
      "gem": false,
-     "fact": "The isles of Chittim, Cyprus, gave ivory-set benches (Ezekiel 27:6)."
+     "fact": "Benin: the Pendjari and Mekrou rise in Benin"
     },
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 2,
      "gem": false,
-     "fact": "Persia sent soldiers to Tyre's army (Ezekiel 27:10)."
+     "fact": "Ivory Coast: the Black Volta touches northeast Ivory Coast"
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Asshur and Chilmad traded in rich wares (Ezekiel 27:23-24)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Minnith in Ammon supplied wheat to Tyre (Ezek 27:17)."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Put, Libya, also sent soldiers (Ezekiel 27:10)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Judah's hill country around Hebron and Bethlehem was part of that trade (Ezekiel 27:17)."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Dedan, Arabia and Kedar sold cloths and lambs (Ezekiel 27:15-21)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arvad (Arwad) supplied sailors, and Damascus traded wine of Helbon (Ezekiel 27:8, 18)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tubal, Meshech and Togarmah dealt in slaves, copper and horses (Ezekiel 27:13-14)."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "MLI",
+     "name": "Mali",
      "commonness": 1,
      "gem": true,
-     "fact": "Tarshish traded silver, iron, tin and lead with Tyre (Ezek 27:12), usually placed in Spain."
-    },
-    {
-     "code": "YEM",
-     "name": "Yemen",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Sheba and Raamah brought spices, gems and gold, from southern Arabia (Ezekiel 27:22)."
+     "fact": "Mali: part of the Black Volta basin lies in southern Mali"
     }
    ]
   },

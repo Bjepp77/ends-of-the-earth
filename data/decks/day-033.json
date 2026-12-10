@@ -141,110 +141,80 @@
   {
    "id": "pioneer-postwar-servicemember-pioneers",
    "bank": "pioneer",
-   "display_text": "Pin a present-day country holding a nation Jeremiah warned of God's judgment.",
-   "text_original": "Pin a present-day country holding a nation Jeremiah warned of God's judgment.",
+   "display_text": "Pin a country that borders Serbia.",
+   "text_original": "Pin a country that borders Serbia.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Prophets",
-   "citation": "Jeremiah 25, 46-51",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/25?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/49?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/51?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders",
+    "https://en.wikipedia.org/wiki/Serbia"
    ],
-   "difficulty": 2,
-   "note": "Cush scores along the Nile south of Egypt.",
-   "summary": "Jeremiah's oracles name nations from Egypt and Babylon to Elam, Ammon, Edom and Kedar. Thirteen present-day countries hold places and peoples he warned, with the far edges reaching Cush, Put, Lydia and Ararat.",
+   "difficulty": 3,
+   "note": "Kosovo counted as a country (game map). Albania excluded: no shared border. Land borders only.",
+   "summary": "Serbia is landlocked and touches eight countries in the Balkans and central Europe.",
    "stamp": null,
    "gems": [
-    "LBY"
+    "XKX"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "HRV",
+     "name": "Croatia",
      "commonness": 4,
      "gem": false,
-     "fact": "Jeremiah 46 foretells Nebuchadnezzar's blow against Pharaoh Necho."
+     "fact": "Shares a land border with Serbia."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "HUN",
+     "name": "Hungary",
      "commonness": 4,
      "gem": false,
-     "fact": "Babylon is the target of Jeremiah 50-51."
+     "fact": "Shares a land border with Serbia."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "BGR",
+     "name": "Bulgaria",
      "commonness": 3,
      "gem": false,
-     "fact": "Ashkelon is among the Philistine cities struck (Jeremiah 47:5)."
+     "fact": "Shares a land border with Serbia."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
      "commonness": 3,
      "gem": false,
-     "fact": "Moab, Ammon and Edom are warned (Jeremiah 48-49)."
+     "fact": "Shares a land border with Serbia."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "MNE",
+     "name": "Montenegro",
      "commonness": 3,
      "gem": false,
-     "fact": "Tyre and Zidon drink the cup of wrath (Jeremiah 25:22)."
+     "fact": "Shares a land border with Serbia."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "ROU",
+     "name": "Romania",
      "commonness": 3,
      "gem": false,
-     "fact": "Gaza faces destruction (Jeremiah 47:5)."
+     "fact": "Shares a land border with Serbia."
     },
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "MKD",
+     "name": "North Macedonia",
      "commonness": 2,
      "gem": false,
-     "fact": "Elam's bow is broken (Jeremiah 49:34-39)."
+     "fact": "Shares a land border with Serbia."
     },
     {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kedar, Dedan and Tema in northwest Arabia are warned (Jeremiah 25:23, 49:28)."
-    },
-    {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Ethiopians (Cush) march in Necho's army (Jeremiah 46:9)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Damascus and Hamath lose heart (Jeremiah 49:23-27)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Lydians who bend the bow fight in Necho's army (Jeremiah 46:9)."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
+     "code": "XKX",
+     "name": "Kosovo",
      "commonness": 1,
      "gem": true,
-     "fact": "The Libyans (Put) carry the shield for Egypt (Jeremiah 46:9)."
+     "fact": "Shares a land border with Serbia."
     }
    ]
   },

@@ -76,88 +76,80 @@
   {
    "id": "global-western-europe-legal-recognition-1952-74",
    "bank": "global",
-   "display_text": "Pin a country that borders China whose official language got a Book of Mormon before 2000.",
-   "text_original": "Pin a country that borders China whose official language got a Book of Mormon before 2000.",
+   "display_text": "Pin a country the Carpathian Mountains pass through.",
+   "text_original": "Pin a country the Carpathian Mountains pass through.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "before 2000",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Carpathians",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Carpathians"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition. Afghanistan scores through Persian (Dari); Mongolia (2001) does not score.",
-   "summary": "China touches 14 countries. Russian (1981), Hindi (1982), Lao (1982), Vietnamese (1980), Korean (1967), Urdu (1988) and English (1830) all came before 2000, as did Persian selections (1983). Mongolia, Nepal and Myanmar miss out, and Bhutan and Tajikistan have no Book of Mormon language.",
+   "difficulty": 1,
+   "note": "The eight countries in the Wikipedia infobox.",
+   "summary": "The Carpathians form a long arc across central and eastern Europe. They are shared by eight countries, with Austria and Serbia holding only the edges.",
    "stamp": null,
    "gems": [
-    "AFG"
+    "AUT",
+    "SRB"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IND",
-     "name": "India",
+     "code": "ROU",
+     "name": "Romania",
      "commonness": 5,
      "gem": false,
-     "fact": "English (1830) and Hindi (1982) are official here."
+     "fact": "Romania: the Carpathians hold Transylvania and the Southern Carpathians"
     },
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 5,
+     "code": "POL",
+     "name": "Poland",
+     "commonness": 4,
      "gem": false,
-     "fact": "Russian (1981) is official here."
+     "fact": "Poland: the Tatras and Beskids lie in southern Poland"
     },
     {
-     "code": "KAZ",
-     "name": "Kazakhstan",
+     "code": "SVK",
+     "name": "Slovakia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Slovakia: the High Tatras are in Slovakia"
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "Russian (1981) is official alongside Kazakh."
+     "fact": "Czech Republic: the Moravian Beskids lie in Czechia"
     },
     {
-     "code": "PAK",
-     "name": "Pakistan",
+     "code": "HUN",
+     "name": "Hungary",
      "commonness": 3,
      "gem": false,
-     "fact": "English (1830) and Urdu (selections 1988) are official here."
+     "fact": "Hungary: the Matra and Bukk hills are Carpathian foothills"
     },
     {
-     "code": "PRK",
-     "name": "North Korea",
+     "code": "UKR",
+     "name": "Ukraine",
      "commonness": 3,
      "gem": false,
-     "fact": "Korean (1967) is official here."
+     "fact": "Ukraine: the Ukrainian Carpathians include Hoverla"
     },
     {
-     "code": "VNM",
-     "name": "Vietnam",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Vietnamese (selections 1980) is official here."
-    },
-    {
-     "code": "KGZ",
-     "name": "Kyrgyzstan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Russian (1981) is official alongside Kyrgyz."
-    },
-    {
-     "code": "LAO",
-     "name": "Laos",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lao (selections 1982) is official here."
-    },
-    {
-     "code": "AFG",
-     "name": "Afghanistan",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 1,
      "gem": true,
-     "fact": "Persian (Dari) is official here; Persian got selections in 1983."
+     "fact": "Austria: the Little Carpathians reach Austria"
+    },
+    {
+     "code": "SRB",
+     "name": "Serbia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Serbia: eastern Serbia holds the Serbian Carpathians"
     }
    ]
   },

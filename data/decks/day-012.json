@@ -147,74 +147,79 @@
   {
    "id": "apostles-born-outside-usa",
    "bank": "draft",
-   "display_text": "Pin a Central American country whose official language got a Book of Mormon before 1900.",
-   "text_original": "Pin a Central American country whose official language got a Book of Mormon before 1900.",
+   "display_text": "Pin a South Asian country.",
+   "text_original": "Pin a South Asian country.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1800s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: South Asia",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/South_Asia"
    ],
-   "difficulty": 1,
-   "note": "Each language counts from its first edition. Belize scores through English.",
-   "summary": "Spanish selections came in 1875 and the full Spanish book in 1886. All six Spanish-speaking Central American countries score, and Belize scores through English, the Book of Mormon's original language (1830).",
+   "difficulty": 2,
+   "note": "Eight SAARC countries including Afghanistan.",
+   "summary": "South Asia has eight countries, including Afghanistan.",
    "stamp": null,
    "gems": [
-    "BLZ"
+    "MDV"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CRI",
-     "name": "Costa Rica",
+     "code": "IND",
+     "name": "India",
      "commonness": 5,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "India is the largest in South Asia."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "BGD",
+     "name": "Bangladesh",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Bangladesh is in the east."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "LKA",
+     "name": "Sri Lanka",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Sri Lanka is an island south of India."
     },
     {
-     "code": "SLV",
-     "name": "El Salvador",
+     "code": "NPL",
+     "name": "Nepal",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Nepal is in the Himalayas."
     },
     {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 3,
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Pakistan is in the north-west."
     },
     {
-     "code": "BLZ",
-     "name": "Belize",
+     "code": "AFG",
+     "name": "Afghanistan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Afghanistan is in SAARC and many South Asia lists."
+    },
+    {
+     "code": "BTN",
+     "name": "Bhutan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Bhutan is in the Himalayas."
+    },
+    {
+     "code": "MDV",
+     "name": "Maldives",
      "commonness": 1,
      "gem": true,
-     "fact": "English (1830) is official here."
+     "fact": "The Maldives is an atoll nation."
     }
    ]
   },

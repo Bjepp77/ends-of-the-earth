@@ -143,293 +143,81 @@
   {
    "id": "global-hinckley-1998-travels",
    "bank": "global",
-   "display_text": "Pin a country whose official language got a full Book of Mormon in the 1980s.",
-   "text_original": "Pin a country whose official language got a full Book of Mormon in the 1980s.",
+   "display_text": "Pin a country the Prime Meridian crosses on land.",
+   "text_original": "Pin a country the Prime Meridian crosses on land.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1980s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Prime meridian",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Prime_meridian"
    ],
-   "difficulty": 1,
-   "note": "Full means a complete translation, not selections.",
-   "summary": "The 1980s brought complete editions in Fijian, Russian, Catalan, Polish, Icelandic, Hindi, Arabic, Vietnamese and Greek, among others. Arabic alone brings in more than twenty countries, from Egypt to the Gulf.",
+   "difficulty": 2,
+   "note": "IERS Greenwich line, land only. Antarctica claims and waters not scored.",
+   "summary": "The Prime Meridian at 0 degrees longitude runs through Greenwich and crosses eight countries on land, from the UK south through France and Spain to Ghana.",
    "stamp": null,
    "gems": [
-    "COM",
-    "DJI",
-    "MRT"
+    "BFA",
+    "MLI",
+    "TGO"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IND",
-     "name": "India",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "Hindi (full 1982) is official here."
+     "fact": "The Prime Meridian runs through Greenwich in London."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Russian (full 1981) is official here."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 4,
      "gem": false,
-     "fact": "Arabic (full 1986) is official here."
+     "fact": "The Greenwich meridian crosses eastern Spain, near Castellon."
     },
     {
-     "code": "PER",
-     "name": "Peru",
+     "code": "FRA",
+     "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "Aymara (full 1986) is official here."
+     "fact": "The Greenwich meridian crosses western France, through Normandy and Poitou."
     },
     {
-     "code": "POL",
-     "name": "Poland",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 4,
      "gem": false,
-     "fact": "Polish (full 1981) is official here."
-    },
-    {
-     "code": "ARE",
-     "name": "United Arab Emirates",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "BLR",
-     "name": "Belarus",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Russian (full 1981) is official here."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Aymara (full 1986) is official here."
+     "fact": "The meridian crosses Ghana at Tema, on the Gulf of Guinea."
     },
     {
      "code": "DZA",
      "name": "Algeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Fijian (full 1980) is official here."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Greek (full 1987) is official here."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Q'eqchi' (full 1983) is a national language here."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "ISL",
-     "name": "Iceland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Icelandic (full 1981) is official here."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "KAZ",
-     "name": "Kazakhstan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Russian (full 1981) is official alongside Kazakh."
-    },
-    {
-     "code": "KWT",
-     "name": "Kuwait",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "VNM",
-     "name": "Vietnam",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Vietnamese (full 1982) is official here."
-    },
-    {
-     "code": "AND",
-     "name": "Andorra",
      "commonness": 2,
      "gem": false,
-     "fact": "Catalan (full 1981) is official here."
+     "fact": "The meridian crosses Algeria's Sahara."
     },
     {
-     "code": "BHR",
-     "name": "Bahrain",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Greek (full 1987) is official here."
-    },
-    {
-     "code": "KGZ",
-     "name": "Kyrgyzstan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Russian (full 1981) is official alongside Kyrgyz."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "MAR",
-     "name": "Morocco",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "OMN",
-     "name": "Oman",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "QAT",
-     "name": "Qatar",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "SOM",
-     "name": "Somalia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "TCD",
-     "name": "Chad",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official alongside French."
-    },
-    {
-     "code": "TUN",
-     "name": "Tunisia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "YEM",
-     "name": "Yemen",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (full 1986) is official here."
-    },
-    {
-     "code": "COM",
-     "name": "Comoros",
+     "code": "BFA",
+     "name": "Burkina Faso",
      "commonness": 1,
      "gem": true,
-     "fact": "Arabic (full 1986) is official here."
+     "fact": "The meridian crosses the eastern part of Burkina Faso."
     },
     {
-     "code": "DJI",
-     "name": "Djibouti",
+     "code": "MLI",
+     "name": "Mali",
      "commonness": 1,
      "gem": true,
-     "fact": "Arabic (full 1986) is official here."
+     "fact": "The meridian crosses eastern Mali."
     },
     {
-     "code": "MRT",
-     "name": "Mauritania",
+     "code": "TGO",
+     "name": "Togo",
      "commonness": 1,
      "gem": true,
-     "fact": "Arabic (full 1986) is official here."
+     "fact": "The meridian crosses eastern Togo."
     }
    ]
   },

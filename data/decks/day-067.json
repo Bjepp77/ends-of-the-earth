@@ -252,293 +252,94 @@
   {
    "id": "bible-products-and-materials",
    "bank": "bible",
-   "display_text": "Pin a country with a temple and more than 10 million people.",
-   "text_original": "Pin a country with a temple and more than 10 million people.",
+   "display_text": "Pin a coastal Southeast Asian country.",
+   "text_original": "Pin a coastal Southeast Asian country.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "Temples as of 26 Oct 2026",
-   "citation": "Church temple chronology and list; Wikipedia List of countries and dependencies by population",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Southeast Asia; Landlocked country",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list",
-    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+    "https://en.wikipedia.org/wiki/Southeast_Asia",
+    "https://en.wikipedia.org/wiki/Landlocked_country"
    ],
    "difficulty": 1,
-   "note": "Dedicated temples as of 26 Oct 2026. Populations from Wikipedia.",
-   "summary": "Most temple lands have more than 10 million people; the small islands and a handful of small states do not. Every answer has a dedicated temple as of 26 Oct 2026; 38 fit, and Ivory Coast is the rarest pick (Abidjan Ivory Coast Temple, 2025).",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Laos is the only landlocked country in Southeast Asia and is not scored.",
+   "summary": "Southeast Asia has eleven countries. Ten have a sea coast. Laos is the only landlocked one.",
+   "stamp": null,
    "gems": [
-    "CIV",
-    "NLD",
-    "PRT"
+    "TLS"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "IDN",
+     "name": "Indonesia",
      "commonness": 5,
      "gem": false,
-     "fact": "Mexico City Mexico Temple (1983). About 131 million people."
-    },
-    {
-     "code": "USA",
-     "name": "United States of America",
-     "commonness": 5,
-     "gem": false,
-     "fact": "St. George Utah Temple (1877). About 342 million people."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Buenos Aires Argentina Temple (1986). About 46 million people."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Sydney Australia Temple (1984). About 28 million people."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "São Paulo Brazil Temple (1978). About 214 million people."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Cardston Alberta Temple (1923). About 42 million people."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Freiberg Germany Temple (1985). About 83 million people."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Paris France Temple (2017). About 69 million people."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "London England Temple (1958). About 68 million people."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Guatemala City Guatemala Temple (1984). About 18 million people."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tokyo Japan Temple (1980). About 122 million people."
+     "fact": "Archipelago between the Indian and Pacific oceans."
     },
     {
      "code": "PHL",
      "name": "Philippines",
      "commonness": 4,
      "gem": false,
-     "fact": "Manila Philippines Temple (1984). About 115 million people."
+     "fact": "Archipelago in the western Pacific."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Coasts on the Gulf of Thailand and Andaman Sea."
+    },
+    {
+     "code": "VNM",
+     "name": "Vietnam",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Long coast on the South China Sea."
+    },
+    {
+     "code": "MMR",
+     "name": "Myanmar",
      "commonness": 3,
      "gem": false,
-     "fact": "Santiago Chile Temple (1983). About 20 million people."
+     "fact": "Coast on the Bay of Bengal and Andaman Sea."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "MYS",
+     "name": "Malaysia",
      "commonness": 3,
      "gem": false,
-     "fact": "Bogotá Colombia Temple (1999). About 53 million people."
+     "fact": "Coasts on both sides of the peninsula and Borneo."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "SGP",
+     "name": "Singapore",
      "commonness": 3,
      "gem": false,
-     "fact": "Santo Domingo Dominican Republic Temple (2000). About 10.8 million people."
+     "fact": "Island city-state at the tip of the peninsula."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guayaquil Ecuador Temple (1999). About 18 million people."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Madrid Spain Temple (1999). About 50 million people."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Accra Ghana Temple (2004). About 34 million people."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Tegucigalpa Honduras Temple (2013). About 10.2 million people."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Rome Italy Temple (2019). About 59 million people."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Seoul Korea Temple (1985). About 51 million people."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Aba Nigeria Temple (2005). About 224 million people."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Lima Peru Temple (1986). About 34 million people."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Johannesburg South Africa Temple (1985). About 64 million people."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "BRN",
+     "name": "Brunei",
      "commonness": 2,
      "gem": false,
-     "fact": "Cochabamba Bolivia Temple (2000). About 11 million people."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). About 116 million people."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Port-au-Prince Haiti Temple (2019). About 11.9 million people."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Nairobi Kenya Temple (2025). About 54 million people."
+     "fact": "Small coast on northern Borneo."
     },
     {
      "code": "KHM",
      "name": "Cambodia",
      "commonness": 2,
      "gem": false,
-     "fact": "Phnom Penh Cambodia Temple (2026). About 18 million people."
+     "fact": "Short coast on the Gulf of Thailand."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Stockholm Sweden Temple (1985). About 10.6 million people."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Bangkok Thailand Temple (2023). About 70 million people."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Taipei Taiwan Temple (1984). About 23 million people."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kyiv Ukraine Temple (2010). About 28 million people."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Caracas Venezuela Temple (2000). About 29 million people."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Harare Zimbabwe Temple (2026). About 16 million people."
-    },
-    {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "TLS",
+     "name": "East Timor",
      "commonness": 1,
      "gem": true,
-     "fact": "Abidjan Ivory Coast Temple (2025). About 33 million people."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Hague Netherlands Temple (2002). About 18 million people."
-    },
-    {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Lisbon Portugal Temple (2019). About 11.4 million people."
+     "fact": "Half of Timor island."
     }
    ]
   }

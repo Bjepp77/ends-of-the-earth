@@ -31,65 +31,65 @@
   {
    "id": "ha-recognition-after-communism",
    "bank": "sites-history",
-   "display_text": "Pin a South American country whose first temple came under Hinckley.",
-   "text_original": "Pin a South American country whose first temple came under Hinckley.",
+   "display_text": "Pin a country the Rhine flows through or along.",
+   "text_original": "Pin a country the Rhine flows through or along.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "While Gordon B. Hinckley led the Church, South America",
-   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Rhine",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Rhine"
    ],
-   "difficulty": 3,
-   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Hinckley led the Church from 1995 to 2008.",
-   "summary": "South America's smaller countries received first temples under Hinckley. 6 places fit, with first dedications from Apr 1999 to May 2002.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Main stem only; stretches that form a border count.",
+   "summary": "The Rhine rises in the Swiss Alps and runs to the North Sea. Its main stem touches six countries, one of them a tiny Alpine state that sits on its east bank.",
+   "stamp": null,
    "gems": [
-    "URY"
+    "LIE"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Germany: the Rhine runs through Cologne, Mainz and the Ruhr"
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
+     "fact": "Switzerland: the Rhine rises in the Swiss Alps and passes Basel"
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "NLD",
+     "name": "Netherlands",
      "commonness": 4,
      "gem": false,
-     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
+     "fact": "Netherlands: the Rhine splits into delta branches before the North Sea"
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "FRA",
+     "name": "France",
      "commonness": 3,
      "gem": false,
-     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
+     "fact": "France: the Rhine forms the Alsace border with Germany"
     },
     {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 2,
      "gem": false,
-     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
+     "fact": "Austria: the Rhine forms the Swiss border near Lake Constance"
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
+     "code": "LIE",
+     "name": "Liechtenstein",
      "commonness": 1,
      "gem": true,
-     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
+     "fact": "Liechtenstein: the Rhine is the whole western border of Liechtenstein"
     }
    ]
   },

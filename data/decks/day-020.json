@@ -4,103 +4,79 @@
   {
    "id": "history-temples-dedicated-2022-23",
    "bank": "history2",
-   "display_text": "Pin a country or territory whose official language got a Book of Mormon under Heber J. Grant.",
-   "text_original": "Pin a country or territory whose official language got a Book of Mormon under Heber J. Grant.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1918 to 1945",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country with land in the Zambezi basin.",
+   "text_original": "Pin a country with land in the Zambezi basin.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Zambezi",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Zambezi"
    ],
    "difficulty": 2,
-   "note": "Armenia scores 0: its Eastern Armenian edition came in 2000, not 1937.",
-   "summary": "Heber J. Grant led the Church from 1918 to 1945. Three languages first appeared then: Czech (1933), Western Armenian (1937) and Portuguese (1939). Portuguese is official on four continents, so the key runs from Brazil and Portugal to Angola, Mozambique, Timor-Leste and Macau.",
+   "note": "The eight Zambezi Watercourse Commission states.",
+   "summary": "The Zambezi is Africa's fourth longest river and runs through the Victoria Falls to the Indian Ocean. Eight countries share its basin.",
    "stamp": null,
    "gems": [
-    "GNB",
-    "STP"
+    "TZA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "ZMB",
+     "name": "Zambia",
      "commonness": 5,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
-    },
-    {
-     "code": "CZE",
-     "name": "Czech Republic",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Czech (1933) is official here."
-    },
-    {
-     "code": "AGO",
-     "name": "Angola",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Zambia: the Zambezi rises here and forms the Victoria Falls border"
     },
     {
      "code": "MOZ",
      "name": "Mozambique",
      "commonness": 4,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Mozambique: the Zambezi reaches the Indian Ocean here"
     },
     {
-     "code": "PRT",
-     "name": "Portugal",
+     "code": "ZWE",
+     "name": "Zimbabwe",
      "commonness": 4,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Zimbabwe: the Zambezi forms the northern border and Lake Kariba"
     },
     {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "AGO",
+     "name": "Angola",
      "commonness": 3,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Angola: the upper Zambezi rises in Angola"
     },
     {
-     "code": "GNQ",
-     "name": "Equatorial Guinea",
+     "code": "BWA",
+     "name": "Botswana",
      "commonness": 2,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Botswana touches the Zambezi at Kazungula, near Victoria Falls."
     },
     {
-     "code": "MAC",
-     "name": "Macau",
+     "code": "MWI",
+     "name": "Malawi",
      "commonness": 2,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Malawi: the Shire River drains Lake Malawi into the Zambezi"
     },
     {
-     "code": "TLS",
-     "name": "East Timor",
+     "code": "NAM",
+     "name": "Namibia",
      "commonness": 2,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Namibia: the Caprivi Strip touches the Zambezi"
     },
     {
-     "code": "GNB",
-     "name": "Guinea-Bissau",
+     "code": "TZA",
+     "name": "Tanzania",
      "commonness": 1,
      "gem": true,
-     "fact": "Portuguese (1939) is official here."
-    },
-    {
-     "code": "STP",
-     "name": "São Tomé and Príncipe",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Tanzania: the Ruhuhu basin feeds Lake Malawi and the Shire"
     }
    ]
   },

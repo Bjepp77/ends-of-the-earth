@@ -99,82 +99,135 @@
   {
    "id": "bible-paul-sea-voyages",
    "bank": "bible",
-   "display_text": "Pin a country that borders Russia whose official language got a Book of Mormon before 2000.",
-   "text_original": "Pin a country that borders Russia whose official language got a Book of Mormon before 2000.",
+   "display_text": "Pin a landlocked country in Africa.",
+   "text_original": "Pin a landlocked country in Africa.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "before 2000",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia landlocked countries list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_landlocked_countries"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition. Russian is official in Belarus and Kazakhstan.",
-   "summary": "Russia has 14 land neighbors. Eight have an official language with a Book of Mormon before 2000: Norwegian (1950), Finnish (1954), Chinese (1965), Korean (1967), Polish and Russian (1981) and Ukrainian (1997). Estonia, Latvia, Lithuania, Mongolia and Georgia came in 2000 or later, and Azerbaijan's language has no edition.",
+   "difficulty": 1,
+   "note": "Landlocked means no ocean or sea coast.",
+   "summary": "Africa has 16 landlocked countries, with no coast on any ocean or sea. Most lie in the Sahel or the east and south of the continent.",
    "stamp": null,
    "gems": [
-    "KAZ",
-    "PRK"
+    "BDI"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CHN",
-     "name": "China",
+     "code": "ETH",
+     "name": "Ethiopia",
      "commonness": 5,
      "gem": false,
-     "fact": "Chinese (1965) and Chinese (Simplified) (selections 1983) are official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "POL",
-     "name": "Poland",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Polish (1981) is official here."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "UGA",
+     "name": "Uganda",
      "commonness": 4,
      "gem": false,
-     "fact": "Swedish (1878) and Finnish (1954) are official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "ZMB",
+     "name": "Zambia",
      "commonness": 4,
      "gem": false,
-     "fact": "Norwegian (1950) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "ZWE",
+     "name": "Zimbabwe",
      "commonness": 4,
      "gem": false,
-     "fact": "Ukrainian (1997) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "BLR",
-     "name": "Belarus",
+     "code": "BWA",
+     "name": "Botswana",
      "commonness": 3,
      "gem": false,
-     "fact": "Russian (1981) is official here."
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "KAZ",
-     "name": "Kazakhstan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Russian (1981) is official alongside Kazakh."
+     "code": "LSO",
+     "name": "Lesotho",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
     },
     {
-     "code": "PRK",
-     "name": "North Korea",
+     "code": "MLI",
+     "name": "Mali",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "NER",
+     "name": "Niger",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "SSD",
+     "name": "South Sudan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "BFA",
+     "name": "Burkina Faso",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "CAF",
+     "name": "Central African Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "SWZ",
+     "name": "Eswatini",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked, with no ocean coast."
+    },
+    {
+     "code": "BDI",
+     "name": "Burundi",
      "commonness": 1,
      "gem": true,
-     "fact": "Korean (1967) is official here."
+     "fact": "Landlocked, with no ocean coast."
     }
    ]
   },

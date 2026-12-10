@@ -368,74 +368,65 @@
   {
    "id": "scripture-translations-1887-1910",
    "bank": "scripture",
-   "display_text": "Pin a country or territory with an official Polynesian language that has a Book of Mormon.",
-   "text_original": "Pin a country or territory with an official Polynesian language that has a Book of Mormon.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "all eras",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country that borders Afghanistan.",
+   "text_original": "Pin a country that borders Afghanistan.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 1,
-   "note": "Hawaiian is official in Hawaii, which counts for the United States. Tahitian is not official in French Polynesia.",
-   "summary": "Polynesian languages with the Book of Mormon are Hawaiian (1855), Maori (1889), Samoan (1903), Tongan (1946), Rarotongan (1965) and Niuean (selections, 1981). They are official in New Zealand, Samoa, American Samoa, Tonga, the Cook Islands, Niue and Hawaii.",
+   "difficulty": 2,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Afghanistan is landlocked with six neighbours. A thin strip in the northeast, the Wakhan Corridor, reaches China.",
    "stamp": null,
    "gems": [
-    "NIU"
+    "CHN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "PAK",
+     "name": "Pakistan",
      "commonness": 5,
      "gem": false,
-     "fact": "Maori (1889) is official here."
+     "fact": "Shares a land border with Afghanistan."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Samoan (1903) is official here."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "IRN",
+     "name": "Iran",
      "commonness": 4,
      "gem": false,
-     "fact": "Tongan (1946) is official here."
+     "fact": "Shares a land border with Afghanistan."
     },
     {
-     "code": "ASM",
-     "name": "American Samoa",
+     "code": "TJK",
+     "name": "Tajikistan",
      "commonness": 3,
      "gem": false,
-     "fact": "Samoan (1903) is official here."
+     "fact": "Shares a land border with Afghanistan."
     },
     {
-     "code": "COK",
-     "name": "Cook Islands",
+     "code": "UZB",
+     "name": "Uzbekistan",
      "commonness": 3,
      "gem": false,
-     "fact": "Rarotongan (Cook Islands Maori) (1965) is official here."
+     "fact": "Shares a land border with Afghanistan."
     },
     {
-     "code": "USA",
-     "name": "United States of America",
-     "commonness": 3,
+     "code": "TKM",
+     "name": "Turkmenistan",
+     "commonness": 2,
      "gem": false,
-     "fact": "Hawaiian (1855) is official in Hawaii."
+     "fact": "Shares a land border with Afghanistan."
     },
     {
-     "code": "NIU",
-     "name": "Niue",
+     "code": "CHN",
+     "name": "China",
      "commonness": 1,
      "gem": true,
-     "fact": "Niuean (selections 1981) is official here."
+     "fact": "Shares a short border with Afghanistan along the Wakhan Corridor."
     }
    ]
   }

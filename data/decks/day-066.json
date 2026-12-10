@@ -96,74 +96,94 @@
   {
    "id": "bible-marriages",
    "bank": "bible",
-   "display_text": "Pin a country that borders Turkey whose official language has a Book of Mormon.",
-   "text_original": "Pin a country that borders Turkey whose official language has a Book of Mormon.",
+   "display_text": "Pin a country in the Americas with both an Atlantic and a Pacific coast.",
+   "text_original": "Pin a country in the Americas with both an Atlantic and a Pacific coast.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1830 to 2019",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of countries and territories bordering the Atlantic Ocean; Pacific Ocean",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_bordering_the_Atlantic_Ocean",
+    "https://en.wikipedia.org/wiki/Pacific_Ocean"
    ],
    "difficulty": 2,
-   "note": "Each language counts from its first edition. Azerbaijan does not score. Iran scores through Persian (1983).",
-   "summary": "Turkey has eight land neighbours. Greek, Arabic, Persian, Bulgarian, Armenian and Georgian all have a Book of Mormon, so Greece, Iraq, Syria, Iran, Bulgaria, Armenia and Georgia score. Azerbaijan does not, because Azerbaijani has no Book of Mormon.",
+   "note": "Caribbean and Gulf coasts count as Atlantic. Chile counts: it holds the Atlantic mouth of the Strait of Magellan.",
+   "summary": "Nine countries in the Americas touch both oceans outright, and Chile counts through the Atlantic mouth of the Strait of Magellan. The Caribbean Sea and Gulf of Mexico count as Atlantic.",
    "stamp": null,
    "gems": [
-    "ARM"
+    "CHL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Pacific and Caribbean coasts."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 4,
      "gem": false,
-     "fact": "Greek (selections 1979) is official here."
+     "fact": "Pacific coast and Caribbean coast."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 4,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Pacific coast, plus the Gulf of Mexico and Caribbean."
     },
     {
-     "code": "BGR",
-     "name": "Bulgaria",
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Pacific and Atlantic coasts, plus the Gulf of Mexico."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 3,
      "gem": false,
-     "fact": "Bulgarian (selections 1980) is official here."
+     "fact": "Pacific on the west, Atlantic on the east."
     },
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "Persian (Farsi) (selections 1983) is official here."
+     "fact": "Pacific coast and Caribbean coast."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "GEO",
-     "name": "Georgia",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 2,
      "gem": false,
-     "fact": "Georgian (2018) is official here."
+     "fact": "Pacific coast and Caribbean coast."
     },
     {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Gulf of Fonseca and Caribbean coasts."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Pacific coast and Caribbean coast."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 1,
      "gem": true,
-     "fact": "Armenian (Eastern) (2000) is official here."
+     "fact": "Pacific coast and the eastern mouth of the Strait of Magellan."
     }
    ]
   },

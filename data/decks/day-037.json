@@ -157,208 +157,67 @@
   {
    "id": "pioneer-wwii-allied-servicemen",
    "bank": "pioneer",
-   "display_text": "Pin a Caribbean country or territory whose official language got a Book of Mormon before 1900.",
-   "text_original": "Pin a Caribbean country or territory whose official language got a Book of Mormon before 1900.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1800s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a Central American country with a Caribbean coast.",
+   "text_original": "Pin a Central American country with a Caribbean coast.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Central America; Caribbean Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Central_America",
+    "https://en.wikipedia.org/wiki/Caribbean_Sea",
+    "https://en.wikipedia.org/wiki/Gulf_of_Honduras"
    ],
-   "difficulty": 1,
-   "note": "Each language counts from its first edition. Selections count.",
-   "summary": "Spanish selections (1875), English (1830), French (1852) and Dutch (1890) cover every Caribbean island group. Cuba, Haiti, Jamaica, Aruba and Puerto Rico score alike, along with the small British, French and Dutch territories.",
+   "difficulty": 2,
+   "note": "Central America means Belize to Panama; Mexico is not counted.",
+   "summary": "The Caribbean side of Central America is the eastern shore. Six of the seven countries from Belize to Panama have a coast on it. El Salvador is the one with only a Pacific shore.",
    "stamp": null,
    "gems": [
-    "BES",
-    "MSR"
+    "GTM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CUB",
-     "name": "Cuba",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
-    },
-    {
-     "code": "ABW",
-     "name": "Aruba",
+     "code": "BLZ",
+     "name": "Belize",
      "commonness": 4,
      "gem": false,
-     "fact": "Dutch (1890) is official here."
+     "fact": "Its whole coast is on the Caribbean Sea."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 4,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Long Caribbean coast along its north."
     },
     {
-     "code": "PRI",
-     "name": "Puerto Rico",
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) and Spanish (selections 1875) are official here."
+     "fact": "Caribbean coast with Colon, the canal's northern end."
     },
     {
-     "code": "AIA",
-     "name": "Anguilla",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 3,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Caribbean coast on its east with Limon."
     },
     {
-     "code": "ATG",
-     "name": "Antigua and Barbuda",
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 3,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Caribbean coast on its east, the Mosquito Coast."
     },
     {
-     "code": "BHS",
-     "name": "The Bahamas",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "BLM",
-     "name": "Saint Barthélemy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "BRB",
-     "name": "Barbados",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "CUW",
-     "name": "Curaçao",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Dutch (1890) is official here."
-    },
-    {
-     "code": "CYM",
-     "name": "Cayman Islands",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "DMA",
-     "name": "Dominica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "GRD",
-     "name": "Grenada",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "JAM",
-     "name": "Jamaica",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "KNA",
-     "name": "Saint Kitts and Nevis",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "LCA",
-     "name": "Saint Lucia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "MAF",
-     "name": "Saint Martin",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "SXM",
-     "name": "Sint Maarten",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) and Dutch (1890) are official here."
-    },
-    {
-     "code": "TCA",
-     "name": "Turks and Caicos Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "TTO",
-     "name": "Trinidad and Tobago",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "VCT",
-     "name": "Saint Vincent and the Grenadines",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "VGB",
-     "name": "British Virgin Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "VIR",
-     "name": "United States Virgin Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "BES",
-     "name": "Caribbean Netherlands",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 1,
      "gem": true,
-     "fact": "Dutch (1890) is official here."
-    },
-    {
-     "code": "MSR",
-     "name": "Montserrat",
-     "commonness": 1,
-     "gem": true,
-     "fact": "English (1830) is official here."
+     "fact": "Short Caribbean coast on the Gulf of Honduras."
     }
    ]
   },

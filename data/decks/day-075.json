@@ -31,118 +31,93 @@
   {
    "id": "temples-capital-asia-africa-pacific",
    "bank": "sites-temples",
-   "display_text": "Pin a landlocked country whose official language first got a Book of Mormon in the 1980s.",
-   "text_original": "Pin a landlocked country whose official language first got a Book of Mormon in the 1980s.",
+   "display_text": "Pin a country among the 10 largest by area.",
+   "text_original": "Pin a country among the 10 largest by area.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1980s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of countries and dependencies by area",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
    ],
-   "difficulty": 3,
-   "note": "Each language counts from its first edition, selections or full. Dari counts as Persian.",
-   "summary": "Landlocked countries that gained a Book of Mormon language in the 1980s include Belarus, Kazakhstan and Kyrgyzstan (Russian), Andorra (Catalan), Moldova (Romanian), Laos (Lao), Paraguay (Guarani), Bolivia (Quechua), Zimbabwe (Shona), Chad (Arabic) and Uganda and Rwanda (Swahili).",
+   "difficulty": 1,
+   "note": "Sovereign states only, by total area; land area gives the same ten.",
+   "summary": "The ten largest sovereign states by area span six continents. Algeria and Kazakhstan are the ones people forget.",
    "stamp": null,
    "gems": [
-    "AFG",
-    "RWA",
-    "TCD"
+    "DZA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 5,
      "gem": false,
-     "fact": "Quechua (Bolivia) (selections 1981) is official here."
+     "fact": "Canada is second by total area."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "CHN",
+     "name": "People's Republic of China",
      "commonness": 5,
      "gem": false,
-     "fact": "Guarani (selections 1982) is official here."
+     "fact": "China is third or fourth by total area."
     },
     {
-     "code": "BLR",
-     "name": "Belarus",
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Russia is the largest country at over 17 million square km."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "Russian (1981) is official here."
+     "fact": "Australia is sixth by area."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Brazil is fifth by area."
+    },
+    {
+     "code": "IND",
+     "name": "India",
+     "commonness": 4,
+     "gem": false,
+     "fact": "India is seventh by area."
+    },
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The US is third or fourth by total area."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Argentina is eighth by area."
     },
     {
      "code": "KAZ",
      "name": "Kazakhstan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Russian (1981) is official alongside Kazakh."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Shona (selections 1988) is official here."
-    },
-    {
-     "code": "AND",
-     "name": "Andorra",
      "commonness": 2,
      "gem": false,
-     "fact": "Catalan (1981) is official here."
+     "fact": "Kazakhstan is ninth by area."
     },
     {
-     "code": "KGZ",
-     "name": "Kyrgyzstan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Russian (1981) is official alongside Kyrgyz."
-    },
-    {
-     "code": "LAO",
-     "name": "Laos",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lao (selections 1982) is official here."
-    },
-    {
-     "code": "MDA",
-     "name": "Moldova",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Romanian (selections 1981) is official here."
-    },
-    {
-     "code": "AFG",
-     "name": "Afghanistan",
+     "code": "DZA",
+     "name": "Algeria",
      "commonness": 1,
      "gem": true,
-     "fact": "Persian (Dari) is official in Afghanistan; Persian selections came out in 1983."
-    },
-    {
-     "code": "RWA",
-     "name": "Rwanda",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "TCD",
-     "name": "Chad",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Arabic (selections 1980) is official alongside French."
+     "fact": "Algeria is tenth and the largest country in Africa."
     }
    ]
   },

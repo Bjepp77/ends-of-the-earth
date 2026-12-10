@@ -286,69 +286,73 @@
   {
    "id": "temples-cold-war-communist",
    "bank": "temples",
-   "display_text": "Pin an African country whose official language first got a Book of Mormon in the 1930s.",
-   "text_original": "Pin an African country whose official language first got a Book of Mormon in the 1930s.",
+   "display_text": "Pin a country in the basin of the Indus, Ganges or Brahmaputra.",
+   "text_original": "Pin a country in the basin of the Indus, Ganges or Brahmaputra.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1930s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Indus_River, Ganges",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Indus_River",
+    "https://en.wikipedia.org/wiki/Ganges"
    ],
-   "difficulty": 2,
-   "note": "Portuguese appeared in 1939.",
-   "summary": "Portuguese was the only 1930s language that is official in Africa; it came out in 1939. Angola, Mozambique, Cape Verde, Guinea-Bissau, Sao Tome and Principe, and Equatorial Guinea all use it officially.",
+   "difficulty": 1,
+   "note": "Any part of the basin of at least one of the three rivers.",
+   "summary": "The Indus, Ganges and Brahmaputra drain the Himalaya into the Arabian Sea and the Bay of Bengal. Together their basins reach seven countries.",
    "stamp": null,
    "gems": [
-    "GNB",
-    "GNQ",
-    "STP"
+    "AFG"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AGO",
-     "name": "Angola",
+     "code": "IND",
+     "name": "India",
      "commonness": 5,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "India: all three rivers run through India"
     },
     {
-     "code": "MOZ",
-     "name": "Mozambique",
+     "code": "BGD",
+     "name": "Bangladesh",
      "commonness": 4,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Bangladesh: the Ganges and Brahmaputra meet in Bangladesh"
     },
     {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "NPL",
+     "name": "Nepal",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Nepal: the Ganges tributaries drain all of Nepal"
+    },
+    {
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Pakistan: the Indus runs the length of Pakistan"
+    },
+    {
+     "code": "CHN",
+     "name": "People's Republic of China",
+     "commonness": 3,
+     "gem": false,
+     "fact": "People's Republic of China: the Indus and Brahmaputra rise on the Tibetan Plateau."
+    },
+    {
+     "code": "BTN",
+     "name": "Bhutan",
      "commonness": 2,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Bhutan drains into the Brahmaputra"
     },
     {
-     "code": "GNB",
-     "name": "Guinea-Bissau",
+     "code": "AFG",
+     "name": "Afghanistan",
      "commonness": 1,
      "gem": true,
-     "fact": "Portuguese (1939) is official here."
-    },
-    {
-     "code": "GNQ",
-     "name": "Equatorial Guinea",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Portuguese (1939) is official here."
-    },
-    {
-     "code": "STP",
-     "name": "São Tomé and Príncipe",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Afghanistan: the Kabul River joins the Indus"
     }
    ]
   },

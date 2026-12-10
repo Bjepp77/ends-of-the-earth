@@ -228,88 +228,122 @@
   {
    "id": "saints-v4-29-top-five-membership",
    "bank": "draft",
-   "display_text": "Pin a country or territory where French is official that has more than 10,000 Church members.",
-   "text_original": "Pin a country or territory where French is official that has more than 10,000 Church members.",
-   "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "display_text": "Pin a country that borders China.",
+   "text_original": "Pin a country that borders China.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/List_of_countries_where_French_is_an_official_language",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 2,
-   "note": "Church figures for year-end 2025, as of 26 Oct 2026. French is official or co-official; territories count.",
-   "summary": "Canada and France first, then Africa and the Caribbean, then the Pacific. This test fits 9 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Land borders only. Hong Kong and Macau are Chinese.",
+   "summary": "China has 14 land neighbours, tied with Russia for the most of any country, spread across Asia from Korea to Central Asia and Southeast Asia.",
+   "stamp": null,
    "gems": [
-    "VUT"
+    "KGZ",
+    "TJK"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "IND",
+     "name": "India",
      "commonness": 5,
      "gem": false,
-     "fact": "French is official: 56 stakes, 212,000 members."
+     "fact": "Shares a land border with China."
     },
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Shares a long eastern border and a short western one in the Altai with China."
+    },
+    {
+     "code": "MNG",
+     "name": "Mongolia",
      "commonness": 4,
      "gem": false,
-     "fact": "French is official: 23 stakes, 71,182 members."
+     "fact": "Shares a land border with China."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 4,
-     "gem": false,
-     "fact": "French is official: 44 stakes, 160,000 members."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
+     "code": "KAZ",
+     "name": "Kazakhstan",
      "commonness": 3,
      "gem": false,
-     "fact": "French is official: 10 stakes, 40,546 members."
+     "fact": "Shares a land border with China."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
+     "code": "NPL",
+     "name": "Nepal",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with China."
+    },
+    {
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with China."
+    },
+    {
+     "code": "PRK",
+     "name": "North Korea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with China."
+    },
+    {
+     "code": "VNM",
+     "name": "Vietnam",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with China."
+    },
+    {
+     "code": "AFG",
+     "name": "Afghanistan",
      "commonness": 2,
      "gem": false,
-     "fact": "French is official: 5 stakes, 15,482 members."
+     "fact": "Shares the narrow Wakhan Corridor border with China."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "BTN",
+     "name": "Bhutan",
      "commonness": 2,
      "gem": false,
-     "fact": "French is official: 5 stakes, 27,550 members."
+     "fact": "Shares a land border with China."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
+     "code": "LAO",
+     "name": "Laos",
      "commonness": 2,
      "gem": false,
-     "fact": "French is official: 5 stakes, 20,395 members."
+     "fact": "Shares a land border with China."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "MMR",
+     "name": "Myanmar",
      "commonness": 2,
      "gem": false,
-     "fact": "French is official: 11 stakes, 30,350 members."
+     "fact": "Shares a land border with China."
     },
     {
-     "code": "VUT",
-     "name": "Vanuatu",
+     "code": "KGZ",
+     "name": "Kyrgyzstan",
      "commonness": 1,
      "gem": true,
-     "fact": "French is official: 2 stakes, 14,042 members."
+     "fact": "Shares a land border with China."
+    },
+    {
+     "code": "TJK",
+     "name": "Tajikistan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Shares a land border with China."
     }
    ]
   },

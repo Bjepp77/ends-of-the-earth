@@ -72,103 +72,95 @@
   {
    "id": "saints-v4-23-lima-temple-district",
    "bank": "draft",
-   "display_text": "Pin an African country whose official language got a full Book of Mormon in the 1980s.",
-   "text_original": "Pin an African country whose official language got a full Book of Mormon in the 1980s.",
+   "display_text": "Pin a coastal South American country.",
+   "text_original": "Pin a coastal South American country.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1980s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: South America; List of countries and territories bordering the Atlantic Ocean",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/South_America",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_bordering_the_Atlantic_Ocean"
    ],
-   "difficulty": 2,
-   "note": "Western Sahara cannot be pinned. Eritrea has no official language and scores 0.",
-   "summary": "Arabic selections appeared in 1980, and the complete Arabic Book of Mormon followed in 1986. Arabic is official in 11 African countries, from Morocco and Egypt to Somalia and Comoros.",
+   "difficulty": 1,
+   "note": "Territories such as French Guiana and the Falkland Islands are not scored.",
+   "summary": "South America has twelve sovereign countries. Ten touch the sea, on the Pacific, the Caribbean or the Atlantic. Bolivia and Paraguay are landlocked.",
    "stamp": null,
    "gems": [
-    "MRT",
-    "SOM"
+    "GUY",
+    "SUR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DZA",
-     "name": "Algeria",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Long Atlantic coast on the east."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Atlantic coast along its east and south."
     },
     {
-     "code": "MAR",
-     "name": "Morocco",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Pacific coast along its whole west side."
     },
     {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "TUN",
-     "name": "Tunisia",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Coasts on both the Caribbean Sea and the Pacific."
     },
     {
-     "code": "COM",
-     "name": "Comoros",
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Pacific coast on its west."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Caribbean coast on the north."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 2,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Pacific coast on its west."
     },
     {
-     "code": "DJI",
-     "name": "Djibouti",
+     "code": "URY",
+     "name": "Uruguay",
      "commonness": 2,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Atlantic coast and the Rio de la Plata."
     },
     {
-     "code": "TCD",
-     "name": "Chad",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official alongside French."
-    },
-    {
-     "code": "MRT",
-     "name": "Mauritania",
+     "code": "GUY",
+     "name": "Guyana",
      "commonness": 1,
      "gem": true,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Atlantic coast on the northeast."
     },
     {
-     "code": "SOM",
-     "name": "Somalia",
+     "code": "SUR",
+     "name": "Suriname",
      "commonness": 1,
      "gem": true,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Atlantic coast on the northeast."
     }
    ]
   },

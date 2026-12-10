@@ -487,103 +487,65 @@
   {
    "id": "temples-largest-area-top20",
    "bank": "temples",
-   "display_text": "Pin a present-day country holding a nation Isaiah warned in his burdens against the nations.",
-   "text_original": "Pin a present-day country holding a nation Isaiah warned in his burdens against the nations.",
+   "display_text": "Pin a country the Mekong flows through or along.",
+   "text_original": "Pin a country the Mekong flows through or along.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Prophets",
-   "citation": "Isaiah 13-23",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Mekong",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/21?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/23?lang=eng"
+    "https://en.wikipedia.org/wiki/Mekong"
    ],
-   "difficulty": 2,
-   "note": "Cush scores along the Nile south of Egypt.",
-   "summary": "In Isaiah 13 to 23 each oracle is a burden laid on a nation: Babylon, Philistia, Moab, Damascus, Cush, Egypt, Arabia and Tyre. Eleven present-day countries hold these places and peoples.",
+   "difficulty": 1,
+   "note": "Main stem only; stretches that form a border count.",
+   "summary": "The Mekong rises on the Tibetan Plateau and runs through Southeast Asia to the South China Sea. Its main stem touches six countries.",
    "stamp": null,
    "gems": [
-    "CYP"
+    "MMR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "VNM",
+     "name": "Vietnam",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Vietnam: the Mekong Delta lies in southern Vietnam"
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
      "commonness": 4,
      "gem": false,
-     "fact": "The burden of Egypt is Isaiah 19."
+     "fact": "Cambodia: the Mekong runs past Phnom Penh"
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "LAO",
+     "name": "Laos",
      "commonness": 4,
      "gem": false,
-     "fact": "Babylon is the first burden (Isaiah 13-14)."
+     "fact": "Laos: the Mekong runs past Vientiane and Luang Prabang"
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Thailand: the Mekong forms much of the northeastern border"
+    },
+    {
+     "code": "CHN",
+     "name": "People's Republic of China",
      "commonness": 3,
      "gem": false,
-     "fact": "The valley of vision, Jerusalem, has its own burden (Isaiah 22)."
+     "fact": "People's Republic of China: the Mekong rises in China as the Lancang"
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The burden of Moab fills Isaiah 15-16."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Tyre and Zidon are the last burden (Isaiah 23)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The burden of Damascus is Isaiah 17."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Elam and Media besiege Babylon (Isaiah 21:2)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Philistia is warned (Isaiah 14:29-31)."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabia's Dedan, Tema and Kedar are warned (Isaiah 21:13-17)."
-    },
-    {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The land of Cush, beyond the rivers, has a burden (Isaiah 18)."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
+     "code": "MMR",
+     "name": "Myanmar",
      "commonness": 1,
      "gem": true,
-     "fact": "The ships of Tarshish hear the news from Chittim, Cyprus (Isaiah 23:1)."
+     "fact": "Myanmar: the Mekong forms a short border with Laos"
     }
    ]
   }

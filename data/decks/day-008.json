@@ -84,67 +84,114 @@
   {
    "id": "temples-first-2010-on",
    "bank": "draft",
-   "display_text": "Pin a country the Arctic Circle crosses that has a Church stake.",
-   "text_original": "Pin a country the Arctic Circle crosses that has a Church stake.",
+   "display_text": "Pin a country on the Gulf of Guinea.",
+   "text_original": "Pin a country on the Gulf of Guinea.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Gulf of Guinea",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/Arctic_Circle",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/Gulf_of_Guinea"
    ],
-   "difficulty": 2,
-   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Greenland is not scored.",
-   "summary": "Think of Norway, Sweden, Finland and Russia, then Alaska and northern Canada. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Follows Wikipedia's basin list, from Liberia to Angola.",
+   "summary": "Wikipedia lists thirteen countries around the Gulf of Guinea, from Liberia to Angola.",
+   "stamp": null,
    "gems": [
-    "CAN"
+    "LBR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 5,
      "gem": false,
-     "fact": "Arctic Circle crosses it: 2 stakes, 4,547 members."
+     "fact": "Coast on the gulf with Accra."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Large delta coast on the gulf."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 4,
      "gem": false,
-     "fact": "Arctic Circle crosses it: 2 stakes, 18,306 members."
+     "fact": "Coast on the gulf with Abidjan."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "CMR",
+     "name": "Cameroon",
      "commonness": 4,
      "gem": false,
-     "fact": "Arctic Circle crosses it: 4 stakes, 9,569 members."
+     "fact": "Coast on the Bight of Biafra."
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "BEN",
+     "name": "Benin",
      "commonness": 3,
      "gem": false,
-     "fact": "Arctic Circle crosses it: 3 stakes, 5,024 members."
+     "fact": "Short coast on the gulf."
     },
     {
-     "code": "USA",
-     "name": "United States of America",
+     "code": "GAB",
+     "name": "Gabon",
      "commonness": 3,
      "gem": false,
-     "fact": "Alaska lies north of the Arctic Circle. 1742 stakes, 6,930,000 members."
+     "fact": "Coast on the gulf with Libreville."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Coast and islands in the gulf."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Short coast on the gulf."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atlantic coast to the south end of the gulf."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Narrow coast at the Congo River mouth."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Coast near Pointe-Noire."
+    },
+    {
+     "code": "STP",
+     "name": "São Tomé and Príncipe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island country in the gulf."
+    },
+    {
+     "code": "LBR",
+     "name": "Liberia",
      "commonness": 1,
      "gem": true,
-     "fact": "Arctic Circle crosses it: 56 stakes, 212,000 members."
+     "fact": "Coast at the gulf's western end."
     }
    ]
   },

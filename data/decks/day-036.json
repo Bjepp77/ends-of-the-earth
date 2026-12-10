@@ -371,81 +371,65 @@
   {
    "id": "sites-labor-missionaries",
    "bank": "sites",
-   "display_text": "Pin a present-day country holding a people the prophet Amos spoke about.",
-   "text_original": "Pin a present-day country holding a people the prophet Amos spoke about.",
+   "display_text": "Pin a country that borders Libya.",
+   "text_original": "Pin a country that borders Libya.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Prophets",
-   "citation": "Amos 1-2, 6, 9",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/9?lang=eng",
-    "https://en.wikipedia.org/wiki/Caphtor"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 3,
-   "note": "Cush scores along the Nile south of Egypt.",
-   "summary": "Amos opens by judging the neighbors of Israel: Damascus, Gaza, Tyre, Edom, Ammon and Moab. At the close he reminds Israel of Egypt, the Ethiopians and Caphtor. Eight present-day countries hold these peoples.",
+   "difficulty": 2,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Libya has six land neighbours in North Africa and the Sahel.",
    "stamp": null,
    "gems": [
-    "LBN"
+    "NER"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The Philistine cities Ashdod and Ashkelon, and Judah and Israel, are addressed (Amos 1-2)."
-    },
-    {
      "code": "EGY",
      "name": "Egypt",
-     "commonness": 3,
+     "commonness": 5,
      "gem": false,
-     "fact": "Amos recalls bringing Israel up from Egypt (Amos 9:7)."
+     "fact": "Shares a land border with Libya."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
+     "code": "DZA",
+     "name": "Algeria",
+     "commonness": 4,
      "gem": false,
-     "fact": "Edom, Ammon and Moab are judged (Amos 1:11-2:3)."
+     "fact": "Shares a land border with Libya."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 3,
+     "code": "TUN",
+     "name": "Tunisia",
+     "commonness": 4,
      "gem": false,
-     "fact": "Gaza heads Amos's list of judged cities (Amos 1:6-7)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Damascus and Hamath are condemned (Amos 1:3-5, 6:2)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 2,
-     "gem": false,
-     "fact": "God brought the Philistines from Caphtor, usually placed at Crete (Amos 9:7)."
+     "fact": "Shares a land border with Libya."
     },
     {
      "code": "SDN",
      "name": "Sudan",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "Amos asks if Israel is not like the Ethiopians, meaning Cush (Amos 9:7)."
+     "fact": "Shares a land border with Libya."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Libya."
+    },
+    {
+     "code": "NER",
+     "name": "Niger",
      "commonness": 1,
      "gem": true,
-     "fact": "Tyre is judged for selling captives to Edom (Amos 1:9-10)."
+     "fact": "Shares a land border with Libya."
     }
    ]
   }
