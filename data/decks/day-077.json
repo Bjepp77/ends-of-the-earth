@@ -31,75 +31,115 @@
   {
    "id": "tc-monarchies",
    "bank": "sites-temples",
-   "display_text": "Pin a country the Equator crosses on land whose language got a Book of Mormon before 1900.",
-   "text_original": "Pin a country the Equator crosses on land whose language got a Book of Mormon before 1900.",
+   "display_text": "Pin an island country in Oceania.",
+   "text_original": "Pin an island country in Oceania.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1800s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of island countries; Oceania",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_island_countries",
+    "https://en.wikipedia.org/wiki/Oceania"
    ],
-   "difficulty": 2,
-   "note": "Kiribati and the Maldives are crossed only at sea, so they do not score.",
-   "summary": "The Equator crosses the land of eleven countries, but only seven have an official language with a Book of Mormon before 1900: Spanish in Ecuador and Colombia, French in Gabon, Congo and DR Congo, and English in Uganda and Kenya.",
+   "difficulty": 1,
+   "note": "Australia is continental and not scored. Papua New Guinea counts as it shares an island.",
+   "summary": "Thirteen countries in Oceania are islands or island groups. Australia is a continental country and is not counted.",
    "stamp": null,
    "gems": [
-    "COG",
-    "GAB"
+    "NRU"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "NZL",
+     "name": "New Zealand",
      "commonness": 5,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Two main islands in the southwest Pacific."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 5,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 4,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Island group in Melanesia."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 4,
+     "code": "PNG",
+     "name": "Papua New Guinea",
+     "commonness": 3,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Eastern New Guinea and islands."
     },
     {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 4,
+     "code": "SLB",
+     "name": "Solomon Islands",
+     "commonness": 3,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Island group in Melanesia."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island group in Polynesia."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island group in Melanesia."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island group in Polynesia."
+    },
+    {
+     "code": "FSM",
+     "name": "Federated States of Micronesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Islands in Micronesia."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atolls in Micronesia and Polynesia."
+    },
+    {
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atolls in Micronesia."
+    },
+    {
+     "code": "PLW",
+     "name": "Palau",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Islands in Micronesia."
+    },
+    {
+     "code": "TUV",
+     "name": "Tuvalu",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atolls in Polynesia."
+    },
+    {
+     "code": "NRU",
+     "name": "Nauru",
      "commonness": 1,
      "gem": true,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "GAB",
-     "name": "Gabon",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) is official here."
+     "fact": "Single island nation in Micronesia."
     }
    ]
   },

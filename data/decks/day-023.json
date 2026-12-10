@@ -4,182 +4,94 @@
   {
    "id": "history-temples-dedicated-2001-02",
    "bank": "history2",
-   "display_text": "Pin a country or territory outside the US with a temple Hinckley dedicated as Church president.",
-   "text_original": "Pin a country or territory outside the US with a temple Hinckley dedicated as Church president.",
+   "display_text": "Pin a country or territory on the Baltic Sea.",
+   "text_original": "Pin a country or territory on the Baltic Sea.",
    "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1996 to 2006",
-   "citation": "ChurchofJesusChristTemples.org temple pages and chronology (dedication officiant fields)",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Baltic Sea",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://churchofjesuschristtemples.org/statistics/presidents/",
-    "https://churchofjesuschristtemples.org/adelaide-australia-temple/",
-    "https://churchofjesuschristtemples.org/cochabamba-bolivia-temple/",
-    "https://churchofjesuschristtemples.org/recife-brazil-temple/",
-    "https://churchofjesuschristtemples.org/halifax-nova-scotia-temple/",
-    "https://churchofjesuschristtemples.org/bogota-colombia-temple/",
-    "https://churchofjesuschristtemples.org/copenhagen-denmark-temple/",
-    "https://churchofjesuschristtemples.org/santo-domingo-dominican-republic-temple/",
-    "https://churchofjesuschristtemples.org/guayaquil-ecuador-temple/",
-    "https://churchofjesuschristtemples.org/madrid-spain-temple/",
-    "https://churchofjesuschristtemples.org/helsinki-finland-temple/"
+    "https://en.wikipedia.org/wiki/Baltic_Sea",
+    "https://en.wikipedia.org/wiki/%C3%85land"
    ],
    "difficulty": 2,
-   "note": "Dedications while he was president, 1995 to 2008. Rededications don't count. As of 26 Oct 2026.",
-   "summary": "Gordon B. Hinckley led the Church from 1995 to 2008 and dedicated temples at a record pace. Outside the United States, 21 countries and territories got a temple he dedicated while president.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Aland is an autonomous region of Finland, scored as a territory.",
+   "summary": "Nine sovereign countries have a Baltic coast, and Finland's autonomous Aland islands sit in the middle of it. Norway, Belarus and Ukraine are in the basin but have no Baltic coast.",
+   "stamp": null,
    "gems": [
-    "DOM",
-    "FJI"
+    "ALA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 5,
      "gem": false,
-     "fact": "President Hinckley dedicated 5 temples there, including Colonia Juárez Chihuahua Mexico, from 1999 to 2002."
+     "fact": "Long Baltic coast on its east."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "President Hinckley dedicated 4 temples there, including Adelaide Australia, from 2000 to 2003."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "President Hinckley dedicated 3 temples there, including Recife Brazil, from 2000 to 2002."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "President Hinckley dedicated 3 temples there, including Halifax Nova Scotia, from 1999 to 2000."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Preston England Temple in 1998."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Bogotá Colombia Temple in 1999."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Madrid Spain Temple in 1999."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Accra Ghana Temple in 2004."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Hong Kong China Temple in 1996."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Fukuoka Japan Temple in 2000."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Aba Nigeria Temple in 2005."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Cochabamba Bolivia Temple in 2000."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Copenhagen Denmark Temple in 2004."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Guayaquil Ecuador Temple in 1999."
+     "fact": "Baltic coast on its north, Kiel and Rostock."
     },
     {
      "code": "FIN",
      "name": "Finland",
-     "commonness": 2,
+     "commonness": 4,
      "gem": false,
-     "fact": "President Hinckley dedicated the Helsinki Finland Temple in 2006."
+     "fact": "Baltic coast on the Gulf of Finland and Bothnia."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
+     "code": "POL",
+     "name": "Poland",
+     "commonness": 4,
      "gem": false,
-     "fact": "President Hinckley dedicated the The Hague Netherlands Temple in 2002."
+     "fact": "Baltic coast with Gdansk."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
      "gem": false,
-     "fact": "President Hinckley dedicated the Asunción Paraguay Temple in 2002."
+     "fact": "Baltic coast on the Danish islands and Bornholm."
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
+     "code": "EST",
+     "name": "Estonia",
+     "commonness": 3,
      "gem": false,
-     "fact": "President Hinckley dedicated the Montevideo Uruguay Temple in 2001."
+     "fact": "Baltic coast with Tallinn."
     },
     {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
+     "code": "LTU",
+     "name": "Lithuania",
+     "commonness": 3,
      "gem": false,
-     "fact": "President Hinckley dedicated the Caracas Venezuela Temple in 2000."
+     "fact": "Baltic coast with Klaipeda."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "LVA",
+     "name": "Latvia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Baltic coast with Riga."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Baltic coast at St Petersburg and Kaliningrad."
+    },
+    {
+     "code": "ALA",
+     "name": "Åland",
      "commonness": 1,
      "gem": true,
-     "fact": "President Hinckley dedicated the Santo Domingo Dominican Republic Temple in 2000."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 1,
-     "gem": true,
-     "fact": "President Hinckley dedicated the Suva Fiji Temple in 2000."
+     "fact": "Aland archipelago in the Baltic, part of Finland."
     }
    ]
   },

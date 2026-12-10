@@ -377,68 +377,79 @@
   {
    "id": "hp-pioneer-commemorations",
    "bank": "sites-history",
-   "display_text": "Pin a country touching the Indian Ocean with more than 20,000 Church members.",
-   "text_original": "Pin a country touching the Indian Ocean with more than 20,000 Church members.",
+   "display_text": "Pin a country that borders Austria.",
+   "text_original": "Pin a country that borders Austria.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/Indian_Ocean",
-    "https://en.wikipedia.org/wiki/Andaman_Sea",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 3,
-   "note": "Thailand counts through its Andaman Sea coast. Year-end 2025.",
-   "summary": "Six countries on the Indian Ocean have more than 20,000 Church members at year-end 2025, from Australia's 165,272 to Madagascar's 20,395.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 2,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Austria is a landlocked Alpine country with eight land neighbours.",
+   "stamp": null,
    "gems": [
-    "THA"
+    "LIE"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 5,
      "gem": false,
-     "fact": "Indian Ocean coast: 165,272 members, 40 stakes."
+     "fact": "Shares a land border with Austria."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "Indian Ocean coast: 79,000 members, 18 stakes."
+     "fact": "Shares a land border with Austria."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with Austria."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "Indian Ocean coast: 24,547 members, 4 stakes."
+     "fact": "Shares a land border with Austria."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
+     "code": "HUN",
+     "name": "Hungary",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Austria."
+    },
+    {
+     "code": "SVK",
+     "name": "Slovakia",
      "commonness": 2,
      "gem": false,
-     "fact": "Indian Ocean coast: 20,395 members, 5 stakes."
+     "fact": "Shares a land border with Austria."
     },
     {
-     "code": "MOZ",
-     "name": "Mozambique",
+     "code": "SVN",
+     "name": "Slovenia",
      "commonness": 2,
      "gem": false,
-     "fact": "Indian Ocean coast: 39,282 members, 10 stakes."
+     "fact": "Shares a land border with Austria."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "LIE",
+     "name": "Liechtenstein",
      "commonness": 1,
      "gem": true,
-     "fact": "Indian Ocean coast: 24,825 members, 4 stakes."
+     "fact": "Shares a land border with Austria."
     }
    ]
   }

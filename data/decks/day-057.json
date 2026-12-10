@@ -31,174 +31,65 @@
   {
    "id": "tc-borders-argentina",
    "bank": "sites-temples",
-   "display_text": "Pin an African country whose official language got a Book of Mormon under Brigham Young.",
-   "text_original": "Pin an African country whose official language got a Book of Mormon under Brigham Young.",
+   "display_text": "Pin a country that borders Italy.",
+   "text_original": "Pin a country that borders Italy.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1847 to 1877",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition. Equatorial Guinea scores through Spanish (1875) and French.",
-   "summary": "Brigham Young led the Church from 1847 to 1877. In that time the Book of Mormon appeared in Danish, German, French, Italian and Welsh (1851 and 1852), Hawaiian (1855) and Spanish selections (1875). In Africa only French and Spanish match: French is official in 21 countries, and Equatorial Guinea also has Spanish.",
+   "difficulty": 1,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Italy has six land neighbours, two of them tiny states entirely inside its territory, San Marino and Vatican City.",
    "stamp": null,
    "gems": [
-    "COM",
-    "GNQ",
-    "SYC"
+    "SMR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 5,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Italy."
     },
     {
-     "code": "CMR",
-     "name": "Cameroon",
+     "code": "FRA",
+     "name": "France",
      "commonness": 5,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Italy."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 4,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Italy."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 4,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "SEN",
-     "name": "Senegal",
-     "commonness": 4,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "BDI",
-     "name": "Burundi",
+     "code": "SVN",
+     "name": "Slovenia",
      "commonness": 3,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Italy."
     },
     {
-     "code": "BEN",
-     "name": "Benin",
-     "commonness": 3,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "BFA",
-     "name": "Burkina Faso",
-     "commonness": 3,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 3,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "CAF",
-     "name": "Central African Republic",
+     "code": "VAT",
+     "name": "Vatican City",
      "commonness": 2,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Lies entirely inside Rome, Italy."
     },
     {
-     "code": "DJI",
-     "name": "Djibouti",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "GAB",
-     "name": "Gabon",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "GIN",
-     "name": "Guinea",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "MLI",
-     "name": "Mali",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "NER",
-     "name": "Niger",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "RWA",
-     "name": "Rwanda",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "TCD",
-     "name": "Chad",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "TGO",
-     "name": "Togo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "COM",
-     "name": "Comoros",
+     "code": "SMR",
+     "name": "San Marino",
      "commonness": 1,
      "gem": true,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "GNQ",
-     "name": "Equatorial Guinea",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) and Spanish (selections 1875) are official here."
-    },
-    {
-     "code": "SYC",
-     "name": "Seychelles",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) is official here."
+     "fact": "Lies entirely inside Italy."
     }
    ]
   },

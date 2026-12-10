@@ -106,80 +106,79 @@
   {
    "id": "history-temples-construction-europe",
    "bank": "history2",
-   "display_text": "Pin a country in the Americas whose first temple was dedicated before 1990.",
-   "text_original": "Pin a country in the Americas whose first temple was dedicated before 1990.",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "before 1990",
-   "citation": "Church temple chronology, as of 26 Oct 2026",
+   "display_text": "Pin a country or territory the Arctic Circle crosses.",
+   "text_original": "Pin a country or territory the Arctic Circle crosses.",
+   "accepts": "country_or_territory",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Arctic Circle",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list"
+    "https://en.wikipedia.org/wiki/Arctic_Circle"
    ],
    "difficulty": 1,
-   "note": "Only first dedications count. Central America and the Caribbean are in the Americas.",
-   "summary": "Eight countries in the Americas had a temple before 1990, from the United States in 1836 to Argentina in 1986.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Greenland counts; Denmark itself does not. Iceland counts via Grimsey. Land only.",
+   "summary": "The Arctic Circle runs at roughly 66.5 degrees north. It crosses Norway, Sweden, Finland, Russia, the US and Canada, plus Greenland and Iceland's small Grimsey island.",
+   "stamp": null,
    "gems": [
-    "GTM"
+    "ISL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States of America",
+     "code": "NOR",
+     "name": "Norway",
      "commonness": 5,
      "gem": false,
-     "fact": "First temple: Kirtland Temple, dedicated 27 Mar 1836."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "First temple: Sao Paulo Brazil Temple, dedicated 30 Oct 1978."
+     "fact": "The Arctic Circle crosses Norway near Mo i Rana, with Tromso well north of it."
     },
     {
      "code": "CAN",
      "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "First temple: Cardston Alberta Temple, dedicated 26 Aug 1923."
+     "fact": "The Arctic Circle crosses Yukon, the Northwest Territories and Nunavut."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 4,
      "gem": false,
-     "fact": "First temple: Santiago Chile Temple, dedicated 15 Sep 1983."
+     "fact": "The Arctic Circle crosses Finland at Rovaniemi."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "RUS",
+     "name": "Russia",
      "commonness": 4,
      "gem": false,
-     "fact": "First temple: Mexico City Mexico Temple, dedicated 2 Dec 1983."
+     "fact": "The Arctic Circle crosses northern Russia near Kandalaksha, well south of Murmansk."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Arctic Circle crosses Swedish Lapland, with Kiruna north of it."
+    },
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Arctic Circle crosses northern Alaska's interior, south of Utqiagvik."
+    },
+    {
+     "code": "GRL",
+     "name": "Greenland",
      "commonness": 3,
      "gem": false,
-     "fact": "First temple: Buenos Aires Argentina Temple, dedicated 17 Jan 1986."
+     "fact": "The Arctic Circle crosses southern Greenland, near Kangerlussuaq."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "First temple: Lima Peru Temple, dedicated 10 Jan 1986."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "ISL",
+     "name": "Iceland",
      "commonness": 1,
      "gem": true,
-     "fact": "First temple: Guatemala City Guatemala Temple, dedicated 14 Dec 1984."
+     "fact": "The Arctic Circle crosses or touches Grimsey island, off Iceland's north coast."
     }
    ]
   },

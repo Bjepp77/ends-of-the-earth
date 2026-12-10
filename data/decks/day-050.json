@@ -167,103 +167,72 @@
   {
    "id": "hp-baptisms-before-martyrdom",
    "bank": "sites-history",
-   "display_text": "Pin a country whose official language got a full Book of Mormon in the 1990s.",
-   "text_original": "Pin a country whose official language got a full Book of Mormon in the 1990s.",
+   "display_text": "Pin a country that borders Sudan.",
+   "text_original": "Pin a country that borders Sudan.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1990s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 3,
-   "note": "Counts a language's first complete translation. Albanian is official in Kosovo and North Macedonia as well as Albania.",
-   "summary": "Several languages gained a complete Book of Mormon in the 1990s: Hungarian (1991), Ukrainian (1997), Romanian and Tagalog (1998), and Bulgarian, Albanian, Haitian Creole and Shona (1999). Some had selections earlier, but the full book is the test here.",
+   "difficulty": 2,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Sudan has seven land neighbours across northeast and central Africa. South Sudan became its neighbour in 2011.",
    "stamp": null,
    "gems": [
-    "MKD",
-    "XKX"
+    "CAF"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "Tagalog (Filipino) (selections 1987) is official here."
+     "fact": "Shares a land border with Sudan."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "SSD",
+     "name": "South Sudan",
      "commonness": 5,
      "gem": false,
-     "fact": "Ukrainian (1997) is official here."
+     "fact": "Shares a land border with Sudan."
     },
     {
-     "code": "BGR",
-     "name": "Bulgaria",
+     "code": "ETH",
+     "name": "Ethiopia",
      "commonness": 4,
      "gem": false,
-     "fact": "Bulgarian (selections 1980) is official here."
+     "fact": "Shares a land border with Sudan."
     },
     {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Hungarian (selections 1979) is official here."
-    },
-    {
-     "code": "ROU",
-     "name": "Romania",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Romanian (selections 1981) is official here."
-    },
-    {
-     "code": "ALB",
-     "name": "Albania",
+     "code": "ERI",
+     "name": "Eritrea",
      "commonness": 3,
      "gem": false,
-     "fact": "Albanian (1999) is official here."
+     "fact": "Shares a land border with Sudan."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Sudan."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
      "commonness": 2,
      "gem": false,
-     "fact": "Haitian Creole (selections 1983) is official here."
+     "fact": "Shares a land border with Sudan."
     },
     {
-     "code": "MDA",
-     "name": "Moldova",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Romanian (selections 1981) is official here."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Shona (selections 1988) is official here."
-    },
-    {
-     "code": "MKD",
-     "name": "North Macedonia",
+     "code": "CAF",
+     "name": "Central African Republic",
      "commonness": 1,
      "gem": true,
-     "fact": "Albanian (1999) is official here."
-    },
-    {
-     "code": "XKX",
-     "name": "Kosovo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Albanian (1999) is official here."
+     "fact": "Shares a land border with Sudan."
     }
    ]
   },

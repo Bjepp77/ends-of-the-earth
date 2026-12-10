@@ -141,66 +141,79 @@
   {
    "id": "tb-equator",
    "bank": "sites-temples",
-   "display_text": "Pin a Central American country with more than 5 Church stakes.",
-   "text_original": "Pin a Central American country with more than 5 Church stakes.",
+   "display_text": "Pin a country that borders Tanzania.",
+   "text_original": "Pin a country that borders Tanzania.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "more than 5 stakes",
-   "citation": "Church Newsroom country statistics, year-end 2025",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 2,
-   "note": "Central America means Guatemala to Panama. Belize has no stake. Year-end 2025.",
-   "summary": "Six of Central America's seven countries have more than 5 stakes, from Guatemala at 51 to Panama at 7. Belize has none.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Tanzania has eight neighbours in East and southern Africa, including Lake Tanganyika shores shared with DR Congo and Burundi.",
+   "stamp": null,
    "gems": [
-    "PAN"
+    "BDI"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Shares a land border with Tanzania."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
      "commonness": 4,
      "gem": false,
-     "fact": "51 stakes at year-end 2025."
+     "fact": "Shares a land border with Tanzania."
     },
     {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "COD",
+     "name": "DR Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "31 stakes at year-end 2025."
+     "fact": "Shares a land border with Tanzania."
     },
     {
-     "code": "SLV",
-     "name": "El Salvador",
+     "code": "MOZ",
+     "name": "Mozambique",
      "commonness": 3,
      "gem": false,
-     "fact": "22 stakes at year-end 2025."
+     "fact": "Shares a land border with Tanzania."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Tanzania."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Tanzania."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
      "commonness": 2,
      "gem": false,
-     "fact": "10 stakes at year-end 2025."
+     "fact": "Shares a land border with Tanzania."
     },
     {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "12 stakes at year-end 2025."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "BDI",
+     "name": "Burundi",
      "commonness": 1,
      "gem": true,
-     "fact": "7 stakes at year-end 2025."
+     "fact": "Shares a land border with Tanzania."
     }
    ]
   },

@@ -4,79 +4,79 @@
   {
    "id": "temples-europe-dedicated",
    "bank": "draft",
-   "display_text": "Pin a European country with more than 10,000 Church members.",
-   "text_original": "Pin a European country with more than 10,000 Church members.",
+   "display_text": "Pin a country the Alps pass through.",
+   "text_original": "Pin a country the Alps pass through.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "over 10,000 members",
-   "citation": "Church Facts and Statistics country pages, year-end 2025",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Alps",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
+    "https://en.wikipedia.org/wiki/Alps"
    ],
-   "difficulty": 2,
-   "note": "Russia is counted as Europe.",
-   "summary": "Uses year-end 2025 Church figures for each country. 8 countries pass the cut-off for this region.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "The eight Alpine Convention countries (Wikipedia infobox).",
+   "summary": "The Alps are the highest mountain range wholly in Europe. Eight countries share them, from the French Riviera to the Austrian and Slovenian east.",
+   "stamp": null,
    "gems": [
-    "UKR"
+    "MCO"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "AUT",
+     "name": "Austria",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Austria: about two thirds of Austria is Alpine"
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Switzerland: the Swiss Alps cover most of the country"
+    },
+    {
+     "code": "FRA",
+     "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "190,066 members at year-end 2025."
+     "fact": "France: Mont Blanc and the French Alps"
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Italy: the Italian Alps run along its northern border"
     },
     {
      "code": "DEU",
      "name": "Germany",
      "commonness": 3,
      "gem": false,
-     "fact": "42,000 members at year-end 2025."
+     "fact": "Germany: the Bavarian Alps"
     },
     {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 3,
-     "gem": false,
-     "fact": "72,000 members at year-end 2025."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "40,546 members at year-end 2025."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "30,105 members at year-end 2025."
-    },
-    {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 3,
-     "gem": false,
-     "fact": "50,341 members at year-end 2025."
-    },
-    {
-     "code": "RUS",
-     "name": "Russia",
+     "code": "LIE",
+     "name": "Liechtenstein",
      "commonness": 2,
      "gem": false,
-     "fact": "18,306 members at year-end 2025."
+     "fact": "Liechtenstein lies in the Rhaetian Alps"
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "SVN",
+     "name": "Slovenia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Slovenia: the Julian Alps and Triglav"
+    },
+    {
+     "code": "MCO",
+     "name": "Monaco",
      "commonness": 1,
      "gem": true,
-     "fact": "10,014 members at year-end 2025."
+     "fact": "Monaco sits at the foot of the Maritime Alps"
     }
    ]
   },

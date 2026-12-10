@@ -166,208 +166,121 @@
   {
    "id": "ha-jfsmith-europe-1906-1910",
    "bank": "sites-history",
-   "display_text": "Pin an African country with an official Romance language that has a Book of Mormon.",
-   "text_original": "Pin an African country with an official Romance language that has a Book of Mormon.",
+   "display_text": "Pin a country that borders Russia.",
+   "text_original": "Pin a country that borders Russia.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1852 to 1939",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
    "difficulty": 1,
-   "note": "Romance means French, Spanish or Portuguese here.",
-   "summary": "French (1852), Spanish (1875 selections) and Portuguese (1939) are official across Africa. Twenty-six countries use one, from Senegal to Angola and Madagascar.",
+   "note": "Land borders only. Poland and Lithuania via Kaliningrad. Georgia counted as one country.",
+   "summary": "Russia touches 14 countries, from Norway and Finland in the northwest to North Korea in the Far East. Two of them, Poland and Lithuania, border the Kaliningrad exclave.",
    "stamp": null,
    "gems": [
-    "DJI",
-    "GNB"
+    "LTU"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "UKR",
+     "name": "Ukraine",
      "commonness": 5,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "CMR",
-     "name": "Cameroon",
-     "commonness": 5,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "BLR",
+     "name": "Belarus",
      "commonness": 4,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
+     "code": "CHN",
+     "name": "China",
      "commonness": 4,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "SEN",
-     "name": "Senegal",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 4,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "AGO",
-     "name": "Angola",
+     "code": "KAZ",
+     "name": "Kazakhstan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with Russia."
+    },
+    {
+     "code": "EST",
+     "name": "Estonia",
      "commonness": 3,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "BDI",
-     "name": "Burundi",
+     "code": "GEO",
+     "name": "Georgia",
      "commonness": 3,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "BEN",
-     "name": "Benin",
+     "code": "NOR",
+     "name": "Norway",
      "commonness": 3,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "BFA",
-     "name": "Burkina Faso",
+     "code": "POL",
+     "name": "Poland",
      "commonness": 3,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a border with Russia's Kaliningrad exclave."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 3,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "GAB",
-     "name": "Gabon",
-     "commonness": 3,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "MLI",
-     "name": "Mali",
-     "commonness": 3,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "MOZ",
-     "name": "Mozambique",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Portuguese (1939) is official here."
-    },
-    {
-     "code": "CAF",
-     "name": "Central African Republic",
+     "code": "AZE",
+     "name": "Azerbaijan",
      "commonness": 2,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "COM",
-     "name": "Comoros",
+     "code": "LVA",
+     "name": "Latvia",
      "commonness": 2,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "MNG",
+     "name": "Mongolia",
      "commonness": 2,
      "gem": false,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "GIN",
-     "name": "Guinea",
+     "code": "PRK",
+     "name": "North Korea",
      "commonness": 2,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a land border with Russia."
     },
     {
-     "code": "GNQ",
-     "name": "Equatorial Guinea",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) and Spanish (selections 1875) are official here, among others."
-    },
-    {
-     "code": "NER",
-     "name": "Niger",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "RWA",
-     "name": "Rwanda",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "STP",
-     "name": "São Tomé and Príncipe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Portuguese (1939) is official here."
-    },
-    {
-     "code": "SYC",
-     "name": "Seychelles",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "TCD",
-     "name": "Chad",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "TGO",
-     "name": "Togo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "DJI",
-     "name": "Djibouti",
+     "code": "LTU",
+     "name": "Lithuania",
      "commonness": 1,
      "gem": true,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "GNB",
-     "name": "Guinea-Bissau",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Portuguese (1939) is official here."
+     "fact": "Shares a border with Russia's Kaliningrad exclave."
     }
    ]
   },

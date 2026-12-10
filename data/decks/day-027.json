@@ -4,67 +4,79 @@
   {
    "id": "history-temples-dedicated-1999",
    "bank": "history2",
-   "display_text": "Pin a Northern European country with a Church stake.",
-   "text_original": "Pin a Northern European country with a Church stake.",
+   "display_text": "Pin a country that borders Turkey.",
+   "text_original": "Pin a country that borders Turkey.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/United_Nations_geoscheme_for_Europe",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
    "difficulty": 2,
-   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
-   "summary": "Britain and Ireland, then Scandinavia and Finland. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Land borders only. Azerbaijan via its Nakhchivan exclave. Cyprus has no Turkish land border.",
+   "summary": "Turkey links Europe and Asia and touches eight countries. Azerbaijan reaches it only through the small Nakhchivan exclave.",
+   "stamp": null,
    "gems": [
-    "DNK"
+    "AZE"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 5,
      "gem": false,
-     "fact": "Northern Europe (UN geoscheme): 41 stakes, 190,066 members."
+     "fact": "Shares a land border with Turkey."
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 4,
      "gem": false,
-     "fact": "Northern Europe (UN geoscheme): 3 stakes, 5,024 members."
+     "fact": "Shares a land border with Turkey."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "IRN",
+     "name": "Iran",
      "commonness": 4,
      "gem": false,
-     "fact": "Northern Europe (UN geoscheme): 4 stakes, 9,569 members."
+     "fact": "Shares a land border with Turkey."
     },
     {
-     "code": "IRL",
-     "name": "Ireland",
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with Turkey."
+    },
+    {
+     "code": "BGR",
+     "name": "Bulgaria",
      "commonness": 3,
      "gem": false,
-     "fact": "Northern Europe (UN geoscheme): 1 stake, 4,923 members."
+     "fact": "Shares a land border with Turkey."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "GEO",
+     "name": "Georgia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Turkey."
+    },
+    {
+     "code": "ARM",
+     "name": "Armenia",
      "commonness": 2,
      "gem": false,
-     "fact": "Northern Europe (UN geoscheme): 2 stakes, 4,547 members."
+     "fact": "Shares a land border with Turkey."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "AZE",
+     "name": "Azerbaijan",
      "commonness": 1,
      "gem": true,
-     "fact": "Northern Europe (UN geoscheme): 2 stakes, 4,426 members."
+     "fact": "Shares a short border with Turkey through the Nakhchivan exclave."
     }
    ]
   },

@@ -173,135 +173,88 @@
   {
    "id": "bible-table-of-nations",
    "bank": "bible",
-   "display_text": "Pin a country or territory whose first temple was dedicated under President Gordon B. Hinckley.",
-   "text_original": "Pin a country or territory whose first temple was dedicated under President Gordon B. Hinckley.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "While Gordon B. Hinckley led the Church (1995 to 2008)",
-   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "display_text": "Pin a country on the Arabian Sea.",
+   "text_original": "Pin a country on the Arabian Sea.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Arabian Sea",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Arabian_Sea",
+    "https://en.wikipedia.org/wiki/Makran"
    ],
-   "difficulty": 2,
-   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Hinckley led the Church from 1995 to 2008.",
-   "summary": "Hinckley's small temples put a first temple in South America, Europe, Africa and Asia. 16 places fit, with first dedications from May 1996 to Oct 2006.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Scored from Wikipedia's list of Arabian Sea countries, which also names the Maldives, Sri Lanka and Seychelles.",
+   "summary": "Wikipedia lists nine basin countries of the Arabian Sea: India, Pakistan, Oman, Yemen, Somalia, Iran, Maldives, Sri Lanka and Seychelles.",
+   "stamp": null,
    "gems": [
-    "PRY"
+    "IRN",
+    "SYC"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "IND",
+     "name": "India",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Western coast with Mumbai and Goa."
+    },
+    {
+     "code": "OMN",
+     "name": "Oman",
      "commonness": 4,
      "gem": false,
-     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
+     "fact": "Long coast on the Arabian Sea."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "PAK",
+     "name": "Pakistan",
      "commonness": 4,
      "gem": false,
-     "fact": "Madrid Spain Temple, dedicated Mar 1999."
+     "fact": "Whole coast on the sea with Karachi."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "YEM",
+     "name": "Yemen",
      "commonness": 3,
      "gem": false,
-     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
+     "fact": "Southern coast faces the sea."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "San Jose Costa Rica Temple, dedicated Jun 2000."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Accra Ghana Temple, dedicated Jan 2004."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Aba Nigeria Temple, dedicated Aug 2005."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "LKA",
+     "name": "Sri Lanka",
      "commonness": 2,
      "gem": false,
-     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
+     "fact": "Island south of India, listed as a basin country."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "MDV",
+     "name": "Maldives",
      "commonness": 2,
      "gem": false,
-     "fact": "Santo Domingo Dominican Republic Temple, dedicated Sep 2000."
+     "fact": "Atoll nation on the sea's southeastern edge, listed as a basin country."
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "SOM",
+     "name": "Somalia",
      "commonness": 2,
      "gem": false,
-     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
+     "fact": "Eastern coast of the Horn of Africa."
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Suva Fiji Temple, dedicated Jun 2000."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Hong Kong China Temple, dedicated May 1996."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "IRN",
+     "name": "Iran",
      "commonness": 1,
      "gem": true,
-     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
+     "fact": "Makran coast on the Gulf of Oman side, listed as a basin country."
+    },
+    {
+     "code": "SYC",
+     "name": "Seychelles",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Island group in the western Indian Ocean, listed as a basin country."
     }
    ]
   },

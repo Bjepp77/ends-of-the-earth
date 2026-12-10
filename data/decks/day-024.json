@@ -168,67 +168,74 @@
   {
    "id": "temples-pacific-coast-americas",
    "bank": "temples",
-   "display_text": "Pin a country or territory where Chinese or Burmese, Book of Mormon languages, is official.",
-   "text_original": "Pin a country or territory where Chinese or Burmese, Book of Mormon languages, is official.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1960s and 2010s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country on the Bay of Bengal or the Andaman Sea.",
+   "text_original": "Pin a country on the Bay of Bengal or the Andaman Sea.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Bay of Bengal; Andaman Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Bay_of_Bengal",
+    "https://en.wikipedia.org/wiki/Andaman_Sea"
    ],
-   "difficulty": 2,
-   "note": "Chinese got a Book of Mormon in 1965, Burmese in 2019. Hong Kong and Macau are territories.",
-   "summary": "Chinese got a Book of Mormon in 1965 and Burmese in 2019, and both belong to the Sino-Tibetan family. Chinese is official in China, Taiwan, Singapore, Hong Kong and Macau; Burmese is official in Myanmar.",
+   "difficulty": 3,
+   "note": "Union of the two basin lists; Sri Lanka counts through its northeast coast.",
+   "summary": "The Bay of Bengal and its eastern arm, the Andaman Sea, are bordered by seven countries in South and Southeast Asia.",
    "stamp": null,
    "gems": [
-    "MMR"
+    "IDN",
+    "MYS"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CHN",
-     "name": "People's Republic of China",
+     "code": "IND",
+     "name": "India",
      "commonness": 5,
      "gem": false,
-     "fact": "Chinese (1965) and Chinese (Simplified) (1983) is official here."
+     "fact": "Long east coast on the Bay of Bengal; Andaman Islands in the Andaman Sea."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "BGD",
+     "name": "Bangladesh",
      "commonness": 4,
      "gem": false,
-     "fact": "Chinese (1965) and Chinese (Simplified) (1983) is official here."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Chinese (1965) is official here."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Chinese (1965) is official here."
-    },
-    {
-     "code": "MAC",
-     "name": "Macau",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Chinese (1965) is official here."
+     "fact": "Its whole south coast is on the bay."
     },
     {
      "code": "MMR",
      "name": "Myanmar",
+     "commonness": 4,
+     "gem": false,
+     "fact": "West coast on the bay and south coast on the Andaman Sea."
+    },
+    {
+     "code": "LKA",
+     "name": "Sri Lanka",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island at the bay's southwest corner."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 2,
+     "gem": false,
+     "fact": "West coast of the Malay Peninsula is on the Andaman Sea."
+    },
+    {
+     "code": "IDN",
+     "name": "Indonesia",
      "commonness": 1,
      "gem": true,
-     "fact": "Burmese (2019) is official here."
+     "fact": "Northern Sumatra, Aceh, fronts the Andaman Sea."
+    },
+    {
+     "code": "MYS",
+     "name": "Malaysia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Langkawi and Penang look over the Andaman Sea."
     }
    ]
   },

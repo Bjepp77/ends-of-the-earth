@@ -160,75 +160,79 @@
   {
    "id": "ot-foreign-gods-homelands",
    "bank": "ot",
-   "display_text": "Pin a country the Prime Meridian crosses whose language got a Book of Mormon before 1900.",
-   "text_original": "Pin a country the Prime Meridian crosses whose language got a Book of Mormon before 1900.",
-   "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1800s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a Nordic country or territory.",
+   "text_original": "Pin a Nordic country or territory.",
+   "accepts": "country_or_territory",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Nordic countries",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Nordic_countries"
    ],
-   "difficulty": 2,
-   "note": "Algeria scores 0: Arabic only came in 1980.",
-   "summary": "The Prime Meridian crosses the United Kingdom, France, Spain, Algeria, Mali, Burkina Faso, Togo and Ghana. All but Algeria have an official language with a Book of Mormon before 1900: English, French or Spanish.",
+   "difficulty": 1,
+   "note": "Five states plus Faroes, Greenland, Aland. Svalbard is part of Norway.",
+   "summary": "The Nordic region has five sovereign states and three autonomous territories.",
    "stamp": null,
    "gems": [
-    "BFA",
-    "TGO"
+    "ALA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 5,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Denmark is a Nordic kingdom."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 5,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Finland is a Nordic republic."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Norway is a Nordic kingdom."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Sweden lies between Norway and Finland."
+    },
+    {
+     "code": "ISL",
+     "name": "Iceland",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) and Welsh (1852) are official here."
+     "fact": "Iceland is a Nordic island republic."
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 4,
+     "code": "GRL",
+     "name": "Greenland",
+     "commonness": 3,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Greenland is an autonomous territory."
     },
     {
-     "code": "MLI",
-     "name": "Mali",
-     "commonness": 4,
+     "code": "FRO",
+     "name": "Faroe Islands",
+     "commonness": 2,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "The Faroes are an autonomous territory."
     },
     {
-     "code": "BFA",
-     "name": "Burkina Faso",
+     "code": "ALA",
+     "name": "Aland",
      "commonness": 1,
      "gem": true,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "TGO",
-     "name": "Togo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) is official here."
+     "fact": "Aland is an autonomous region of Finland."
     }
    ]
   },

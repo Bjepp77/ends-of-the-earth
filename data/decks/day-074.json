@@ -219,24 +219,21 @@
   {
    "id": "temples-alps",
    "bank": "temples",
-   "display_text": "Pin an Alpine country whose official language got a Book of Mormon in the 1850s.",
-   "text_original": "Pin an Alpine country whose official language got a Book of Mormon in the 1850s.",
+   "display_text": "Pin a country that borders Poland.",
+   "text_original": "Pin a country that borders Poland.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1850s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 1,
-   "note": "Each language counts from its first edition. The eight Alpine states are the Alpine Convention members.",
-   "summary": "Danish came in 1851, then German, French, Italian and Welsh in 1852. Seven of the eight Alpine states have one of those as an official language, from France and Italy to Liechtenstein and Monaco. Slovenia is the exception because Slovene only came in 2002.",
+   "difficulty": 2,
+   "note": "Land borders only. Russia via Kaliningrad; Lithuania also.",
+   "summary": "Poland has seven land neighbours. Russia touches it only at the Kaliningrad exclave on the north coast.",
    "stamp": null,
    "gems": [
-    "LIE",
-    "MCO"
+    "RUS"
    ],
    "gem_forced": false,
    "answers": [
@@ -245,49 +242,49 @@
      "name": "Germany",
      "commonness": 5,
      "gem": false,
-     "fact": "German (1852) is official here."
+     "fact": "Shares a land border with Poland."
     },
     {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 5,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "AUT",
-     "name": "Austria",
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 4,
      "gem": false,
-     "fact": "German (1852) is official here."
+     "fact": "Shares a land border with Poland."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "UKR",
+     "name": "Ukraine",
      "commonness": 4,
      "gem": false,
-     "fact": "German (1852) and French (1852) are official here, among others."
+     "fact": "Shares a land border with Poland."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
+     "code": "BLR",
+     "name": "Belarus",
+     "commonness": 3,
      "gem": false,
-     "fact": "Italian (1852) is official here."
+     "fact": "Shares a land border with Poland."
     },
     {
-     "code": "LIE",
-     "name": "Liechtenstein",
+     "code": "SVK",
+     "name": "Slovakia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Poland."
+    },
+    {
+     "code": "LTU",
+     "name": "Lithuania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Shares a land border with Poland."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
      "commonness": 1,
      "gem": true,
-     "fact": "German (1852) is official here."
-    },
-    {
-     "code": "MCO",
-     "name": "Monaco",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) is official here."
+     "fact": "Shares a border with Russia's Kaliningrad exclave."
     }
    ]
   },

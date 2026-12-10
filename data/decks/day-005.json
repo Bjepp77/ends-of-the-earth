@@ -95,99 +95,65 @@
   {
    "id": "temples-three-plus-outside-americas",
    "bank": "draft",
-   "display_text": "Pin a present-day country that shares its title with a land in the King James Old Testament.",
-   "text_original": "Pin a present-day country that shares its title with a land in the King James Old Testament.",
+   "display_text": "Pin an African island country.",
+   "text_original": "Pin an African island country.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "King James Old Testament",
-   "citation": "King James Bible: Gen 12, Deut 1:7, 2 Sam 8:5, 2 Kgs 19:37, Esth 1:1, Ezek 30:5, Joel 3:4, Zech 9:13",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of island countries",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/30?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/zech/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/1?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_island_countries"
    ],
    "difficulty": 1,
-   "note": "King James 'Ethiopia' is Cush, and 'Palestine' is Philistia; the title matches today's country name.",
-   "summary": "Several countries still carry a land title the King James Old Testament uses: Egypt, Israel, Syria, Lebanon, Ethiopia, Greece, Armenia, Libya, India and Palestine.",
+   "note": null,
+   "summary": "Six African countries are islands or island groups, in the Indian and Atlantic oceans.",
    "stamp": null,
    "gems": [
-    "ARM",
-    "IND"
+    "STP"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "MDG",
+     "name": "Madagascar",
      "commonness": 5,
      "gem": false,
-     "fact": "Egypt appears throughout Genesis and Exodus."
+     "fact": "The world's fourth-largest island, off the southeast coast."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Israel is the land of Jacob's sons."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "MUS",
+     "name": "Mauritius",
      "commonness": 4,
      "gem": false,
-     "fact": "Deuteronomy 1:7 sends Israel toward Lebanon."
+     "fact": "Island in the Indian Ocean east of Madagascar."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "2 Samuel 8:5 tells of the Syrians of Damascus."
-    },
-    {
-     "code": "ETH",
-     "name": "Ethiopia",
+     "code": "SYC",
+     "name": "Seychelles",
      "commonness": 3,
      "gem": false,
-     "fact": "Esther 1:1 reaches from India to Ethiopia."
+     "fact": "Island group in the Indian Ocean."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "COM",
+     "name": "Comoros",
      "commonness": 2,
      "gem": false,
-     "fact": "Zechariah 9:13 says 'O Greece'."
+     "fact": "Island group between Madagascar and the mainland."
     },
     {
-     "code": "LBY",
-     "name": "Libya",
+     "code": "CPV",
+     "name": "Cape Verde",
      "commonness": 2,
      "gem": false,
-     "fact": "Ezekiel 30:5 lists Libya among Egypt's allies."
+     "fact": "Atlantic island group off West Africa."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Joel 3:4 says 'the coasts of Palestine'."
-    },
-    {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "STP",
+     "name": "São Tomé and Príncipe",
      "commonness": 1,
      "gem": true,
-     "fact": "Sennacherib's sons fled to the land of Armenia (2 Kings 19:37)."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Esther 1:1 says Ahasuerus ruled from India."
+     "fact": "Two Atlantic islands in the Gulf of Guinea."
     }
    ]
   },

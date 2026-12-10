@@ -299,82 +299,93 @@
   {
    "id": "temples-spanish-speaking-before-1990",
    "bank": "temples",
-   "display_text": "Pin a country with a temple whose official language got a full Book of Mormon since 2000.",
-   "text_original": "Pin a country with a temple whose official language got a full Book of Mormon since 2000.",
+   "display_text": "Pin a country the Tropic of Capricorn crosses.",
+   "text_original": "Pin a country the Tropic of Capricorn crosses.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "2000s to 2020s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list; temples chronology",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Tropic of Capricorn",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Tropic_of_Capricorn"
    ],
-   "difficulty": 3,
-   "note": "Temples dedicated by 26 Oct 2026. Zimbabwe counts via Tswana and Xhosa.",
-   "summary": "Some temple lands waited for a complete Book of Mormon in their own official language. Kenya's Swahili (2000), Cambodia's Khmer (2001), South Africa's Xhosa and Tswana, and Tshiluba (2024) in DR Congo came after 1999.",
+   "difficulty": 2,
+   "note": "Land only. Tropic also crosses sea near French Polynesia, which is not scored.",
+   "summary": "The Tropic of Capricorn lies about 23.4 degrees south and crosses ten countries on land: three in southern Africa plus Madagascar and Mozambique, Australia, and four in South America.",
    "stamp": null,
    "gems": [
-    "COD"
+    "PRY"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The Tropic crosses Western Australia, the Northern Territory and Queensland, near Alice Springs."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "Swahili (2000) is official here; temple dedicated 2025."
+     "fact": "The Tropic crosses Sao Paulo state, just north of the city of Sao Paulo."
     },
     {
      "code": "ZAF",
      "name": "South Africa",
      "commonness": 4,
      "gem": false,
-     "fact": "Zulu (2003) and Xhosa (2000) and Tswana (2003) is official here; temple dedicated 1985."
+     "fact": "The Tropic crosses Limpopo province in the north of South Africa."
     },
     {
-     "code": "KHM",
-     "name": "Cambodia",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "Khmer (2001) is official here; temple dedicated 2026."
+     "fact": "The Tropic crosses northern Argentina, through Jujuy and Salta."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Tropic crosses northern Chile near Antofagasta."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Tropic crosses southern Madagascar near Toliara."
+    },
+    {
+     "code": "NAM",
+     "name": "Namibia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Tropic crosses central Namibia near the Namib desert."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tropic crosses southern Botswana."
+    },
+    {
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tropic crosses southern Mozambique."
     },
     {
      "code": "PRY",
      "name": "Paraguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guarani (2009) is official here; temple dedicated 2002."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Bolivia has a temple, and an official Indigenous language gained a full Book of Mormon after 2000."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Quichua (Ecuador) (2011) is official here; temple dedicated 1999."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tswana (2003) and Xhosa (2000) is official here; temple dedicated 2026."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
      "commonness": 1,
      "gem": true,
-     "fact": "Tshiluba (2024) is official here; temple dedicated 2019."
+     "fact": "The Tropic crosses central Paraguay."
     }
    ]
   }

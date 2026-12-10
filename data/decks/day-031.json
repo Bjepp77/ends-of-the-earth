@@ -337,110 +337,86 @@
   {
    "id": "temples-two-plus-new-since-2016",
    "bank": "temples",
-   "display_text": "Pin an African country whose official language got a full Book of Mormon in the 2000s.",
-   "text_original": "Pin an African country whose official language got a full Book of Mormon in the 2000s.",
+   "display_text": "Pin a country that borders Germany.",
+   "text_original": "Pin a country that borders Germany.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "2000s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 2,
-   "note": "Counts a language's first complete translation. Botswana and Zimbabwe score through Tswana.",
-   "summary": "Africa's big translation decade: Swahili, Malagasy, Amharic, Igbo and Xhosa in 2000, Tswana and Zulu in 2003, Lingala in 2004 and Yoruba in 2007. Those languages are official or national in eleven African countries.",
+   "difficulty": 1,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Germany has nine land neighbours, more than any other country in Europe except Russia.",
    "stamp": null,
    "gems": [
-    "BWA",
-    "COG"
+    "LUX"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "FRA",
+     "name": "France",
      "commonness": 5,
      "gem": false,
-     "fact": "Igbo (2000) and Yoruba (2007) are national languages here."
+     "fact": "Shares a land border with Germany."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Zulu (selections 1987) and Xhosa (2000) are official here, among others."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 4,
      "gem": false,
-     "fact": "Swahili (selections 1982) and Lingala (selections 1988) are national languages here."
+     "fact": "Shares a land border with Germany."
     },
     {
-     "code": "ETH",
-     "name": "Ethiopia",
+     "code": "NLD",
+     "name": "Netherlands",
      "commonness": 4,
      "gem": false,
-     "fact": "Amharic (2000) is the federal working language."
+     "fact": "Shares a land border with Germany."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "POL",
+     "name": "Poland",
      "commonness": 4,
      "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
+     "fact": "Shares a land border with Germany."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 3,
      "gem": false,
-     "fact": "Malagasy (selections 1986) is official here."
+     "fact": "Shares a land border with Germany."
     },
     {
-     "code": "RWA",
-     "name": "Rwanda",
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Germany."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Germany."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 2,
      "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
+     "fact": "Shares a land border with Germany."
     },
     {
-     "code": "TZA",
-     "name": "Tanzania",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Xhosa (2000) and Tswana (2003) are official in Zimbabwe; both first came out in full then."
-    },
-    {
-     "code": "BWA",
-     "name": "Botswana",
+     "code": "LUX",
+     "name": "Luxembourg",
      "commonness": 1,
      "gem": true,
-     "fact": "Tswana (2003) is a national language here."
-    },
-    {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Lingala (selections 1988) is a national language here."
+     "fact": "Shares a land border with Germany."
     }
    ]
   },

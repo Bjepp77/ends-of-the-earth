@@ -82,75 +82,116 @@
   {
    "id": "global-africa-5k-20k",
    "bank": "global",
-   "display_text": "Pin a country or territory whose official language first got a Book of Mormon in the 1890s.",
-   "text_original": "Pin a country or territory whose official language first got a Book of Mormon in the 1890s.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1890s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country in the Americas with a Pacific coast.",
+   "text_original": "Pin a country in the Americas with a Pacific coast.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Pacific Ocean; List of countries and territories bordering the Atlantic Ocean",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "https://en.wikipedia.org/wiki/Central_America",
+    "https://en.wikipedia.org/wiki/Pacific_coast"
    ],
-   "difficulty": 2,
-   "note": "Maori (1889) just misses. Caribbean Netherlands means Bonaire, Saba and Sint Eustatius.",
-   "summary": "Dutch is the only language whose first Book of Mormon came out in the 1890s (1890). Dutch is official in the Netherlands, Belgium and Suriname, and in four Caribbean territories: Aruba, Curacao, Sint Maarten and the Caribbean Netherlands.",
+   "difficulty": 1,
+   "note": "Honduras counts through its short Gulf of Fonseca coast.",
+   "summary": "The Pacific Ocean washes the whole western edge of the Americas. Thirteen countries from Canada to Chile have a coast on it, including the small Pacific shores of Honduras and El Salvador.",
    "stamp": null,
    "gems": [
-    "BES",
-    "SXM"
+    "HND"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 5,
      "gem": false,
-     "fact": "Dutch (1890) is official here."
+     "fact": "Pacific coast runs the whole length of the country."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Dutch (1890) is official here."
+     "fact": "Long Pacific coast from Baja California to Chiapas."
     },
     {
-     "code": "ABW",
-     "name": "Aruba",
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 4,
      "gem": false,
-     "fact": "Dutch (1890) is official here."
+     "fact": "Pacific coast at the southern end of the canal."
     },
     {
-     "code": "CUW",
-     "name": "Curaçao",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 4,
      "gem": false,
-     "fact": "Dutch (1890) is official here."
+     "fact": "Long Pacific coast with Lima and Callao."
     },
     {
-     "code": "SUR",
-     "name": "Suriname",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 4,
      "gem": false,
-     "fact": "Dutch (1890) is official here."
+     "fact": "California, Oregon, Washington, Alaska and Hawaii front the Pacific."
     },
     {
-     "code": "BES",
-     "name": "Caribbean Netherlands",
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "British Columbia and its islands face the Pacific."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Pacific coast on its west, with Buenaventura."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Pacific coast on its west; it also has a Caribbean coast."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Pacific coast on its west side."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Pacific coast on its southwest side."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Pacific coast along its west side."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Its whole coastline is on the Pacific."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 1,
      "gem": true,
-     "fact": "Dutch (1890) is official here."
-    },
-    {
-     "code": "SXM",
-     "name": "Sint Maarten",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Dutch (1890) is official here."
+     "fact": "Short Pacific coast on the Gulf of Fonseca."
     }
    ]
   },

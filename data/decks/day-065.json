@@ -212,79 +212,80 @@
   {
    "id": "hc-africa-land-dedications-1983-99",
    "bank": "sites-history",
-   "display_text": "Pin a country in the Americas whose first temple came under Hinckley.",
-   "text_original": "Pin a country in the Americas whose first temple came under Hinckley.",
+   "display_text": "Pin a country that borders Zambia.",
+   "text_original": "Pin a country that borders Zambia.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "While Gordon B. Hinckley led the Church, in the Americas",
-   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders",
+    "https://en.wikipedia.org/wiki/Zambia"
    ],
    "difficulty": 3,
-   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Hinckley led the Church from 1995 to 2008.",
-   "summary": "In the Americas, Hinckley's years placed first temples in the Andes, the Caribbean and Central America. 8 places fit, with first dedications from Apr 1999 to May 2002.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Land borders only. Botswana counted: a tiny border near the Zambezi.",
+   "summary": "Zambia is landlocked in south-central Africa and touches eight countries. One border, with Botswana, is only about 135 metres long.",
+   "stamp": null,
    "gems": [
-    "DOM"
+    "BWA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "COD",
+     "name": "DR Congo",
      "commonness": 4,
      "gem": false,
-     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
+     "fact": "Shares a land border with Zambia."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "TZA",
+     "name": "Tanzania",
      "commonness": 4,
      "gem": false,
-     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
+     "fact": "Shares a land border with Zambia."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with Zambia."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
      "commonness": 3,
      "gem": false,
-     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
+     "fact": "Shares a land border with Zambia."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
+     "code": "MOZ",
+     "name": "Mozambique",
      "commonness": 3,
      "gem": false,
-     "fact": "San Jose Costa Rica Temple, dedicated Jun 2000."
+     "fact": "Shares a land border with Zambia."
     },
     {
-     "code": "VEN",
-     "name": "Venezuela",
+     "code": "MWI",
+     "name": "Malawi",
      "commonness": 3,
      "gem": false,
-     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
+     "fact": "Shares a land border with Zambia."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "NAM",
+     "name": "Namibia",
      "commonness": 2,
      "gem": false,
-     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
+     "fact": "Shares a land border with Zambia."
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "BWA",
+     "name": "Botswana",
      "commonness": 1,
      "gem": true,
-     "fact": "Santo Domingo Dominican Republic Temple, dedicated Sep 2000."
+     "fact": "Shares a tiny border of about 135 metres with Zambia at the Zambezi."
     }
    ]
   },

@@ -164,132 +164,72 @@
   {
    "id": "global-landlocked-any-stake",
    "bank": "global",
-   "display_text": "Pin a country whose official language first got a Book of Mormon since 2010.",
-   "text_original": "Pin a country whose official language first got a Book of Mormon since 2010.",
+   "display_text": "Pin a country that borders Hungary.",
+   "text_original": "Pin a country that borders Hungary.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "2010s and 2020s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition.",
-   "summary": "Slovak and Malay (2013), Nepali (2017), Georgian (2018), Burmese (2019), Macedonian (2021), Kinyarwanda (2023) and Tshiluba (2024) are the newest languages. Malay is official in several countries.",
+   "difficulty": 3,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Hungary is a landlocked country in central Europe with seven neighbours.",
    "stamp": null,
    "gems": [
-    "BRN",
-    "MKD",
-    "SWZ"
+    "SVN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MYS",
-     "name": "Malaysia",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Malay (2013) is official here."
-    },
-    {
-     "code": "NPL",
-     "name": "Nepal",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Nepali (2017) is official here."
-    },
-    {
-     "code": "GEO",
-     "name": "Georgia",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 4,
      "gem": false,
-     "fact": "Georgian (2018) is official here."
+     "fact": "Shares a land border with Hungary."
+    },
+    {
+     "code": "ROU",
+     "name": "Romania",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with Hungary."
     },
     {
      "code": "SVK",
      "name": "Slovakia",
      "commonness": 4,
      "gem": false,
-     "fact": "Slovak (2013) is official here."
+     "fact": "Shares a land border with Hungary."
     },
     {
-     "code": "MMR",
-     "name": "Myanmar",
+     "code": "HRV",
+     "name": "Croatia",
      "commonness": 3,
      "gem": false,
-     "fact": "Burmese (2019) is official here."
+     "fact": "Shares a land border with Hungary."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "SRB",
+     "name": "Serbia",
      "commonness": 3,
      "gem": false,
-     "fact": "Malay (2013) is a national language here."
+     "fact": "Shares a land border with Hungary."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "UKR",
+     "name": "Ukraine",
      "commonness": 3,
      "gem": false,
-     "fact": "Swati is one of 12 official languages of South Africa; edition came in 2024."
+     "fact": "Shares a land border with Hungary."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tshiluba (2024) is official here."
-    },
-    {
-     "code": "MLT",
-     "name": "Malta",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Maltese is official in Malta; the Maltese edition came in 2024."
-    },
-    {
-     "code": "MWI",
-     "name": "Malawi",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Chichewa is Malawi national language; Chewa edition came in 2023."
-    },
-    {
-     "code": "RWA",
-     "name": "Rwanda",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kinyarwanda (2023) is official here."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Chewa (2023) is one of 16 official languages of Zimbabwe. Edition came in 2023."
-    },
-    {
-     "code": "BRN",
-     "name": "Brunei",
+     "code": "SVN",
+     "name": "Slovenia",
      "commonness": 1,
      "gem": true,
-     "fact": "Malay (2013) is official here."
-    },
-    {
-     "code": "MKD",
-     "name": "North Macedonia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Macedonian (2021) is official here."
-    },
-    {
-     "code": "SWZ",
-     "name": "Eswatini",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Swati is official in Eswatini; Swati edition came in 2024."
+     "fact": "Shares a land border with Hungary."
     }
    ]
   },

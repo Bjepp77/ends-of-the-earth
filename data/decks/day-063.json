@@ -31,67 +31,65 @@
   {
    "id": "temples-capital-europe",
    "bank": "sites-temples",
-   "display_text": "Pin a country that borders Tanzania and has a Church stake.",
-   "text_original": "Pin a country that borders Tanzania and has a Church stake.",
+   "display_text": "Pin a country that borders India.",
+   "text_original": "Pin a country that borders India.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/Tanzania",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 3,
-   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
-   "summary": "Think of Tanzania's eight neighbours: Kenya and Uganda, then Congo, Zambia, Malawi and Mozambique. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Land borders only. Afghanistan excluded: no border India controls.",
+   "summary": "India has six land neighbours: Pakistan, China, Nepal, Bhutan, Myanmar and Bangladesh. Bangladesh is almost surrounded by India.",
+   "stamp": null,
    "gems": [
-    "MWI"
+    "MMR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "CHN",
+     "name": "China",
      "commonness": 5,
      "gem": false,
-     "fact": "Borders Tanzania: 4 stakes, 24,547 members."
+     "fact": "Shares a land border with India."
     },
     {
-     "code": "UGA",
-     "name": "Uganda",
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Shares a land border with India."
+    },
+    {
+     "code": "BGD",
+     "name": "Bangladesh",
      "commonness": 4,
      "gem": false,
-     "fact": "Borders Tanzania: 4 stakes, 26,304 members."
+     "fact": "Shares a land border with India."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "NPL",
+     "name": "Nepal",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with India."
+    },
+    {
+     "code": "BTN",
+     "name": "Bhutan",
      "commonness": 3,
      "gem": false,
-     "fact": "Borders Tanzania: 44 stakes, 160,000 members."
+     "fact": "Shares a land border with India."
     },
     {
-     "code": "MOZ",
-     "name": "Mozambique",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Borders Tanzania: 10 stakes, 39,282 members."
-    },
-    {
-     "code": "ZMB",
-     "name": "Zambia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Borders Tanzania: 1 stake, 7,823 members."
-    },
-    {
-     "code": "MWI",
-     "name": "Malawi",
+     "code": "MMR",
+     "name": "Myanmar",
      "commonness": 1,
      "gem": true,
-     "fact": "Borders Tanzania: 2 stakes, 7,857 members."
+     "fact": "Shares a land border with India."
     }
    ]
   },

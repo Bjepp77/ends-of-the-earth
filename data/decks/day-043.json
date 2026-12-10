@@ -160,202 +160,100 @@
   {
    "id": "temples-borders-france",
    "bank": "temples",
-   "display_text": "Pin a European country or territory whose official language got a Book of Mormon before 1900.",
-   "text_original": "Pin a European country or territory whose official language got a Book of Mormon before 1900.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1800s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a Southeast Asian country.",
+   "text_original": "Pin a Southeast Asian country.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Southeast Asia",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Southeast_Asia"
    ],
-   "difficulty": 1,
-   "note": "Each language counts from its first edition. English (1830) brings in Ireland, Malta and Britain.",
-   "summary": "After English in 1830, the Book of Mormon was translated into Danish in 1851, German, French, Italian and Welsh in 1852, Spanish selections in 1875, Swedish in 1878 and Dutch in 1890. Any European country or territory where one of those or English is official scores, from Ireland and Malta to Monaco and the Faroe Islands.",
+   "difficulty": 2,
+   "note": "Eleven countries, including East Timor.",
+   "summary": "Southeast Asia holds eleven countries, nine on the mainland or in island groups plus Brunei and East Timor.",
    "stamp": null,
    "gems": [
-    "ALA",
-    "MLT",
-    "SMR"
+    "TLS"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "IDN",
+     "name": "Indonesia",
      "commonness": 5,
      "gem": false,
-     "fact": "German (1852) is official here."
+     "fact": "Indonesia is the largest country in Southeast Asia."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "THA",
+     "name": "Thailand",
      "commonness": 5,
      "gem": false,
-     "fact": "French (1852) is official here."
+     "fact": "Thailand is in mainland Southeast Asia."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "VNM",
+     "name": "Vietnam",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Vietnam is on the east coast of mainland Southeast Asia."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Cambodia is on the Mekong."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "MYS",
+     "name": "Malaysia",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) and Welsh (1852) are official here."
+     "fact": "Malaysia is in both mainland and Borneo."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
+     "code": "PHL",
+     "name": "Philippines",
      "commonness": 4,
      "gem": false,
-     "fact": "Italian (1852) is official here."
+     "fact": "The Philippines is an archipelago country."
     },
     {
-     "code": "AUT",
-     "name": "Austria",
+     "code": "LAO",
+     "name": "Laos",
      "commonness": 3,
      "gem": false,
-     "fact": "German (1852) is official here."
+     "fact": "Laos is the only landlocked state."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "MMR",
+     "name": "Myanmar",
      "commonness": 3,
      "gem": false,
-     "fact": "German (1852) and French (1852) are official here, among others."
+     "fact": "Myanmar is in the north-west."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "SGP",
+     "name": "Singapore",
      "commonness": 3,
      "gem": false,
-     "fact": "German (1852) and French (1852) are official here, among others."
+     "fact": "Singapore is a city-state."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Danish (1851) is official here."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Swedish (1878) is official here."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Dutch (1890) is official here."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Swedish (1878) is official here."
-    },
-    {
-     "code": "FRO",
-     "name": "Faroe Islands",
+     "code": "BRN",
+     "name": "Brunei",
      "commonness": 2,
      "gem": false,
-     "fact": "Danish (1851) is official here."
+     "fact": "Brunei is on Borneo."
     },
     {
-     "code": "GGY",
-     "name": "Guernsey",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "GIB",
-     "name": "Gibraltar",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "IMN",
-     "name": "Isle of Man",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "IRL",
-     "name": "Ireland",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "JEY",
-     "name": "Jersey",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "LIE",
-     "name": "Liechtenstein",
-     "commonness": 2,
-     "gem": false,
-     "fact": "German (1852) is official here."
-    },
-    {
-     "code": "LUX",
-     "name": "Luxembourg",
-     "commonness": 2,
-     "gem": false,
-     "fact": "German (1852) and French (1852) are official here."
-    },
-    {
-     "code": "MCO",
-     "name": "Monaco",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "VAT",
-     "name": "Vatican City",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Italian (1852) is official here."
-    },
-    {
-     "code": "ALA",
-     "name": "Åland",
+     "code": "TLS",
+     "name": "East Timor",
      "commonness": 1,
      "gem": true,
-     "fact": "Swedish (1878) is official here."
-    },
-    {
-     "code": "MLT",
-     "name": "Malta",
-     "commonness": 1,
-     "gem": true,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "SMR",
-     "name": "San Marino",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Italian (1852) is official here."
+     "fact": "East Timor is on the east half of Timor."
     }
    ]
   },

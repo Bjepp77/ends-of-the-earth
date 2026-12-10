@@ -215,158 +215,93 @@
   {
    "id": "hd-dc-translated-pre-1900",
    "bank": "sites-history",
-   "display_text": "Pin a country or territory where Spanish is official that has a Church stake.",
-   "text_original": "Pin a country or territory where Spanish is official that has a Church stake.",
-   "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "display_text": "Pin a country with a shore on an African Great Lake.",
+   "text_original": "Pin a country with a shore on an African Great Lake.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: African_Great_Lakes",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_Spanish_is_an_official_language",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/African_Great_Lakes"
    ],
    "difficulty": 1,
-   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Territories count.",
-   "summary": "Mexico, Central America and South America, plus Spain and the Dominican Republic. This test fits 19 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Wikipedia's ten states; Victoria, Tanganyika, Malawi, Kivu, Turkana and other rift lakes count.",
+   "summary": "The African Great Lakes are a chain of huge lakes in and around the East African Rift. Ten countries have a shoreline on at least one of them.",
+   "stamp": null,
    "gems": [
-    "PRI"
+    "ETH"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "TZA",
+     "name": "Tanzania",
      "commonness": 5,
      "gem": false,
-     "fact": "Spanish is official: 231 stakes, 1,572,287 members."
+     "fact": "Tanzania touches Victoria, Tanganyika and Malawi"
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish is official: 81 stakes, 624,203 members."
+     "fact": "Kenya touches Victoria and Lake Turkana"
     },
     {
-     "code": "PER",
-     "name": "Peru",
+     "code": "UGA",
+     "name": "Uganda",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish is official: 118 stakes, 668,000 members."
+     "fact": "Uganda has shores on Victoria, Albert and Edward"
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "Spanish is official: 80 stakes, 506,000 members."
+     "fact": "Democratic Republic of the Congo: DR Congo touches Tanganyika, Kivu, Albert and Edward"
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "MWI",
+     "name": "Malawi",
      "commonness": 3,
      "gem": false,
-     "fact": "Spanish is official: 33 stakes, 236,000 members."
+     "fact": "Malawi: Lake Malawi fills much of the east side"
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish is official: 32 stakes, 223,090 members."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish is official: 44 stakes, 279,046 members."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish is official: 51 stakes, 297,143 members."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
+     "code": "BDI",
+     "name": "Burundi",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish is official: 10 stakes, 58,373 members."
+     "fact": "Burundi touches Lake Tanganyika"
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "MOZ",
+     "name": "Mozambique",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish is official: 22 stakes, 156,358 members."
+     "fact": "Mozambique touches Lake Malawi"
     },
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "RWA",
+     "name": "Rwanda",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish is official: 17 stakes, 72,000 members."
+     "fact": "Rwanda touches Lake Kivu"
     },
     {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "ZMB",
+     "name": "Zambia",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish is official: 31 stakes, 197,073 members."
+     "fact": "Zambia touches Tanganyika and Mweru"
     },
     {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish is official: 12 stakes, 107,000 members."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish is official: 7 stakes, 64,000 members."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish is official: 11 stakes, 106,345 members."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish is official: 22 stakes, 132,399 members."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish is official: 18 stakes, 112,449 members."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish is official: 33 stakes, 179,389 members."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
+     "code": "ETH",
+     "name": "Ethiopia",
      "commonness": 1,
      "gem": true,
-     "fact": "Spanish is official: 5 stakes, 27,000 members."
+     "fact": "Ethiopia touches the north tip of Lake Turkana"
     }
    ]
   },

@@ -197,90 +197,95 @@
   {
    "id": "ha-nelson-dedications-apostle",
    "bank": "sites-history",
-   "display_text": "Pin an Asian country whose official language got a full Book of Mormon in the 2010s.",
-   "text_original": "Pin an Asian country whose official language got a full Book of Mormon in the 2010s.",
+   "display_text": "Pin a country with land in the basin of Africa's deepest river.",
+   "text_original": "Pin a country with land in the basin of Africa's deepest river.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "2010s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Congo_River",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Congo_River"
    ],
    "difficulty": 2,
-   "note": "First complete translation counts. Georgian is 2018 or 2019, both in the 2010s. Dari counts as Persian.",
-   "summary": "Asia's 2010s translations: Lao (2012), Malay (2013), Persian (2015), Nepali (2017), Georgian (2018) and Burmese (2019). Malay is official in Malaysia, Brunei and Singapore, so nine Asian countries score.",
+   "note": "The Congo River basin; any part of it counts.",
+   "summary": "The Congo is the deepest river in the world and drains much of central Africa. Its basin covers ten countries, several with only a thin edge of it.",
    "stamp": null,
    "gems": [
-    "AFG",
-    "BRN",
-    "MMR"
+    "BDI",
+    "GAB",
+    "RWA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MYS",
-     "name": "Malaysia",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 5,
      "gem": false,
-     "fact": "Malay (2013) is official here."
+     "fact": "Democratic Republic of the Congo: about 62 percent of the basin lies in DR Congo"
     },
     {
-     "code": "NPL",
-     "name": "Nepal",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Nepali (2017) is official here."
-    },
-    {
-     "code": "GEO",
-     "name": "Georgia",
+     "code": "COG",
+     "name": "Republic of the Congo",
      "commonness": 4,
      "gem": false,
-     "fact": "Georgian (2018) is official here."
+     "fact": "Republic of the Congo: the Congo forms the border at Brazzaville and Kinshasa"
     },
     {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Persian (Farsi) (selections 1983) is official here."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "AGO",
+     "name": "Angola",
      "commonness": 3,
      "gem": false,
-     "fact": "Malay (2013) is a national language here."
+     "fact": "Angola: the Kasai headwaters rise in Angola"
     },
     {
-     "code": "LAO",
-     "name": "Laos",
+     "code": "CAF",
+     "name": "Central African Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Central African Republic: the Ubangi drains the Central African Republic"
+    },
+    {
+     "code": "CMR",
+     "name": "Cameroon",
      "commonness": 2,
      "gem": false,
-     "fact": "Lao (selections 1982) is official here."
+     "fact": "Cameroon: the Sangha drains eastern Cameroon"
     },
     {
-     "code": "AFG",
-     "name": "Afghanistan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Persian (Dari) is official in Afghanistan; the first full Persian edition came in 2015."
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tanzania: the Lake Tanganyika shore drains to the Congo"
     },
     {
-     "code": "BRN",
-     "name": "Brunei",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Malay (2013) is official here."
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Zambia: the Chambeshi and Luapula rise in Zambia"
     },
     {
-     "code": "MMR",
-     "name": "Myanmar",
+     "code": "BDI",
+     "name": "Burundi",
      "commonness": 1,
      "gem": true,
-     "fact": "Burmese (2019) is official here."
+     "fact": "Burundi: the Ruzizi and Lake Tanganyika drain to the Congo"
+    },
+    {
+     "code": "GAB",
+     "name": "Gabon",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Gabon: a sliver of eastern Gabon is in the basin"
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Rwanda: Lake Kivu and the Ruzizi drain to the Congo"
     }
    ]
   },

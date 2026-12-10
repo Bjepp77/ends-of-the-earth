@@ -238,69 +238,93 @@
   {
    "id": "bible-capitals",
    "bank": "bible",
-   "display_text": "Pin a Tropic of Cancer country whose official language got a Book of Mormon before 1900.",
-   "text_original": "Pin a Tropic of Cancer country whose official language got a Book of Mormon before 1900.",
+   "display_text": "Pin a country the Sahara Desert covers.",
+   "text_original": "Pin a country the Sahara Desert covers.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1800s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Sahara",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Sahara"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition. Western Sahara, also crossed, is disputed and not scored.",
-   "summary": "The Tropic of Cancer crosses 17 countries. Spanish (selections 1875), English (1830) and French (1852) are the only pre-1900 languages among them, which gives Mexico, India, the Bahamas, Mali, Niger and Chad. Arabic (1980) and Chinese (1965) came later.",
+   "difficulty": 1,
+   "note": "Western Sahara is not offered.",
+   "summary": "The Sahara is the largest hot desert in the world and spans northern Africa from the Atlantic to the Red Sea. Ten recognized countries have part of it.",
    "stamp": null,
    "gems": [
-    "MLI",
-    "NER",
-    "TCD"
+    "TUN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "Spanish (selections 1875) is official here."
+     "fact": "Egypt: the Libyan Desert and Eastern Desert are Sahara"
     },
     {
-     "code": "IND",
-     "name": "India",
+     "code": "DZA",
+     "name": "Algeria",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Algeria: over four fifths of Algeria is Sahara"
     },
     {
-     "code": "BHS",
-     "name": "The Bahamas",
-     "commonness": 3,
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 4,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Libya: most of Libya is Sahara"
     },
     {
      "code": "MLI",
      "name": "Mali",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) is official here."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Mali: northern Mali is Sahara"
     },
     {
      "code": "NER",
      "name": "Niger",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) is official here."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Niger: the Air Mountains and Tenere are in the Sahara"
     },
     {
      "code": "TCD",
      "name": "Chad",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Chad: northern Chad is Sahara, including Tibesti"
+    },
+    {
+     "code": "MAR",
+     "name": "Morocco",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Morocco: southern Morocco is Sahara"
+    },
+    {
+     "code": "MRT",
+     "name": "Mauritania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Mauritania: much of Mauritania is Sahara"
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Sudan: the Nubian Desert is Sahara"
+    },
+    {
+     "code": "TUN",
+     "name": "Tunisia",
      "commonness": 1,
      "gem": true,
-     "fact": "French (1852) is official here."
+     "fact": "Tunisia: southern Tunisia reaches the Sahara"
     }
    ]
   },

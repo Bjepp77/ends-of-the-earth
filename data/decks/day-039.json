@@ -153,201 +153,72 @@
   {
    "id": "pioneer-africa-baptisms-before-1955",
    "bank": "pioneer",
-   "display_text": "Pin a country or territory entirely south of the Equator with a Church stake.",
-   "text_original": "Pin a country or territory entirely south of the Equator with a Church stake.",
-   "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
-   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "display_text": "Pin a country that borders Saudi Arabia.",
+   "text_original": "Pin a country that borders Saudi Arabia.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Saudi Arabia",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/Equator",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
-    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+    "https://en.wikipedia.org/wiki/Saudi_Arabia"
    ],
-   "difficulty": 3,
-   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Territories count.",
-   "summary": "Southern South America and Australasia first, then the Pacific islands and southern Africa. This test fits 25 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 2,
+   "note": "Land borders only. Bahrain is joined by a causeway, so not scored.",
+   "summary": "Saudi Arabia has land borders with seven countries. Bahrain is linked only by a causeway.",
+   "stamp": null,
    "gems": [
-    "NCL",
-    "VUT"
+    "QAT"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 40 stakes, 165,272 members."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 4,
      "gem": false,
-     "fact": "Entirely south of the Equator: 81 stakes, 624,203 members."
+     "fact": "Iraq lies on Saudi Arabia's north."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 4,
      "gem": false,
-     "fact": "Entirely south of the Equator: 28 stakes, 121,000 members."
+     "fact": "Jordan lies on Saudi Arabia's north-west."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "ARE",
+     "name": "United Arab Emirates",
      "commonness": 3,
      "gem": false,
-     "fact": "Entirely south of the Equator: 80 stakes, 506,000 members."
+     "fact": "The UAE lies on Saudi Arabia's east."
     },
     {
-     "code": "PER",
-     "name": "Peru",
+     "code": "KWT",
+     "name": "Kuwait",
      "commonness": 3,
      "gem": false,
-     "fact": "Entirely south of the Equator: 118 stakes, 668,000 members."
+     "fact": "Kuwait lies on Saudi Arabia's north-east."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "OMN",
+     "name": "Oman",
      "commonness": 3,
      "gem": false,
-     "fact": "Entirely south of the Equator: 21 stakes, 70,000 members."
+     "fact": "Oman lies on Saudi Arabia's south-east."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "YEM",
+     "name": "Yemen",
      "commonness": 3,
      "gem": false,
-     "fact": "Entirely south of the Equator: 20 stakes, 91,000 members."
+     "fact": "Yemen lies on Saudi Arabia's south."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 18 stakes, 79,000 members."
-    },
-    {
-     "code": "AGO",
-     "name": "Angola",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 2 stakes, 8,779 members."
-    },
-    {
-     "code": "ASM",
-     "name": "American Samoa",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 5 stakes, 17,646 members."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 33 stakes, 236,000 members."
-    },
-    {
-     "code": "BWA",
-     "name": "Botswana",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 1 stake, 5,465 members."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 4 stakes, 24,847 members."
-    },
-    {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 5 stakes, 20,395 members."
-    },
-    {
-     "code": "MOZ",
-     "name": "Mozambique",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 10 stakes, 39,282 members."
-    },
-    {
-     "code": "MWI",
-     "name": "Malawi",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 2 stakes, 7,857 members."
-    },
-    {
-     "code": "PNG",
-     "name": "Papua New Guinea",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 6 stakes, 47,000 members."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 11 stakes, 106,345 members."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 11 stakes, 30,350 members."
-    },
-    {
-     "code": "TZA",
-     "name": "Tanzania",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 1 stake, 6,259 members."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 18 stakes, 112,449 members."
-    },
-    {
-     "code": "ZMB",
-     "name": "Zambia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 1 stake, 7,823 members."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Entirely south of the Equator: 12 stakes, 52,430 members."
-    },
-    {
-     "code": "NCL",
-     "name": "New Caledonia",
+     "code": "QAT",
+     "name": "Qatar",
      "commonness": 1,
      "gem": true,
-     "fact": "Entirely south of the Equator: 1 stake, 2,585 members."
-    },
-    {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Entirely south of the Equator: 2 stakes, 14,042 members."
+     "fact": "Qatar has one land border, with Saudi Arabia."
     }
    ]
   },

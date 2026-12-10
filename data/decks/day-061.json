@@ -251,202 +251,72 @@
   {
    "id": "bible-twelve-and-barnabas",
    "bank": "bible",
-   "display_text": "Pin an Asian country whose official language first got a Book of Mormon in the 1980s.",
-   "text_original": "Pin an Asian country whose official language first got a Book of Mormon in the 1980s.",
+   "display_text": "Pin a country with land in the Aral Sea basin.",
+   "text_original": "Pin a country with land in the Aral Sea basin.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1980s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Aral_Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Aral_Sea"
    ],
-   "difficulty": 2,
-   "note": "Chinese counts from 1965. Dari counts as Persian. Israel scores 0: its Hebrew edition is out of print.",
-   "summary": "Arabic selections and Vietnamese arrived in 1980; Russian, Hindi, Telugu, Tamil, Khmer and Lao followed in 1981 and 1982, then Sinhala, Persian, Bengali, Tagalog and Urdu. Chinese in simplified script (1983) adds China. Together they reach 25 Asian countries.",
+   "difficulty": 3,
+   "note": "The Amu Darya and Syr Darya basin states (Wikipedia: seven).",
+   "summary": "The Aral Sea once fed on two great Central Asian rivers. Seven countries share their basin, including Afghanistan and Iran at the edges.",
    "stamp": null,
    "gems": [
-    "AFG",
-    "KGZ",
-    "LAO"
+    "IRN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "UZB",
+     "name": "Uzbekistan",
      "commonness": 5,
      "gem": false,
-     "fact": "Tagalog (Filipino) (selections 1987) is official here."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Hindi (1982) and Tamil (selections 1982) are official here, among others."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tamil (selections 1982) and Chinese (Simplified) (selections 1983) are official here."
-    },
-    {
-     "code": "ARE",
-     "name": "United Arab Emirates",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "BGD",
-     "name": "Bangladesh",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Bengali (selections 1985) is official here."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Persian (Farsi) (selections 1983) is official here."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Khmer (selections 1982) is official here."
-    },
-    {
-     "code": "VNM",
-     "name": "Vietnam",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Vietnamese (selections 1980) is official here."
-    },
-    {
-     "code": "BHR",
-     "name": "Bahrain",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
+     "fact": "Uzbekistan: the Aral shore and most farmland lie here"
     },
     {
      "code": "KAZ",
      "name": "Kazakhstan",
-     "commonness": 2,
+     "commonness": 4,
      "gem": false,
-     "fact": "Russian (1981) is official alongside Kazakh."
+     "fact": "Kazakhstan: the northern Aral and the Syr Darya lie here"
     },
     {
-     "code": "KWT",
-     "name": "Kuwait",
-     "commonness": 2,
+     "code": "TKM",
+     "name": "Turkmenistan",
+     "commonness": 4,
      "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "LKA",
-     "name": "Sri Lanka",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tamil (selections 1982) and Sinhala (selections 1983) are official here."
-    },
-    {
-     "code": "OMN",
-     "name": "Oman",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "PAK",
-     "name": "Pakistan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Urdu (selections 1988) is a national language here."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "QAT",
-     "name": "Qatar",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "YEM",
-     "name": "Yemen",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Arabic (selections 1980) is official here."
-    },
-    {
-     "code": "AFG",
-     "name": "Afghanistan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Persian (Dari) is official in Afghanistan; Persian selections came out in 1983."
+     "fact": "Turkmenistan: the Amu Darya passes Turkmenistan"
     },
     {
      "code": "KGZ",
      "name": "Kyrgyzstan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Russian (1981) is official alongside Kyrgyz."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Kyrgyzstan: the Syr Darya headwaters rise in the Tian Shan"
     },
     {
-     "code": "LAO",
-     "name": "Laos",
+     "code": "TJK",
+     "name": "Tajikistan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tajikistan: the Amu Darya headwaters rise in the Pamirs"
+    },
+    {
+     "code": "AFG",
+     "name": "Afghanistan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Afghanistan: the Amu Darya forms the northern border"
+    },
+    {
+     "code": "IRN",
+     "name": "Iran",
      "commonness": 1,
      "gem": true,
-     "fact": "Lao (selections 1982) is official here."
+     "fact": "Iran: the northeast edge of the country is counted in the basin."
     }
    ]
   }

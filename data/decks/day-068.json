@@ -143,76 +143,115 @@
   {
    "id": "tc-three-decades",
    "bank": "sites-temples",
-   "display_text": "Pin a landlocked Asian country whose official language has a Book of Mormon.",
-   "text_original": "Pin a landlocked Asian country whose official language has a Book of Mormon.",
+   "display_text": "Pin an island country in the Caribbean.",
+   "text_original": "Pin an island country in the Caribbean.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1981 to 2000",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: List of island countries; Caribbean Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_island_countries",
+    "https://en.wikipedia.org/wiki/Caribbean_Sea"
    ],
-   "difficulty": 2,
-   "note": "Landlocked Asia: Afghanistan, Armenia, Kazakhstan, Kyrgyzstan, Laos, Mongolia, Nepal. Dari counts as Persian.",
-   "summary": "Asia has seven landlocked countries with a Book of Mormon in an official language: Armenian (2000), Russian (1981) for Kazakhstan and Kyrgyzstan, Lao (1982), Mongolian (2001), Nepali (2017) and Persian (Dari) in Afghanistan.",
+   "difficulty": 1,
+   "note": "The Bahamas and Barbados count as Caribbean. Belize and Guyana are on the mainland and are not scored.",
+   "summary": "The Caribbean region has 13 sovereign island states, from the Bahamas and Greater Antilles to the Lesser Antilles and Trinidad and Tobago.",
    "stamp": null,
    "gems": [
-    "AFG",
-    "KGZ",
-    "LAO"
+    "KNA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MNG",
-     "name": "Mongolia",
+     "code": "CUB",
+     "name": "Cuba",
      "commonness": 5,
      "gem": false,
-     "fact": "Mongolian (2001) is official here."
+     "fact": "Largest island in the Caribbean."
     },
     {
-     "code": "NPL",
-     "name": "Nepal",
+     "code": "JAM",
+     "name": "Jamaica",
      "commonness": 5,
      "gem": false,
-     "fact": "Nepali (2017) is official here."
+     "fact": "Island in the central Caribbean."
     },
     {
-     "code": "KAZ",
-     "name": "Kazakhstan",
+     "code": "BHS",
+     "name": "The Bahamas",
      "commonness": 4,
      "gem": false,
-     "fact": "Russian (1981) is official alongside Kazakh."
+     "fact": "Archipelago north of Cuba, counted in the Caribbean region."
     },
     {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Eastern part of Hispaniola."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Western part of Hispaniola."
+    },
+    {
+     "code": "BRB",
+     "name": "Barbados",
      "commonness": 3,
      "gem": false,
-     "fact": "Armenian (Eastern) (2000) is official here."
+     "fact": "Easternmost Lesser Antilles island, counted in the Caribbean region."
     },
     {
-     "code": "AFG",
-     "name": "Afghanistan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Persian (Dari) is official in Afghanistan; Persian edition began in 1983."
+     "code": "LCA",
+     "name": "Saint Lucia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Windward island in the Lesser Antilles."
     },
     {
-     "code": "KGZ",
-     "name": "Kyrgyzstan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Russian (1981) is official alongside Kyrgyz."
+     "code": "TTO",
+     "name": "Trinidad and Tobago",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Southern Caribbean islands off Venezuela."
     },
     {
-     "code": "LAO",
-     "name": "Laos",
+     "code": "ATG",
+     "name": "Antigua and Barbuda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Leeward island nation in the Lesser Antilles."
+    },
+    {
+     "code": "DMA",
+     "name": "Dominica",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Mountainous island in the Lesser Antilles."
+    },
+    {
+     "code": "GRD",
+     "name": "Grenada",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Southern Windward island."
+    },
+    {
+     "code": "VCT",
+     "name": "Saint Vincent and the Grenadines",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Windward island chain."
+    },
+    {
+     "code": "KNA",
+     "name": "Saint Kitts and Nevis",
      "commonness": 1,
      "gem": true,
-     "fact": "Lao (selections 1982) is official here."
+     "fact": "Two-island nation in the Leeward chain."
     }
    ]
   },

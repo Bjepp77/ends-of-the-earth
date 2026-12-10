@@ -206,67 +206,73 @@
   {
    "id": "scripture-americas-indigenous-languages",
    "bank": "scripture",
-   "display_text": "Pin a country where an official Indigenous American language has a Book of Mormon.",
-   "text_original": "Pin a country where an official Indigenous American language has a Book of Mormon.",
+   "display_text": "Pin an African country the Tropic of Cancer crosses.",
+   "text_original": "Pin an African country the Tropic of Cancer crosses.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "all eras",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Tropic of Cancer",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Tropic_of_Cancer"
    ],
-   "difficulty": 2,
-   "note": "Navajo is not scored (Navajo Nation only). Bolivia, Peru and Ecuador count through Quechua, Aymara or Kichwa.",
-   "summary": "Quechua and Aymara in the Andes, Guarani in Paraguay and Mayan languages in Guatemala and Mexico all have the Book of Mormon. Ecuador adds Kichwa. Each is official or a national language, so six countries score.",
+   "difficulty": 3,
+   "note": "Land only. Western Sahara is disputed and not scored.",
+   "summary": "The Tropic of Cancer runs about 23.4 degrees north. In Africa it crosses seven countries, all in the Sahara belt, from Mauritania in the west to Egypt in the east.",
    "stamp": null,
    "gems": [
-    "ECU"
+    "MRT",
+    "TCD"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "Yucatec Maya (selections 1983) and Tzotzil (selections 1994) are national languages here."
+     "fact": "The Tropic crosses southern Egypt, through Lake Nasser near Aswan."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Aymara (selections 1977) and Quechua (Peru) (selections 1979) are official here."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "DZA",
+     "name": "Algeria",
      "commonness": 4,
      "gem": false,
-     "fact": "Aymara (selections 1977) and Quechua (Bolivia) (selections 1981) are official here."
+     "fact": "The Tropic crosses the central Sahara in the south of Algeria."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "LBY",
+     "name": "Libya",
      "commonness": 4,
      "gem": false,
-     "fact": "Kaqchikel (selections 1978) and Q'eqchi' (selections 1979) are national languages here, among others."
+     "fact": "The Tropic crosses the Libyan desert in the south of the country."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 4,
+     "code": "MLI",
+     "name": "Mali",
+     "commonness": 2,
      "gem": false,
-     "fact": "Guarani (selections 1982) is official here."
+     "fact": "The Tropic crosses the northern Sahara of Mali."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "NER",
+     "name": "Niger",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tropic crosses the northern desert of Niger."
+    },
+    {
+     "code": "MRT",
+     "name": "Mauritania",
      "commonness": 1,
      "gem": true,
-     "fact": "Quichua (Ecuador) (selections 1980) is official for intercultural relations."
+     "fact": "The Tropic crosses northern Mauritania."
+    },
+    {
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 1,
+     "gem": true,
+     "fact": "The Tropic touches the far northern tip of Chad."
     }
    ]
   },

@@ -325,195 +325,72 @@
   {
    "id": "pioneer-melanesia-micronesia-first-missionaries-1954-77",
    "bank": "pioneer",
-   "display_text": "Pin a country or territory in Oceania whose official language got a Book of Mormon before 1900.",
-   "text_original": "Pin a country or territory in Oceania whose official language got a Book of Mormon before 1900.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1800s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country on the North Sea.",
+   "text_original": "Pin a country on the North Sea.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: North Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/North_Sea"
    ],
    "difficulty": 2,
-   "note": "Each language counts from its first edition. Samoan (1903) and Tongan (1946) came later, but both lands have English too.",
-   "summary": "English (1830), French (1852) and Hawaiian (1855) reach across Oceania, and Maori (1889) covers New Zealand. Any country or territory there where English or French is official scores, from Australia to Wallis and Futuna.",
+   "note": "Sweden's coast is on the Kattegat and Skagerrak and is not scored.",
+   "summary": "Seven countries have a North Sea coast. Sweden's coast is on the Kattegat and Skagerrak, so it is not counted.",
    "stamp": null,
    "gems": [
-    "NRU",
-    "TUV",
-    "WLF"
+    "FRA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Eastern coast of England and Scotland faces the North Sea."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 5,
-     "gem": false,
-     "fact": "English (1830) and Maori (1889) are official here."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Northwest coast on the Wadden Sea and German Bight."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "NLD",
+     "name": "Netherlands",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Whole western coast is on the North Sea."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "NOR",
+     "name": "Norway",
      "commonness": 4,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Western coast looks over the North Sea."
     },
     {
-     "code": "ASM",
-     "name": "American Samoa",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Jutland's west coast faces the North Sea."
     },
     {
-     "code": "KIR",
-     "name": "Kiribati",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "MHL",
-     "name": "Marshall Islands",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "PLW",
-     "name": "Palau",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "PNG",
-     "name": "Papua New Guinea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 3,
-     "gem": false,
-     "fact": "English (1830) and French (1852) are official here."
-    },
-    {
-     "code": "COK",
-     "name": "Cook Islands",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 2,
      "gem": false,
-     "fact": "English (1830) is official here."
+     "fact": "Short coast near Ostend."
     },
     {
-     "code": "FSM",
-     "name": "Federated States of Micronesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "MNP",
-     "name": "Northern Mariana Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "NCL",
-     "name": "New Caledonia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "NFK",
-     "name": "Norfolk Island",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "NIU",
-     "name": "Niue",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "PCN",
-     "name": "Pitcairn Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "French (1852) is official here."
-    },
-    {
-     "code": "SLB",
-     "name": "Solomon Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "NRU",
-     "name": "Nauru",
+     "code": "FRA",
+     "name": "France",
      "commonness": 1,
      "gem": true,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "TUV",
-     "name": "Tuvalu",
-     "commonness": 1,
-     "gem": true,
-     "fact": "English (1830) is official here."
-    },
-    {
-     "code": "WLF",
-     "name": "Wallis and Futuna",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French (1852) is official here."
+     "fact": "Its far north coast at Dunkirk is on the North Sea."
     }
    ]
   }

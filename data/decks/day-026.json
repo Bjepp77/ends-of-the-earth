@@ -4,93 +4,79 @@
   {
    "id": "history-first-temple-nelson-era",
    "bank": "history2",
-   "display_text": "Pin a country in the Americas whose first temple was dedicated before 2000.",
-   "text_original": "Pin a country in the Americas whose first temple was dedicated before 2000.",
+   "display_text": "Pin an Asian country the Tropic of Cancer crosses.",
+   "text_original": "Pin an Asian country the Tropic of Cancer crosses.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "Americas, before 2000",
-   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Tropic of Cancer",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Tropic_of_Cancer"
    ],
-   "difficulty": 1,
-   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. The US first temple is Kirtland, 1836.",
-   "summary": "Ten countries in the Americas had a temple before 2000. 10 places fit, with first dedications from Mar 1836 to Aug 1999.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 2,
+   "note": "Land only. Taiwan counts because the game pins it as a country.",
+   "summary": "The Tropic of Cancer crosses eight Asian countries on land: Saudi Arabia, the UAE, Oman, India, Bangladesh, Myanmar, China and Taiwan.",
+   "stamp": null,
    "gems": [
-    "ECU"
+    "MMR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "IND",
+     "name": "India",
      "commonness": 5,
      "gem": false,
-     "fact": "Mexico City Mexico Temple, dedicated Dec 1983."
+     "fact": "The Tropic crosses the middle of India, through Madhya Pradesh and Gujarat."
     },
     {
-     "code": "USA",
-     "name": "United States of America",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Kirtland Temple, dedicated Mar 1836."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "CHN",
+     "name": "People's Republic of China",
      "commonness": 4,
      "gem": false,
-     "fact": "Sao Paulo Brazil Temple, dedicated Oct 1978."
+     "fact": "The Tropic crosses southern China near Guangzhou and Shantou."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Tropic crosses central Saudi Arabia, south of Riyadh."
+    },
+    {
+     "code": "ARE",
+     "name": "United Arab Emirates",
      "commonness": 3,
      "gem": false,
-     "fact": "Buenos Aires Argentina Temple, dedicated Jan 1986."
+     "fact": "The Tropic crosses the Abu Dhabi emirate."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "OMN",
+     "name": "Oman",
      "commonness": 3,
      "gem": false,
-     "fact": "Cardston Alberta Temple, dedicated Aug 1923."
+     "fact": "The Tropic crosses northern Oman."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
+     "code": "BGD",
+     "name": "Bangladesh",
+     "commonness": 2,
      "gem": false,
-     "fact": "Santiago Chile Temple, dedicated Sep 1983."
+     "fact": "The Tropic crosses Bangladesh, including Chittagong Division."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
      "gem": false,
-     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
+     "fact": "The Tropic crosses Taiwan near Chiayi."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guatemala City Guatemala Temple, dedicated Dec 1984."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Lima Peru Temple, dedicated Jan 1986."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "MMR",
+     "name": "Myanmar",
      "commonness": 1,
      "gem": true,
-     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
+     "fact": "The Tropic crosses northern Myanmar."
     }
    ]
   },

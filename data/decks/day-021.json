@@ -325,104 +325,72 @@
   {
    "id": "bible-prophet-meets-king",
    "bank": "bible",
-   "display_text": "Pin a landlocked country whose official language got a full Book of Mormon in the 2000s.",
-   "text_original": "Pin a landlocked country whose official language got a full Book of Mormon in the 2000s.",
+   "display_text": "Pin a country that borders Iran.",
+   "text_original": "Pin a country that borders Iran.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "2000s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 3,
-   "note": "Counts a language's first complete translation. Serbian appears as 2007 or 2008; both are in the 2000s.",
-   "summary": "Landlocked countries with a 2000s first complete Book of Mormon include Armenia (Eastern Armenian), Ethiopia (Amharic), Botswana (Tswana), Mongolia, Serbia and Kosovo (Serbian), Uganda and Rwanda (Swahili) and Paraguay (Guarani, 2009).",
+   "difficulty": 2,
+   "note": "Land borders only. Key follows Wikipedia's land borders list.",
+   "summary": "Iran has seven land neighbours, in the Caucasus, Central Asia, South Asia and the Middle East.",
    "stamp": null,
    "gems": [
-    "PRY",
-    "RWA",
-    "ZWE"
+    "ARM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ETH",
-     "name": "Ethiopia",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 5,
      "gem": false,
-     "fact": "Amharic (2000) is the federal working language."
+     "fact": "Shares a land border with Iran."
     },
     {
-     "code": "MNG",
-     "name": "Mongolia",
-     "commonness": 5,
+     "code": "AFG",
+     "name": "Afghanistan",
+     "commonness": 4,
      "gem": false,
-     "fact": "Mongolian (2001) is official here."
+     "fact": "Shares a land border with Iran."
+    },
+    {
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with Iran."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shares a land border with Iran."
+    },
+    {
+     "code": "AZE",
+     "name": "Azerbaijan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Shares a land border with Iran."
+    },
+    {
+     "code": "TKM",
+     "name": "Turkmenistan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Shares a land border with Iran."
     },
     {
      "code": "ARM",
      "name": "Armenia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Armenian (Eastern) (2000) is official here."
-    },
-    {
-     "code": "BWA",
-     "name": "Botswana",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tswana (2003) is a national language here."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "SRB",
-     "name": "Serbia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Serbian (2008) is official here."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Guarani is official in Bolivia; its first full edition came in 2009."
-    },
-    {
-     "code": "XKX",
-     "name": "Kosovo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Serbian (2008) is official here."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
      "commonness": 1,
      "gem": true,
-     "fact": "Guarani (selections 1982) is official here."
-    },
-    {
-     "code": "RWA",
-     "name": "Rwanda",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Xhosa (2000) and Tswana (2003) are official in Zimbabwe; both first came out in full then."
+     "fact": "Shares a land border with Iran."
     }
    ]
   }

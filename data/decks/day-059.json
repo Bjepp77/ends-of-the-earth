@@ -97,82 +97,94 @@
   {
    "id": "hf-nelson-ministry-tours-2018-19",
    "bank": "sites-history",
-   "display_text": "Pin a European country whose official language first got a Book of Mormon in the 1980s.",
-   "text_original": "Pin a European country whose official language first got a Book of Mormon in the 1980s.",
+   "display_text": "Pin a country that borders Brazil.",
+   "text_original": "Pin a country that borders Brazil.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1980s",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia land borders list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders"
    ],
-   "difficulty": 2,
-   "note": "Each language counts from its first edition, selections or full. Catalan is official only in Andorra.",
-   "summary": "Europe's 1980s additions: Bulgarian selections (1980), then Russian, Polish, Romanian selections, Catalan and Icelandic, all in 1981. That covers Russia and Belarus, Poland, Romania and Moldova, Bulgaria, Iceland and tiny Andorra.",
+   "difficulty": 1,
+   "note": "Land borders only. France counts through French Guiana.",
+   "summary": "Brazil touches every South American country except Chile and Ecuador. Its northern neighbour French Guiana is a region of France, so France counts too.",
    "stamp": null,
    "gems": [
-    "AND",
-    "MDA"
+    "FRA",
+    "SUR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "POL",
-     "name": "Poland",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 5,
      "gem": false,
-     "fact": "Polish (1981) is official here."
+     "fact": "Shares a land border with Brazil."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Russian (1981) is official here."
-    },
-    {
-     "code": "BGR",
-     "name": "Bulgaria",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 4,
      "gem": false,
-     "fact": "Bulgarian (selections 1980) is official here."
+     "fact": "Shares a land border with Brazil."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 4,
      "gem": false,
-     "fact": "Icelandic (1981) is official here."
+     "fact": "Shares a land border with Brazil."
     },
     {
-     "code": "ROU",
-     "name": "Romania",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Romanian (selections 1981) is official here."
-    },
-    {
-     "code": "BLR",
-     "name": "Belarus",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "Russian (1981) is official here."
+     "fact": "Shares a land border with Brazil."
     },
     {
-     "code": "AND",
-     "name": "Andorra",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Catalan (1981) is official here."
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Brazil."
     },
     {
-     "code": "MDA",
-     "name": "Moldova",
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Shares a land border with Brazil."
+    },
+    {
+     "code": "GUY",
+     "name": "Guyana",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Shares a land border with Brazil."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Shares a land border with Brazil."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
      "commonness": 1,
      "gem": true,
-     "fact": "Romanian (selections 1981) is official here."
+     "fact": "Shares Brazil's northern border through French Guiana."
+    },
+    {
+     "code": "SUR",
+     "name": "Suriname",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Shares a land border with Brazil."
     }
    ]
   },

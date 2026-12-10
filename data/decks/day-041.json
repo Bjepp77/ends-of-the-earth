@@ -351,97 +351,83 @@
   {
    "id": "pioneer-servicemen-first-meetings",
    "bank": "pioneer",
-   "display_text": "Pin a landlocked country whose official language started out with Book of Mormon selections.",
-   "text_original": "Pin a landlocked country whose official language started out with Book of Mormon selections.",
-   "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1979 to 1988",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a country or territory on the Coral Sea or the Tasman Sea.",
+   "text_original": "Pin a country or territory on the Coral Sea or the Tasman Sea.",
+   "accepts": "country_or_territory",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Coral Sea; Tasman Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Coral_Sea",
+    "https://en.wikipedia.org/wiki/Tasman_Sea",
+    "https://en.wikipedia.org/wiki/Coral_Sea_Islands",
+    "https://en.wikipedia.org/wiki/Norfolk_Island"
    ],
-   "difficulty": 2,
-   "note": "Selections came first; full translations followed later. Dari counts as Persian.",
-   "summary": "Aymara, Guarani, Hungarian, Lao, Romanian, Swahili, Shona and Arabic each began as selections. Landlocked countries using them include Hungary, Laos, Uganda and Zimbabwe.",
+   "difficulty": 3,
+   "note": "Norfolk Island and the Coral Sea Islands score as territories.",
+   "summary": "The Coral Sea lies off northeast Australia and the Tasman Sea separates Australia from New Zealand. Together they touch several countries and two small Australian island territories.",
    "stamp": null,
    "gems": [
-    "AFG",
-    "MDA",
-    "TCD"
+    "CSI",
+    "NFK"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "HUN",
-     "name": "Hungary",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 5,
      "gem": false,
-     "fact": "Hungarian (selections 1979) is official here."
+     "fact": "East coast faces both seas."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "NZL",
+     "name": "New Zealand",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish (selections 1875) and Aymara (selections 1977) are official here, among others."
+     "fact": "Its west coast faces the Tasman Sea."
     },
     {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Shona (selections 1988) is official here."
-    },
-    {
-     "code": "LAO",
-     "name": "Laos",
+     "code": "PNG",
+     "name": "Papua New Guinea",
      "commonness": 3,
      "gem": false,
-     "fact": "Lao (selections 1982) is official here."
+     "fact": "Southern coast of New Guinea and Louisiade islands are on the Coral Sea."
     },
     {
-     "code": "RWA",
-     "name": "Rwanda",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Swahili (selections 1982) is official here."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "NCL",
+     "name": "New Caledonia",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish (selections 1875) and Guarani (selections 1982) are official here."
+     "fact": "French territory on the Coral Sea's southeastern edge."
     },
     {
-     "code": "AFG",
-     "name": "Afghanistan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Persian (Dari) is official in Afghanistan; Persian began as selections in 1983."
+     "code": "SLB",
+     "name": "Solomon Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Southern Solomon Islands border the Coral Sea."
     },
     {
-     "code": "MDA",
-     "name": "Moldova",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Romanian (selections 1981) is official here."
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Archipelago on the Coral Sea's eastern edge."
     },
     {
-     "code": "TCD",
-     "name": "Chad",
+     "code": "CSI",
+     "name": "Coral Sea Islands",
      "commonness": 1,
      "gem": true,
-     "fact": "Arabic (selections 1980) is official alongside French."
+     "fact": "Australian territory of reefs scattered across the Coral Sea."
+    },
+    {
+     "code": "NFK",
+     "name": "Norfolk Island",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Australian island territory in the Tasman Sea."
     }
    ]
   },

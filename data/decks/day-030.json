@@ -328,174 +328,94 @@
   {
    "id": "scripture-three-languages-one-country",
    "bank": "scripture",
-   "display_text": "Pin a country or territory outside the Americas with a temple President Hinckley dedicated.",
-   "text_original": "Pin a country or territory outside the Americas with a temple President Hinckley dedicated.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1983 to 2006",
-   "citation": "ChurchofJesusChristTemples.org temple pages and chronology (dedication officiant fields)",
+   "display_text": "Pin a country the Danube flows through or along.",
+   "text_original": "Pin a country the Danube flows through or along.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Danube",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://churchofjesuschristtemples.org/statistics/presidents/",
-    "https://churchofjesuschristtemples.org/sydney-australia-temple/",
-    "https://churchofjesuschristtemples.org/freiberg-germany-temple/",
-    "https://churchofjesuschristtemples.org/copenhagen-denmark-temple/",
-    "https://churchofjesuschristtemples.org/madrid-spain-temple/",
-    "https://churchofjesuschristtemples.org/helsinki-finland-temple/",
-    "https://churchofjesuschristtemples.org/suva-fiji-temple/",
-    "https://churchofjesuschristtemples.org/preston-england-temple/",
-    "https://churchofjesuschristtemples.org/accra-ghana-temple/",
-    "https://churchofjesuschristtemples.org/hong-kong-china-temple/",
-    "https://churchofjesuschristtemples.org/fukuoka-japan-temple/"
+    "https://en.wikipedia.org/wiki/Danube"
    ],
-   "difficulty": 2,
-   "note": "Any dedication by Hinckley, as counselor or president. Rededications don't count. As of 26 Oct 2026.",
-   "summary": "Gordon B. Hinckley dedicated temples across Asia, Africa, Europe and the Pacific. Twenty countries and territories outside the Americas have a temple he dedicated.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Main stem only; stretches that form a border count.",
+   "summary": "The Danube is Europe's second longest river and flows from the Black Forest to the Black Sea. Its main stem touches ten countries, more than any other river in the world.",
+   "stamp": null,
    "gems": [
-    "WSM"
+    "MDA",
+    "UKR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "HUN",
+     "name": "Hungary",
      "commonness": 5,
      "gem": false,
-     "fact": "President Hinckley dedicated 5 temples there, including Sydney Australia, from 1984 to 2003."
+     "fact": "Hungary: the Danube runs through Budapest"
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 4,
      "gem": false,
-     "fact": "President Hinckley dedicated the Preston England Temple in 1998."
+     "fact": "Austria: the Danube runs through Vienna"
     },
     {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "ROU",
+     "name": "Romania",
      "commonness": 4,
      "gem": false,
-     "fact": "President Hinckley dedicated the Fukuoka Japan Temple in 2000."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Manila Philippines Temple in 1984."
+     "fact": "Romania: the Danube forms most of the southern border and its delta"
     },
     {
      "code": "DEU",
      "name": "Germany",
      "commonness": 3,
      "gem": false,
-     "fact": "President Hinckley dedicated the Freiberg Germany Temple in 1985."
+     "fact": "Germany: the Danube rises in the Black Forest"
     },
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "SRB",
+     "name": "Serbia",
      "commonness": 3,
      "gem": false,
-     "fact": "President Hinckley dedicated the Madrid Spain Temple in 1999."
+     "fact": "Serbia: the Danube passes Belgrade"
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "SVK",
+     "name": "Slovakia",
      "commonness": 3,
      "gem": false,
-     "fact": "President Hinckley dedicated the Accra Ghana Temple in 2004."
+     "fact": "Slovakia: the Danube passes Bratislava"
     },
     {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Seoul Korea Temple in 1985."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Aba Nigeria Temple in 2005."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Taipei Taiwan Temple in 1984."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Johannesburg South Africa Temple in 1985."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "BGR",
+     "name": "Bulgaria",
      "commonness": 2,
      "gem": false,
-     "fact": "President Hinckley dedicated the Copenhagen Denmark Temple in 2004."
+     "fact": "Bulgaria: the Danube forms the northern border"
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "HRV",
+     "name": "Croatia",
      "commonness": 2,
      "gem": false,
-     "fact": "President Hinckley dedicated the Helsinki Finland Temple in 2006."
+     "fact": "Croatia: the Danube forms the eastern border"
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Suva Fiji Temple in 2000."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Hong Kong China Temple in 1996."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the The Hague Netherlands Temple in 2002."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Papeete Tahiti Temple in 1983."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Stockholm Sweden Temple in 1985."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 2,
-     "gem": false,
-     "fact": "President Hinckley dedicated the Nuku'alofa Tonga Temple in 1983."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "MDA",
+     "name": "Moldova",
      "commonness": 1,
      "gem": true,
-     "fact": "President Hinckley dedicated the Apia Samoa Temple in 1983."
+     "fact": "Moldova: the Danube touches Moldova for a short stretch of under a kilometre."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Ukraine: the Danube delta lies on the Ukrainian side"
     }
    ]
   },

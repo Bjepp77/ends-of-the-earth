@@ -31,75 +31,72 @@
   {
    "id": "temples-borders-brazil",
    "bank": "sites-temples",
-   "display_text": "Pin a Nordic country or territory whose official language has a Book of Mormon.",
-   "text_original": "Pin a Nordic country or territory whose official language has a Book of Mormon.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "before 1960",
-   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "display_text": "Pin a Central American country.",
+   "text_original": "Pin a Central American country.",
+   "accepts": "country",
+   "topic": "geography",
+   "era": "present day",
+   "citation": "Wikipedia: Central America",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+    "https://en.wikipedia.org/wiki/Central_America"
    ],
    "difficulty": 1,
-   "note": "Each language counts from its first edition. Greenland has no official language with a Book of Mormon.",
-   "summary": "Danish came in 1851, Swedish in 1878, Norwegian in 1950, Finnish in 1954 and Icelandic in 1981. Denmark, Sweden, Norway, Finland and Iceland score, along with the Faroe Islands and the Aland Islands.",
+   "note": "The usual seven; Mexico not scored.",
+   "summary": "Central America is the seven-country isthmus between Mexico and Colombia.",
    "stamp": null,
    "gems": [
-    "ALA",
-    "FRO"
+    "BLZ"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 5,
      "gem": false,
-     "fact": "Danish (1851) is official here."
+     "fact": "Costa Rica is a well known Central American state."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 5,
      "gem": false,
-     "fact": "Swedish (1878) is official here."
+     "fact": "Guatemala is the northern-most of the seven."
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 4,
      "gem": false,
-     "fact": "Swedish (1878) and Finnish (1954) are official here."
+     "fact": "Honduras is in the middle of the isthmus."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 4,
      "gem": false,
-     "fact": "Norwegian (1950) is official here."
+     "fact": "Nicaragua is the largest in the region."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
-     "commonness": 2,
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 4,
      "gem": false,
-     "fact": "Icelandic (1981) is official here."
+     "fact": "Panama links Central and South America."
     },
     {
-     "code": "ALA",
-     "name": "Åland",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Swedish (1878) is official here."
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 4,
+     "gem": false,
+     "fact": "El Salvador is the only one with no Caribbean coast."
     },
     {
-     "code": "FRO",
-     "name": "Faroe Islands",
+     "code": "BLZ",
+     "name": "Belize",
      "commonness": 1,
      "gem": true,
-     "fact": "Danish (1851) is official here."
+     "fact": "Belize is English-speaking and on the Caribbean coast."
     }
    ]
   },
