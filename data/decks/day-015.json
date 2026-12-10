@@ -4,243 +4,24 @@
   {
    "id": "temples-four-plus-dedicated",
    "bank": "draft",
-   "display_text": "Pin a country with four or more dedicated temples.",
-   "text_original": "Pin a country with four or more dedicated temples (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2026",
-   "citation": "temple list, 26 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "As of October 2026 the United States had 109 dedicated temples, far more than any other country. Mexico (14), Brazil (12), Canada (9), the Philippines (6), Australia and Argentina (5 each), and Japan, Guatemala and Peru (4 each) followed.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "GTM",
-    "JPN"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "14 dedicated temples."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "109 dedicated temples."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "12 dedicated temples."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "9 dedicated temples."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 3,
-     "gem": false,
-     "fact": "5 dedicated temples."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "5 dedicated temples."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "4 dedicated temples."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "6 dedicated temples."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": true,
-     "fact": "4 dedicated temples."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 2,
-     "gem": true,
-     "fact": "4 dedicated temples."
-    }
-   ]
-  },
-  {
-   "id": "saints-v4-23-lima-temple-district",
-   "bank": "draft",
-   "display_text": "Pin a country whose members were served by the Lima Peru temple when it was dedicated in January 1986.",
-   "text_original": "Saints vol. 4 ch. 23: the Lima temple, dedicated in 1986, served Saints from these countries. Pin one.",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1986",
-   "citation": "Saints vol. 4 ch. 23",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/23-every-effort?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The Lima temple in Peru was dedicated in 1986. Peru then had about 119,000 Latter-day Saints, and members from Colombia, Ecuador, Bolivia and Venezuela also traveled to Lima to worship there.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "VEN"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Host country, with about 119,000 Saints then."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Its Saints travelled to Lima."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Its Saints travelled to Lima."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Its Saints travelled to Lima."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Its Saints travelled to Lima."
-    }
-   ]
-  },
-  {
-   "id": "saints-v4-09-kimball-south-america-1966",
-   "bank": "history2",
-   "display_text": "Pin a South American country that, Saints says, Elder Kimball named as growing in 1966.",
-   "text_original": "Saints vol. 4 ch. 9: creating the Sao Paulo Stake in 1966, Elder Kimball named these South American countries where the Church was growing. Pin one.",
-   "accepts": "country",
-   "topic": "church growth",
-   "era": "1966",
-   "citation": "Saints vol. 4 ch. 9",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/09-this-marvelous-day?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "On May 1, 1966, Elder Spencer W. Kimball organized the São Paulo Stake in Brazil, the first stake in South America, with more than 1,500 Saints attending. Walter Spät, who had joined the Church in 1950, became its president. Elder Kimball spoke of the Church growing in Brazil, Argentina, Uruguay, Chile, Peru and Paraguay.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "PRY"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Called \"great Brazil\"; site of the first stake in South America."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Named by Elder Kimball."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Named by Elder Kimball."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Named by Elder Kimball."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named by Elder Kimball."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named by Elder Kimball."
-    }
-   ]
-  },
-  {
-   "id": "bible-both-testaments-city",
-   "bank": "bible",
-   "display_text": "Pin a present-day country with a city named in both Old and New Testaments (not Jerusalem).",
-   "text_original": "A present-day country with a city named in both Old and New Testaments (not Jerusalem)",
+   "display_text": "Pin a present-day country holding a place or enemy homeland from the days of the judges.",
+   "text_original": "Pin a present-day country holding a place or enemy homeland from the days of the judges.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Matthew 11-12; Acts 9; Jonah; Kings",
+   "era": "Judges",
+   "citation": "Judges 3-8, 10-11, 16",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/12?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/10?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/16?lang=eng",
+    "https://en.wikipedia.org/wiki/Midian"
    ],
    "difficulty": 2,
    "note": null,
-   "summary": "Some cities appear in both testaments, linking Old Testament stories to the New. Damascus is named in Genesis and is where Paul first preached, and Joppa is where Jonah boarded a ship and where Peter later had a vision (Jonah 1:3; Acts 10). Jesus spoke of Tyre, Sidon and Nineveh, and Haran, from Abraham's story, returns in Stephen's speech (Acts 7:4).",
+   "summary": "In Judges, Israel's heroes fought oppressors from every side: Moab and Ammon to the east, Midian from the desert, Philistines on the coast and Sidonians in the north. Six present-day countries hold these places.",
    "stamp": null,
    "gems": [
-    "TUR"
+    "SAU"
    ],
    "gem_forced": false,
    "answers": [
@@ -249,174 +30,385 @@
      "name": "Israel",
      "commonness": 5,
      "gem": false,
-     "fact": "Joppa is Jonah's port and the place of Peter's vision (Jonah 1:3; Acts 10)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tyre and Sidon appear in Kings and in the Gospels."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Damascus appears in Genesis 14 and Acts 9."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Nineveh and Babylon are named by Jesus and in Revelation (Matthew 12:41)."
+     "fact": "Deborah and Gideon fought at the Kishon and the Jezreel Valley (Judges 4-7)."
     },
     {
      "code": "PSE",
      "name": "Palestine",
-     "commonness": 2,
+     "commonness": 4,
      "gem": false,
-     "fact": "Bethlehem is named in both testaments (Ruth 1:1; Matthew 2:1), in the West Bank."
+     "fact": "Samson died in the Philistine temple at Gaza (Judges 16:21-30)."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Jephthah beat Ammon from Gilead, and Moab's king Eglon oppressed the tribes (Judges 3, 11)."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Sidonians were among the oppressors, and Laish's people lived like the Sidonians (Judges 10:12, 18:7)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Aram's idol gods tempted the tribes, and Cushan-rishathaim ruled from Aram-naharaim (Judges 3:8, 10:6)."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
      "commonness": 1,
      "gem": true,
-     "fact": "Haran appears in Genesis 11 and as Charran in Stephen's speech (Acts 7:4)."
+     "fact": "Midian, Gideon's enemy, lay in northwest Arabia (Judges 6-8)."
+    }
+   ]
+  },
+  {
+   "id": "saints-v4-23-lima-temple-district",
+   "bank": "draft",
+   "display_text": "Pin an African country whose official language got a full Book of Mormon in the 1980s.",
+   "text_original": "Pin an African country whose official language got a full Book of Mormon in the 1980s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Western Sahara cannot be pinned. Eritrea has no official language and scores 0.",
+   "summary": "Arabic selections appeared in 1980, and the complete Arabic Book of Mormon followed in 1986. Arabic is official in 11 African countries, from Morocco and Egypt to Somalia and Comoros.",
+   "stamp": null,
+   "gems": [
+    "MRT",
+    "SOM"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "DZA",
+     "name": "Algeria",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "MAR",
+     "name": "Morocco",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "TUN",
+     "name": "Tunisia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "COM",
+     "name": "Comoros",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "DJI",
+     "name": "Djibouti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official alongside French."
+    },
+    {
+     "code": "MRT",
+     "name": "Mauritania",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "SOM",
+     "name": "Somalia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Arabic (selections 1980) is official here."
+    }
+   ]
+  },
+  {
+   "id": "saints-v4-09-kimball-south-america-1966",
+   "bank": "history2",
+   "display_text": "Pin a country that borders Zambia and has a Church stake.",
+   "text_original": "Pin a country that borders Zambia and has a Church stake.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Zambia",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 3,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Zambia sits in the middle of southern Africa; trace its eight neighbours. This test fits 7 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "BWA"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Borders Zambia: 10 stakes, 39,282 members."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Borders Zambia: 12 stakes, 52,430 members."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Borders Zambia: 44 stakes, 160,000 members."
+    },
+    {
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Borders Zambia: 1 stake, 6,259 members."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Borders Zambia: 2 stakes, 8,779 members."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Borders Zambia: 2 stakes, 7,857 members."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Borders Zambia: 1 stake, 5,465 members."
+    }
+   ]
+  },
+  {
+   "id": "bible-both-testaments-city",
+   "bank": "bible",
+   "display_text": "Pin a country outside the US with a temple a foreign-born apostle dedicated.",
+   "text_original": "Pin a country outside the US with a temple a foreign-born apostle dedicated.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "2011 to 2026",
+   "citation": "ChurchofJesusChristTemples.org temple pages and chronology (dedication officiant fields)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://churchofjesuschristtemples.org/statistics/presidents/",
+    "https://churchofjesuschristtemples.org/cordoba-argentina-temple/",
+    "https://churchofjesuschristtemples.org/manaus-brazil-temple/",
+    "https://churchofjesuschristtemples.org/quetzaltenango-guatemala-temple/",
+    "https://churchofjesuschristtemples.org/tegucigalpa-honduras-temple/",
+    "https://churchofjesuschristtemples.org/nairobi-kenya-temple/",
+    "https://churchofjesuschristtemples.org/phnom-penh-cambodia-temple/",
+    "https://churchofjesuschristtemples.org/tijuana-mexico-temple/",
+    "https://churchofjesuschristtemples.org/auckland-new-zealand-temple/",
+    "https://churchofjesuschristtemples.org/trujillo-peru-temple/",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_Quorum_of_the_Twelve_Apostles_(LDS_Church)"
+   ],
+   "difficulty": 3,
+   "note": "Born outside the US and dedicated: Uchtdorf, Soares, Kearon. Rededications don't count. As of 26 Oct 2026.",
+   "summary": "Three current apostles were born outside the United States: Uchtdorf (Czechoslovakia), Soares (Brazil) and Kearon (England). Between them they dedicated temples in nine other countries.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "KHM"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Manaus Brazil and Fortaleza Brazil temples, 2012 and 2019."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Tijuana Mexico Temple in 2015."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Córdoba Argentina and Bahía Blanca Argentina temples, 2015 and 2025."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Auckland New Zealand Temple in 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Trujillo Peru and Arequipa Peru temples, 2015 and 2019."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 2,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Quetzaltenango Guatemala Temple in 2011."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Tegucigalpa Honduras Temple in 2013."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "A foreign-born apostle dedicated the Nairobi Kenya Temple in 2025."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "A foreign-born apostle dedicated the Phnom Penh Cambodia Temple in 2026."
     }
    ]
   },
   {
    "id": "saints-v4-26-28-asia-survey-1990s",
    "bank": "draft",
-   "display_text": "Pin a country that Saints names in its 1991 or mid-1990s surveys of the Church in Asia.",
-   "text_original": "Saints vol. 4 surveys the Church across Asia twice: in 1991 (ch. 26) and in the mid-1990s (ch. 28), naming countries with temples, new branches, early growth or no presence yet. Pin a country named in either survey.",
+   "display_text": "Pin a Central American country that got its first stake before 1990.",
+   "text_original": "Pin a Central American country that got its first stake before 1990.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1991-1995",
-   "citation": "Saints vol. 4 ch. 26; Saints vol. 4 ch. 28",
+   "topic": "church growth",
+   "era": "before 1990",
+   "citation": "Church News first stakes list (2010); Church growth blog first-stake list (2011); Wikipedia country articles",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=eng"
+    "https://www.thechurchnews.com/2010/2/11/23228851/first-stakes/",
+    "https://ldschurchgrowth.blogspot.com/2011/06/list-of-countries-with-lds-stakes-and.html",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Guatemala",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Honduras",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_El_Salvador"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "In 1991 the Church had temples in only four Asian countries: Japan, whose Tokyo temple (1980) was the first in Asia, the Philippines, Taiwan and South Korea. New branches were forming in India, Singapore, Indonesia and Malaysia, while Mongolia, Myanmar, Laos and Nepal had no Church presence yet. Missionaries reached Mongolia in 1992, and the Church was recognized in Cambodia in 1994.",
-   "stamp": null,
+   "note": "Stakes as of 26 Oct 2026. First stake means the first one organized in that country.",
+   "summary": "Guatemala City got Central America's first stake in 1967. El Salvador, Honduras, Costa Rica and Panama followed in the 1970s, and Nicaragua in 1981.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "LAO",
-    "MMR",
-    "NPL",
-    "VNM"
+    "HND"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Tokyo temple, dedicated 1980, was the first in Asia; one of four Asian temple countries in 1991."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Manila temple, dedicated 1984; one of four Asian temple countries in 1991."
-    },
-    {
-     "code": "IND",
-     "name": "India",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 4,
      "gem": false,
-     "fact": "New branches in 1991 (ch. 26); named again as a place of new growth (ch. 28)."
+     "fact": "San Jose Costa Rica Stake, 20 Jan 1977."
     },
     {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Stake, 21 May 1967."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 3,
      "gem": false,
-     "fact": "Seoul temple, dedicated 1985; one of four Asian temple countries in 1991."
+     "fact": "Panama City Stake, 11 Nov 1979."
     },
     {
-     "code": "MNG",
-     "name": "Mongolia",
+     "code": "SLV",
+     "name": "El Salvador",
      "commonness": 3,
      "gem": false,
-     "fact": "No Church presence in 1991 (ch. 26); missionaries arrived in 1992 and growth followed (ch. 28)."
+     "fact": "San Salvador Stake, 3 Jun 1973."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Named in ch. 28 as a place where the Church was starting to grow."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Taipei temple, dedicated 1984; one of four Asian temple countries in 1991."
-    },
-    {
-     "code": "IDN",
-     "name": "Indonesia",
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 2,
      "gem": false,
-     "fact": "Named in ch. 26 as a place with new branches in 1991."
+     "fact": "Managua Nicaragua Stake, 22 Mar 1981."
     },
     {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named in ch. 28 as a place of new growth; the Church was recognized there in 1994."
-    },
-    {
-     "code": "MYS",
-     "name": "Malaysia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named in ch. 26 as a place with new branches in 1991."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named in ch. 26 as a place with new branches in 1991."
-    },
-    {
-     "code": "LAO",
-     "name": "Laos",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 1,
      "gem": true,
-     "fact": "Named in ch. 26 as having no Church presence yet in 1991."
-    },
-    {
-     "code": "MMR",
-     "name": "Myanmar",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named in ch. 26 as having no Church presence yet in 1991."
-    },
-    {
-     "code": "NPL",
-     "name": "Nepal",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named in ch. 26 as having no Church presence yet in 1991."
-    },
-    {
-     "code": "VNM",
-     "name": "Vietnam",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Ch. 28 says the Church was growing there once again."
+     "fact": "San Pedro Sula Honduras Stake, 10 Apr 1977."
     }
    ]
   }

@@ -4,515 +4,395 @@
   {
    "id": "temples-southern-hemisphere",
    "bank": "draft",
-   "display_text": "Pin a country or territory with a dedicated temple south of the equator.",
-   "text_original": "Pin a country or territory with a dedicated temple lying south of the equator (as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1958-2026",
-   "citation": "temple list, 26 Oct 2026",
+   "display_text": "Pin a European country where an apostle was born.",
+   "text_original": "Pin a European country where an apostle was born.",
+   "accepts": "country",
+   "topic": "apostles",
+   "era": "all time",
+   "citation": "Quorum of the Twelve birthplaces, as of 26 Oct 2026",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/List_of_apostles_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Many of the Church's temples lie south of the equator, across South America, Africa and the Pacific. Every temple in Brazil is in the Southern Hemisphere, as are those in Australia, New Zealand, South Africa and Zimbabwe. Quito, Ecuador, and Nairobi, Kenya, sit just south of the line.",
+   "note": "Apostles means Quorum of the Twelve members, past and present. Ostrava is in today's Czech Republic.",
+   "summary": "Six European countries have produced a member of the Quorum of the Twelve, past or present: England, France, Czechoslovakia, Denmark, Norway and Ireland.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "KEN"
+    "IRL",
+    "NOR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "Five dedicated temples."
+     "fact": "Born there: Patrick Kearon, John Taylor, George Q. Cannon."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 5,
-     "gem": false,
-     "fact": "All its temples are south of the equator."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Buenos Aires and others."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Santiago and others."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Hamilton and Auckland."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Lima and others."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Johannesburg and Durban."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "Cochabamba."
+     "fact": "Born there: Dieter F. Uchtdorf."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "FRA",
+     "name": "France",
      "commonness": 3,
      "gem": false,
-     "fact": "Nuku'alofa."
+     "fact": "Born there: Gérald Caussé."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apia."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 2,
      "gem": false,
-     "fact": "Kinshasa."
+     "fact": "Born there: Anthon H. Lund."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Guayaquil and Quito are both just south of the equator."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Suva."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Asuncion."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Papeete."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Montevideo."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Harare."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "IRL",
+     "name": "Ireland",
      "commonness": 1,
      "gem": true,
-     "fact": "Nairobi sits just south of the equator."
+     "fact": "Born there: Charles A. Callis."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Born there: John A. Widtsoe."
     }
    ]
   },
   {
    "id": "history-temples-construction-latam",
    "bank": "history2",
-   "display_text": "Pin a Latin American country with a temple under construction, not yet dedicated.",
-   "text_original": "Pin a Latin American country with a temple under construction but not yet dedicated (as of October 2026).",
+   "display_text": "Pin a Spanish-speaking country whose first temple was dedicated before 2000.",
+   "text_original": "Pin a Spanish-speaking country whose first temple was dedicated before 2000.",
    "accepts": "country",
    "topic": "temples",
-   "era": "2026",
-   "citation": "Church temple list and ChurchofJesusChristTemples.org (temples under construction), read 26 Oct 2026",
+   "era": "Before 2000, Spanish-speaking",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.thechurchnews.com/temples/2026/10/12/iquitos-peru-temple-groundbreaking-largest-city-inaccessible-by-road/"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "As of October 2026, Latin America has many temples under construction. Brazil has several, including Natal, Teresina and Santos, and Mexico has Torreón, Querétaro and San Luis Potosí. Others are underway at Santiago West Chile, Cali Colombia, Santa Cruz Bolivia, Iquitos Peru and Huehuetenango Guatemala.",
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Spanish is an official language.",
+   "summary": "Eight countries with Spanish as an official language had a first temple by 1999, from Chile in 1983 to Ecuador in 1999.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BOL",
-    "COL",
-    "GTM",
-    "PER"
+    "ESP"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Natal Brazil; Teresina Brazil; Santos Brazil; and others (under construction)."
-    },
     {
      "code": "MEX",
      "name": "Mexico",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "Torreón Mexico; Querétaro Mexico; San Luis Potosí Mexico (under construction)."
+     "fact": "Mexico City Mexico Temple, dedicated Dec 1983."
     },
     {
      "code": "CHL",
      "name": "Chile",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "Santiago West Chile (under construction)."
+     "fact": "Santiago Chile Temple, dedicated Sep 1983."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Santa Cruz Bolivia (under construction)."
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru Temple, dedicated Jan 1986."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Buenos Aires Argentina Temple, dedicated Jan 1986."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple, dedicated Dec 1984."
     },
     {
      "code": "COL",
      "name": "Colombia",
      "commonness": 2,
-     "gem": true,
-     "fact": "Cali Colombia (under construction)."
+     "gem": false,
+     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 2,
-     "gem": true,
-     "fact": "Huehuetenango Guatemala (under construction)."
+     "gem": false,
+     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 2,
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 1,
      "gem": true,
-     "fact": "Iquitos Peru (construction began 10 October 2026)."
+     "fact": "Madrid Spain Temple, dedicated Mar 1999."
     }
    ]
   },
   {
    "id": "history-mtc-countries-2026",
    "bank": "history2",
-   "display_text": "Pin a country with a Church missionary training center.",
-   "text_original": "A country with a Church missionary training center (as of October 2026).",
+   "display_text": "Pin a present-day country where a ruler or governor of the New Testament held power.",
+   "text_original": "Pin a present-day country where a ruler or governor of the New Testament held power.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "2026",
-   "citation": "Church Newsroom, First Presidency calls new leaders for 11 missionary training centers; Newsroom MTC topic page",
+   "topic": "Bible",
+   "era": "Gospels and Acts",
+   "citation": "Luke 2; Acts 8; 13; 18; 28; 2 Cor 11",
    "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/article/first-presidency-calls-new-leaders-for-11-missionary-training-centers",
-    "https://newsroom.churchofjesuschrist.org/article/bangkok-thailand-mtc",
-    "https://newsroom.churchofjesuschrist.org/article/missionary-training-center-democratic-republic-of-congo"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/11?lang=eng"
    ],
    "difficulty": 2,
-   "note": "Only the 11 permanent missionary training centers count. Temporary centers do not.",
-   "summary": "As of 2026 the Church has 11 missionary training centers, from Provo in Utah to centers in Mexico, Brazil, Peru, England, Ghana, South Africa, New Zealand and the Philippines. The newest are in Bangkok, Thailand, opened in January 2024, and Kinshasa, Democratic Republic of the Congo, announced in June 2024. In September 2026 the First Presidency called new presidents for all 11.",
-   "stamp": "as of 26 Oct 2026",
+   "note": null,
+   "summary": "Pilate governed Judea, Quirinius governed Syria, Sergius Paulus was deputy of Cyprus, Gallio was deputy of Achaia, Publius was chief man of Malta, King Aretas controlled Damascus, and Candace was queen of the Ethiopians.",
+   "stamp": null,
    "gems": [
-    "COD",
-    "THA"
+    "SDN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 5,
      "gem": false,
-     "fact": "Provo MTC."
+     "fact": "Pilate, Felix and Festus governed Judea from Caesarea."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "ITA",
+     "name": "Italy",
      "commonness": 4,
      "gem": false,
-     "fact": "Brazil MTC."
+     "fact": "Caesar ruled from Rome and Paul appealed to him."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Mexico MTC."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 3,
      "gem": false,
-     "fact": "England MTC."
+     "fact": "Gallio was deputy of Achaia at Corinth."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "New Zealand MTC."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Peru MTC."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Philippines MTC."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "CYP",
+     "name": "Cyprus",
      "commonness": 2,
      "gem": false,
-     "fact": "Ghana MTC."
+     "fact": "Sergius Paulus was deputy of Cyprus."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 2,
      "gem": false,
-     "fact": "South Africa MTC."
+     "fact": "King Aretas IV ruled Nabataea from Petra, in Jordan, and his officer watched Damascus."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Democratic Republic of the Congo MTC, in Kinshasa, announced June 2024."
+     "code": "MLT",
+     "name": "Malta",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Publius was the chief man of the island."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Judea included the West Bank."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Quirinius governed Syria."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
      "commonness": 1,
      "gem": true,
-     "fact": "Thailand MTC, in Bangkok, opened January 2024."
+     "fact": "Candace was queen of the Ethiopians, meaning Kush."
     }
    ]
   },
   {
    "id": "scripture-translations-1981",
    "bank": "scripture",
-   "display_text": "Pin a country where Russian, Catalan, Polish, Romanian or Icelandic is an official language.",
-   "text_original": "A country where Russian, Catalan, Polish, Romanian or Icelandic, all first given the Book of Mormon in 1981, is an official language",
+   "display_text": "Pin a South American country with more than 50,000 Church members.",
+   "text_original": "Pin a South American country with more than 50,000 Church members.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1981",
-   "citation": "Church News translation list",
+   "topic": "membership",
+   "era": "over 50,000 members",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
    "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://www.constituteproject.org/constitution/Kazakhstan_2017",
-    "https://en.wikipedia.org/wiki/Languages_of_Kazakhstan"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
    ],
-   "difficulty": 3,
+   "difficulty": 1,
    "note": null,
-   "summary": "In 1981 the Book of Mormon appeared in Russian, Polish, Romanian, Icelandic and Catalan. That was about a decade before missionaries were permitted in Poland and Romania. Russian also serves Belarus, Kazakhstan and Kyrgyzstan, and Romanian serves Moldova.",
-   "stamp": null,
+   "summary": "Uses year-end 2025 Church figures for each country. 10 countries pass the cut-off for this region.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BLR",
-    "KAZ",
-    "KGZ",
-    "MDA"
+    "URY"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "RUS",
-     "name": "Russia",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "The Russian Book of Mormon appeared in 1981."
+     "fact": "1,573,360 members at year-end 2025."
     },
     {
-     "code": "POL",
-     "name": "Poland",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "The Polish Book of Mormon appeared in 1981."
+     "fact": "506,000 members at year-end 2025."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "624,203 members at year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 4,
+     "gem": false,
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "668,000 members at year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "The Icelandic Book of Mormon appeared in 1981."
+     "fact": "236,000 members at year-end 2025."
     },
     {
-     "code": "ROU",
-     "name": "Romania",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "The Romanian Book of Mormon appeared in 1981."
+     "fact": "223,090 members at year-end 2025."
     },
     {
-     "code": "AND",
-     "name": "Andorra",
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "179,389 members at year-end 2025."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "Catalan, translated 1981, is Andorra's only official language."
+     "fact": "106,345 members at year-end 2025."
     },
     {
-     "code": "BLR",
-     "name": "Belarus",
+     "code": "URY",
+     "name": "Uruguay",
      "commonness": 1,
      "gem": true,
-     "fact": "Russian, translated 1981, is co-official in Belarus."
-    },
-    {
-     "code": "KAZ",
-     "name": "Kazakhstan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Russian, translated 1981, is officially used in Kazakhstan's state bodies on equal grounds with Kazakh."
-    },
-    {
-     "code": "KGZ",
-     "name": "Kyrgyzstan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Russian, translated 1981, is an official language of Kyrgyzstan."
-    },
-    {
-     "code": "MDA",
-     "name": "Moldova",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Romanian, translated 1981, is Moldova's official language."
+     "fact": "112,449 members at year-end 2025."
     }
    ]
   },
   {
    "id": "global-french-speaking-five-plus-stakes",
    "bank": "global",
-   "display_text": "Pin a country or territory where French is an official language and the Church has 5 or more stakes (October 2026).",
-   "text_original": "A country or territory where French is an official language and the Church has 5 or more stakes as of October 2026.",
-   "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
+   "display_text": "Pin a North African country whose official language first got a Book of Mormon in the 1980s.",
+   "text_original": "Pin a North African country whose official language first got a Book of Mormon in the 1980s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/france?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/canada?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/french-polynesia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/haiti?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/madagascar?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/republic-of-the-congo?lang=eng",
-    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_French_is_an_official_language"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "French-speaking Saints are found far beyond France. Canada (56 stakes), the Democratic Republic of the Congo (44) and Ivory Coast (23) all have more stakes than France itself (10). French Polynesia, Haiti, Switzerland, Madagascar and the Republic of the Congo each have 5 or more. Belgium, Togo, Benin, Cameroon and New Caledonia have fewer.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "North Africa means Morocco, Algeria, Tunisia, Libya, Egypt and Sudan. Arabic selections appeared in 1980.",
+   "summary": "Arabic selections appeared in 1980. Arabic is official from Morocco to Egypt, and Sudan counts too through Arabic.",
+   "stamp": null,
    "gems": [
-    "COG",
-    "MDG"
+    "LBY"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "DZA",
+     "name": "Algeria",
      "commonness": 5,
      "gem": false,
-     "fact": "10 stakes."
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "MAR",
+     "name": "Morocco",
      "commonness": 4,
      "gem": false,
-     "fact": "56 stakes; French is official alongside English."
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "TUN",
+     "name": "Tunisia",
      "commonness": 4,
      "gem": false,
-     "fact": "44 stakes; French is the official language."
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
-     "commonness": 3,
-     "gem": false,
-     "fact": "23 stakes."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 3,
-     "gem": false,
-     "fact": "5 stakes; French and Haitian Creole are official."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "11 stakes."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "SDN",
+     "name": "Sudan",
      "commonness": 2,
      "gem": false,
-     "fact": "5 stakes; French is one of four national languages."
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
+     "code": "LBY",
+     "name": "Libya",
      "commonness": 1,
      "gem": true,
-     "fact": "5 stakes."
-    },
-    {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 1,
-     "gem": true,
-     "fact": "5 stakes; French and Malagasy are official."
+     "fact": "Arabic (selections 1980) is official here."
     }
    ]
   }

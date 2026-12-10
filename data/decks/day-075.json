@@ -31,334 +31,372 @@
   {
    "id": "temples-capital-asia-africa-pacific",
    "bank": "sites-temples",
-   "display_text": "Pin an Asian, African or Pacific nation with a dedicated temple named after its capital.",
-   "text_original": "A country in Asia, Africa or the Pacific with a dedicated temple named for its capital city (as of November 2026).",
+   "display_text": "Pin a landlocked country whose official language first got a Book of Mormon in the 1980s.",
+   "text_original": "Pin a landlocked country whose official language first got a Book of Mormon in the 1980s.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1980-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Tokyo (1980) led the way, then Apia, Nuku'alofa, Manila, Taipei and Seoul in 1983 to 1985. Recent ones include Bangkok (2023), Nairobi (2025), and Phnom Penh and Harare (2026). Abidjan does not count, since the Ivory Coast capital is Yamoussoukro.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Each language counts from its first edition, selections or full. Dari counts as Persian.",
+   "summary": "Landlocked countries that gained a Book of Mormon language in the 1980s include Belarus, Kazakhstan and Kyrgyzstan (Russian), Andorra (Catalan), Moldova (Romanian), Laos (Lao), Paraguay (Guarani), Bolivia (Quechua), Zimbabwe (Shona), Chad (Arabic) and Uganda and Rwanda (Swahili).",
+   "stamp": null,
    "gems": [
-    "CPV"
+    "AFG",
+    "RWA",
+    "TCD"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 5,
      "gem": false,
-     "fact": "Tokyo Japan (dedicated 1980)."
+     "fact": "Quechua (Bolivia) (selections 1981) is official here."
     },
     {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Guarani (selections 1982) is official here."
+    },
+    {
+     "code": "BLR",
+     "name": "Belarus",
      "commonness": 4,
      "gem": false,
-     "fact": "Seoul Korea (dedicated 1985)."
+     "fact": "Russian (1981) is official here."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "KAZ",
+     "name": "Kazakhstan",
      "commonness": 4,
      "gem": false,
-     "fact": "Manila Philippines (dedicated 1984)."
+     "fact": "Russian (1981) is official alongside Kazakh."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 3,
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 4,
      "gem": false,
-     "fact": "Kinshasa Democratic Republic of the Congo (dedicated 2019)."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Accra Ghana (dedicated 2004)."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Nairobi Kenya (dedicated 2025)."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Bangkok Thailand (dedicated 2023)."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Nuku'alofa Tonga (dedicated 1983)."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Taipei Taiwan (dedicated 1984)."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apia Samoa (dedicated 1983)."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Suva Fiji (dedicated 2000)."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Phnom Penh Cambodia (dedicated 2026)."
+     "fact": "Swahili (selections 1982) is official here."
     },
     {
      "code": "ZWE",
      "name": "Zimbabwe",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "Harare Zimbabwe (dedicated 2026)."
+     "fact": "Shona (selections 1988) is official here."
     },
     {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "AND",
+     "name": "Andorra",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Catalan (1981) is official here."
+    },
+    {
+     "code": "KGZ",
+     "name": "Kyrgyzstan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Russian (1981) is official alongside Kyrgyz."
+    },
+    {
+     "code": "LAO",
+     "name": "Laos",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Lao (selections 1982) is official here."
+    },
+    {
+     "code": "MDA",
+     "name": "Moldova",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Romanian (selections 1981) is official here."
+    },
+    {
+     "code": "AFG",
+     "name": "Afghanistan",
      "commonness": 1,
      "gem": true,
-     "fact": "Praia Cape Verde (dedicated 2022)."
+     "fact": "Persian (Dari) is official in Afghanistan; Persian selections came out in 1983."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Arabic (selections 1980) is official alongside French."
     }
    ]
   },
   {
    "id": "hd-local-first-branch-president",
    "bank": "sites-history",
-   "display_text": "Pin a country where a named local convert led a branch as its president before 1900.",
-   "text_original": "A country where a local convert was named as a branch president before 1900.",
+   "display_text": "Pin a country outside the US with a temple President Monson dedicated.",
+   "text_original": "Pin a country outside the US with a temple President Monson dedicated.",
    "accepts": "country",
-   "topic": "leadership",
-   "era": "1843-1899",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "temples",
+   "era": "1986 to 2012",
+   "citation": "ChurchofJesusChristTemples.org temple pages and chronology (dedication officiant fields)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/canada/ca-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://churchofjesuschristtemples.org/statistics/presidents/",
+    "https://churchofjesuschristtemples.org/buenos-aires-argentina-temple/",
+    "https://churchofjesuschristtemples.org/curitiba-brazil-temple/",
+    "https://churchofjesuschristtemples.org/vancouver-british-columbia-temple/",
+    "https://churchofjesuschristtemples.org/tampico-mexico-temple/",
+    "https://churchofjesuschristtemples.org/panama-city-panama-temple/",
+    "https://churchofjesuschristtemples.org/cebu-city-philippines-temple/",
+    "https://churchofjesuschristtemples.org/kyiv-ukraine-temple/"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Early branches abroad were usually led by local converts. The chronologies name some of them: John Skerry in Halifax (1843), Hans Peter Jensen in Aalborg (1850), Carl J. E. Fjeld in Christiania (1853), Gudmundur Gudmundsson in Iceland (1853), Timotheus Mets in Rotterdam (1863), Hare Te Katera in New Zealand (1883) and Frederick Pieper in Antwerp (1891).",
-   "stamp": null,
+   "note": "Any dedication by Monson, as apostle or president. Rededications don't count. As of 26 Oct 2026.",
+   "summary": "Thomas S. Monson dedicated temples in seven countries outside the United States, as an apostle and as president. Ukraine's Kyiv temple was dedicated in 2010.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BEL",
-    "ISL"
+    "UKR"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "President Monson dedicated 4 temples there, including Tampico Mexico, from 2000 to 2000."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "President Monson dedicated the Curitiba Brazil Temple in 2008."
+    },
     {
      "code": "CAN",
      "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "With the organization of the Halifax Branch in 1843, John Skerry became the first in Canada to be ordained an elder and serve as branch president."
+     "fact": "President Monson dedicated the Vancouver British Columbia and Calgary Alberta temples, 2010 and 2012."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 4,
-     "gem": false,
-     "fact": "A branch was organized at Aalborg on November 25, 1850, with Hans Peter Jensen as branch president."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "Timotheus Mets, the first Dutch branch president, led the Rotterdam Branch from November 1, 1863."
+     "fact": "President Monson dedicated the Buenos Aires Argentina Temple in 1986."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "PHL",
+     "name": "Philippines",
      "commonness": 3,
      "gem": false,
-     "fact": "The Christiania Branch was organized with nine members in 1853, with Carl J. E. Fjeld as its president."
+     "fact": "President Monson dedicated the Cebu City Philippines Temple in 2010."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The first Maori branch was organized at Waotu in 1883 with Hare Te Katera as president."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 2,
-     "gem": true,
-     "fact": "A branch was created in Antwerp before January 1891 with Frederick Pieper as president."
+     "gem": false,
+     "fact": "President Monson dedicated the Panama City Panama Temple in 2008."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
-     "commonness": 2,
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 1,
      "gem": true,
-     "fact": "The first branch in Iceland was organized in 1853 with Gudmundur Gudmundsson as president."
+     "fact": "President Monson dedicated the Kyiv Ukraine Temple in 2010."
     }
    ]
   },
   {
    "id": "hc-church-banned-expelled",
    "bank": "sites-history",
-   "display_text": "Pin a country whose government banned the Church or expelled its missionaries during the 1900s.",
-   "text_original": "A country whose government banned Church activity or expelled its missionaries in the 20th century.",
-   "accepts": "country",
-   "topic": "opposition",
-   "era": "1901-1991",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "display_text": "Pin a country or territory in the Americas whose first temple was dedicated this century.",
+   "text_original": "Pin a country or territory in the Americas whose first temple was dedicated this century.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Americas, 2000 onward",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/czech-republic/cz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/slovakia/sk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ghana/gh-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mexico/mx-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/liberia/lr-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Governments shut the Church out more than once in the 20th century: Hungary outlawed meetings around 1901, Mexico expelled foreign clergy in 1926, Communist Czechoslovakia banned the Church in 1950, Ghana locked meetinghouses in 1989, and Liberia's civil war closed its mission in 1991.",
-   "stamp": null,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Dedications through 26 Oct 2026 only.",
+   "summary": "Many Latin American countries got their first temple only after 2000. 12 places fit, with first dedications from Apr 2000 to Oct 2026.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "HUN",
-    "LBR"
+    "NIC"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "CZE",
-     "name": "Czech Republic",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 4,
      "gem": false,
-     "fact": "On April 6, 1950, Communist officials banned the Church from all public activity and expelled all foreign missionaries; no foreign missionaries served until 1989."
+     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 4,
      "gem": false,
-     "fact": "In June 1989 Ghana's government, acting on misinformation, banned the Church; foreign missionaries were deported, meetinghouses locked and public meetings prohibited until 1990."
+     "fact": "San Jose Costa Rica Temple, dedicated Jun 2000."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "During the Cristero Rebellion in 1926 all foreign clergy and missionaries were expelled from Mexico, leaving local leaders to carry on."
-    },
-    {
-     "code": "SVK",
-     "name": "Slovakia",
+     "code": "PRI",
+     "name": "Puerto Rico",
      "commonness": 3,
      "gem": false,
-     "fact": "As part of Czechoslovakia, Slovakia saw the Church banned from public activity and all foreign missionaries expelled on April 6, 1950."
+     "fact": "San Juan Puerto Rico Temple, dedicated Jan 2023."
     },
     {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Around 1901 missionaries renewed work in Hungary although they were legally banned from holding Church meetings."
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
     },
     {
-     "code": "LBR",
-     "name": "Liberia",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 2,
+     "gem": false,
+     "fact": "Santo Domingo Dominican Republic Temple, dedicated Sep 2000."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple, dedicated Mar 2013."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Port-au-Prince Haiti Temple, dedicated Sep 2019."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Panama City Panama Temple, dedicated Aug 2008."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple, dedicated Aug 2011."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
      "gem": true,
-     "fact": "In July 1990 Liberian missionaries fled the civil war to Sierra Leone, and in February 1991 the Liberia Monrovia Mission was discontinued."
+     "fact": "Managua Nicaragua Temple, dedicated Oct 2026."
     }
    ]
   },
   {
    "id": "hd-small-branch-under-20",
    "bank": "sites-history",
-   "display_text": "Pin a country where an early branch of the Church began with fewer than 20 members, before 1880.",
-   "text_original": "A country where an early branch was organized with fewer than 20 members, before 1880.",
+   "display_text": "Pin a country the Tropic of Capricorn crosses that has more than 50,000 Church members.",
+   "text_original": "Pin a country the Tropic of Capricorn crosses that has more than 50,000 Church members.",
    "accepts": "country",
-   "topic": "branches",
-   "era": "1840-1879",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/scotland/xs-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/Tropic_of_Capricorn",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "The chronologies record the size of some founding branches: 12 members in Glasgow (1840), 12 in Hamburg (1852), 18 at Risor and 9 in Christiania (1852-53), 15 in Amsterdam (1862) and 8 in the Westman Islands (1874).",
-   "stamp": null,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Trace the line from Chile through Paraguay and Brazil to South Africa and Australia. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ISL"
+    "ZAF"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Tropic of Capricorn crosses it: 289 stakes, 1,573,360 members."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "The Hamburg Branch was organized on August 1, 1852, consisting of 12 members."
+     "fact": "Tropic of Capricorn crosses it: 80 stakes, 506,000 members."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "A branch was organized in Glasgow with 12 members in August 1840."
+     "fact": "Tropic of Capricorn crosses it: 81 stakes, 624,203 members."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 3,
      "gem": false,
-     "fact": "The Amsterdam Branch was organized in 1862 with 15 members."
+     "fact": "Tropic of Capricorn crosses it: 40 stakes, 165,272 members."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The first branch in Norway was created at Risor in 1852 with 18 members; the Christiania Branch followed in 1853 with nine."
-    },
-    {
-     "code": "ISL",
-     "name": "Iceland",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
+     "gem": false,
+     "fact": "Tropic of Capricorn crosses it: 11 stakes, 106,345 members."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 1,
      "gem": true,
-     "fact": "A new branch with eight members was organized in the Westman Islands on May 29, 1874."
+     "fact": "Tropic of Capricorn crosses it: 18 stakes, 79,000 members."
     }
    ]
   }

@@ -28,301 +28,293 @@
    "answers": []
   },
   {
-   "id": "bible-marriages",
-   "bank": "bible",
-   "display_text": "Pin a country where the Bible records a marriage taking place.",
-   "text_original": "A present-day country where the Bible records a marriage taking place",
+   "id": "tc-same-city-two-temples",
+   "bank": "sites-temples",
+   "display_text": "Pin a present-day country holding a real place from John's Revelation.",
+   "text_original": "Pin a present-day country holding a real place from John's Revelation.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old and New Testament",
-   "citation": "Genesis 29; 41:45; Judges 14; Ruth 1:4; 4:13; Esther 2:16-17; John 2:1-11",
+   "era": "Revelation, about AD 95",
+   "citation": "Revelation 1; 16",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/16?lang=eng"
    ],
-   "difficulty": 1,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Bible marriages span the whole map. Jacob married Leah and Rachel at Haran in today's Turkey, Joseph married Asenath in Egypt, and Ruth first married in Moab and then Boaz at Bethlehem (Ruth 4:13). Esther was crowned at Shushan in Iran, and the best known wedding of all, at Cana of Galilee, is where Jesus turned water into wine (John 2).",
+   "difficulty": 3,
+   "note": "Rivers count as real places. Jerusalem scores for both Israel and Palestine.",
+   "summary": "John wrote from the isle of Patmos to seven churches in Asia. Revelation also speaks of the river Euphrates, the place called Armageddon, and the great city where the Lord was crucified.",
    "stamp": null,
    "gems": [
-    "PSE"
+    "IRQ"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Jesus turned water to wine at a wedding in Cana of Galilee, and Samson married at Timnath (John 2:1-11; Judges 14)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Pharaoh gave Joseph Asenath, daughter of the priest of On, as his wife (Genesis 41:45)."
-    },
     {
      "code": "TUR",
      "name": "Turkey",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The seven churches stood at Ephesus, Smyrna, Pergamos, Thyatira, Sardis, Philadelphia and Laodicea."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 4,
      "gem": false,
-     "fact": "Jacob married Leah and Rachel at Haran, in southeastern Turkey today (Genesis 29)."
+     "fact": "John was on the isle of Patmos, which is Greek today."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Armageddon is Megiddo, and the Lord was crucified in Jerusalem."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Jerusalem includes East Jerusalem, which Palestine claims."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Euphrates also crosses Syria."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 1,
+     "gem": true,
+     "fact": "The Euphrates flows through Iraq, site of ancient Babylon."
+    }
+   ]
+  },
+  {
+   "id": "bible-marriages",
+   "bank": "bible",
+   "display_text": "Pin a country that borders Turkey whose official language has a Book of Mormon.",
+   "text_original": "Pin a country that borders Turkey whose official language has a Book of Mormon.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1830 to 2019",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Each language counts from its first edition. Azerbaijan does not score. Iran scores through Persian (1983).",
+   "summary": "Turkey has eight land neighbours. Greek, Arabic, Persian, Bulgarian, Armenian and Georgian all have a Book of Mormon, so Greece, Iraq, Syria, Iran, Bulgaria, Armenia and Georgia score. Azerbaijan does not, because Azerbaijani has no Book of Mormon.",
+   "stamp": null,
+   "gems": [
+    "ARM"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Greek (selections 1979) is official here."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "BGR",
+     "name": "Bulgaria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bulgarian (selections 1980) is official here."
     },
     {
      "code": "IRN",
      "name": "Iran",
      "commonness": 3,
      "gem": false,
-     "fact": "Esther became queen at Shushan when the king set the crown on her head (Esther 2:16-17)."
+     "fact": "Persian (Farsi) (selections 1983) is official here."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 3,
      "gem": false,
-     "fact": "Naomi's sons took Moabite wives, Orpah and Ruth, in the land of Moab (Ruth 1:4)."
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "GEO",
+     "name": "Georgia",
      "commonness": 2,
+     "gem": false,
+     "fact": "Georgian (2018) is official here."
+    },
+    {
+     "code": "ARM",
+     "name": "Armenia",
+     "commonness": 1,
      "gem": true,
-     "fact": "Boaz took Ruth to wife at Bethlehem (Ruth 4:13)."
-    }
-   ]
-  },
-  {
-   "id": "tc-same-city-two-temples",
-   "bank": "sites-temples",
-   "display_text": "Pin a non-US country where a single city has, or will have, two temples carrying its name.",
-   "text_original": "A country outside the United States where one city has two temples bearing its name, at any stage (as of November 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1978-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Seven countries outside the US have a city with a second temple named for it. Lima and Guatemala City already have two dedicated temples each. Santiago West Chile is under construction, and second temples are announced for Mexico City, São Paulo, Buenos Aires and Brisbane.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "GTM"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 5,
-     "gem": false,
-     "fact": "São Paulo Brazil (1978) and São Paulo East Brazil (announced)."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Mexico City Mexico (1983) and Mexico City Benemérito Mexico (announced)."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Buenos Aires Argentina (1986) and Buenos Aires City Center (announced)."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Brisbane Australia (2003) and Brisbane Australia South (announced)."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Santiago Chile (1983) and Santiago West Chile (under construction)."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Lima Peru (1986) and Lima Peru Los Olivos (2024), Chorrillos (announced)."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": true,
-     "fact": "Guatemala City Guatemala (1984) and Miraflores Guatemala City (2026)."
+     "fact": "Armenian (Eastern) (2000) is official here."
     }
    ]
   },
   {
    "id": "sites-church-schools-pre-1930",
    "bank": "sites",
-   "display_text": "Pin a country or territory where the Church ran its own school before 1930.",
-   "text_original": "Long before today's seminaries, the Church ran its own schools in several lands, from academies in the United States to village schools in the Pacific. Pin a country or territory where the Church operated a school before 1930.",
-   "accepts": "country_or_territory",
-   "topic": "education",
-   "era": "1875-1930",
-   "citation": "Global Histories chronologies: New Zealand, Tonga, Samoa, American Samoa; Church History Topics: Church Academies (United States, Mexico, Canada)",
+   "display_text": "Pin a Latin American country with more than 5 Church missions.",
+   "text_original": "Pin a Latin American country with more than 5 Church missions.",
+   "accepts": "country",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/united-states/us-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/american-samoa/as-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/topics/church-academies?lang=eng"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/mexico?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/chile?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Church schooling reached far beyond Utah early. The stake-academy network of 1888 stretched from Alberta to Juarez Academy in Mexico, Samoa had central Church schools in the 1890s, New Zealand's Maori Agricultural College was dedicated in 1913, and Tonga ran Church schools in the 1920s, all decades before the modern Church school system in the Pacific.",
-   "stamp": null,
+   "note": "Mission counts at year-end 2025, as of 26 Oct 2026; later changes may not show.",
+   "summary": "Eight Latin American countries have more than five missions. 8 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ASM"
+    "GTM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Brigham Young Academy opened in Provo in 1875, later Brigham Young University."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Stake academies were operated in Alberta as part of the Church academy network begun in 1888."
+     "fact": "37 missions, 1,573,360 members, year-end 2025."
     },
     {
      "code": "MEX",
      "name": "Mexico",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "Juarez Academy in the Mormon colonies of Chihuahua was the southern end of the stake-academy network begun in 1888."
+     "fact": "34 missions, 1,572,287 members, year-end 2025."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
      "gem": false,
-     "fact": "The Maori Agricultural College was dedicated in 1913."
+     "fact": "15 missions, 668,000 members, year-end 2025."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "Church schools operated before 1922, and the Makeke School ran 1925-27."
+     "fact": "11 missions, 624,203 members, year-end 2025."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 2,
      "gem": false,
-     "fact": "Central Church schools opened in the 1890s at Tuasivi and Malaela; classes at Sauniatu from 1905."
+     "fact": "14 missions, 506,000 members, year-end 2025."
     },
     {
-     "code": "ASM",
-     "name": "American Samoa",
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "6 missions, 236,000 members, year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "7 missions, 279,046 members, year-end 2025."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 1,
      "gem": true,
-     "fact": "In the 1890s missionaries opened central schools, including at Pago Pago on Tutuila."
+     "fact": "7 missions, 297,143 members, year-end 2025."
     }
    ]
   },
   {
    "id": "scripture-century-wait",
    "bank": "scripture",
-   "display_text": "Pin a country or territory whose Church chronology shows 100+ years from first missionaries to its main-language Book of Mormon.",
-   "text_original": "In some lands more than a century passed between the first missionaries' arrival and a Book of Mormon in the main local language. Pin a country or territory where that gap, as recorded in the Church's chronologies, exceeded 100 years.",
-   "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1851-1991",
-   "citation": "Global Histories chronologies: India, South Africa, Iceland, Hong Kong, Thailand, Hungary",
+   "display_text": "Pin a country with more than one temple that lies entirely south of the Equator.",
+   "text_original": "Pin a country with more than one temple that lies entirely south of the Equator.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Equator",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hong-kong/hk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Equator"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "Early missions did not always bring early scriptures. India was opened in 1851 but had no Hindi Book of Mormon until 1982; Thailand was visited in 1854 and waited until 1976; South Africa from 1853 to the Afrikaans edition of 1972; Iceland from 1851 to 1981. Hungary saw missionaries in 1885 and its Book of Mormon in 1991.",
-   "stamp": null,
+   "note": "Dedicated temples as of 26 Oct 2026. Brazil is crossed by the Equator.",
+   "summary": "Six countries lie wholly south of the Equator and have more than one temple. Every answer has a dedicated temple as of 26 Oct 2026; 6 fit, and South Africa is the rarest pick (Johannesburg South Africa Temple, 1985).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "HUN"
+    "ZAF"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IND",
-     "name": "India",
-     "commonness": 4,
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 5,
      "gem": false,
-     "fact": "Missionary work began in Calcutta in 1851; the Hindi Book of Mormon came in 1982."
+     "fact": "Buenos Aires Argentina and Córdoba Argentina temples (first 1986). Wholly in the Southern Hemisphere."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sydney Australia and Adelaide Australia temples (first 1984). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru and Trujillo Peru temples (first 1986). Just south of the Equator."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
      "commonness": 3,
      "gem": false,
-     "fact": "Elam Luddington reached Bangkok in 1854; the Thai Book of Mormon came in 1976."
+     "fact": "Hamilton New Zealand and Auckland New Zealand temples (first 1958). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Santiago Chile and Concepción Chile temples (first 1983). Wholly in the Southern Hemisphere."
     },
     {
      "code": "ZAF",
      "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Missionaries reached Cape Town in 1853; the Afrikaans Book of Mormon came in 1972."
-    },
-    {
-     "code": "CHN",
-     "name": "China",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The 1853 mission to Hong Kong was the Church's first to the Chinese; Chinese scriptures came in 1965."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Hosea Stout and companions arrived in 1853; the Chinese Book of Mormon was printed there in 1965."
-    },
-    {
-     "code": "ISL",
-     "name": "Iceland",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Icelandic converts returned as missionaries in 1851; the Icelandic Book of Mormon came in 1977."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
      "commonness": 1,
      "gem": true,
-     "fact": "Missionaries worked in Budapest in 1885; the Hungarian Book of Mormon came in 1991."
+     "fact": "Johannesburg South Africa and Durban South Africa temples (first 1985). Wholly in the Southern Hemisphere."
     }
    ]
   }

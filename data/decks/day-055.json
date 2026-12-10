@@ -29,343 +29,490 @@
    "answers": []
   },
   {
-   "id": "ha-grant-europe-1937",
-   "bank": "sites-history",
-   "display_text": "Pin a country on Heber J. Grant's 1937 European tour, two years before war closed the missions.",
-   "text_original": "A European country Church President Heber J. Grant visited in 1937, the year he marked the British Mission's centennial.",
-   "accepts": "country",
-   "topic": "church leaders",
-   "era": "1937",
-   "citation": "Church History Department, Global Histories country chronologies, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/czech-republic/cz-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "In 1937 President Heber J. Grant toured Europe to celebrate 100 years of the British Mission. He dedicated meetinghouses and encouraged Saints in several countries just two years before World War II forced missionaries home.",
-   "stamp": null,
-   "gems": [
-    "BEL",
-    "CZE"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 5,
-     "gem": false,
-     "fact": "July 1937: marked the British Mission centennial by dedicating seven new or renovated meetinghouses."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
-     "gem": false,
-     "fact": "July 1937: visited the Saints in Germany."
-    },
-    {
-     "code": "AUT",
-     "name": "Austria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "July 1937: visited the Saints in Austria."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "July 1937: visited the Saints in Switzerland."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "August 19-25, 1937: visited Latter-day Saints in Stockholm, Malmo and Goteborg."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 2,
-     "gem": true,
-     "fact": "June 27, 1937, Herstal: dedicated the Herstal meetinghouse before 200 Saints."
-    },
-    {
-     "code": "CZE",
-     "name": "Czech Republic",
-     "commonness": 2,
-     "gem": true,
-     "fact": "July 9-12, 1937: visited Czechoslovakia to encourage members and meet government officials."
-    }
-   ]
-  },
-  {
    "id": "temples-capital-mexico-central-caribbean",
    "bank": "sites-temples",
-   "display_text": "Pin a country from Mexico to the Caribbean whose capital names a dedicated temple.",
-   "text_original": "A country in Mexico, Central America or the Caribbean with a dedicated temple named for its capital city (as of November 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1983-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "display_text": "Pin a country or territory whose official language has only Book of Mormon selections.",
+   "text_original": "Pin a country or territory whose official language has only Book of Mormon selections.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "selections only",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Mexico City (1983) and Guatemala City (1984) came first, followed by San José and Santo Domingo (2000) and others. Managua Nicaragua is among the newest, dedicated in 2026. San Juan does not count, since Puerto Rico is a US territory.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Counts languages with selections and no full edition on the Church list. Mexico and Guatemala score through national languages.",
+   "summary": "Some languages still have only selections of the Book of Mormon, not the whole book: Quechua, Mayan languages, Niuean, Bengali, Palauan, Chamorro and Papiamento among them. They are official or national in 12 countries and territories.",
+   "stamp": null,
    "gems": [
-    "HND",
-    "HTI",
-    "NIC"
+    "BES",
+    "PLW"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
      "code": "MEX",
      "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Mexico City Mexico (dedicated 1983)."
+     "fact": "Yucatec Maya (selections 1983) and Tzotzil (selections 1994) are national languages here."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Quechua (Peru) (selections 1979) is official here."
+    },
+    {
+     "code": "BGD",
+     "name": "Bangladesh",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bengali (selections 1985) is official here."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Quechua (Bolivia) (selections 1981) is official here."
     },
     {
      "code": "GTM",
      "name": "Guatemala",
      "commonness": 4,
      "gem": false,
-     "fact": "Guatemala City Guatemala (dedicated 1984); Miraflores Guatemala City Guatemala (dedicated 2026)."
+     "fact": "Kaqchikel (selections 1978) and K'iche' (selections 1979) are national languages here, among others."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
+     "code": "GUM",
+     "name": "Guam",
      "commonness": 3,
      "gem": false,
-     "fact": "San José Costa Rica (dedicated 2000)."
+     "fact": "Chamorro (selections 1989) is official here."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Santo Domingo Dominican Republic (dedicated 2000)."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Panama City Panama (dedicated 2008)."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "San Salvador El Salvador (dedicated 2011)."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "ABW",
+     "name": "Aruba",
      "commonness": 2,
-     "gem": true,
-     "fact": "Tegucigalpa Honduras (dedicated 2013)."
+     "gem": false,
+     "fact": "Papiamento (selections 1987) is official here."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "CUW",
+     "name": "Curaçao",
      "commonness": 2,
-     "gem": true,
-     "fact": "Port-au-Prince Haiti (dedicated 2019)."
+     "gem": false,
+     "fact": "Papiamento (selections 1987) is official here."
     },
     {
-     "code": "NIC",
-     "name": "Nicaragua",
+     "code": "MNP",
+     "name": "Northern Mariana Islands",
      "commonness": 2,
+     "gem": false,
+     "fact": "Chamorro (selections 1989) is official here."
+    },
+    {
+     "code": "NIU",
+     "name": "Niue",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Niuean (selections 1981) is official here."
+    },
+    {
+     "code": "BES",
+     "name": "Caribbean Netherlands",
+     "commonness": 1,
      "gem": true,
-     "fact": "Managua Nicaragua (dedicated 2026)."
+     "fact": "Papiamento (selections 1987) is official in Bonaire."
+    },
+    {
+     "code": "PLW",
+     "name": "Palau",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Palauan (selections 1988) is official here."
     }
    ]
   },
   {
-   "id": "scripture-italian-dutch-official-lands",
-   "bank": "scripture",
-   "display_text": "Pin a country where Italian (Book of Mormon 1852) or Dutch (Book of Mormon 1890) is an official language today.",
-   "text_original": "Italian received the Book of Mormon in 1852 and Dutch in 1890. Pin a country where Italian or Dutch is an official language today.",
-   "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1852-1890",
-   "citation": "Global Histories: Italy, Switzerland, Netherlands, Belgium chronologies",
+   "id": "ha-grant-europe-1937",
+   "bank": "sites-history",
+   "display_text": "Pin a country or territory President Hinckley visited on his 1996 Asia tour.",
+   "text_original": "Pin a country or territory President Hinckley visited on his 1996 Asia tour.",
+   "accepts": "country_or_territory",
+   "topic": "church leadership",
+   "era": "1996",
+   "citation": "Ensign, Aug 1996; Newsroom world travels of Church presidents",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://en.wikipedia.org/wiki/Italian_language",
-    "https://en.wikipedia.org/wiki/Dutch_language"
+    "https://churchofjesuschrist.org/study/ensign/1996/08/news-of-the-church/president-hinckley-visits-asian-saints-dedicates-hong-kong-temple",
+    "https://newsroom.churchofjesuschrist.org/article/world-travels-of-church-presidents"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Italian was among the first five Book of Mormon translations, finished in 1852 under Lorenzo Snow. Dutch followed in 1890 through John W. F. Volker. Those two translations serve Italy, the Netherlands, Belgium and Switzerland, and also San Marino, Vatican City and Suriname.",
-   "stamp": null,
+   "note": "May 1996. Hong Kong and the Northern Mariana Islands are territories and count. as of 26 Oct 2026.",
+   "summary": "On an 18-day Asia tour in May 1996, Gordon B. Hinckley dedicated the Hong Kong Temple, spent a night in mainland China, and offered prayers in Cambodia and Vietnam. Newsroom also lists a Northern Mariana Islands stop.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "SMR",
-    "SUR",
-    "VAT"
+    "MNP"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ITA",
-     "name": "Italy",
+     "code": "JPN",
+     "name": "Japan",
      "commonness": 5,
      "gem": false,
-     "fact": "The Italian Book of Mormon was translated in 1851-52 and 1,000 copies printed in London."
+     "fact": "Tokyo, Osaka, Fukuoka and Naha, Okinawa."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "HKG",
+     "name": "Hong Kong",
      "commonness": 4,
      "gem": false,
-     "fact": "Italian is a national language; the Swiss Mission published new Italian editions in 1951-65."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 4,
-     "gem": false,
-     "fact": "John W. F. Volker's Dutch translation was published in 1890 and a copy given to the king and queen."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Dutch is Belgium's majority official language; the Belgian chronology records the 1890 Dutch edition."
-    },
-    {
-     "code": "SMR",
-     "name": "San Marino",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Italian is the official language of San Marino."
-    },
-    {
-     "code": "SUR",
-     "name": "Suriname",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Dutch is the official language of Suriname."
-    },
-    {
-     "code": "VAT",
-     "name": "Vatican City",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Italian is the official language of Vatican City State."
-    }
-   ]
-  },
-  {
-   "id": "global-own-mission-1946-1969",
-   "bank": "global",
-   "display_text": "Pin a country or territory outside Europe that got its first Church mission headquartered there between 1946 and 1969.",
-   "text_original": "After World War II the Church began placing mission headquarters inside countries where it had only a few members. Pin a country or territory outside Europe that got its first Church mission headquartered there between 1946 and 1969.",
-   "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "1946-1969",
-   "citation": "Global Histories chronologies: Uruguay, Hong Kong, South Korea, Philippines, Venezuela, Peru, Chile, Guatemala, Honduras, Costa Rica",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uruguay/uy-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hong-kong/hk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/venezuela/ve-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/peru/pe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/chile/cl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/honduras/hn-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "In the quarter century after World War II the Church placed its first mission headquarters in lands outside Europe that had only small branches before: Uruguay in 1947, Hong Kong in 1949, Guatemala in 1952, Peru in 1959, Chile in 1961, South Korea in 1962, Costa Rica in 1965, the Philippines in 1967 and Venezuela in 1968. Each mission became the base from which stakes and later temples grew.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "CRI",
-    "HKG"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The Philippine Mission was organized on June 28, 1967."
+     "fact": "He dedicated the Hong Kong China Temple on 26 and 27 May 1996."
     },
     {
      "code": "KOR",
      "name": "South Korea",
      "commonness": 4,
      "gem": false,
-     "fact": "The Korean Mission was organized in July 1962."
+     "fact": "Pusan and Seoul."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila and Cebu."
+    },
+    {
+     "code": "CHN",
+     "name": "People's Republic of China",
+     "commonness": 3,
+     "gem": false,
+     "fact": "He spent a night in Shenzhen on 27 May, the first Church president in mainland China."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Taipei, where he met missionaries and members."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Phnom Penh: he offered a dedicatory prayer on 28 May 1996."
+    },
+    {
+     "code": "VNM",
+     "name": "Vietnam",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Ho Chi Minh City and Hanoi, where he offered an addendum to his 1966 dedication."
+    },
+    {
+     "code": "MNP",
+     "name": "Northern Mariana Islands",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Newsroom lists the Northern Mariana Islands as a stop on this tour."
+    }
+   ]
+  },
+  {
+   "id": "scripture-italian-dutch-official-lands",
+   "bank": "scripture",
+   "display_text": "Pin a country with more than 100,000 Church members.",
+   "text_original": "Pin a country with more than 100,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/mexico?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "More than 100,000 members is a large Church presence. 26 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "NIC",
+    "PRY"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "6,930,000 members at year-end 2025."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "1,573,360 members at year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "1,572,287 members at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "506,000 members at year-end 2025."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "165,272 members at year-end 2025."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "212,000 members at year-end 2025."
     },
     {
      "code": "CHL",
      "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "On October 8, 1961, Chile was split off from the Andes Mission into its own mission, headquartered in Santiago."
+     "fact": "624,203 members at year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 3,
+     "gem": false,
+     "fact": "190,066 members at year-end 2025."
     },
     {
      "code": "GTM",
      "name": "Guatemala",
      "commonness": 3,
      "gem": false,
-     "fact": "Elder Spencer W. Kimball opened the Central American Mission at Guatemala City on November 16, 1952."
+     "fact": "297,143 members at year-end 2025."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "274,043 members at year-end 2025."
     },
     {
      "code": "PER",
      "name": "Peru",
      "commonness": 3,
      "gem": false,
-     "fact": "The Andes Mission, with headquarters in Lima, was organized November 1, 1959."
+     "fact": "668,000 members at year-end 2025."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 3,
+     "gem": false,
+     "fact": "905,082 members at year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "236,000 members at year-end 2025."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "160,000 members at year-end 2025."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "223,090 members at year-end 2025."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "156,358 members at year-end 2025."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 2,
+     "gem": false,
+     "fact": "123,000 members at year-end 2025."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "197,073 members at year-end 2025."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "132,000 members at year-end 2025."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 2,
+     "gem": false,
+     "fact": "121,000 members at year-end 2025."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "132,399 members at year-end 2025."
     },
     {
      "code": "URY",
      "name": "Uruguay",
-     "commonness": 3,
+     "commonness": 2,
      "gem": false,
-     "fact": "The Uruguayan Mission was created in Montevideo in August 1947."
+     "fact": "112,449 members at year-end 2025."
     },
     {
      "code": "VEN",
      "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "179,389 members at year-end 2025."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
+     "gem": true,
+     "fact": "107,000 members at year-end 2025."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 1,
+     "gem": true,
+     "fact": "106,345 members at year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "global-own-mission-1946-1969",
+   "bank": "global",
+   "display_text": "Pin a present-day Asian country or territory on the Mediterranean coast.",
+   "text_original": "Pin a present-day Asian country or territory on the Mediterranean coast.",
+   "accepts": "country_or_territory",
+   "topic": "Bible",
+   "era": "Paul's world",
+   "citation": "Paul's voyages",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": "Cyprus is counted in Asia. Akrotiri and Dhekelia are British bases on Cyprus. Northern Cyprus is not a game country.",
+   "summary": "Paul's Mediterranean voyages ran along Asia's shore from Syria and Lebanon to Turkey. Today six countries and two British base areas on Asia's side have a Mediterranean coast.",
+   "stamp": null,
+   "gems": [
+    "ESB",
+    "WSB"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Its south coast faces the Mediterranean, from Antalya to Mersin."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Its coast runs from Haifa to Ashkelon."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
      "commonness": 3,
      "gem": false,
-     "fact": "The Colombia-Venezuela Mission, headquartered in Caracas, was created August 1, 1968."
+     "fact": "The island lies in the eastern Mediterranean."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": true,
-     "fact": "The headquarters of the Central American Mission moved to San Jose, Costa Rica, on July 1, 1965."
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Beirut, Tyre and Sidon lie on its coast."
     },
     {
-     "code": "HKG",
-     "name": "Hong Kong",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 2,
+     "gem": false,
+     "fact": "The Gaza Strip has a Mediterranean coast."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Latakia and Tartus lie on its coast."
+    },
+    {
+     "code": "ESB",
+     "name": "Dhekelia Cantonment",
+     "commonness": 1,
      "gem": true,
-     "fact": "A Chinese Mission headquartered in Kowloon was established July 10, 1949."
+     "fact": "Dhekelia base area sits on Cyprus's southeastern coast."
+    },
+    {
+     "code": "WSB",
+     "name": "Akrotiri Sovereign Base Area",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Akrotiri base area sits on Cyprus's southern coast."
     }
    ]
   }

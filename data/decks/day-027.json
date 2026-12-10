@@ -4,393 +4,407 @@
   {
    "id": "history-temples-dedicated-1999",
    "bank": "history2",
-   "display_text": "Pin a country where a temple was dedicated in 1999.",
-   "text_original": "A country where a temple was dedicated in 1999.",
+   "display_text": "Pin a Northern European country with a Church stake.",
+   "text_original": "Pin a Northern European country with a Church stake.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1999",
-   "citation": "Church temple list (original dedication dates), 26 Oct 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/United_Nations_geoscheme_for_Europe",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "1999 saw new temples dedicated across North and South America and Europe. They included Billings Montana, Columbia South Carolina and Anchorage Alaska, Edmonton, Halifax and Regina in Canada, Colonia Juárez in Mexico, Madrid Spain, Bogotá Colombia and Guayaquil Ecuador. Gordon B. Hinckley dedicated Madrid, Bogotá, Guayaquil and Colonia Juárez.",
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Britain and Ireland, then Scandinavia and Finland. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "COL",
-    "ECU",
-    "ESP"
+    "DNK"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "Billings Montana, Columbia South Carolina, Anchorage Alaska and 5 more dedicated in 1999."
+     "fact": "Northern Europe (UN geoscheme): 41 stakes, 190,066 members."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Northern Europe (UN geoscheme): 3 stakes, 5,024 members."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Northern Europe (UN geoscheme): 4 stakes, 9,569 members."
+    },
+    {
+     "code": "IRL",
+     "name": "Ireland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Northern Europe (UN geoscheme): 1 stake, 4,923 members."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Northern Europe (UN geoscheme): 2 stakes, 4,547 members."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Northern Europe (UN geoscheme): 2 stakes, 4,426 members."
+    }
+   ]
+  },
+  {
+   "id": "temples-pending-asia-pacific",
+   "bank": "draft",
+   "display_text": "Pin a country outside the US with a temple Elder Uchtdorf dedicated.",
+   "text_original": "Pin a country outside the US with a temple Elder Uchtdorf dedicated.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "2011 to 2025",
+   "citation": "ChurchofJesusChristTemples.org temple pages and chronology (dedication officiant fields)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://churchofjesuschristtemples.org/statistics/presidents/",
+    "https://churchofjesuschristtemples.org/cordoba-argentina-temple/",
+    "https://churchofjesuschristtemples.org/manaus-brazil-temple/",
+    "https://churchofjesuschristtemples.org/quetzaltenango-guatemala-temple/",
+    "https://churchofjesuschristtemples.org/tegucigalpa-honduras-temple/",
+    "https://churchofjesuschristtemples.org/tijuana-mexico-temple/",
+    "https://churchofjesuschristtemples.org/trujillo-peru-temple/"
+   ],
+   "difficulty": 3,
+   "note": "Dedications by Dieter F. Uchtdorf. Rededications don't count. As of 26 Oct 2026.",
+   "summary": "Dieter F. Uchtdorf, an apostle born in Czechoslovakia, has dedicated temples in six countries outside the United States, all in Latin America.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "HND"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Elder Uchtdorf dedicated the Manaus Brazil Temple in 2012."
     },
     {
      "code": "MEX",
      "name": "Mexico",
      "commonness": 4,
      "gem": false,
-     "fact": "Colonia Juárez Chihuahua Mexico dedicated in 1999."
+     "fact": "Elder Uchtdorf dedicated the Tijuana Mexico Temple in 2015."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "Edmonton Alberta, Halifax Nova Scotia, Regina Saskatchewan dedicated in 1999."
+     "fact": "Elder Uchtdorf dedicated the Córdoba Argentina Temple in 2015."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Bogotá Colombia dedicated in 1999."
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Elder Uchtdorf dedicated the Trujillo Peru Temple in 2015."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 2,
-     "gem": true,
-     "fact": "Guayaquil Ecuador dedicated in 1999."
+     "gem": false,
+     "fact": "Elder Uchtdorf dedicated the Quetzaltenango Guatemala Temple in 2011."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 2,
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 1,
      "gem": true,
-     "fact": "Madrid Spain dedicated in 1999."
+     "fact": "Elder Uchtdorf dedicated the Tegucigalpa Honduras Temple in 2013."
     }
    ]
   },
   {
    "id": "bible-kings-and-exiles",
    "bank": "bible",
-   "display_text": "Pin a present-day country where a king of Israel or Judah died, or where their people were carried or fled into exile.",
-   "text_original": "A present-day country where a king of Israel or Judah died, or where their people were carried or fled into exile",
+   "display_text": "Pin a country with a Church missionary training center.",
+   "text_original": "Pin a country with a Church missionary training center.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "1 Samuel 31; 1 Kings 22; 2 Kings 17; 23; 25; Jeremiah 43",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/22?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/43?lang=eng",
-    "https://en.wikipedia.org/wiki/Tell_Halaf",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/15?lang=eng"
+    "https://newsroom.churchofjesuschrist.org/article/first-presidency-calls-new-leaders-for-11-missionary-training-centers",
+    "https://www.thechurchnews.com/members/2024/10/05/growing-global-missionary-force-increases-missionaries-missions-training-centers/",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The Old Testament tells how Israel and Judah lost their kingdoms. Assyria carried Israelites to the river Gozan and the cities of the Medes (2 Kings 17:6), and later Babylon carried Judah's people to Babylon, where King Jehoiachin lived out his days. Some kings died in battle, like Saul on Gilboa and Ahab at Ramoth-gilead, and Jehoahaz was taken to Egypt and died there.",
-   "stamp": null,
-   "gems": [
-    "PSE",
-    "SYR"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Judah's people were carried to Babylon, where Jehoiachin lived out his days (2 Kings 25)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Jehoahaz was taken to Egypt and died there; later survivors fled to Tahpanhes (2 Kings 23:34; Jeremiah 43:7)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Saul died on Gilboa; Ahaziah and Josiah died at Megiddo."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Assyria placed Israelites in the cities of the Medes (2 Kings 17:6)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Ahab was mortally hit in battle at Ramoth-gilead (1 Kings 22)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Menahem killed King Shallum in Samaria (2 Kings 15:14), in the West Bank."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Exiles went to the river Gozan, now Tell Halaf in Syria (2 Kings 17:6)."
-    }
-   ]
-  },
-  {
-   "id": "global-hinckley-world-trip-2005",
-   "bank": "global",
-   "display_text": "Pin a country or territory outside the US where President Hinckley met Saints on his 2005 round-the-world trip",
-   "text_original": "In July and August 2005, at age 95, President Gordon B. Hinckley flew around the world, stopping to meet Saints in seven cities. A country or territory outside the United States where he stopped to meet members or dedicate a building on that trip.",
-   "accepts": "country_or_territory",
-   "topic": "church leadership",
-   "era": "2005",
-   "citation": "Liahona, Dec. 2005, President Hinckley Travels the World",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/liahona/2005/12/news-of-the-church/president-hinckley-travels-the-world?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/russia/ru-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/taiwan/tw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hong-kong/hk-chronology?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": "Hong Kong is the answer for the Hong Kong stop; mainland China was not visited.",
-   "summary": "In mid-2005 President Gordon B. Hinckley, then 95, circled the globe. He greeted Saints at Vladivostok, spoke in Seoul, dedicated office buildings in Taipei and Hong Kong, dedicated the Aba Nigeria Temple, and met small groups of members in Delhi and Nairobi.",
+   "difficulty": 1,
+   "note": "Eleven centers per the Church, 11 Sep 2026; as of 26 Oct 2026.",
+   "summary": "The Church trains missionaries at eleven centers worldwide. 11 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "IND",
-    "KEN"
+    "COD"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
      "gem": false,
-     "fact": "He spoke at a regional conference in Seoul marking 50 years of the Church in Korea."
+     "fact": "Missionary training center in Provo, Utah."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
      "gem": false,
-     "fact": "He dedicated the Aba Nigeria Temple."
+     "fact": "Missionary training center in Sao Paulo."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 3,
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
      "gem": false,
-     "fact": "He greeted about 200 members at the Vladivostok airport during a refueling stop."
+     "fact": "Missionary training center in Mexico City."
     },
     {
-     "code": "HKG",
-     "name": "Hong Kong",
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Missionary training center in Quezon City."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Missionary training center in Chorley, near Preston."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Missionary training center in Manukau City, near Auckland."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Missionary training center in Lima."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 2,
      "gem": false,
-     "fact": "He met members in Hong Kong and dedicated a Church office building."
+     "fact": "Missionary training center in Accra."
     },
     {
-     "code": "TWN",
-     "name": "Taiwan",
+     "code": "THA",
+     "name": "Thailand",
      "commonness": 2,
      "gem": false,
-     "fact": "He met members in Taipei and dedicated a Church office building."
+     "fact": "Missionary training center in Bangkok."
     },
     {
-     "code": "IND",
-     "name": "India",
-     "commonness": 1,
-     "gem": true,
-     "fact": "He met a small group of members in Delhi during a brief stop."
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Missionary training center in Roodepoort, near Johannesburg."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 1,
      "gem": true,
-     "fact": "He met a small group of members in Nairobi during a brief stop."
+     "fact": "Missionary training center in Kinshasa."
     }
    ]
   },
   {
    "id": "bible-miracle-places",
    "bank": "bible",
-   "display_text": "Pin a present-day country where a prophet or apostle worked a miracle, in Kings or Acts.",
-   "text_original": "A present-day country where a prophet or apostle worked a miracle, in Kings or Acts",
+   "display_text": "Pin a present-day country in the story of the ten tribes carried off by Assyria.",
+   "text_original": "Pin a present-day country in the story of the ten tribes carried off by Assyria.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "New Testament",
-   "citation": "1 Kings 17; Acts 9; 13-14; 16; 20; 28",
+   "era": "Kings",
+   "citation": "2 Kings 15-17; Ijon (Wikipedia)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/15?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=eng",
+    "https://en.wikipedia.org/wiki/Ijon",
+    "https://en.wikipedia.org/wiki/Marjayoun"
    ],
    "difficulty": 2,
    "note": null,
-   "summary": "The Bible records miracles by prophets and apostles in many lands. Elijah raised a widow's son at Zarephath (1 Kings 17:22), and Peter healed Aeneas at Lydda and raised Tabitha at Joppa. Paul healed a lame man at Lystra, raised Eutychus at Troas, struck the sorcerer Elymas blind on Cyprus, cast out a spirit at Philippi, and healed the father of Publius on Malta (Acts 28:8).",
+   "summary": "Assyria took the northern kingdom in stages: Tiglath-pileser seized Galilee and Gilead, then Samaria fell and its people were settled in Halah, on the Habor and in the cities of the Medes (2 Kings 15-17). Seven countries hold places in the story.",
    "stamp": null,
    "gems": [
+    "IRN",
     "LBN"
    ],
    "gem_forced": false,
    "answers": [
     {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Captives went to Halah and Assyria's heartland around Nineveh (2 Kings 17:6)."
+    },
+    {
      "code": "ISR",
      "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Peter healed Aeneas at Lydda and raised Tabitha at Joppa (Acts 9:34, 40)."
-    },
-    {
-     "code": "MLT",
-     "name": "Malta",
      "commonness": 4,
      "gem": false,
-     "fact": "Paul healed the father of Publius on Malta (Acts 28:8)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Paul healed a lame man at Lystra and raised Eutychus at Troas (Acts 14:8-10; 20:9-12)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Paul cast a spirit out of a slave girl at Philippi (Acts 16:18)."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Paul struck the sorcerer Elymas blind at Paphos (Acts 13:11)."
+     "fact": "Galilee towns Hazor and Kedesh fell to Tiglath-pileser (2 Kings 15:29)."
     },
     {
      "code": "PSE",
      "name": "Palestine",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Samaria, the capital, fell after a three-year siege (2 Kings 17:5-6)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 2,
      "gem": false,
-     "fact": "Elisha healed the waters at Jericho (2 Kings 2:19-22), in the West Bank."
+     "fact": "Gilead, east of the Jordan, was taken (2 Kings 15:29)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Damascus fell (2 Kings 16:9), and captives were settled by the Habor and Gozan (2 Kings 17:6)."
+    },
+    {
+     "code": "IRN",
+     "name": "Iran",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Some captives were put in the cities of the Medes in Iran (2 Kings 17:6)."
     },
     {
      "code": "LBN",
      "name": "Lebanon",
      "commonness": 1,
      "gem": true,
-     "fact": "Elijah raised the widow's son at Zarephath (1 Kings 17:22)."
+     "fact": "Ijon, taken by Tiglath-pileser, lies in the Marjayoun plain of Lebanon (2 Kings 15:29)."
     }
    ]
   },
   {
    "id": "saints-v4-34-relief-before-2004",
    "bank": "draft",
-   "display_text": "Pin a country that Saints names as getting Church disaster or refugee relief before 2004.",
-   "text_original": "Saints vol. 4 ch. 34 lists places the Church sent disaster or refugee relief in the years before 2004. Pin one.",
-   "accepts": "country",
-   "topic": "humanitarian aid",
-   "era": "1998-2003",
-   "citation": "Saints vol. 4 ch. 34",
+   "display_text": "Pin a country or territory whose official language got a Book of Mormon under David O. McKay.",
+   "text_original": "Pin a country or territory whose official language got a Book of Mormon under David O. McKay.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1951 to 1970",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 3,
-   "note": "Kosovo uses the user-assigned code XKX, which is not an official ISO 3166 code.",
-   "summary": "In the years before 2004, the Church sent help to people hurt by war and natural disasters around the world. Refugees from wars in Kosovo, Sierra Leone and Afghanistan received aid, as did flood victims in Venezuela and Mozambique and earthquake survivors in El Salvador, Turkey, Colombia and Taiwan.",
+   "difficulty": 2,
+   "note": "Norwegian (1950) came just before his presidency began, so Norway does not score.",
+   "summary": "David O. McKay led the Church from 1951 to 1970. Finnish came in 1954, Chinese and Rarotongan in 1965 and Korean in 1967. Chinese is official in China, Taiwan, Singapore, Hong Kong and Macau, Korean in both Koreas, and Rarotongan in the Cook Islands.",
    "stamp": null,
    "gems": [
-    "MOZ",
-    "SLE"
+    "COK",
+    "MAC",
+    "PRK"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "CHN",
+     "name": "China",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Chinese (1965) is official here."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Korean (1967) is official here."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 4,
      "gem": false,
-     "fact": "Earthquake survivors received aid."
+     "fact": "Finnish (1954) is official here."
     },
     {
-     "code": "AFG",
-     "name": "Afghanistan",
-     "commonness": 3,
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 4,
      "gem": false,
-     "fact": "War refugees received aid."
-    },
-    {
-     "code": "XKX",
-     "name": "Kosovo",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Refugees from the 1999 war received aid."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Earthquake survivors received aid."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Earthquake survivors received aid."
+     "fact": "Chinese (1965) is official here."
     },
     {
      "code": "TWN",
      "name": "Taiwan",
-     "commonness": 2,
+     "commonness": 4,
      "gem": false,
-     "fact": "Earthquake survivors received aid."
+     "fact": "Chinese (1965) is official here."
     },
     {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 3,
      "gem": false,
-     "fact": "Flood victims received aid."
+     "fact": "Chinese (1965) is official here."
     },
     {
-     "code": "MOZ",
-     "name": "Mozambique",
+     "code": "COK",
+     "name": "Cook Islands",
      "commonness": 1,
      "gem": true,
-     "fact": "Flood victims received aid."
+     "fact": "Rarotongan (Cook Islands Maori) (1965) is official here."
     },
     {
-     "code": "SLE",
-     "name": "Sierra Leone",
+     "code": "MAC",
+     "name": "Macau",
      "commonness": 1,
      "gem": true,
-     "fact": "Civil war refugees received aid."
+     "fact": "Chinese (1965) is official here."
+    },
+    {
+     "code": "PRK",
+     "name": "North Korea",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Korean (1967) is official here."
     }
    ]
   }

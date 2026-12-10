@@ -4,28 +4,270 @@
   {
    "id": "pioneer-pacific-preaching-before-1900",
    "bank": "pioneer",
-   "display_text": "Pin an Oceania country or territory (Hawaii counts as USA) where Latter-day Saint missionaries preached before 1900.",
-   "text_original": "Before 1900, Latter-day Saint missionaries had preached in only a handful of Pacific island lands and Australia. Pin a country or territory where, according to the Church Global Histories, they preached before 1900.",
-   "accepts": "country_or_territory",
-   "topic": "missionary work",
-   "era": "1844-1899",
-   "citation": "Global Histories chronologies (Pacific)",
+   "display_text": "Pin a country outside the Americas where an apostle was born.",
+   "text_original": "Pin a country outside the Americas where an apostle was born.",
+   "accepts": "country",
+   "topic": "apostles",
+   "era": "1808 to today",
+   "citation": "Wikipedia list of Quorum of the Twelve members and their biographies; Church leader bios",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/american-samoa/as-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cook-islands/ck-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_Quorum_of_the_Twelve_Apostles_(LDS_Church)",
+    "https://www.churchofjesuschrist.org/learn/dieter-f-uchtdorf?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/patrick-kearon?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/gerald-j-causse?lang=eng",
+    "https://en.wikipedia.org/wiki/John_A._Widtsoe",
+    "https://en.wikipedia.org/wiki/Charles_A._Callis",
+    "https://en.wikipedia.org/wiki/Anthon_H._Lund",
+    "https://en.wikipedia.org/wiki/John_Taylor_(Mormon_prophet)"
    ],
    "difficulty": 2,
-   "note": "USA is scored for Hawaii. Fiji's first known member arrived in 1924, so Fiji is not scored.",
-   "summary": "The Church reached the Pacific early: Addison Pratt landed in the Austral Islands in 1844, missionaries reached Hawaii in 1850 and New Zealand in 1854. Hawaiian missionaries carried the gospel to Samoa in 1863, and Tonga opened in 1891. Fiji, Guam and the Micronesian islands came only in the 20th century.",
+   "note": "Uchtdorf was born in Ostrava, now Czechia, not Germany. Any apostle ever; as of 26 Oct 2026.",
+   "summary": "Eleven apostles were born in Europe, across six countries. England supplies most of them, from John Taylor in the 1800s to Patrick Kearon, called in 2023. No apostle has yet been born in Asia, Africa or Oceania.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "IRL"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "John Taylor, George Q. Cannon, Penrose, Talmage, Teasdale and Patrick Kearon were born in England."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Dieter F. Uchtdorf was born in Ostrava in 1940, then in Czechoslovakia."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Anthon H. Lund was born in Aalborg in 1844."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Gerald Causse was born in Bordeaux in 1963 and joined the Twelve in 2025."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 2,
+     "gem": false,
+     "fact": "John A. Widtsoe was born on the island of Froya in 1872."
+    },
+    {
+     "code": "IRL",
+     "name": "Ireland",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Charles A. Callis was born in Dublin in 1865 and became an apostle in 1933."
+    }
+   ]
+  },
+  {
+   "id": "nt-country-names-in-kjv",
+   "bank": "nt",
+   "display_text": "Pin a country outside the Americas whose first temple was dedicated in the 2000s.",
+   "text_original": "Pin a country outside the Americas whose first temple was dedicated in the 2000s.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "2000s, outside the Americas",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated.",
+   "summary": "First temples outside the Americas in the 2000s reached West Africa, Europe and Fiji. 6 places fit, with first dedications from Jun 2000 to Oct 2006.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "FJI"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Accra Ghana Temple, dedicated Jan 2004."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Aba Nigeria Temple, dedicated Aug 2005."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Suva Fiji Temple, dedicated Jun 2000."
+    }
+   ]
+  },
+  {
+   "id": "pioneer-postwar-servicemember-pioneers",
+   "bank": "pioneer",
+   "display_text": "Pin a present-day country holding a nation Jeremiah warned of God's judgment.",
+   "text_original": "Pin a present-day country holding a nation Jeremiah warned of God's judgment.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Prophets",
+   "citation": "Jeremiah 25, 46-51",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/25?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/49?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/51?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": "Cush scores along the Nile south of Egypt.",
+   "summary": "Jeremiah's oracles name nations from Egypt and Babylon to Elam, Ammon, Edom and Kedar. Thirteen present-day countries hold places and peoples he warned, with the far edges reaching Cush, Put, Lydia and Ararat.",
    "stamp": null,
    "gems": [
-    "COK"
+    "LBY"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Jeremiah 46 foretells Nebuchadnezzar's blow against Pharaoh Necho."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Babylon is the target of Jeremiah 50-51."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Ashkelon is among the Philistine cities struck (Jeremiah 47:5)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Moab, Ammon and Edom are warned (Jeremiah 48-49)."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tyre and Zidon drink the cup of wrath (Jeremiah 25:22)."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Gaza faces destruction (Jeremiah 47:5)."
+    },
+    {
+     "code": "IRN",
+     "name": "Iran",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Elam's bow is broken (Jeremiah 49:34-39)."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kedar, Dedan and Tema in northwest Arabia are warned (Jeremiah 25:23, 49:28)."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Ethiopians (Cush) march in Necho's army (Jeremiah 46:9)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Damascus and Hamath lose heart (Jeremiah 49:23-27)."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Lydians who bend the bow fight in Necho's army (Jeremiah 46:9)."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 1,
+     "gem": true,
+     "fact": "The Libyans (Put) carry the shield for Egypt (Jeremiah 46:9)."
+    }
+   ]
+  },
+  {
+   "id": "temples-single-land-neighbour",
+   "bank": "temples",
+   "display_text": "Pin a country or territory in Oceania with more than 10,000 Church members.",
+   "text_original": "Pin a country or territory in Oceania with more than 10,000 Church members.",
+   "accepts": "country_or_territory",
+   "topic": "membership",
+   "era": "more than 10,000 members",
+   "citation": "Church Newsroom country statistics, year-end 2025",
+   "source_urls": [
+    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Year-end 2025 figures. American Samoa and French Polynesia are territories.",
+   "summary": "Ten lands in Oceania have more than 10,000 members, from Australia at 165,272 to Vanuatu at 14,042.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "KIR",
+    "VUT"
    ],
    "gem_forced": false,
    "answers": [
@@ -34,377 +276,137 @@
      "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "Ordained convert William Barratt reached Adelaide in 1840 and baptized the first Australian in 1842."
+     "fact": "165,272 members at year-end 2025."
     },
     {
      "code": "NZL",
      "name": "New Zealand",
      "commonness": 4,
      "gem": false,
-     "fact": "Augustus Farnham and William Cooke reached Auckland in October 1854."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Addison Pratt arrived at Tubuai in the Austral Islands in April 1844."
+     "fact": "121,000 members at year-end 2025."
     },
     {
      "code": "TON",
      "name": "Tonga",
      "commonness": 3,
      "gem": false,
-     "fact": "First Church meeting held at Pea, Tongatapu, in August 1891."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Hawaii: first missionaries arrived in 1850; 50th anniversary marked in 1900."
+     "fact": "70,000 members at year-end 2025."
     },
     {
      "code": "WSM",
      "name": "Samoa",
      "commonness": 3,
      "gem": false,
-     "fact": "Samoan Mission opened 1888; Ifopa baptized on Upolu in 1889."
+     "fact": "91,000 members at year-end 2025."
     },
     {
      "code": "ASM",
      "name": "American Samoa",
      "commonness": 2,
      "gem": false,
-     "fact": "Kimo Pelio and Samuela Manoa preached on Aunuu from 1863; Deans arrived 1888."
+     "fact": "17,646 members at year-end 2025."
     },
     {
-     "code": "COK",
-     "name": "Cook Islands",
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "24,847 members at year-end 2025."
+    },
+    {
+     "code": "PNG",
+     "name": "Papua New Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "47,000 members at year-end 2025."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "30,350 members at year-end 2025."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
      "commonness": 1,
      "gem": true,
-     "fact": "Missionaries made occasional visits, as at Mangaia, between 1845 and 1899."
-    }
-   ]
-  },
-  {
-   "id": "nt-country-names-in-kjv",
-   "bank": "nt",
-   "display_text": "Pin a country whose modern name, or its main word, appears as a land, river or people in the King James New Testament",
-   "text_original": "A present-day country whose name, or the main word of it, is spelled as a land, river or people in the King James New Testament",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "New Testament",
-   "citation": "Matthew 2:13, 20; 3:6; 4:24; Acts 2:10-11; 4:36; 8:27; 16:9; 20:2; 27:1; Romans 15:24; Galatians 1:17",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "This prompt is about the name only, so Malta (Melita) and Romania (Romans) do not count.",
-   "summary": "A dozen modern countries carry a name the King James New Testament already uses. Egypt, Israel, Syria, Greece, Italy and Cyprus are familiar, and the nation of Jordan takes its name from the river. Arabia, Macedonia, the Ethiopians, Libya and Spain also appear, the last as the place Paul hoped to reach after Rome.",
-   "stamp": null,
-   "gems": [
-    "ESP",
-    "LBY"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Joseph was told to flee into Egypt (Matthew 2:13)."
+     "fact": "23,585 members at year-end 2025."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Joseph was told to go into the land of Israel (Matthew 2:20)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Paul came into Greece and stayed three months (Acts 20:2-3)."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
-     "gem": false,
-     "fact": "It was determined that Paul should sail into Italy (Acts 27:1)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Jesus' fame went throughout all Syria (Matthew 4:24)."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Barnabas was a Levite of the country of Cyprus (Acts 4:36)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "John baptized in Jordan; the country takes its name from the river (Matthew 3:6)."
-    },
-    {
-     "code": "ETH",
-     "name": "Ethiopia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Philip met a eunuch of great authority under Candace, queen of the Ethiopians (Acts 8:27)."
-    },
-    {
-     "code": "MKD",
-     "name": "North Macedonia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Paul saw a man of Macedonia in a vision (Acts 16:9)."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Paul went into Arabia after his conversion; Arabians heard at Pentecost (Galatians 1:17; Acts 2:11)."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "VUT",
+     "name": "Vanuatu",
      "commonness": 1,
      "gem": true,
-     "fact": "Paul hoped to visit the Romans whenever he took his journey into Spain (Romans 15:24)."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Pentecost pilgrims came from the parts of Libya about Cyrene (Acts 2:10)."
-    }
-   ]
-  },
-  {
-   "id": "pioneer-postwar-servicemember-pioneers",
-   "bank": "pioneer",
-   "display_text": "Pin one of the 5 Asian countries Church History Topics names where servicemembers helped introduce the Church after World War II.",
-   "text_original": "After World War II, Latter-day Saint servicemembers helped introduce or reestablish the Church in Asian countries where they were stationed. Pin one of the countries Church History Topics names.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1945-1970",
-   "citation": "Church History Topics: Globalization; Growth of Missionary Work",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/topics/globalization?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/topics/growth-of-missionary-work?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Church History Topics credits American Latter-day Saint servicemembers stationed abroad after World War II with helping introduce or reestablish the Church, especially in Japan, Korea, the Philippines, Vietnam and Thailand. Their servicemen's groups often grew into the first local branches.",
-   "stamp": null,
-   "gems": [
-    "THA",
-    "VNM"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Named; servicemembers met in postwar Japan (Saints vol. 3 ch. 31)."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Named; Korean War servicemen helped plant the Church."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Named; servicemen met in the Philippines after the war."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Named among countries where servicemembers helped establish the Church."
-    },
-    {
-     "code": "VNM",
-     "name": "Vietnam",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Named; servicemember groups met there during the Vietnam War."
-    }
-   ]
-  },
-  {
-   "id": "temples-single-land-neighbour",
-   "bank": "temples",
-   "display_text": "Pin a country with exactly one land neighbour (Hans Island aside) and a dedicated temple (as of October 2026).",
-   "text_original": "A country with a land border with exactly one other country, leaving aside Hans Island (split between Canada and Greenland in 2022), and at least one dedicated temple (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1923-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_number_of_land_borders"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Seven countries with a single land neighbour have a dedicated temple: Canada, the United Kingdom, South Korea, Denmark, Portugal, the Dominican Republic and Haiti. Ireland and Papua New Guinea also have one neighbour each but their temples are still announced or under construction. Island nations with no land border do not count.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "DOM",
-    "HTI"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Borders only the United States, apart from Hans Island shared with Greenland since 2022; nine dedicated temples."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Land border only with Ireland; London and Preston temples."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Denmark proper borders only Germany (Greenland meets Canada on Hans Island); Copenhagen temple 2004."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Borders only North Korea; Seoul Korea Temple 1985."
-    },
-    {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Borders only Spain; Lisbon Portugal Temple 2019."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Borders only Haiti; Santo Domingo temple 2000."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Borders only the Dominican Republic; Port-au-Prince temple 2019."
+     "fact": "14,042 members at year-end 2025."
     }
    ]
   },
   {
    "id": "bible-valleys-and-plains",
    "bank": "bible",
-   "display_text": "Pin a country that holds a valley or a plain named in the Bible.",
-   "text_original": "A present-day country that holds a valley or plain named in the Bible",
+   "display_text": "Pin a South Asian country whose official language has a Book of Mormon.",
+   "text_original": "Pin a South Asian country whose official language has a Book of Mormon.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Genesis 11:2; Numbers 13:23; 21:12; 22:1; Joshua 7:24; 11:17; 1 Samuel 17:2; Hosea 1:5; Jeremiah 7:31; Isaiah 35:2; Daniel 3:1",
+   "topic": "scripture translation",
+   "era": "1830 to 2017",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/35?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/3?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 3,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Valleys and plains frame the Bible's stories. Israel's own land holds Jezreel, Elah where David fought Goliath, Hinnom beside Jerusalem and the plain of Sharon. Across the Jordan lie the plains of Moab where Israel camped before crossing (Numbers 22:1), in Iraq the plain of Shinar and the plain of Dura, and in Lebanon the valley under Hermon that Joshua reached (Joshua 11:17).",
+   "difficulty": 2,
+   "note": "Afghanistan scores through Persian (Dari). Bhutan (Dzongkha) and the Maldives (Dhivehi) have no Book of Mormon language.",
+   "summary": "India (Hindi, 1982), Pakistan (Urdu, 1988), Bangladesh (Bengali, 1985), Sri Lanka (Sinhala and Tamil), Nepal (Nepali, 2017) and Afghanistan (Persian, whose Dari form is official) all have an official language with a Book of Mormon. Bhutan and the Maldives do not.",
    "stamp": null,
    "gems": [
-    "LBN"
+    "AFG"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "IND",
+     "name": "India",
      "commonness": 5,
      "gem": false,
-     "fact": "The valley of Jezreel, the valley of Elah, the valley of Hinnom and the plain of Sharon are all in Israel (Hosea 1:5; 1 Samuel 17:2; Jeremiah 7:31; Isaiah 35:2)."
+     "fact": "English (1830) and Hindi (1982) are official here."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) and Urdu (selections 1988) are official here."
+    },
+    {
+     "code": "BGD",
+     "name": "Bangladesh",
      "commonness": 3,
      "gem": false,
-     "fact": "Babel rose on a plain in the land of Shinar, and Nebuchadnezzar set his image in the plain of Dura (Genesis 11:2; Daniel 3:1)."
+     "fact": "Bengali (selections 1985) is official here."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "LKA",
+     "name": "Sri Lanka",
      "commonness": 3,
      "gem": false,
-     "fact": "Israel camped in the plains of Moab and crossed the valley of Zered (Numbers 22:1; 21:12)."
+     "fact": "Tamil (selections 1982) and Sinhala (selections 1983) are official here."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 3,
+     "code": "NPL",
+     "name": "Nepal",
+     "commonness": 2,
      "gem": false,
-     "fact": "Achan was stoned in the valley of Achor near Jericho, and the spies' grapes came from the valley of Eshcol by Hebron (Joshua 7:24; Numbers 13:23)."
+     "fact": "Nepali (2017) is official here."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "AFG",
+     "name": "Afghanistan",
      "commonness": 1,
      "gem": true,
-     "fact": "Joshua's conquest reached the valley of Lebanon under Mount Hermon, the Beqaa (Joshua 11:17)."
+     "fact": "Persian (Dari) is official here; Persian got selections in 1983."
     }
    ]
   }

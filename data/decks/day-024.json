@@ -2,539 +2,446 @@
  "day": 24,
  "prompts": [
   {
-   "id": "temples-pacific-coast-americas",
-   "bank": "temples",
-   "display_text": "Pin a country in the Americas with a Pacific coastline and at least one dedicated temple (as of October 2026).",
-   "text_original": "A country in the Americas with a Pacific Ocean coastline and at least one dedicated temple (as of October 2026).",
-   "accepts": "country",
+   "id": "ot-daniel-lands",
+   "bank": "ot",
+   "display_text": "Pin a North American country or territory whose first temple was dedicated this century.",
+   "text_original": "Pin a North American country or territory whose first temple was dedicated this century.",
+   "accepts": "country_or_territory",
    "topic": "temples",
-   "era": "1923-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
+   "era": "this century",
+   "citation": "Church temples chronology, first dedicated temple per country (as of 26 Oct 2026)",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://en.wikipedia.org/wiki/Pacific_Ocean"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Thirteen Pacific-coast countries of the Americas have a dedicated temple, from Canada and the United States down through Mexico, Central America, Colombia, Ecuador, Peru and Chile. Honduras is the trick answer: its short Pacific shore on the Gulf of Fonseca is easy to forget. Belize and the Caribbean islands have no Pacific coast.",
+   "difficulty": 2,
+   "note": "Central America and the Caribbean count as North America. Mexico's first was 1983.",
+   "summary": "Counts the first temple ever dedicated in each country, with rededications ignored. 8 places fit this prompt, from Costa Rica to Nicaragua.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "HND"
+    "HTI",
+    "NIC"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Fourteen dedicated temples."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Pacific coast from California to Alaska; most temples of any country."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 4,
      "gem": false,
-     "fact": "Vancouver British Columbia Temple 2010 on the Pacific."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Santiago, Concepción, Antofagasta."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Lima and three more."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Pacific and Caribbean coasts; Bogotá and Barranquilla."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guayaquil 1999 and Quito 2022."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guatemala City, Quetzaltenango, Cobán, Miraflores."
+     "fact": "Santo Domingo Dominican Republic Temple, dedicated 2000, was its first."
     },
     {
      "code": "CRI",
      "name": "Costa Rica",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "San José Costa Rica Temple 2000."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Managua Nicaragua Temple October 2026."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Panama City Panama Temple 2008."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Salvador El Salvador Temple 2011."
+     "fact": "San Jose Costa Rica Temple, dedicated 2000, was its first."
     },
     {
      "code": "HND",
      "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple, dedicated 2013, was its first."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple, dedicated 2008, was its first."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple, dedicated 2011, was its first."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Juan Puerto Rico Temple, dedicated 2023, was its first."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 1,
      "gem": true,
-     "fact": "Honduras touches the Pacific at the Gulf of Fonseca; Tegucigalpa and San Pedro Sula temples."
+     "fact": "Port-au-Prince Haiti Temple, dedicated 2019, was its first."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Managua Nicaragua Temple, dedicated 2026, was its first."
     }
    ]
   },
   {
    "id": "nt-revelation-places",
    "bank": "nt",
-   "display_text": "Pin a country holding a place, city or river named in the book of Revelation",
-   "text_original": "A present-day country holding a place, city or river named in the book of Revelation",
+   "display_text": "Pin a South American country with more than 20 Church stakes.",
+   "text_original": "Pin a South American country with more than 20 Church stakes.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "New Testament",
-   "citation": "Revelation 1:9-11; 9:14; 11:8; 16:12-16",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/armageddon?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/patmos?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/euphrates?lang=eng"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/chile?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/argentina?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": "The Euphrates also rises in Turkey, which is already accepted.",
-   "summary": "John wrote Revelation on Patmos, a Greek island, to seven churches in western Turkey. The book names the great river Euphrates, which flows through Turkey, Syria and Iraq, and Armageddon, the mount of Megiddo in Israel. It also calls the wicked city spiritually Sodom and Egypt.",
-   "stamp": null,
+   "note": "Stake counts at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Eight South American countries have more than 20 stakes. 8 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "EGY"
+    "VEN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "The seven churches, from Ephesus to Laodicea, were in the province of Asia in western Turkey (Revelation 1:11)."
+     "fact": "289 stakes, 1,573,360 members, year-end 2025."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "John received the revelation on the isle of Patmos (Revelation 1:9)."
+     "fact": "80 stakes, 506,000 members, year-end 2025."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Armageddon is Har Megiddo, the mount of Megiddo in northern Israel (Revelation 16:16; Bible Dictionary)."
+     "fact": "81 stakes, 624,203 members, year-end 2025."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "118 stakes, 668,000 members, year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "The Euphrates and the site of Babylon are in Iraq (Revelation 9:14; 16:12; 14:8)."
+     "fact": "33 stakes, 236,000 members, year-end 2025."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
      "gem": false,
-     "fact": "The great river Euphrates flows across Syria (Revelation 9:14; 16:12)."
+     "fact": "32 stakes, 223,090 members, year-end 2025."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "44 stakes, 279,046 members, year-end 2025."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
      "commonness": 1,
      "gem": true,
-     "fact": "The great city is spiritually called Sodom and Egypt (Revelation 11:8)."
+     "fact": "33 stakes, 179,389 members, year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "temples-pacific-coast-americas",
+   "bank": "temples",
+   "display_text": "Pin a country or territory where Chinese or Burmese, Book of Mormon languages, is official.",
+   "text_original": "Pin a country or territory where Chinese or Burmese, Book of Mormon languages, is official.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1960s and 2010s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Chinese got a Book of Mormon in 1965, Burmese in 2019. Hong Kong and Macau are territories.",
+   "summary": "Chinese got a Book of Mormon in 1965 and Burmese in 2019, and both belong to the Sino-Tibetan family. Chinese is official in China, Taiwan, Singapore, Hong Kong and Macau; Burmese is official in Myanmar.",
+   "stamp": null,
+   "gems": [
+    "MMR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "CHN",
+     "name": "People's Republic of China",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Chinese (1965) and Chinese (Simplified) (1983) is official here."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Chinese (1965) and Chinese (Simplified) (1983) is official here."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Chinese (1965) is official here."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Chinese (1965) is official here."
+    },
+    {
+     "code": "MAC",
+     "name": "Macau",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Chinese (1965) is official here."
+    },
+    {
+     "code": "MMR",
+     "name": "Myanmar",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Burmese (2019) is official here."
     }
    ]
   },
   {
    "id": "global-stake-under-five-thousand-members",
    "bank": "global",
-   "display_text": "Pin a country or territory with a Church stake but fewer than 5,000 members as of October 2026.",
-   "text_original": "A country or territory that has at least one stake even though the Church counts fewer than 5,000 members there (as of October 2026, year-end 2025 figures).",
-   "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/austria?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/denmark?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/ireland?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/norway?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/singapore?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/albania?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/trinidad-and-tobago?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cameroon?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/bahrain?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/czech-republic?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/guam?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/new-caledonia?lang=eng",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/united-arab-emirates"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "A stake normally needs a few thousand members, so countries with stakes but under 5,000 members are rare. They include Austria, Ireland, Denmark, Norway, Singapore, Albania, the Czech Republic, Cameroon, Trinidad and Tobago, Guam, New Caledonia and the United Arab Emirates. Bahrain is the extreme case: its stake gathers members from across the Gulf, so the country itself counts only 231.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "ARE",
-    "BHR",
-    "NCL"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "AUT",
-     "name": "Austria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "2 stakes; 4,753 members."
-    },
-    {
-     "code": "IRL",
-     "name": "Ireland",
-     "commonness": 4,
-     "gem": false,
-     "fact": "1 stake; 4,923 members."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2 stakes; 4,426 members."
-    },
-    {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2 stakes; 4,547 members."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1 stake; 3,262 members."
-    },
-    {
-     "code": "ALB",
-     "name": "Albania",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake; 3,285 members."
-    },
-    {
-     "code": "CMR",
-     "name": "Cameroon",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake; 3,673 members."
-    },
-    {
-     "code": "CZE",
-     "name": "Czech Republic",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake; 2,628 members."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake; 2,768 members."
-    },
-    {
-     "code": "TTO",
-     "name": "Trinidad and Tobago",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake; 3,458 members."
-    },
-    {
-     "code": "ARE",
-     "name": "United Arab Emirates",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake; 2,002 members."
-    },
-    {
-     "code": "BHR",
-     "name": "Bahrain",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake; 231 members, the smallest membership with a stake."
-    },
-    {
-     "code": "NCL",
-     "name": "New Caledonia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake; 2,585 members."
-    }
-   ]
-  },
-  {
-   "id": "ot-daniel-lands",
-   "bank": "ot",
-   "display_text": "Pin a country holding a land or people named in the book of Daniel, from Babylon to Grecia",
-   "text_original": "A present-day country holding a land, city or people named in the book of Daniel (Babylon, Shushan by the river Ulai, Media and Persia, Grecia, Egypt, the Libyans and the people of Cush, the Nile land south of Egypt, Edom, Moab and Ammon, the ships of Chittim, and the glorious land)",
+   "display_text": "Pin a country with more than one temple and more than 50 million people.",
+   "text_original": "Pin a country with more than one temple and more than 50 million people.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Daniel 1-11",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and dependencies by population",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/6?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/chittim?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/ethiopia?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/libya?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
    ],
    "difficulty": 2,
-   "note": "Bible Ethiopia (Cush) lay mostly in today's Sudan, reaching into southern Egypt, so Sudan counts for Daniel 11:43.",
-   "summary": "Daniel was taken captive to Babylon, served under Babylonian and Persian kings, and saw visions at Shushan. His visions trace Media and Persia, Grecia, and the long struggle of the kings of the north and south, which touches Egypt, Libya, Ethiopia, Edom, Moab, Ammon and the ships of Chittim (Dan 1-11).",
-   "stamp": null,
+   "note": "Dedicated temples as of 26 Oct 2026. Populations from Wikipedia.",
+   "summary": "Nine large countries have both more than 50 million people and more than one temple. Every answer has a dedicated temple as of 26 Oct 2026; 9 fit, and Colombia is the rarest pick (Bogotá Colombia Temple, 1999).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CYP",
-    "SDN"
+    "COL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "Daniel was carried to Babylon in the land of Shinar (Dan 1:1-2)."
+     "fact": "St. George Utah and Logan Utah temples (first 1877). About 342 million people."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "The king of the south of Daniel 11 rules Egypt (Dan 11:8, 42)."
+     "fact": "São Paulo Brazil and Recife Brazil temples (first 1978). About 214 million people."
     },
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 4,
      "gem": false,
-     "fact": "Daniel saw his vision at Shushan by the river of Ulai, and the ram stood for the kings of Media and Persia (Dan 8:2, 20)."
+     "fact": "Mexico City Mexico and Colonia Juárez Chihuahua Mexico temples (first 1983). About 131 million people."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Daniel prayed toward Jerusalem, and the king of the north enters the glorious land (Dan 6:10; 11:41)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 3,
      "gem": false,
-     "fact": "The rough goat is the king of Grecia (Dan 8:21)."
+     "fact": "London England and Preston England temples (first 1958). About 68 million people."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "JPN",
+     "name": "Japan",
      "commonness": 3,
      "gem": false,
-     "fact": "Edom, Moab and the chief of the children of Ammon escape out of his hand (Dan 11:41)."
+     "fact": "Tokyo Japan and Fukuoka Japan temples (first 1980). About 122 million people."
     },
     {
-     "code": "LBY",
-     "name": "Libya",
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Manila Philippines and Cebu City Philippines temples (first 1984). About 115 million people."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 2,
      "gem": false,
-     "fact": "The Libyans shall be at his steps (Dan 11:43)."
+     "fact": "Freiberg Germany and Frankfurt Germany temples (first 1985). About 83 million people."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 2,
      "gem": false,
-     "fact": "The king of the north stands in the glorious land and plants his palace in the glorious holy mountain; that land includes the hill country now in the West Bank (Dan 11:16, 41, 45)."
+     "fact": "Johannesburg South Africa and Durban South Africa temples (first 1985). About 64 million people."
     },
     {
-     "code": "CYP",
-     "name": "Cyprus",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 1,
      "gem": true,
-     "fact": "The ships of Chittim come against the king of the north (Dan 11:30); Chittim is Cyprus."
-    },
-    {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Ethiopians shall be at his steps (Dan 11:43); Bible Ethiopia (Cush) was the Nile land south of Egypt."
+     "fact": "Bogotá Colombia and Barranquilla Colombia temples (first 1999). About 53 million people."
     }
    ]
   },
   {
    "id": "pioneer-pacific-island-dedications-1947-98",
    "bank": "pioneer",
-   "display_text": "Pin a Pacific island country or territory dedicated for the preaching of the gospel between 1947 and 1998.",
-   "text_original": "A Pacific island country or territory dedicated for the preaching of the gospel between 1947 and 1998.",
-   "accepts": "country_or_territory",
-   "topic": "missionary work",
-   "era": "1947-1998",
-   "citation": "Global Histories chronologies: Cook Islands, Guam, Kiribati, Papua New Guinea, French Polynesia, Fiji; RSC (New Caledonia); Newsroom (Solomon Islands); Ensign Nov 1996 (Nauru, Tuvalu, Vanuatu, Wallis and Futuna)",
+   "display_text": "Pin a European country that got its first stake before 1990.",
+   "text_original": "Pin a European country that got its first stake before 1990.",
+   "accepts": "country",
+   "topic": "church growth",
+   "era": "before 1990",
+   "citation": "Church News first stakes list; Ensign 1977; Wikipedia country articles",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cook-islands/ck-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guam/gu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/kiribati/ki-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/papua-new-guinea/pg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/fiji/fj-chronology?lang=eng",
-    "https://rsc.byu.edu/pioneers-pacific/upon-rock-latter-day-saint-church-new-caledonia",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/solomon-islands",
-    "https://www.churchofjesuschrist.org/study/ensign/1996/11/news-of-the-church/first-stake-in-kiribati-formed-islands-dedicated?lang=eng"
+    "https://www.thechurchnews.com/2010/2/11/23228851/first-stakes/",
+    "https://www.churchofjesuschrist.org/study/ensign/1977/08/news-of-the-church/twenty-three-new-stakes-honduras-norway-and-venezuela-get-first-stake",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Belgium",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Spain",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Portugal"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Dedicatory prayers followed the Church across the Pacific long after the first Polynesian missions: the Cook Islands in 1947, Guam in 1955, New Caledonia in 1968, Kiribati in 1975, Papua New Guinea in 1983, the Solomon Islands in 1987, French Polynesia (rededicated) in 1994, six island groups by L. Tom Perry in 1996, and Fiji in 1998. Tonga, Samoa and New Zealand had been mission fields since the 1800s.",
-   "stamp": null,
+   "note": "Stakes as of 26 Oct 2026. First stake means the first one organized in that country. Italy is 1981 per Church News.",
+   "summary": "Europe's first stakes began in Great Britain, Germany, the Netherlands and Switzerland in 1960 and 1961. Scandinavia, France and Belgium followed in the 1970s and southern Europe and Austria in the early 1980s.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "COK",
-    "NCL",
-    "NRU",
-    "SLB",
-    "TUV",
-    "VUT",
-    "WLF"
+    "BEL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Manchester Stake, 1960."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "L. Tom Perry offered the dedicatory prayer for Fiji in Suva on June 17, 1998."
+     "fact": "Berlin Stake, 1961."
     },
     {
-     "code": "PNG",
-     "name": "Papua New Guinea",
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paris Stake, 1975."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 3,
      "gem": false,
-     "fact": "L. Tom Perry dedicated Papua New Guinea in Port Moresby on April 14, 1983."
+     "fact": "Zurich Stake, 1961."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "Russell M. Nelson rededicated French Polynesia on May 8, 1994, for the 150th anniversary of the Church there."
+     "fact": "Copenhagen Stake, 1974."
     },
     {
-     "code": "GUM",
-     "name": "Guam",
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Madrid Spain Stake, 14 Mar 1982."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Milan Italy Stake, 1981."
+    },
+    {
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 2,
      "gem": false,
-     "fact": "Joseph Fielding Smith offered a dedicatory prayer on Guam on August 25, 1955."
+     "fact": "Vienna Stake, 1980."
     },
     {
-     "code": "KIR",
-     "name": "Kiribati",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 2,
      "gem": false,
-     "fact": "Dedicated by mission president Kenneth M. Palmer on October 20, 1975 and rededicated by L. Tom Perry in 1996."
+     "fact": "Helsinki Stake, 1977."
     },
     {
-     "code": "COK",
-     "name": "Cook Islands",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Matthew Cowley dedicated the Cook Islands for the preaching of the gospel on July 1, 1947."
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Hague Stake, 1961."
     },
     {
-     "code": "NCL",
-     "name": "New Caledonia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Thomas S. Monson dedicated New Caledonia from Mount Coffyn above Noumea on May 2, 1968."
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Oslo Stake, 22 May 1977."
     },
     {
-     "code": "NRU",
-     "name": "Nauru",
-     "commonness": 1,
-     "gem": true,
-     "fact": "L. Tom Perry dedicated Nauru for the preaching of the gospel on August 10, 1996."
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Lisbon Stake, 10 Jun 1981."
     },
     {
-     "code": "SLB",
-     "name": "Solomon Islands",
-     "commonness": 1,
-     "gem": true,
-     "fact": "James E. Faust dedicated the Solomon Islands for the preaching of the gospel on March 10, 1987."
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Stockholm Stake, 1975."
     },
     {
-     "code": "TUV",
-     "name": "Tuvalu",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 1,
      "gem": true,
-     "fact": "L. Tom Perry dedicated Tuvalu for the preaching of the gospel on August 10, 1996."
-    },
-    {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 1,
-     "gem": true,
-     "fact": "L. Tom Perry dedicated Vanuatu, with Kiribati, Nauru, Tuvalu, Tokelau and Wallis and Futuna, on August 10, 1996."
-    },
-    {
-     "code": "WLF",
-     "name": "Wallis and Futuna",
-     "commonness": 1,
-     "gem": true,
-     "fact": "L. Tom Perry dedicated Wallis and Futuna for the preaching of the gospel on August 10, 1996."
+     "fact": "Brussels stake, 1977."
     }
    ]
   }

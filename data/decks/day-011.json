@@ -4,498 +4,479 @@
   {
    "id": "temples-south-america-dedicated",
    "bank": "draft",
-   "display_text": "Pin a South American country with a dedicated temple.",
-   "text_original": "Pin a South American country with at least one dedicated temple (as of October 2026).",
+   "display_text": "Pin an island nation with more than 10,000 Church members.",
+   "text_original": "Pin an island nation with more than 10,000 Church members.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1978-2026",
-   "citation": "temple list, 26 Oct 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/List_of_island_countries",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": "Only Guyana and Suriname lack one.",
-   "summary": "South America's first temple was dedicated in Sao Paulo, Brazil, in 1978. By 2002 ten South American countries had one, the last of them Asuncion, Paraguay. As of October 2026, only Guyana and Suriname lack a temple.",
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "After the big islands, think of Pacific island chains and the Caribbean, then Madagascar and Cape Verde. This test fits 15 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PRY",
-    "URY",
-    "VEN"
+    "VUT"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "PHL",
+     "name": "Philippines",
      "commonness": 5,
      "gem": false,
-     "fact": "Sao Paulo, 1978, South America's first."
+     "fact": "Island nation: 141 stakes, 905,082 members."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 4,
      "gem": false,
-     "fact": "Buenos Aires, 1986."
+     "fact": "Island nation: 22 stakes, 156,358 members."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 4,
      "gem": false,
-     "fact": "Santiago, 1983."
+     "fact": "Island nation: 41 stakes, 190,066 members."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Lima, 1986."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "JPN",
+     "name": "Japan",
      "commonness": 3,
      "gem": false,
-     "fact": "Cochabamba, 2000."
+     "fact": "Island nation: 22 stakes, 132,000 members."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "NZL",
+     "name": "New Zealand",
      "commonness": 3,
      "gem": false,
-     "fact": "Bogota, 1999."
+     "fact": "Island nation: 28 stakes, 121,000 members."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "WSM",
+     "name": "Samoa",
      "commonness": 3,
      "gem": false,
-     "fact": "Guayaquil, 1999."
+     "fact": "Island nation: 20 stakes, 91,000 members."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "CPV",
+     "name": "Cape Verde",
      "commonness": 2,
-     "gem": true,
-     "fact": "Asuncion, 2002."
+     "gem": false,
+     "fact": "Island nation: 4 stakes, 18,030 members."
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 2,
-     "gem": true,
-     "fact": "Montevideo, 2001."
+     "gem": false,
+     "fact": "Island nation: 4 stakes, 24,847 members."
     },
     {
-     "code": "VEN",
-     "name": "Venezuela",
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 5 stakes, 27,550 members."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 4 stakes, 23,585 members."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 5 stakes, 20,395 members."
+    },
+    {
+     "code": "PNG",
+     "name": "Papua New Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 6 stakes, 47,000 members."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 21 stakes, 70,000 members."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 16 stakes, 63,425 members."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 1,
      "gem": true,
-     "fact": "Caracas, 2000."
+     "fact": "Island nation: 2 stakes, 14,042 members."
     }
    ]
   },
   {
    "id": "temples-central-america-caribbean",
    "bank": "draft",
-   "display_text": "Pin a Central American or Caribbean country or territory, not Mexico, with a dedicated temple.",
-   "text_original": "Excluding Mexico, pin a Central American or Caribbean country or territory with a dedicated temple (as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1984-2026",
-   "citation": "temple list, 26 Oct 2026",
+   "display_text": "Pin a Latin American country President Kimball visited on his 1977 area conference tour.",
+   "text_original": "Pin a Latin American country President Kimball visited on his 1977 area conference tour.",
+   "accepts": "country",
+   "topic": "church leadership",
+   "era": "1977",
+   "citation": "Newsroom, World Travels of Past Church Presidents",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://newsroom.churchofjesuschrist.org/article/world-travels-of-church-presidents"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Guatemala City got the first temple in Central America in 1984, and Guatemala now has four. Costa Rica and the Dominican Republic followed in 2000, and more have come since, most recently Port-au-Prince (2019), San Juan (2023) and Managua (2026).",
+   "note": "Feb to Mar 1977, per Newsroom's list. Other 1970s Kimball tours (Brazil, Argentina) are separate.",
+   "summary": "In February and March 1977 Spencer W. Kimball travelled through seven Latin American countries, presiding at area conferences from Mexico to Chile. ",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "NIC"
+    "BOL"
    ],
    "gem_forced": false,
    "answers": [
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Four temples; first in 1984."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Santo Domingo, 2000."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Jose, 2000."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tegucigalpa, 2013."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Port-au-Prince, 2019."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Panama City, 2008."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Juan, 2023."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Salvador, 2011."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Managua, 2026."
-    }
-   ]
-  },
-  {
-   "id": "scripture-americas-indigenous-languages",
-   "bank": "scripture",
-   "display_text": "Pin a country where an Indigenous American language with Book of Mormon text is spoken natively.",
-   "text_original": "A country where an Indigenous American language with Book of Mormon text (Aymara, Quechua, Mayan languages, Navajo, Kuna, Guarani...) is spoken natively",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1977-2011",
-   "citation": "Church News translation list",
-   "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/Q%CA%BCeqchi%CA%BC_language",
-    "https://en.wikipedia.org/wiki/Languages_of_Belize",
-    "https://colecciones.icanh.gov.co/articulos/pueblos/GUNADULE.php",
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Since 1977 Book of Mormon text has come out in many Indigenous languages of the Americas. Guatemala has Cakchiquel, Kekchi, Quiche and Mam; Bolivia has Aymara and Quechua; Paraguay has Guarani; and in the United States, Navajo has had selections since 1980.",
-   "stamp": null,
-   "gems": [
-    "ARG",
-    "BLZ",
-    "CHL",
-    "COL"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Cakchiquel, Kekchi, Quiche and Mam all got Book of Mormon text from 1978 to 1983."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Aymara and Bolivian Quechua have Book of Mormon text."
-    },
     {
      "code": "MEX",
      "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico is on Newsroom's list for this tour."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Maya (1983) and Tzotzil (1992) selections serve Mexico's south."
+     "fact": "Chile is on Newsroom's list for this tour."
     },
     {
      "code": "PER",
      "name": "Peru",
      "commonness": 4,
      "gem": false,
-     "fact": "Peruvian Quechua selections came in 1979; Aymara is also spoken there."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Navajo selections came in 1980, with a revised edition in 1998."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Ecuadorian Quichua selections came in 1980 and the full text in 2011."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guarani selections came in 1982 and the full text in 2009."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kuna selections appeared in 1981."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Guarani, with a full 2009 Book of Mormon, is spoken in northeast Argentina."
-    },
-    {
-     "code": "BLZ",
-     "name": "Belize",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Kekchi (Q'eqchi'), with Book of Mormon text, is spoken in southern Belize; Yucatec Maya is also spoken in Belize."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Aymara, with a full 1986 Book of Mormon, is spoken in far northern Chile."
+     "fact": "Peru is on Newsroom's list for this tour."
     },
     {
      "code": "COL",
      "name": "Colombia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Kuna (Guna), with Book of Mormon selections, is spoken natively by the Guna of northwest Colombia."
-    }
-   ]
-  },
-  {
-   "id": "membership-central-america-caribbean-25k",
-   "bank": "draft",
-   "display_text": "Pin a Central American or Caribbean country or territory, not Mexico, with 25,000+ Church members (end of 2025).",
-   "text_original": "Pin a Central American (Guatemala to Panama) or Caribbean country or territory with 25,000 or more Church members (end of 2025).",
-   "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "newsroom country pages, 31 Dec 2025",
-   "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/guatemala",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/honduras",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/dominican-republic",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/el-salvador",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/nicaragua",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/panama",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/costa-rica",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/haiti",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/puerto-rico",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/jamaica",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/belize",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/trinidad-and-tobago"
-   ],
-   "difficulty": 2,
-   "note": "Next below the line: Jamaica (about 7,900), Belize (about 5,700).",
-   "summary": "Guatemala had about 297,000 Church members at the end of 2025, the most in Central America and the Caribbean. Honduras, the Dominican Republic, El Salvador and Nicaragua each had more than 100,000, and Panama, Costa Rica, Haiti and Puerto Rico had 25,000 or more.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "PRI"
-   ],
-   "gem_forced": false,
-   "answers": [
+     "commonness": 3,
+     "gem": false,
+     "fact": "Colombia is on Newsroom's list for this tour."
+    },
     {
      "code": "GTM",
      "name": "Guatemala",
-     "commonness": 5,
-     "gem": false,
-     "fact": "About 297,000 members."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 4,
-     "gem": false,
-     "fact": "About 156,000 members."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 4,
-     "gem": false,
-     "fact": "About 197,000 members."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
      "commonness": 3,
      "gem": false,
-     "fact": "About 132,000 members."
+     "fact": "Guatemala is on Newsroom's list for this tour."
     },
     {
      "code": "CRI",
      "name": "Costa Rica",
      "commonness": 2,
      "gem": false,
-     "fact": "About 58,000 members."
+     "fact": "Costa Rica is on Newsroom's list for this tour."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 27,500 members."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 107,000 members."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 64,000 members."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 1,
      "gem": true,
-     "fact": "About 27,000 members, just over the line."
+     "fact": "Bolivia is on Newsroom's list for this tour."
+    }
+   ]
+  },
+  {
+   "id": "scripture-americas-indigenous-languages",
+   "bank": "scripture",
+   "display_text": "Pin a country where an official Indigenous American language has a Book of Mormon.",
+   "text_original": "Pin a country where an official Indigenous American language has a Book of Mormon.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "all eras",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Navajo is not scored (Navajo Nation only). Bolivia, Peru and Ecuador count through Quechua, Aymara or Kichwa.",
+   "summary": "Quechua and Aymara in the Andes, Guarani in Paraguay and Mayan languages in Guatemala and Mexico all have the Book of Mormon. Ecuador adds Kichwa. Each is official or a national language, so six countries score.",
+   "stamp": null,
+   "gems": [
+    "ECU"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Yucatec Maya (selections 1983) and Tzotzil (selections 1994) are national languages here."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Aymara (selections 1977) and Quechua (Peru) (selections 1979) are official here."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Aymara (selections 1977) and Quechua (Bolivia) (selections 1981) are official here."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Kaqchikel (selections 1978) and Q'eqchi' (selections 1979) are national languages here, among others."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guarani (selections 1982) is official here."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Quichua (Ecuador) (selections 1980) is official for intercultural relations."
+    }
+   ]
+  },
+  {
+   "id": "membership-central-america-caribbean-25k",
+   "bank": "draft",
+   "display_text": "Pin a country or territory whose first temple was dedicated in the 1980s.",
+   "text_original": "Pin a country or territory whose first temple was dedicated in the 1980s.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "1980s",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated.",
+   "summary": "The 1980s brought the Church's first temples across Latin America, Asia, the Pacific and Europe. 16 places fit, with first dedications from Oct 1980 to Jan 1986.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "PYF"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico Temple, dedicated Dec 1983."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sydney Australia Temple, dedicated Sep 1984."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple, dedicated Oct 1980."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines Temple, dedicated Sep 1984."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Buenos Aires Argentina Temple, dedicated Jan 1986."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Santiago Chile Temple, dedicated Sep 1983."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Freiberg Germany Temple, dedicated Jun 1985."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple, dedicated Dec 1984."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Seoul Korea Temple, dedicated Dec 1985."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lima Peru Temple, dedicated Jan 1986."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple, dedicated Aug 1985."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Stockholm Sweden Temple, dedicated Jul 1985."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple, dedicated Nov 1984."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Papeete Tahiti Temple, dedicated Oct 1983."
     }
    ]
   },
   {
    "id": "scripture-translations-1997-2021",
    "bank": "scripture",
-   "display_text": "Pin a European country whose official language first got the Book of Mormon from 1997 to 2021.",
-   "text_original": "A European country where an official language first got the Book of Mormon between 1997 and 2021",
+   "display_text": "Pin a present-day country with a mountain that still goes by its Old Testament title.",
+   "text_original": "Pin a present-day country with a mountain that still goes by its Old Testament title.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1997-2021",
-   "citation": "Church News translation list",
+   "topic": "Bible",
+   "era": "Exodus to exile",
+   "citation": "Exodus 19; Deuteronomy 34:1; Genesis 8:4; 1 Kings 18:19; Psalm 133",
    "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://www.constituteproject.org/constitution/Kosovo_2016",
-    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/8?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=eng"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Between 1997 and 2021 the Book of Mormon reached many languages of eastern and southern Europe, starting with Ukrainian (1997) and Albanian (1999). Estonian, Latvian and Lithuanian all came in 2000, followed by Slovenian (2002), Serbian (2008) and Slovak (2013).",
+   "difficulty": 2,
+   "note": "West Bank and Gaza count as Palestine.",
+   "summary": "Mount Sinai, Nebo, Carmel, Gerizim, Hermon, Lebanon and Ararat are Old Testament mountains still known by those titles.",
    "stamp": null,
    "gems": [
-    "BIH",
-    "MKD",
-    "XKX"
+    "SYR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mount Carmel and Mount Tabor stand in northern Israel."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "The Ukrainian Book of Mormon appeared in 1997."
+     "fact": "Mount Sinai rises in the Sinai Peninsula."
     },
     {
-     "code": "ALB",
-     "name": "Albania",
+     "code": "LBN",
+     "name": "Lebanon",
      "commonness": 3,
      "gem": false,
-     "fact": "The Albanian Book of Mormon appeared in 1999."
+     "fact": "Mount Lebanon and Mount Hermon, Lebanon's cedar highlands."
     },
     {
-     "code": "EST",
-     "name": "Estonia",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 3,
      "gem": false,
-     "fact": "The Estonian Book of Mormon appeared in 2000."
+     "fact": "Mount Gerizim and Mount Ebal overlook Nablus."
     },
     {
-     "code": "LTU",
-     "name": "Lithuania",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Lithuanian Book of Mormon appeared in 2000."
-    },
-    {
-     "code": "LVA",
-     "name": "Latvia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Latvian Book of Mormon appeared in 2000."
-    },
-    {
-     "code": "SRB",
-     "name": "Serbia",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 2,
      "gem": false,
-     "fact": "The Serbian Book of Mormon appeared in 2008."
+     "fact": "Mount Nebo, where Moses saw the land, is in Jordan."
     },
     {
-     "code": "SVK",
-     "name": "Slovakia",
+     "code": "TUR",
+     "name": "Turkey",
      "commonness": 2,
      "gem": false,
-     "fact": "The Slovak Book of Mormon appeared in 2013, eighty years after Czech."
+     "fact": "Mount Ararat, where the ark rested, is in eastern Turkey."
     },
     {
-     "code": "SVN",
-     "name": "Slovenia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Slovenian Book of Mormon appeared in 2002."
-    },
-    {
-     "code": "BIH",
-     "name": "Bosnia and Herzegovina",
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 1,
      "gem": true,
-     "fact": "Serbian, translated 2008, is one of Bosnia's official languages."
-    },
-    {
-     "code": "MKD",
-     "name": "North Macedonia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The full Macedonian Book of Mormon appeared in 2023; Albanian (1999) is also co-official there."
-    },
-    {
-     "code": "XKX",
-     "name": "Kosovo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Albanian (1999) and Serbian (2008) are both official in Kosovo."
+     "fact": "Mount Hermon's slopes and summit ridge reach into Syria."
     }
    ]
   }

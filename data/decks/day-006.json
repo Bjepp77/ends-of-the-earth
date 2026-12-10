@@ -4,388 +4,421 @@
   {
    "id": "temples-pending-europe",
    "bank": "draft",
-   "display_text": "Pin a European country with a temple announced or being built, but none dedicated yet.",
-   "text_original": "Pin a European country with a temple announced or under construction but none dedicated yet (as of October 2026).",
-   "accepts": "country",
+   "display_text": "Pin a country or territory outside the Americas whose first temple came under Hinckley.",
+   "text_original": "Pin a country or territory outside the Americas whose first temple came under Hinckley.",
+   "accepts": "country_or_territory",
    "topic": "temples",
-   "era": "2026",
-   "citation": "temple list, 26 Oct 2026",
+   "era": "While Gordon B. Hinckley led the Church, outside the Americas",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
     "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "As of October 2026, temples were under construction in Vienna, Brussels and Budapest, and announced for Dublin, Oslo and a city in Russia not yet named. Each would be the first temple in its country.",
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Hinckley led the Church from 1995 to 2008.",
+   "summary": "Outside the Americas, Hinckley's years added Europe, Africa, Fiji and Hong Kong. 8 places fit, with first dedications from May 1996 to Oct 2006.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AUT",
-    "BEL",
-    "HUN",
-    "IRL"
+    "NLD"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Madrid Spain Temple, dedicated Mar 1999."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Accra Ghana Temple, dedicated Jan 2004."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 3,
      "gem": false,
-     "fact": "Oslo, announced."
+     "fact": "Aba Nigeria Temple, dedicated Aug 2005."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 3,
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 2,
      "gem": false,
-     "fact": "Announced, city not yet named."
+     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
     },
     {
-     "code": "AUT",
-     "name": "Austria",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 2,
-     "gem": true,
-     "fact": "Vienna, under construction."
+     "gem": false,
+     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 2,
-     "gem": true,
-     "fact": "Brussels, under construction."
+     "gem": false,
+     "fact": "Suva Fiji Temple, dedicated Jun 2000."
     },
     {
-     "code": "HUN",
-     "name": "Hungary",
+     "code": "HKG",
+     "name": "Hong Kong",
      "commonness": 2,
-     "gem": true,
-     "fact": "Budapest, under construction."
+     "gem": false,
+     "fact": "Hong Kong China Temple, dedicated May 1996."
     },
     {
-     "code": "IRL",
-     "name": "Ireland",
-     "commonness": 2,
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 1,
      "gem": true,
-     "fact": "Dublin, announced."
+     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
     }
    ]
   },
   {
    "id": "temples-first-in-1980s",
    "bank": "draft",
-   "display_text": "Pin a country or territory whose first temple was dedicated in the 1980s.",
-   "text_original": "Pin a country or territory whose first temple was dedicated in the 1980s.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1980-1989",
-   "citation": "temple list, 26 Oct 2026",
+   "display_text": "Pin an Asian country with an official Semitic language that has a Book of Mormon.",
+   "text_original": "Pin an Asian country with an official Semitic language that has a Book of Mormon.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The 1980s were a big decade for temple building around the world. Many countries got their first temple, starting with Tokyo, Japan, in 1980 and including Freiberg, then in East Germany, in 1985. By 1986 temples also stood in Lima, Peru, and Buenos Aires, Argentina.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Israel is never scored. Palestine counts via Arabic.",
+   "summary": "Arabic is a Semitic language, and the Book of Mormon in Arabic began in 1980. Twelve Asian countries have it as an official language. Israel's Hebrew is not scored.",
+   "stamp": null,
    "gems": [
-    "PYF"
+    "PSE"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "SAU",
+     "name": "Saudi Arabia",
      "commonness": 5,
      "gem": false,
-     "fact": "Mexico City, 1983."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "ARE",
+     "name": "United Arab Emirates",
      "commonness": 4,
      "gem": false,
-     "fact": "Sydney, 1984."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 4,
      "gem": false,
-     "fact": "Tokyo, 1980."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 4,
      "gem": false,
-     "fact": "Manila, 1984."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Arabic (1980) is official here."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Arabic (1980) is official here."
+    },
+    {
+     "code": "BHR",
+     "name": "Bahrain",
      "commonness": 3,
      "gem": false,
-     "fact": "Buenos Aires, 1986."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "KWT",
+     "name": "Kuwait",
      "commonness": 3,
      "gem": false,
-     "fact": "Santiago, 1983."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "QAT",
+     "name": "Qatar",
      "commonness": 3,
      "gem": false,
-     "fact": "Freiberg, then in East Germany, 1985."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guatemala City, 1984."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Lima, 1986."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Nuku'alofa, 1983."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apia, 1983."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "OMN",
+     "name": "Oman",
      "commonness": 2,
      "gem": false,
-     "fact": "Seoul, 1985."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "YEM",
+     "name": "Yemen",
      "commonness": 2,
      "gem": false,
-     "fact": "Stockholm, 1985."
+     "fact": "Arabic (1980) is official here."
     },
     {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Taipei, 1984."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Johannesburg, 1985."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 1,
      "gem": true,
-     "fact": "Papeete, 1983."
+     "fact": "Arabic (1980) is official here."
     }
    ]
   },
   {
    "id": "scripture-scripture-printed-by-1852",
    "bank": "scripture",
-   "display_text": "Pin a country where the Book of Mormon or Pearl of Great Price was published by the end of 1852.",
-   "text_original": "A country where an edition of the Book of Mormon or the Pearl of Great Price was published by the end of 1852",
+   "display_text": "Pin a present-day Asian country whose ancient people were at Pentecost.",
+   "text_original": "Pin a present-day Asian country whose ancient people were at Pentecost.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1830-1852",
-   "citation": "BYU RSC; Pearl of Great Price introduction",
+   "topic": "Bible",
+   "era": "Acts 2, the day of Pentecost",
+   "citation": "Acts 2:9-11",
    "source_urls": [
-    "https://rsc.byu.edu/coming-forth-book-mormon/every-nation-kindred-tongue-people",
-    "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=eng",
-    "https://rsc.byu.edu/descriptive-bibliography-mormon-church-volume-2/entries-500-599",
-    "https://rsc.byu.edu/descriptive-bibliography-mormon-church-volume-2/entries-600-699",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "The Book of Mormon was first published in Palmyra, New York, in 1830. A Liverpool edition followed in 1841, and the first Pearl of Great Price was printed there in 1851. By the end of 1852 there were also Danish, French and German editions tied to Copenhagen, Paris and Hamburg.",
+   "note": "Judea is split today, so Israel and Palestine both score. Arabia is mapped to Jordan and Saudi Arabia.",
+   "summary": "Acts 2 names Parthians, Medes, Elamites, Mesopotamians, Cappadocians, Pontus, Asia, Phrygia, Pamphylia and Arabians among the pilgrims. Most of those lands lie in Asia today.",
    "stamp": null,
    "gems": [
-    "DEU",
-    "FRA"
+    "SAU"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "TUR",
+     "name": "Turkey",
      "commonness": 5,
      "gem": false,
-     "fact": "The Book of Mormon was first published in Palmyra, New York, in 1830."
+     "fact": "Cappadocia, Pontus, Asia, Phrygia and Pamphylia lie in Turkey."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "IRN",
+     "name": "Iran",
      "commonness": 4,
      "gem": false,
-     "fact": "Liverpool saw a Book of Mormon edition in 1841 and the first Pearl of Great Price in 1851."
+     "fact": "Parthians, Medes and Elamites came from the land of Iran."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Dwellers in Mesopotamia heard the message."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 3,
      "gem": false,
-     "fact": "The 1851 Danish Book of Mormon was produced in Copenhagen."
+     "fact": "Judea was home to the Jews who gathered in Jerusalem."
     },
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 2,
-     "gem": true,
-     "fact": "The 1852 German edition came out of the translation work in Hamburg."
+     "gem": false,
+     "fact": "Arabians included Nabataean Arabs, whose kingdom centered in Jordan."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 2,
+     "gem": false,
+     "fact": "Judea includes the West Bank, where Jews had homes."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 1,
      "gem": true,
-     "fact": "The 1852 French edition came out of the Paris-based French Mission."
+     "fact": "Arabians also lived in the Arabian interior."
     }
    ]
   },
   {
    "id": "saints-v4-14-mexico-city-conference",
    "bank": "history2",
-   "display_text": "Pin Mexico, or a country that Saints names as sending Saints to the 1972 Mexico City conference.",
-   "text_original": "Saints vol. 4 ch. 14: Saints came to the 1972 Mexico City area conference from Mexico and as far away as these countries. Pin one, or Mexico.",
+   "display_text": "Pin a country where English is official that has more than 100,000 Church members.",
+   "text_original": "Pin a country where English is official that has more than 100,000 Church members.",
    "accepts": "country",
-   "topic": "general conference",
-   "era": "1972",
-   "citation": "Saints vol. 4 ch. 14",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/14-different-now?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_where_English_is_an_official_language",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "On August 26, 1972, more than 16,000 Saints gathered in Mexico City for an area conference, many hearing General Authorities in person for the first time. Mexico then had more than 80,000 members, the most outside the United States. Members also came from Guatemala, Honduras, Costa Rica and Panama, some traveling about 3,000 miles and sacrificing to pay their way.",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "The English-speaking Church (USA, Canada, Britain, Australasia) plus the Philippines, Nigeria and Ghana. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CRI",
-    "GTM",
-    "HND",
-    "PAN"
+    "NZL"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "English is official: 1742 stakes, 6,930,000 members."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 4,
      "gem": false,
-     "fact": "Host country, then home to more than 80,000 Saints."
+     "fact": "English is official: 80 stakes, 274,043 members."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Named as sending Saints to the conference."
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English is official: 141 stakes, 905,082 members."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Named as sending Saints to the conference."
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English is official: 56 stakes, 212,000 members."
     },
     {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 2,
-     "gem": true,
-     "fact": "Named as sending Saints to the conference."
+     "gem": false,
+     "fact": "English is official: 40 stakes, 165,272 members."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 41 stakes, 190,066 members."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 31 stakes, 123,000 members."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 1,
      "gem": true,
-     "fact": "Named as sending Saints to the conference."
+     "fact": "English is official: 28 stakes, 121,000 members."
     }
    ]
   },
   {
    "id": "bible-acts-9-11-preaching",
    "bank": "bible",
-   "display_text": "Pin a present-day country where the gospel was preached in Acts 9-11, before Paul's first mission.",
-   "text_original": "A present-day country where the gospel was preached in Acts 9-11, before Paul's first mission",
+   "display_text": "Pin a European country with a temple President Hinckley dedicated.",
+   "text_original": "Pin a European country with a temple President Hinckley dedicated.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Acts 9; 11:19-26",
+   "topic": "temples",
+   "era": "1985 to 2006",
+   "citation": "ChurchofJesusChristTemples.org temple pages and chronology (dedication officiant fields)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://churchofjesuschristtemples.org/statistics/presidents/",
+    "https://churchofjesuschristtemples.org/freiberg-germany-temple/",
+    "https://churchofjesuschristtemples.org/copenhagen-denmark-temple/",
+    "https://churchofjesuschristtemples.org/madrid-spain-temple/",
+    "https://churchofjesuschristtemples.org/helsinki-finland-temple/",
+    "https://churchofjesuschristtemples.org/preston-england-temple/",
+    "https://churchofjesuschristtemples.org/the-hague-netherlands-temple/",
+    "https://churchofjesuschristtemples.org/stockholm-sweden-temple/"
    ],
-   "difficulty": 3,
-   "note": "Places in the West Bank or Gaza, such as Bethlehem, Hebron, Jericho or Gaza city, count as Palestine, which is not an answer.",
-   "summary": "Before Paul's first mission, the gospel was already spreading beyond Jerusalem. Saul preached in the Damascus synagogues right after his conversion, Peter healed Aeneas at Lydda and raised Tabitha at Joppa, and believers scattered after Stephen's death preached in Phoenicia and Cyprus (Acts 11:19). At Antioch, in today's Turkey, the disciples were first called Christians (Acts 11:26).",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Any dedication by Hinckley, as counselor or president. Rededications don't count. As of 26 Oct 2026.",
+   "summary": "Gordon B. Hinckley dedicated temples in seven European countries between 1985 and 2006, from Freiberg and Stockholm to Helsinki.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "LBN"
+    "DNK"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "Peter healed Aeneas at Lydda and raised Tabitha at Joppa, and many believed (Acts 9:32-42)."
+     "fact": "President Hinckley dedicated the Preston England Temple in 1998."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "Men preached to Greeks at Antioch, modern Antakya, where disciples were first called Christians (Acts 11:20, 26)."
+     "fact": "President Hinckley dedicated the Freiberg Germany Temple in 1985."
     },
     {
-     "code": "CYP",
-     "name": "Cyprus",
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 3,
      "gem": false,
-     "fact": "Believers scattered after Stephen's death travelled as far as Cyprus (Acts 11:19)."
+     "fact": "President Hinckley dedicated the Madrid Spain Temple in 1999."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 3,
      "gem": false,
-     "fact": "Right after his conversion Saul preached Christ in the Damascus synagogues (Acts 9:20)."
+     "fact": "President Hinckley dedicated the Stockholm Sweden Temple in 1985."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Helsinki Finland Temple in 2006."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the The Hague Netherlands Temple in 2002."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 1,
      "gem": true,
-     "fact": "They also preached in Phenice, the Phoenician coast, now Lebanon (Acts 11:19)."
+     "fact": "President Hinckley dedicated the Copenhagen Denmark Temple in 2004."
     }
    ]
   }

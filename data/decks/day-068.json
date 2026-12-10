@@ -31,379 +31,457 @@
   {
    "id": "tc-first-temple-kimball-era",
    "bank": "sites-temples",
-   "display_text": "Pin a country that received its first temple under President Spencer W. Kimball.",
-   "text_original": "A country whose first temple was dedicated while Spencer W. Kimball was Church president (December 1973 to November 1985).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1978-1985",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "display_text": "Pin a present-day European country or territory on the Mediterranean coast.",
+   "text_original": "Pin a present-day European country or territory on the Mediterranean coast.",
+   "accepts": "country_or_territory",
+   "topic": "Bible",
+   "era": "Paul's world",
+   "citation": "Paul's voyage to Rome",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "President Kimball served from December 1973 until his death on 5 November 1985. His years brought the first temples in South America (São Paulo, 1978), Asia (Tokyo, 1980) and Africa (Johannesburg, 1985), plus the Pacific and Mexico. Seoul Korea does not count: it was dedicated in December 1985, after he died.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "SWE",
-    "TWN"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 5,
-     "gem": false,
-     "fact": "São Paulo Brazil, dedicated 30 October–2 November 1978."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Mexico City Mexico, dedicated 2–4 December 1983."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Sydney Australia, dedicated 20–23 September 1984."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Santiago Chile, dedicated 15–17 September 1983."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tokyo Japan, dedicated 27–29 October 1980."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Manila Philippines, dedicated 25–27 September 1984."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Freiberg Germany, dedicated 29–30 June 1985."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guatemala City Guatemala, dedicated 14–16 December 1984."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Nuku'alofa Tonga, dedicated 9–11 August 1983."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apia Samoa, dedicated 5–7 August 1983."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Johannesburg South Africa, dedicated 24–25 August 1985."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Stockholm Sweden, dedicated 2–4 July 1985."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Taipei Taiwan, dedicated 17–18 November 1984."
-    }
-   ]
-  },
-  {
-   "id": "hd-native-mission-president-pre-1880",
-   "bank": "sites-history",
-   "display_text": "Pin a country whose own convert was called to preside over a mission there before 1880.",
-   "text_original": "A country where one of its own converts was called to preside over a mission before 1880.",
-   "accepts": "country",
-   "topic": "leadership",
-   "era": "1845-1879",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/wales/wa-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Most early missions were led by Americans, but before 1880 several lands saw a local convert take charge: Dan Jones in Wales (1845), Carl Widerborg, a Swede, over Scandinavia (1858), Louis Bertrand in France (1859), Karl G. Maeser over the Swiss and German Mission (1868), and native presidents in Norway (1870), the Netherlands (1871) and Denmark (1873).",
+   "difficulty": 1,
+   "note": "Gibraltar is a British territory. Malta is counted as a coastal European country.",
+   "summary": "Paul's ship reached Europe at Malta and Puteoli, then Rome. Twelve European countries and territories have a Mediterranean coast today.",
    "stamp": null,
    "gems": [
-    "FRA",
-    "GBR",
-    "NLD",
-    "NOR",
-    "SWE"
+    "BIH",
+    "GIB",
+    "MCO",
+    "MNE",
+    "SVN"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 5,
      "gem": false,
-     "fact": "Karl G. Maeser, a convert from Dresden, was appointed president of the Swiss and German Mission on June 12, 1868."
+     "fact": "Paul sailed past Crete and preached on this coast."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Paul landed at Puteoli on its Mediterranean coast."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1873 Christian Gries Larsen became the first Dane called to preside over the Scandinavian Mission."
+     "fact": "Its Mediterranean shore runs from Gibraltar to the French border."
     },
     {
      "code": "FRA",
      "name": "France",
      "commonness": 3,
-     "gem": true,
-     "fact": "Louis Bertrand, baptized in Paris in 1850, was called in 1859 to reopen and preside over the French Mission."
+     "gem": false,
+     "fact": "The Riviera and Marseille lie on its Mediterranean coast."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "MLT",
+     "name": "Malta",
      "commonness": 3,
-     "gem": true,
-     "fact": "Welsh convert Dan Jones was appointed president of the Church in Wales in December 1845 and called again to preside in 1854."
+     "gem": false,
+     "fact": "The islands stand in the middle of the sea."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 3,
-     "gem": true,
-     "fact": "Sieberen van Dijk, the first native Netherlander to preside over the Netherlands Mission, was called in 1871."
+     "code": "ALB",
+     "name": "Albania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "It has coast on the Adriatic and Ionian seas."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 3,
-     "gem": true,
-     "fact": "In 1870 the first native of Norway was called to preside over the Scandinavian Mission."
+     "code": "HRV",
+     "name": "Croatia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Its Adriatic coast belongs to the Mediterranean."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
+     "commonness": 1,
      "gem": true,
-     "fact": "In 1858 Carl Widerborg, a Swede, became president of the Scandinavian Mission."
+     "fact": "It has a small coast at Neum."
+    },
+    {
+     "code": "GIB",
+     "name": "Gibraltar",
+     "commonness": 1,
+     "gem": true,
+     "fact": "This British territory sits at the Strait of Gibraltar."
+    },
+    {
+     "code": "MCO",
+     "name": "Monaco",
+     "commonness": 1,
+     "gem": true,
+     "fact": "This city-state sits on the French Riviera."
+    },
+    {
+     "code": "MNE",
+     "name": "Montenegro",
+     "commonness": 1,
+     "gem": true,
+     "fact": "It has an Adriatic coast at Kotor and Bar."
+    },
+    {
+     "code": "SVN",
+     "name": "Slovenia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "It has a short coast near Koper."
     }
    ]
   },
   {
    "id": "tc-three-decades",
    "bank": "sites-temples",
-   "display_text": "Pin a non-US country that has dedicated new temples in three or more different decades.",
-   "text_original": "A country outside the United States where new temples were dedicated in at least three different decades.",
+   "display_text": "Pin a landlocked Asian country whose official language has a Book of Mormon.",
+   "text_original": "Pin a landlocked Asian country whose official language has a Book of Mormon.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1923-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "scripture translation",
+   "era": "1981 to 2000",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Nine countries outside the US have dedicated temples across three or more decades. Canada and Mexico span five decades each. Brazil and Japan span four, and Argentina, Chile, Peru, Guatemala and the Philippines three, usually the 1980s, 2010s and 2020s.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Landlocked Asia: Afghanistan, Armenia, Kazakhstan, Kyrgyzstan, Laos, Mongolia, Nepal. Dari counts as Persian.",
+   "summary": "Asia has seven landlocked countries with a Book of Mormon in an official language: Armenian (2000), Russian (1981) for Kazakhstan and Kyrgyzstan, Lao (1982), Mongolian (2001), Nepali (2017) and Persian (Dari) in Afghanistan.",
+   "stamp": null,
    "gems": [
-    "GTM"
+    "AFG",
+    "KGZ",
+    "LAO"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "MNG",
+     "name": "Mongolia",
      "commonness": 5,
      "gem": false,
-     "fact": "Dedications in the 1970s, 2000s, 2010s, 2020s."
+     "fact": "Mongolian (2001) is official here."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "NPL",
+     "name": "Nepal",
      "commonness": 5,
      "gem": false,
-     "fact": "Dedications in the 1980s, 1990s, 2000s, 2010s, 2020s."
+     "fact": "Nepali (2017) is official here."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "KAZ",
+     "name": "Kazakhstan",
      "commonness": 4,
      "gem": false,
-     "fact": "Dedications in the 1980s, 2010s, 2020s."
+     "fact": "Russian (1981) is official alongside Kazakh."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Dedications in the 1920s, 1990s, 2000s, 2010s, 2020s."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Dedications in the 1980s, 2010s, 2020s."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Dedications in the 1980s, 2000s, 2010s, 2020s."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Dedications in the 1980s, 2010s, 2020s."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Dedications in the 1980s, 2010s, 2020s."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "ARM",
+     "name": "Armenia",
      "commonness": 3,
+     "gem": false,
+     "fact": "Armenian (Eastern) (2000) is official here."
+    },
+    {
+     "code": "AFG",
+     "name": "Afghanistan",
+     "commonness": 1,
      "gem": true,
-     "fact": "Dedications in the 1980s, 2010s, 2020s."
+     "fact": "Persian (Dari) is official in Afghanistan; Persian edition began in 1983."
+    },
+    {
+     "code": "KGZ",
+     "name": "Kyrgyzstan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Russian (1981) is official alongside Kyrgyz."
+    },
+    {
+     "code": "LAO",
+     "name": "Laos",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Lao (selections 1982) is official here."
     }
    ]
   },
   {
-   "id": "hd-first-branch-1850s",
+   "id": "hd-native-mission-president-pre-1880",
    "bank": "sites-history",
-   "display_text": "Pin a country whose first branch of the Church was organized during the 1850s.",
-   "text_original": "A country whose first branch of the Church was organized in the 1850s.",
+   "display_text": "Pin a European country with a Church stake.",
+   "text_original": "Pin a European country with a Church stake.",
    "accepts": "country",
-   "topic": "branches",
-   "era": "1850-1859",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/portugal?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/italy?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The 1850s were the decade of first branches. Missions opened across Europe, Africa, Asia and the Pacific, and converts were gathered into branches from Copenhagen (1850) to Karori, New Zealand (1855).",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Stake counts at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Europe has roughly twenty countries with a stake, from Britain to Albania. 20 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "IND",
-    "ISL"
+    "ALB",
+    "HUN"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "The Copenhagen Branch, the first in Denmark, was organized on September 15, 1850."
+     "fact": "41 stakes, 190,066 members, year-end 2025."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "14 stakes, 42,000 members, year-end 2025."
     },
     {
      "code": "FRA",
      "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "William Howells organized the first branch in France at Boulogne-sur-Mer in 1850."
+     "fact": "10 stakes, 40,546 members, year-end 2025."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 4,
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
      "gem": false,
-     "fact": "The first branch in Norway was created at Risor on July 16, 1852, with 18 members."
+     "fact": "5 stakes, 9,630 members, year-end 2025."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 4,
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
      "gem": false,
-     "fact": "Mikael Johnson organized the first branch in Sweden at Skonaback in 1853."
+     "fact": "17 stakes, 72,000 members, year-end 2025."
     },
     {
      "code": "ITA",
      "name": "Italy",
      "commonness": 3,
      "gem": false,
-     "fact": "The Angrogna Branch, the first branch in present-day Italy, was organized in 1851."
+     "fact": "10 stakes, 30,105 members, year-end 2025."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "PRT",
+     "name": "Portugal",
      "commonness": 3,
      "gem": false,
-     "fact": "The Karori Branch became the first branch organized in New Zealand in April 1855."
+     "fact": "8 stakes, 50,341 members, year-end 2025."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 3,
      "gem": false,
-     "fact": "The Mowbray Branch, the first branch in Africa, was organized on August 16, 1853."
+     "fact": "4 stakes, 9,569 members, year-end 2025."
     },
     {
-     "code": "IND",
-     "name": "India",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 2,
-     "gem": true,
-     "fact": "In 1851 a branch was organized in Calcutta after the first baptisms in India."
+     "gem": false,
+     "fact": "2 stakes, 4,753 members, year-end 2025."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 7,164 members, year-end 2025."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 2,628 members, year-end 2025."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 4,426 members, year-end 2025."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "3 stakes, 5,024 members, year-end 2025."
+    },
+    {
+     "code": "IRL",
+     "name": "Ireland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 4,923 members, year-end 2025."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "3 stakes, 9,027 members, year-end 2025."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 4,547 members, year-end 2025."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 18,306 members, year-end 2025."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 10,014 members, year-end 2025."
+    },
+    {
+     "code": "ALB",
+     "name": "Albania",
+     "commonness": 1,
      "gem": true,
-     "fact": "The first branch in Iceland was organized in the Westman Islands on June 19, 1853."
+     "fact": "1 stakes, 3,285 members, year-end 2025."
+    },
+    {
+     "code": "HUN",
+     "name": "Hungary",
+     "commonness": 1,
+     "gem": true,
+     "fact": "1 stakes, 5,274 members, year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "hd-first-branch-1850s",
+   "bank": "sites-history",
+   "display_text": "Pin a country in the Americas with more than one temple.",
+   "text_original": "Pin a country in the Americas with more than one temple.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Americas",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Americas"
+   ],
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Eleven countries in the Americas have more than one temple. Every answer has a dedicated temple as of 26 Oct 2026; 11 fit, and Ecuador is the rarest pick (Guayaquil Ecuador Temple, 1999).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "ECU"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "St. George Utah and Logan Utah temples (first 1877). In the Americas."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "São Paulo Brazil and Recife Brazil temples (first 1978). In the Americas."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Cardston Alberta and Toronto Ontario temples (first 1923). In the Americas."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Mexico City Mexico and Colonia Juárez Chihuahua Mexico temples (first 1983). In the Americas."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Buenos Aires Argentina and Córdoba Argentina temples (first 1986). In the Americas."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Guatemala City Guatemala and Quetzaltenango Guatemala temples (first 1984). In the Americas."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lima Peru and Trujillo Peru temples (first 1986). In the Americas."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Santiago Chile and Concepción Chile temples (first 1983). In the Americas."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Bogotá Colombia and Barranquilla Colombia temples (first 1999). In the Americas."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras and San Pedro Sula Honduras temples (first 2013). In the Americas."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Guayaquil Ecuador and Quito Ecuador temples (first 1999). In the Americas."
     }
    ]
   }

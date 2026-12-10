@@ -4,403 +4,616 @@
   {
    "id": "nt-matthew-places",
    "bank": "nt",
-   "display_text": "Pin a country holding a place named in the Gospel of Matthew",
-   "text_original": "A present-day country holding a land, city or region named in the Gospel of Matthew",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "New Testament",
-   "citation": "Matthew 1-2; 4; 12; 15; 19-20; 27",
+   "display_text": "Pin a Spanish-speaking country or territory that has a temple.",
+   "text_original": "Pin a Spanish-speaking country or territory that has a temple.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and territories where Spanish is an official language",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/12?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/19?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/nineveh?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/cyrene?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_Spanish_is_an_official_language"
    ],
-   "difficulty": 2,
-   "note": "Bethlehem and Jericho are in the West Bank (PSE); players may pin ISR, which is also correct for Jerusalem and Galilee.",
-   "summary": "Matthew ranges well beyond Galilee. The infant Jesus was carried from Bethlehem to Egypt, his fame spread through Syria and Decapolis, and he went to the coasts of Tyre and Sidon and beyond the Jordan. Jesus cited the men of Nineveh, and Simon of Cyrene, from today's Libya, carried his cross.",
-   "stamp": null,
-   "gems": [
-    "LBY"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Jerusalem, Nazareth and Galilee run through the whole Gospel (Matthew 2:1, 22-23)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Joseph took the young child and Mary into Egypt until Herod died (Matthew 2:14-15)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Jesus was born in Bethlehem of Judea and passed through Jericho (Matthew 2:1; 20:29)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Jesus departed into the coasts of Tyre and Sidon (Matthew 15:21)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "His fame went throughout all Syria, and crowds came from Decapolis (Matthew 4:24-25)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Jesus named the men of Nineveh, and the genealogy names the carrying away to Babylon (Matthew 12:41; 1:11)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Jesus came into the coasts of Judea beyond Jordan, east of the river (Matthew 19:1)."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Simon, who carried the cross, was a man of Cyrene, in eastern Libya (Matthew 27:32)."
-    }
-   ]
-  },
-  {
-   "id": "global-portuguese-official-5k",
-   "bank": "global",
-   "display_text": "Pin a country where Portuguese is an official language and the Church has more than 5,000 members (end of 2025).",
-   "text_original": "A country where Portuguese is an official language and the Church had more than 5,000 members at the end of 2025 (latest figures as of October 2026).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (membership, 31 Dec 2025); Wikipedia country infoboxes (official languages)",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/portugal?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/mozambique?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cape-verde?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/angola?lang=eng",
-    "https://en.wikipedia.org/wiki/Brazil",
-    "https://en.wikipedia.org/wiki/Portugal",
-    "https://en.wikipedia.org/wiki/Mozambique",
-    "https://en.wikipedia.org/wiki/Cape_Verde",
-    "https://en.wikipedia.org/wiki/Angola"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Portuguese is official in nine countries. Five of them had more than 5,000 Latter-day Saints at the end of 2025: Brazil (over 1.5 million), Portugal, Mozambique, Cape Verde and Angola. Guinea-Bissau, Sao Tome and Principe, Equatorial Guinea and Timor-Leste have no published Church membership of that size.",
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026. Counts where Spanish is an official language. Territories count.",
+   "summary": "Spanish is an official language across Spain and most of Latin America, including Puerto Rico. Every answer has a dedicated temple as of 26 Oct 2026; 19 fit, and Puerto Rico is the rarest pick (San Juan Puerto Rico Temple, 2023).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AGO"
+    "PRI"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "1,573,360 members, the largest Portuguese-speaking membership."
+     "fact": "Mexico City Mexico Temple (1983). Spanish is official"
     },
     {
-     "code": "PRT",
-     "name": "Portugal",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "50,341 members."
+     "fact": "Buenos Aires Argentina Temple (1986). Spanish is official"
     },
     {
-     "code": "CPV",
-     "name": "Cape Verde",
-     "commonness": 2,
-     "gem": false,
-     "fact": "16,334 members, four stakes (latest published figure)."
-    },
-    {
-     "code": "MOZ",
-     "name": "Mozambique",
-     "commonness": 2,
-     "gem": false,
-     "fact": "39,282 members, ten stakes."
-    },
-    {
-     "code": "AGO",
-     "name": "Angola",
-     "commonness": 1,
-     "gem": true,
-     "fact": "8,779 members, two stakes."
-    }
-   ]
-  },
-  {
-   "id": "ot-wives-homelands",
-   "bank": "ot",
-   "display_text": "Pin a country that was home to a wife of Abraham, Isaac, Jacob, Joseph, Moses or Boaz",
-   "text_original": "A present-day country that was the homeland of a wife of Abraham, Isaac, Jacob, Joseph, Moses or Boaz: Sarai from Ur, Hagar the Egyptian, Rebekah, Leah and Rachel from Laban's family at Haran, Asenath of On, Zipporah of Midian, Moses' wife from Cush, the Nile land south of Egypt, and Ruth the Moabitess",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Genesis 11, 16, 24, 29, 41; Exodus 2; Numbers 12; Ruth 1-4",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/12?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/midianites?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/ethiopia?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/ur?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Bible Ethiopia (Cush) lay mostly in today's Sudan, reaching into southern Egypt; modern Ethiopia is not counted.",
-   "summary": "Many founding wives of Israel came from abroad. Sarai left Ur with Abram, Hagar was Egyptian, and Rebekah, Leah and Rachel came from Laban's family at Haran. Joseph married Asenath of On in Egypt, Moses married Zipporah of Midian and an Ethiopian woman, and Ruth the Moabitess became great-grandmother of David.",
-   "stamp": null,
-   "gems": [
-    "SDN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Hagar, Abraham's handmaid and wife, was an Egyptian; Joseph married Asenath, daughter of the priest of On (Gen 16:1-3; 41:45)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Sarai went out with Abram from Ur of the Chaldees (Gen 11:29-31); BD Ur identifies it with Mugheir near the Persian Gulf."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Boaz married Ruth the Moabitess (Ruth 1:4; 4:10, 13)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Rebekah, Leah and Rachel came from the household of Laban, who lived at Haran (Gen 24:29; 27:43; 29:4-6); Church Bible Map 9 says Rebekah, Rachel, Leah, Bilhah and Zilpah came from the Haran area."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Moses dwelt in the land of Midian and married Zipporah, daughter of its priest (Ex 2:15-21); Church Bible Map 9 plots Midian east of the Gulf of Aqaba."
-    },
-    {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Miriam and Aaron spoke against Moses because of the Ethiopian woman he had married (Num 12:1); Bible Ethiopia was the Nile land south of Egypt."
-    }
-   ]
-  },
-  {
-   "id": "scripture-three-languages-one-country",
-   "bank": "scripture",
-   "display_text": "Pin a country where the Book of Mormon has been published, whole or in part, in three or more of its languages.",
-   "text_original": "Some countries have had the Book of Mormon published, whole or in part, in three or more languages spoken within their borders. Pin such a country, as recorded in the Church's country chronologies.",
-   "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1830-2026",
-   "citation": "Global Histories chronologies: Philippines, South Africa, Nigeria, India, Micronesia, Guatemala, Bolivia, DR Congo, Switzerland, Belgium, Hawaii, Mexico",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nigeria/ng-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/micronesia/fm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/d-r-congo/cd-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mexico/mx-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The Book of Mormon has reached several countries in three or more of their own languages. The Philippines has Tagalog, Cebuano, Pangasinan and Hiligaynon; South Africa has Afrikaans, Zulu, Xhosa and Tswana; Micronesia has Chuukese, Pohnpeian, Yapese and Kosraean. Switzerland and Belgium were covered by the French, German, Italian and Dutch editions of the 1800s.",
-   "stamp": null,
-   "gems": [
-    "FSM"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "English (1830), Hawaiian (1855) and Spanish (1886) editions, among others."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Tagalog, Cebuano and Pangasinan (1998), Hiligaynon (2005), plus Waray and Bikolano selections."
+     "fact": "Santiago Chile Temple (1983). Spanish is official"
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bogotá Colombia Temple (1999). Spanish is official"
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). Spanish is official"
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru Temple (1986). Spanish is official"
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 3,
      "gem": false,
-     "fact": "French, German and Italian editions all appeared in 1852."
+     "fact": "San José Costa Rica Temple (2000). Spanish is official"
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "Efik selections (1984), Igbo (2000) and Yoruba (2007), plus English."
+     "fact": "Santo Domingo Dominican Republic Temple (2000). Spanish is official"
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 3,
      "gem": false,
-     "fact": "Afrikaans (1972), Zulu (2003), Xhosa (2000) and Tswana (2003), plus English."
+     "fact": "Guayaquil Ecuador Temple (1999). Spanish is official"
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 2,
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
      "gem": false,
-     "fact": "French and German (1852) and Dutch (1890)."
+     "fact": "Madrid Spain Temple (1999). Spanish is official"
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple (2013). Spanish is official"
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). Spanish is official"
     },
     {
      "code": "BOL",
      "name": "Bolivia",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish (1886), Quechua selections (1981) and Aymara (1986)."
+     "fact": "Cochabamba Bolivia Temple (2000). Spanish is official"
     },
     {
-     "code": "COD",
-     "name": "DR Congo",
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 2,
      "gem": false,
-     "fact": "French (1852), Lingala (selections 1988, full 2004) and Swahili (2000)."
+     "fact": "Managua Nicaragua Temple (2026). Spanish is official"
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish (1886), Kaqchikel (1978), Mam (1982-83) and K'ekchi (1983)."
+     "fact": "Asunción Paraguay Temple (2002). Spanish is official"
     },
     {
-     "code": "IND",
-     "name": "India",
+     "code": "SLV",
+     "name": "El Salvador",
      "commonness": 2,
      "gem": false,
-     "fact": "Hindi (1982) plus selections in Telugu, Tamil (1982) and Bengali (1985)."
+     "fact": "San Salvador El Salvador Temple (2011). Spanish is official"
     },
     {
-     "code": "FSM",
-     "name": "Micronesia",
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Montevideo Uruguay Temple (2001). Spanish is official"
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple (2000). Spanish is official"
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
      "commonness": 1,
      "gem": true,
-     "fact": "Chuukese and Pohnpeian selections (1987), Yapese (2004), Kosraean and Chuukese (2015)."
+     "fact": "San Juan Puerto Rico Temple (2023). Spanish is official with English"
     }
    ]
   },
   {
-   "id": "temples-first-1950-1980",
-   "bank": "temples",
-   "display_text": "Pin a country whose first temple was dedicated between 1950 and 1980.",
-   "text_original": "A country whose first temple was dedicated between 1950 and 1980.",
+   "id": "ot-wives-homelands",
+   "bank": "ot",
+   "display_text": "Pin a country on the Baltic Sea whose official language has a Book of Mormon.",
+   "text_original": "Pin a country on the Baltic Sea whose official language has a Book of Mormon.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1955-1980",
-   "citation": "ChurchofJesusChristTemples.org chronology",
+   "topic": "scripture translation",
+   "era": "before 2000",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Between 1950 and 1980 the Church took temples to five new countries: Switzerland (1955), the United Kingdom and New Zealand (1958), Brazil (1978) and Japan (1980). The United States and Canada already had temples; the next wave of first temples began in 1983.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Each language counts from its first edition. Finland scores through Swedish (1878) and Finnish (1954).",
+   "summary": "Nine countries touch the Baltic Sea, and each has an official language with a Book of Mormon. Danish (1851) and German (1852) came first, then Swedish, Finnish, Polish and Russian, and Estonian, Latvian and Lithuanian in 2000.",
+   "stamp": null,
    "gems": [
-    "JPN"
+    "LTU",
+    "RUS"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 5,
      "gem": false,
-     "fact": "Bern Switzerland Temple, 1955."
+     "fact": "German (1852) is official here."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Danish (1851) is official here."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Swedish (1878) and Finnish (1954) are official here."
+    },
+    {
+     "code": "POL",
+     "name": "Poland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Polish (1981) is official here."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "EST",
+     "name": "Estonia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Estonian (2000) is official here."
+    },
+    {
+     "code": "LVA",
+     "name": "Latvia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Latvian (2000) is official here."
+    },
+    {
+     "code": "LTU",
+     "name": "Lithuania",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Lithuanian (2000) is official here."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Russian (1981) is official here."
+    }
+   ]
+  },
+  {
+   "id": "global-portuguese-official-5k",
+   "bank": "global",
+   "display_text": "Pin a present-day country where Paul stayed as a guest.",
+   "text_original": "Pin a present-day country where Paul stayed as a guest.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Acts, about AD 35 to 62",
+   "citation": "Acts 9; 16; 18; 20; 21; 28",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
+   ],
+   "difficulty": 3,
+   "note": "Israel scores for sites inside Israel. The West Bank and Gaza do not count.",
+   "summary": "Paul lodged at a house on Straight Street in Damascus, with Lydia at Philippi, with Aquila and Priscilla at Corinth, seven days with disciples at Tyre, with Philip at Caesarea, three days with Publius on Malta, and with believers at Puteoli.",
+   "stamp": null,
+   "gems": [
+    "MLT"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He stayed with Philip the evangelist at Caesarea."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Believers at Puteoli kept him seven days."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lydia at Philippi and Aquila at Corinth hosted him."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He found disciples at Tyre and stayed seven days."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He stayed in a house on the street called Straight at Damascus."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He stayed seven days with disciples at Troas."
+    },
+    {
+     "code": "MLT",
+     "name": "Malta",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Publius lodged Paul's party three days."
+    }
+   ]
+  },
+  {
+   "id": "scripture-three-languages-one-country",
+   "bank": "scripture",
+   "display_text": "Pin a country or territory outside the Americas with a temple President Hinckley dedicated.",
+   "text_original": "Pin a country or territory outside the Americas with a temple President Hinckley dedicated.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "1983 to 2006",
+   "citation": "ChurchofJesusChristTemples.org temple pages and chronology (dedication officiant fields)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://churchofjesuschristtemples.org/statistics/presidents/",
+    "https://churchofjesuschristtemples.org/sydney-australia-temple/",
+    "https://churchofjesuschristtemples.org/freiberg-germany-temple/",
+    "https://churchofjesuschristtemples.org/copenhagen-denmark-temple/",
+    "https://churchofjesuschristtemples.org/madrid-spain-temple/",
+    "https://churchofjesuschristtemples.org/helsinki-finland-temple/",
+    "https://churchofjesuschristtemples.org/suva-fiji-temple/",
+    "https://churchofjesuschristtemples.org/preston-england-temple/",
+    "https://churchofjesuschristtemples.org/accra-ghana-temple/",
+    "https://churchofjesuschristtemples.org/hong-kong-china-temple/",
+    "https://churchofjesuschristtemples.org/fukuoka-japan-temple/"
+   ],
+   "difficulty": 2,
+   "note": "Any dedication by Hinckley, as counselor or president. Rededications don't count. As of 26 Oct 2026.",
+   "summary": "Gordon B. Hinckley dedicated temples across Asia, Africa, Europe and the Pacific. Twenty countries and territories outside the Americas have a temple he dedicated.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "WSM"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "President Hinckley dedicated 5 temples there, including Sydney Australia, from 1984 to 2003."
     },
     {
      "code": "GBR",
      "name": "United Kingdom",
      "commonness": 4,
      "gem": false,
-     "fact": "London England Temple, 1958."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 3,
-     "gem": false,
-     "fact": "São Paulo Brazil Temple, 1978."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Hamilton New Zealand Temple, 1958."
+     "fact": "President Hinckley dedicated the Preston England Temple in 1998."
     },
     {
      "code": "JPN",
      "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Fukuoka Japan Temple in 2000."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Manila Philippines Temple in 1984."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 3,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Freiberg Germany Temple in 1985."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Madrid Spain Temple in 1999."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 3,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Accra Ghana Temple in 2004."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Seoul Korea Temple in 1985."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Aba Nigeria Temple in 2005."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Taipei Taiwan Temple in 1984."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Johannesburg South Africa Temple in 1985."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Copenhagen Denmark Temple in 2004."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Helsinki Finland Temple in 2006."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Suva Fiji Temple in 2000."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Hong Kong China Temple in 1996."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the The Hague Netherlands Temple in 2002."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Papeete Tahiti Temple in 1983."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Stockholm Sweden Temple in 1985."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "President Hinckley dedicated the Nuku'alofa Tonga Temple in 1983."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 1,
      "gem": true,
-     "fact": "Tokyo Japan Temple, October 1980."
+     "fact": "President Hinckley dedicated the Apia Samoa Temple in 1983."
+    }
+   ]
+  },
+  {
+   "id": "temples-first-1950-1980",
+   "bank": "temples",
+   "display_text": "Pin a country with more than 200,000 Church members.",
+   "text_original": "Pin a country with more than 200,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/mexico?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Latin America holds most of the countries above 200,000 members. 13 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "BOL"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "6,930,000 members at year-end 2025."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "1,573,360 members at year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "1,572,287 members at year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "668,000 members at year-end 2025."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 3,
+     "gem": false,
+     "fact": "905,082 members at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 2,
+     "gem": false,
+     "fact": "506,000 members at year-end 2025."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 2,
+     "gem": false,
+     "fact": "212,000 members at year-end 2025."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 2,
+     "gem": false,
+     "fact": "624,203 members at year-end 2025."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "223,090 members at year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 2,
+     "gem": false,
+     "fact": "297,143 members at year-end 2025."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "274,043 members at year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "236,000 members at year-end 2025."
     }
    ]
   }

@@ -31,340 +31,314 @@
   {
    "id": "tb-saint-city",
    "bank": "sites-temples",
-   "display_text": "Pin a country with a temple named for a San, Santa, Santo, Santiago or São city.",
-   "text_original": "A country with a temple (any stage, as of November 2026) named for a city whose name begins San, Santa, Santo, Santiago or São.",
+   "display_text": "Pin an African country with more than 50,000 Church members.",
+   "text_original": "Pin an African country with more than 50,000 Church members.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1978-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology cross-checked with the Church's official temple list, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Many cities in Spanish and Portuguese speaking lands are named for saints. Temples there often carry those names.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "BOL",
-    "PHL"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "São Paulo Brazil (dedicated 1978); São Paulo East Brazil (announced)."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Santiago Chile (dedicated 1983); Santiago West Chile (under construction)."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Santo Domingo Dominican Republic (dedicated 2000); Santiago Dominican Republic (announced)."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 4,
-     "gem": false,
-     "fact": "San Salvador El Salvador (dedicated 2011); Santa Ana El Salvador (announced)."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "San José Costa Rica (dedicated 2000)."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 3,
-     "gem": false,
-     "fact": "San Pedro Sula Honduras (dedicated 2024)."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 3,
-     "gem": false,
-     "fact": "San Luis Potosí Mexico (dedicated 2026)."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 3,
-     "gem": false,
-     "fact": "San Diego California (dedicated 1993); San Antonio Texas (dedicated 2005)."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Santa Cruz Bolivia (under construction)."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Santiago Philippines (announced); San Jose del Monte Philippines (announced)."
-    }
-   ]
-  },
-  {
-   "id": "hp-baptisms-before-martyrdom",
-   "bank": "sites-history",
-   "display_text": "Pin a country where people were baptized on its soil while Joseph Smith was still alive.",
-   "text_original": "A country where converts were baptized on its own soil before the death of Joseph Smith on June 27, 1844.",
-   "accepts": "country",
-   "topic": "early missionary work",
-   "era": "1830-1844",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/united-states/us-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/canada/ca-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/scotland/xs-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ireland/ie-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "By the time Joseph Smith was killed in June 1844, the Church had spread beyond the United States. Converts had been baptized in Canada, the British Isles and Australia, and on Tubuai in French Polynesia just days before the martyrdom.",
-   "stamp": null,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Africa's Church has six countries above 50,000 members. 6 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AUS",
-    "PYF"
+    "ZWE"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 5,
      "gem": false,
-     "fact": "In 1837 George Watt and eight others, the first converts in England, were baptized in the River Ribble at Preston; Scotland, Wales and Ireland (at Loughbrickland, now Northern Ireland) followed by 1843."
+     "fact": "274,043 members at year-end 2025."
     },
     {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Joseph Smith organized the restored Church on April 6, 1830."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1836 Parley P. Pratt baptized a group near Toronto that included John and Leonora Taylor and the Fieldings."
+     "fact": "160,000 members at year-end 2025."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1842 William Barratt baptized Robert Beauchamp Dolling in Adelaide, the first known baptism in Australia."
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "123,000 members at year-end 2025."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "79,000 members at year-end 2025."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 2,
+     "gem": false,
+     "fact": "71,182 members at year-end 2025."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 1,
      "gem": true,
-     "fact": "On June 16, 1844, Ambrose Alexander became the first convert in French Polynesia, baptized on Tubuai."
+     "fact": "52,430 members at year-end 2025."
     }
    ]
   },
   {
    "id": "temples-french-official",
    "bank": "sites-temples",
-   "display_text": "Pin a nation with French as an official language and a temple at any stage.",
-   "text_original": "A country where French is an official language, with a temple at any stage (as of November 2026).",
+   "display_text": "Pin a country with a temple that the Tropic of Capricorn crosses.",
+   "text_original": "Pin a country with a temple that the Tropic of Capricorn crosses.",
    "accepts": "country",
    "topic": "temples",
-   "era": "1923-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Tropic of Capricorn",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Tropic_of_Capricorn"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "French is an official language in countries on four continents that have temples, from Canada and Switzerland to Haiti, Vanuatu and much of Africa. Paris, Bern, Port-au-Prince, Kinshasa and Abidjan are dedicated. Brussels, Brazzaville, Antananarivo and Port Vila are under construction as of November 2026.",
+   "difficulty": 3,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "The Tropic of Capricorn circles the globe at about 23.4 degrees south and crosses ten countries. Every answer has a dedicated temple as of 26 Oct 2026; 6 fit, and Paraguay is the rarest pick (Asunción Paraguay Temple, 2002).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "VUT"
+    "PRY"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "First dedicated: Paris France (2017); 1 temple(s) in all, as of November 2026."
+     "fact": "São Paulo Brazil Temple (1978). Equator and Tropic of Capricorn cross it."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "First dedicated: Cardston Alberta (1923); 11 temple(s) in all, as of November 2026."
+     "fact": "Buenos Aires Argentina Temple (1986). Tropic of Capricorn crosses it."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "First dedicated: Bern Switzerland (1955); 1 temple(s) in all, as of November 2026."
+     "fact": "Sydney Australia Temple (1984). Tropic of Capricorn crosses it."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "Brussels Belgium (under construction), as of November 2026."
+     "fact": "Santiago Chile Temple (1983). Tropic of Capricorn crosses it."
     },
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
-     "commonness": 3,
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 2,
      "gem": false,
-     "fact": "First dedicated: Abidjan Ivory Coast (2025); 1 temple(s) in all, as of November 2026."
+     "fact": "Johannesburg South Africa Temple (1985). Tropic of Capricorn crosses it."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Asunción Paraguay Temple (2002). Tropic of Capricorn crosses it."
+    }
+   ]
+  },
+  {
+   "id": "hp-baptisms-before-martyrdom",
+   "bank": "sites-history",
+   "display_text": "Pin a country whose official language got a full Book of Mormon in the 1990s.",
+   "text_original": "Pin a country whose official language got a full Book of Mormon in the 1990s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1990s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 3,
+   "note": "Counts a language's first complete translation. Albanian is official in Kosovo and North Macedonia as well as Albania.",
+   "summary": "Several languages gained a complete Book of Mormon in the 1990s: Hungarian (1991), Ukrainian (1997), Romanian and Tagalog (1998), and Bulgarian, Albanian, Haitian Creole and Shona (1999). Some had selections earlier, but the full book is the test here.",
+   "stamp": null,
+   "gems": [
+    "MKD",
+    "XKX"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Tagalog (Filipino) (selections 1987) is official here."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Ukrainian (1997) is official here."
+    },
+    {
+     "code": "BGR",
+     "name": "Bulgaria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bulgarian (selections 1980) is official here."
+    },
+    {
+     "code": "HUN",
+     "name": "Hungary",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Hungarian (selections 1979) is official here."
+    },
+    {
+     "code": "ROU",
+     "name": "Romania",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Romanian (selections 1981) is official here."
+    },
+    {
+     "code": "ALB",
+     "name": "Albania",
      "commonness": 3,
      "gem": false,
-     "fact": "First dedicated: Kinshasa Democratic Republic of the Congo (2019); 4 temple(s) in all, as of November 2026."
+     "fact": "Albanian (1999) is official here."
     },
     {
      "code": "HTI",
      "name": "Haiti",
-     "commonness": 3,
-     "gem": false,
-     "fact": "First dedicated: Port-au-Prince Haiti (2019); 1 temple(s) in all, as of November 2026."
-    },
-    {
-     "code": "COG",
-     "name": "Republic of the Congo",
      "commonness": 2,
      "gem": false,
-     "fact": "Brazzaville Republic of the Congo (under construction), as of November 2026."
+     "fact": "Haitian Creole (selections 1983) is official here."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
+     "code": "MDA",
+     "name": "Moldova",
      "commonness": 2,
      "gem": false,
-     "fact": "Antananarivo Madagascar (under construction), as of November 2026."
+     "fact": "Romanian (selections 1981) is official here."
     },
     {
-     "code": "VUT",
-     "name": "Vanuatu",
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Shona (selections 1988) is official here."
+    },
+    {
+     "code": "MKD",
+     "name": "North Macedonia",
      "commonness": 1,
      "gem": true,
-     "fact": "Port Vila Vanuatu (under construction), as of November 2026."
+     "fact": "Albanian (1999) is official here."
+    },
+    {
+     "code": "XKX",
+     "name": "Kosovo",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Albanian (1999) is official here."
     }
    ]
   },
   {
    "id": "hp-baptized-abroad-first",
    "bank": "sites-history",
-   "display_text": "Pin a country whose earliest members joined the Church far from home, baptized abroad before any baptism there.",
-   "text_original": "A country whose earliest known converts were baptized in another country before anyone was baptized in their homeland.",
+   "display_text": "Pin a present-day country on the Euphrates or the river where Jesus was baptized.",
+   "text_original": "Pin a present-day country on the Euphrates or the river where Jesus was baptized.",
    "accepts": "country",
-   "topic": "early converts",
-   "era": "1836-1899",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "Bible",
+   "era": "Gospels and Revelation",
+   "citation": "Matthew 3; Revelation 9 and 16",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/spain/es-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bulgaria/bg-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=eng",
+    "https://en.wikipedia.org/wiki/Jordan_River",
+    "https://en.wikipedia.org/wiki/Euphrates"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Some lands had members before missionaries ever baptized anyone there. English emigrants joined in Canada, Danes and an Italian in Boston, Norwegians near Nauvoo, a Netherlander in Wales, a Belgian in France, a Spaniard in Utah and a Bulgarian in Romania. Several later carried the gospel home.",
+   "difficulty": 1,
+   "note": "The Jordan's headwaters rise in Lebanon and the Yarmouk touches Syria. The Euphrates rises in Turkey.",
+   "summary": "Jesus was baptized in the Jordan, and Revelation speaks of the great river Euphrates. Both keep their New Testament title, and together they touch seven countries.",
    "stamp": null,
    "gems": [
-    "BGR"
+    "TUR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The Jordan runs through it to the Dead Sea."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 4,
      "gem": false,
-     "fact": "Peter Clemensen and Hans Christian Hansen, the first Danish converts, were baptized in Boston in 1842; the first baptisms in Denmark came in 1850."
+     "fact": "The Euphrates ends here, past Babylon."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1836 Joseph Fielding, John Taylor, Leonora Cannon Taylor and other English immigrants joined the Church in Toronto, a year before the first baptisms in England."
+     "fact": "The Jordan forms its western border."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 3,
      "gem": false,
-     "fact": "Joseph Toronto (Giuseppe Taranto), the first known Italian convert, was baptized in Boston in 1843; the first baptism in Italy came in 1850."
+     "fact": "The Euphrates crosses it, and the Yarmouk meets the Jordan."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Several Norwegians living near Nauvoo joined the Church in the 1840s, before the first baptisms in Norway in 1851."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "LBN",
+     "name": "Lebanon",
      "commonness": 2,
      "gem": false,
-     "fact": "Gustave Choprix, a Belgian convert baptized in France, preached in Brussels in 1861; the first baptisms in Belgium came in 1888."
+     "fact": "The Hasbani, a Jordan headwater, rises here."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 2,
      "gem": false,
-     "fact": "Meliton Gonzalez Trejo, a native of Spain, was baptized in Salt Lake City in 1874; resident Spaniards were first baptized only in 1950."
+     "fact": "The Jordan forms the West Bank's eastern edge."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Anne Wiegers van der Woude, the first Netherlander baptized, joined in Cardiff, Wales, in 1852; van der Woude was among the first missionaries to preach in the Netherlands in 1861."
-    },
-    {
-     "code": "BGR",
-     "name": "Bulgaria",
+     "code": "TUR",
+     "name": "Turkey",
      "commonness": 1,
      "gem": true,
-     "fact": "Argir Dimitrov, a Bulgarian working in Turkey, was baptized by Mischa Markow at Constanta, Romania, in 1899."
+     "fact": "The Euphrates rises in its eastern mountains."
     }
    ]
   }

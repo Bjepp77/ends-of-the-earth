@@ -4,400 +4,422 @@
   {
    "id": "global-central-america-dedications-1990-92",
    "bank": "global",
-   "display_text": "Pin a Central American country an Apostle opened to missionaries with a prayer of dedication (or rededication), 1990-1992",
-   "text_original": "Spencer W. Kimball dedicated all of Central America in 1952. Between 1990 and 1992 Apostles returned and dedicated (or, in one case, rededicated) each Central American country individually for the preaching of the gospel. A Central American country dedicated in that period.",
+   "display_text": "Pin an island country whose official language first got a Book of Mormon in the 1980s.",
+   "text_original": "Pin an island country whose official language first got a Book of Mormon in the 1980s.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1990-1992",
-   "citation": "Global Histories chronologies (Central America)",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/el-salvador/sv-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nicaragua/ni-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/honduras/hn-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belize/bz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/panama/pa-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Elder Spencer W. Kimball dedicated Central America as a whole in 1952. In a burst from 1990 to 1992, Russell M. Nelson, Richard G. Scott, Howard W. Hunter, Marvin J. Ashton and Boyd K. Packer offered prayers for each country in turn, so every Central American nation received its own dedication.",
+   "note": "Each language counts from its first edition, selections or full.",
+   "summary": "Island countries reached in the 1980s include Fijian (1980), Arabic (1980), Icelandic (1981), Sinhala (1982), Haitian Creole (1983), Marshallese (1984), Malagasy (1986), Tagalog (1987), Bislama (1985), Palauan (1988) and Kiribati (1988).",
    "stamp": null,
    "gems": [
-    "BLZ"
+    "COM",
+    "MHL",
+    "PLW"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Fijian (1980) is official here."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Tagalog (Filipino) (selections 1987) is official here."
+    },
+    {
+     "code": "ISL",
+     "name": "Iceland",
      "commonness": 4,
      "gem": false,
-     "fact": "Rededicated by Marvin J. Ashton, October 19, 1991, in Quetzaltenango."
+     "fact": "Icelandic (1981) is official here."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Malagasy (selections 1986) is official here."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tamil (selections 1982) and Chinese (Simplified) (selections 1983) are official here."
+    },
+    {
+     "code": "LKA",
+     "name": "Sri Lanka",
      "commonness": 3,
      "gem": false,
-     "fact": "Boyd K. Packer, August 22, 1992."
+     "fact": "Tamil (selections 1982) and Sinhala (selections 1983) are official here."
     },
     {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Russell M. Nelson, June 1, 1991, on El Picacho above Tegucigalpa."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Russell M. Nelson, April 7, 1990, in San Salvador."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
+     "code": "BHR",
+     "name": "Bahrain",
      "commonness": 2,
      "gem": false,
-     "fact": "Richard G. Scott and Russell M. Nelson, April 9, 1990, in Managua."
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 2,
      "gem": false,
-     "fact": "Howard W. Hunter, August 24, 1991."
+     "fact": "Haitian Creole (selections 1983) is official here."
     },
     {
-     "code": "BLZ",
-     "name": "Belize",
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kiribati (Gilbertese) (selections 1988) is official here."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Bislama (selections 1985) is official here."
+    },
+    {
+     "code": "COM",
+     "name": "Comoros",
      "commonness": 1,
      "gem": true,
-     "fact": "Russell M. Nelson, June 23, 1991, with about 36 members present."
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Marshallese (selections 1984) is official here."
+    },
+    {
+     "code": "PLW",
+     "name": "Palau",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Palauan (selections 1988) is official here."
     }
    ]
   },
   {
    "id": "scripture-selections-before-full",
    "bank": "scripture",
-   "display_text": "Pin a country or territory whose Church chronology records a partial Book of Mormon (selections) in a local language.",
-   "text_original": "In many languages the Church first published only selections from the Book of Mormon, with a complete translation following years or decades later. Pin a country or territory whose Church chronology records Book of Mormon selections in a local language.",
+   "display_text": "Pin a present-day country or territory outside the US that President Nelson visited in 2018.",
+   "text_original": "Pin a present-day country or territory outside the US that President Nelson visited in 2018.",
    "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1962-2026",
-   "citation": "Global Histories chronologies: DR Congo, South Africa, Haiti, Cambodia, Marshall Islands, Micronesia, Bolivia, Nigeria, Panama, Philippines, India, South Korea, Guam",
+   "topic": "church leadership",
+   "era": "2018",
+   "citation": "Church News, 7 Jan 2019, a recap of President Nelson's 2018 travels",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/d-r-congo/cd-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/haiti/ht-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cambodia/kh-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/marshall-islands/mh-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/micronesia/fm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nigeria/ng-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/panama/pa-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guam/gu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mexico/mx-chronology?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "The Church often publishes selections before a full Book of Mormon. Korean readers had 3 Nephi in 1962 before the complete book in 1967; Zulu selections (1987) preceded the full edition by 16 years; Lingala waited from 1988 to 2004. Selections also came in Efik, Guna, Quechua, Telugu, Tamil, Bengali, CHamoru and Philippine languages.",
-   "stamp": null,
-   "gems": [
-    "FSM",
-    "GUM",
-    "PAN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Kaqchikel (1978), K'iche' (1979) and Mam and Yucatec (1982-83) selections were published in Guatemala."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Haitian Creole selections in 1983; complete translation in 1999."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "A Korean translation of 3 Nephi was published in 1962, five years before the full book."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 3,
-     "gem": false,
-     "fact": "A partial Spanish translation of the Book of Mormon was published in September 1875, eleven years before the full 1886 edition."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Selections from the Book of Mormon were published in Efik in 1984."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Waray-Waray selections (1996) and Bikolano selections (1998)."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Zulu selections appeared in 1987; the full Zulu edition came in 2003."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Selections of the Book of Mormon were published in Quechua in 1981."
-    },
-    {
-     "code": "COD",
-     "name": "DR Congo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lingala selections in August 1988; the whole book in 2004."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Selected passages in Telugu and Tamil (1982) and Bengali (1985)."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Cambodian selections in 1982, first for converts in the United States; full Khmer edition 2001."
-    },
-    {
-     "code": "MHL",
-     "name": "Marshall Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Marshallese selections by 1984; full translation 2003."
-    },
-    {
-     "code": "FSM",
-     "name": "Micronesia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Chuukese and Pohnpeian selections in 1987; full Chuukese in 2015."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 1,
-     "gem": true,
-     "fact": "CHamoru selections, translated by Maria Salas Calvo, appeared in book form in 1989."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Selections of the Book of Mormon were published in Guna in 1981."
-    }
-   ]
-  },
-  {
-   "id": "global-caribbean-central-one-mission-2025",
-   "bank": "global",
-   "display_text": "Pin a country or territory in Central America, the Caribbean or the Guianas with exactly one mission (end of 2025).",
-   "text_original": "A country or territory in Central America, the Caribbean or the Guianas with exactly one mission of the Church at the end of 2025 (latest figures as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "missions",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (31 Dec 2025)",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/panama?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/haiti?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/jamaica?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/guyana?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/puerto-rico?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/barbados?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Six places in the region had exactly one mission at the end of 2025: Panama, Haiti, Jamaica, Guyana, Puerto Rico and Barbados. Costa Rica had two, and Trinidad and Tobago, Belize and the Bahamas were served from missions based elsewhere.",
-   "stamp": null,
-   "gems": [
-    "GUY"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 4,
-     "gem": false,
-     "fact": "1 mission, 63,936 members."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "1 mission."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1 mission, 27,550 members."
-    },
-    {
-     "code": "JAM",
-     "name": "Jamaica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1 mission, 7,856 members."
-    },
-    {
-     "code": "BRB",
-     "name": "Barbados",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 mission, 1,082 members."
-    },
-    {
-     "code": "GUY",
-     "name": "Guyana",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 mission, 7,400 members."
-    }
-   ]
-  },
-  {
-   "id": "temples-accent-in-name",
-   "bank": "temples",
-   "display_text": "Pin a country with a dedicated temple whose name carries an accent mark, like São Paulo or Córdoba (as of October 2026).",
-   "text_original": "A country with a dedicated temple (as of October 2026) whose name carries an accent mark, such as São Paulo Brazil or Córdoba Argentina.",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1978-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (official temple names)",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng"
+    "https://www.thechurchnews.com/2019/1/7/23216086/1-year-5-continents-and-55000-miles-later-a-quick-look-at-president-nelsons-travels-in-2018/",
+    "https://churchofjesuschrist.org/church/news/president-nelson-traveled-to-16-nations-and-territories-during-first-year-as-prophet?lang=eng"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Official temple names keep local spelling, so accents appear in names like São Paulo, Córdoba, Bogotá, Concepción, Asunción, San José and Cobán. As of October 2026 every dedicated temple with an accent in its name is in Latin America: Brazil, Mexico, Argentina, Colombia, Chile, Paraguay, Costa Rica and Guatemala.",
+   "note": "Jerusalem scores as Israel; the West Bank and Gaza are not scored separately. Hawaii is US. as of 26 Oct 2026.",
+   "summary": "In his first year as president, Russell M. Nelson visited 16 nations and territories on five continents, flying about 55,000 miles. His April tour began in London and Jerusalem; later trips went to Canada, the Caribbean and South America.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CRI",
-    "GTM",
     "PRY"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "São Paulo (1978), Belém (2022), Brasília (2023)."
+     "fact": "London, April 2018: the first stop of his first global tour."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "Córdoba (2015), Bahía Blanca (2025)."
+     "fact": "Alberta in June, then Winnipeg, Montreal and Hamilton in August, and Langley in September."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 4,
      "gem": false,
-     "fact": "Colonia Juárez Chihuahua, Ciudad Juárez, Tuxtla Gutiérrez, Mérida."
+     "fact": "Jerusalem, April 2018, speaking at the BYU Jerusalem Center."
     },
     {
      "code": "CHL",
      "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "Concepción Chile Temple (2018)."
+     "fact": "He dedicated the Concepcion Chile Temple on 28 October 2018."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "HKG",
+     "name": "Hong Kong",
      "commonness": 3,
      "gem": false,
-     "fact": "Bogotá Colombia Temple (1999)."
+     "fact": "Hong Kong, April 2018."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": true,
-     "fact": "San José Costa Rica Temple (2000)."
+     "code": "IND",
+     "name": "India",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bengaluru, April 2018."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nairobi, April 2018."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lima, 20 October 2018, where he met President Vizcarra."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bangkok, April 2018."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 2,
-     "gem": true,
-     "fact": "Cobán Guatemala Temple (2024)."
+     "gem": false,
+     "fact": "El Alto, October 2018."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Santo Domingo, 1 September 2018, where he spoke in Spanish."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Juan, 2 September 2018, after the hurricanes."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Montevideo, October 2018."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Harare, April 2018."
     },
     {
      "code": "PRY",
      "name": "Paraguay",
-     "commonness": 2,
+     "commonness": 1,
      "gem": true,
-     "fact": "Asunción Paraguay Temple (2002)."
+     "fact": "Asuncion, October 2018."
+    }
+   ]
+  },
+  {
+   "id": "global-caribbean-central-one-mission-2025",
+   "bank": "global",
+   "display_text": "Pin an African country that has a temple.",
+   "text_original": "Pin an African country that has a temple.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Africa",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Africa"
+   ],
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Africa's dedicated temples are spread from Cape Verde in the Atlantic to Kenya in the east. Every answer has a dedicated temple as of 26 Oct 2026; 8 fit, and Cape Verde is the rarest pick (Praia Cape Verde Temple, 2022).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "CPV"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple (1985). In Africa."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Accra Ghana Temple (2004). In Africa."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Aba Nigeria Temple (2005). In Africa."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). In Africa."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nairobi Kenya Temple (2025). In Africa."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Abidjan Ivory Coast Temple (2025). In Africa."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Harare Zimbabwe Temple (2026). In Africa."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Praia Cape Verde Temple (2022). In Africa."
+    }
+   ]
+  },
+  {
+   "id": "temples-accent-in-name",
+   "bank": "temples",
+   "display_text": "Pin a country outside the US with more than 10 Church missions.",
+   "text_original": "Pin a country outside the US with more than 10 Church missions.",
+   "accepts": "country",
+   "topic": "church growth",
+   "era": "more than 10 missions",
+   "citation": "Church Newsroom country statistics, year-end 2025",
+   "source_urls": [
+    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Year-end 2025 mission counts.",
+   "summary": "Seven countries outside the United States have more than 10 missions, led by Brazil at 37 and Mexico at 34.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "NGA"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "37 missions at year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "34 missions at year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "15 missions at year-end 2025."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "26 missions at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "14 missions at year-end 2025."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
+     "gem": false,
+     "fact": "11 missions at year-end 2025."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 1,
+     "gem": true,
+     "fact": "11 missions at year-end 2025."
     }
    ]
   },
   {
    "id": "global-pacific-5k-30k",
    "bank": "global",
-   "display_text": "Pin a Pacific island country or territory where the Church has between 5,000 and 30,000 members (end of 2025).",
-   "text_original": "A Pacific island country or territory where the Church had between 5,000 and 30,000 members at the end of 2025 (latest figures as of October 2026).",
+   "display_text": "Pin an island country or territory whose first temple was dedicated this century.",
+   "text_original": "Pin an island country or territory whose first temple was dedicated this century.",
    "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (31 Dec 2025)",
+   "topic": "temples",
+   "era": "Island, 2000 onward",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/fiji?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/kiribati?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/american-samoa?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/vanuatu?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/marshall-islands?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/micronesia?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Between the giants (Samoa, Tonga, French Polynesia, Papua New Guinea) and the tiny atolls, six Pacific islands held 5,000 to 30,000 members at the end of 2025: Fiji (24,847), Kiribati (23,585), American Samoa (17,646), Vanuatu (14,042), the Marshall Islands (6,927) and Micronesia (6,241). French Polynesia, at 30,350, was just above the band; Guam (2,768) and New Caledonia (2,585) below it.",
+   "difficulty": 3,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Haiti and the Dominican Republic share Hispaniola.",
+   "summary": "Island first temples since 2000 span the Pacific, the Caribbean and the Atlantic. 6 places fit, with first dedications from Jun 2000 to Jan 2023.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FSM"
+    "HTI"
    ],
    "gem_forced": false,
    "answers": [
@@ -406,42 +428,42 @@
      "name": "Fiji",
      "commonness": 4,
      "gem": false,
-     "fact": "24,847 members, 1 mission."
+     "fact": "Suva Fiji Temple, dedicated Jun 2000."
     },
     {
-     "code": "ASM",
-     "name": "American Samoa",
-     "commonness": 3,
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 4,
      "gem": false,
-     "fact": "17,646 members."
+     "fact": "San Juan Puerto Rico Temple, dedicated Jan 2023."
     },
     {
-     "code": "KIR",
-     "name": "Kiribati",
+     "code": "CPV",
+     "name": "Cape Verde",
      "commonness": 2,
      "gem": false,
-     "fact": "23,585 members."
+     "fact": "Praia Cape Verde Temple, dedicated Jun 2022."
     },
     {
-     "code": "MHL",
-     "name": "Marshall Islands",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 2,
      "gem": false,
-     "fact": "6,927 members, 1 mission."
+     "fact": "Santo Domingo Dominican Republic Temple, dedicated Sep 2000."
     },
     {
-     "code": "VUT",
-     "name": "Vanuatu",
+     "code": "GUM",
+     "name": "Guam",
      "commonness": 2,
      "gem": false,
-     "fact": "14,042 members, 1 mission."
+     "fact": "Yigo Guam Temple, dedicated May 2022."
     },
     {
-     "code": "FSM",
-     "name": "Micronesia",
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 1,
      "gem": true,
-     "fact": "6,241 members."
+     "fact": "Port-au-Prince Haiti Temple, dedicated Sep 2019."
     }
    ]
   }

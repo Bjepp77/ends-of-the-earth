@@ -4,407 +4,510 @@
   {
    "id": "temples-dedicated-2000",
    "bank": "draft",
-   "display_text": "Pin a country where a temple was dedicated in 2000, the record year of 34 dedications.",
-   "text_original": "Pin a country where at least one temple was dedicated in 2000, the record year of 34 dedications.",
+   "display_text": "Pin a Commonwealth of Nations member with a temple.",
+   "text_original": "Pin a Commonwealth of Nations member with a temple.",
    "accepts": "country",
    "topic": "temples",
-   "era": "2000",
-   "citation": "temple list, 26 Oct 2026",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Commonwealth of Nations",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Commonwealth_of_Nations"
    ],
    "difficulty": 2,
-   "note": "Counts only temples still listed as operating or in renovation; none from 2000 appear to have closed.",
-   "summary": "The year 2000 set the record for temple dedications, with 34. Fifteen were in the United States and eight in Mexico, and five countries got their first temple: Bolivia, the Dominican Republic, Venezuela, Costa Rica and Fiji.",
+   "note": "Dedicated temples as of 26 Oct 2026. Zimbabwe withdrew in 2003 and does not count.",
+   "summary": "The Commonwealth of Nations links the UK with many former British lands; Zimbabwe left in 2003. Every answer has a dedicated temple as of 26 Oct 2026; 11 fit, and Kenya is the rarest pick (Nairobi Kenya Temple, 2025).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FJI"
+    "KEN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 5,
      "gem": false,
-     "fact": "8 dedications that year."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "15 dedications that year."
+     "fact": "Cardston Alberta Temple (1923). Founding Dominion of the Commonwealth."
     },
     {
      "code": "AUS",
      "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sydney Australia Temple (1984). Founding Dominion of the Commonwealth."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England Temple (1958). Founding home of the Commonwealth."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Hamilton New Zealand Temple (1958). Founding Dominion of the Commonwealth."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
      "commonness": 3,
      "gem": false,
-     "fact": "2 dedications that year."
+     "fact": "Nuku'alofa Tonga Temple (1983). Joined in 1970."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "WSM",
+     "name": "Samoa",
      "commonness": 3,
      "gem": false,
-     "fact": "2 dedications that year."
+     "fact": "Apia Samoa Temple (1983). Joined in 1970."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 3,
      "gem": false,
-     "fact": "1 dedication that year."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Cochabamba, the country's first."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Jose, the country's first."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Santo Domingo, the country's first."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 dedication that year."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Caracas, the country's first."
+     "fact": "Johannesburg South Africa Temple (1985). Rejoined in 1994."
     },
     {
      "code": "FJI",
      "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Suva Fiji Temple (2000). Rejoined in 2014."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Accra Ghana Temple (2004). Joined in 1957 at independence."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Aba Nigeria Temple (2005). Joined in 1960 at independence."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 1,
      "gem": true,
-     "fact": "Suva, the country's first."
+     "fact": "Nairobi Kenya Temple (2025). Joined in 1963 at independence."
     }
    ]
   },
   {
    "id": "history-temples-construction-europe",
    "bank": "history2",
-   "display_text": "Pin a European country with a temple under construction, not yet dedicated.",
-   "text_original": "Pin a European country with a temple under construction but not yet dedicated (as of October 2026).",
+   "display_text": "Pin a country in the Americas whose first temple was dedicated before 1990.",
+   "text_original": "Pin a country in the Americas whose first temple was dedicated before 1990.",
    "accepts": "country",
    "topic": "temples",
-   "era": "2026",
-   "citation": "Church temple list and ChurchofJesusChristTemples.org (temples under construction), read 26 Oct 2026",
+   "era": "before 1990",
+   "citation": "Church temple chronology, as of 26 Oct 2026",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "As of October 2026, several European temples are under construction but not yet dedicated, including Birmingham England, Budapest Hungary, Vienna Austria, Brussels Belgium and Barcelona Spain. They will join older European temples such as Bern Switzerland (1955) and London England (1958).",
+   "difficulty": 1,
+   "note": "Only first dedications count. Central America and the Caribbean are in the Americas.",
+   "summary": "Eight countries in the Americas had a temple before 1990, from the United States in 1836 to Argentina in 1986.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "HUN"
+    "GTM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "First temple: Kirtland Temple, dedicated 27 Mar 1836."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "Birmingham England (under construction)."
+     "fact": "First temple: Sao Paulo Brazil Temple, dedicated 30 Oct 1978."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Cardston Alberta Temple, dedicated 26 Aug 1923."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Santiago Chile Temple, dedicated 15 Sep 1983."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Mexico City Mexico Temple, dedicated 2 Dec 1983."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "Barcelona Spain (under construction)."
+     "fact": "First temple: Buenos Aires Argentina Temple, dedicated 17 Jan 1986."
     },
     {
-     "code": "AUT",
-     "name": "Austria",
-     "commonness": 2,
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
      "gem": false,
-     "fact": "Vienna Austria (under construction)."
+     "fact": "First temple: Lima Peru Temple, dedicated 10 Jan 1986."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Brussels Belgium (under construction)."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 1,
      "gem": true,
-     "fact": "Budapest Hungary (under construction)."
+     "fact": "First temple: Guatemala City Guatemala Temple, dedicated 14 Dec 1984."
     }
    ]
   },
   {
    "id": "saints-v2-09-12-missions-abroad-1849-1853",
    "bank": "draft",
-   "display_text": "Pin a country or territory where Saints places missionaries in the first big push abroad, 1849 to 1853.",
-   "text_original": "Saints vol. 2 chs. 9 and 12 follow the Church's first big push of missionaries abroad, 1849 to 1853. Pin a country or territory where these chapters place missionaries at work.",
-   "accepts": "country_or_territory",
-   "topic": "missionary work",
-   "era": "1849-1853",
-   "citation": "Saints vol. 2 ch. 9; Saints vol. 2 ch. 12",
+   "display_text": "Pin a country whose official language first got a Book of Mormon in the 1970s.",
+   "text_original": "Pin a country whose official language first got a Book of Mormon in the 1970s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1970s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/12-their-faces-are-zionward?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Starting in 1849, Church leaders sent apostles and missionaries far abroad. Franklin D. Richards led the work in Great Britain, Erastus Snow went to Denmark, John Taylor to France and Lorenzo Snow to Italy. By 1853 missionaries had reached Cape Town and Tubuai in the South Pacific, and the Deseret News printed letters from Sweden, Australia and India.",
+   "note": "Each language counts from its first edition, selections or full. Guatemala scores through national Mayan languages.",
+   "summary": "In the 1970s the Book of Mormon first appeared in Afrikaans, Thai, Indonesian, Aymara, Kaqchikel, Croatian, Quechua, Greek, Hungarian, Q'eqchi' and K'iche', some only as selections. The key mixes southern Africa, Southeast Asia, the Andes, Central America and southeast Europe.",
    "stamp": null,
    "gems": [
-    "IND",
-    "PYF"
+    "BIH",
+    "CYP",
+    "NAM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "THA",
+     "name": "Thailand",
      "commonness": 5,
      "gem": false,
-     "fact": "Apostle Franklin D. Richards was sent to lead the work in Great Britain in 1849."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Erastus Snow went in 1849 with Danish Saint Peter Hansen, who reached Copenhagen in May 1850."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apostle John Taylor was sent to France in 1849."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Lorenzo Snow went in 1849 with Italian Saint Joseph Toronto; the Deseret News later printed letters from there."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Deseret News printed missionary letters from Sweden."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Deseret News printed missionary letters from Australia."
+     "fact": "Thai (1976) is official here."
     },
     {
      "code": "ZAF",
      "name": "South Africa",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Afrikaans (1972) is official here."
+    },
+    {
+     "code": "IDN",
+     "name": "Indonesia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Indonesian (1977) is official here."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Aymara (selections 1977) and Quechua (Peru) (selections 1979) are official here."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Aymara (selections 1977) is official here."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Greek (selections 1979) is official here."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Kaqchikel (selections 1978) and Q'eqchi' (selections 1979) are national languages here, among others."
+    },
+    {
+     "code": "HRV",
+     "name": "Croatia",
      "commonness": 2,
      "gem": false,
-     "fact": "William Walker and fellow missionaries reached Cape Town in April 1853 and organized two branches."
+     "fact": "Croatian (1979) is official here."
     },
     {
-     "code": "IND",
-     "name": "India",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Deseret News printed missionary letters from India."
+     "code": "HUN",
+     "name": "Hungary",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Hungarian (selections 1979) is official here."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
      "commonness": 1,
      "gem": true,
-     "fact": "Louisa Pratt and other Saints sailed to Tubuai for the South Pacific mission."
+     "fact": "Croatian (1979) is official here."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Greek (selections 1979) is official here."
+    },
+    {
+     "code": "NAM",
+     "name": "Namibia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Afrikaans (1972) is a national language here."
     }
    ]
   },
   {
    "id": "saints-v2-15-liverpool-emigrants",
    "bank": "draft",
-   "display_text": "Pin a country whose converts were among about 500 Church emigrants who sailed from Liverpool in March 1856.",
-   "text_original": "Saints vol. 2 ch. 15: a company of about 500 Saints that sailed from Liverpool in the 1850s came from these places. Pin one.",
-   "accepts": "country",
-   "topic": "emigration",
-   "era": "1850s",
-   "citation": "Saints vol. 2 ch. 15",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/15-in-storms-and-in-calms?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": "Saints says East India; mapped to India.",
-   "summary": "In the 1850s a company of about 500 Saints sailed from Liverpool, England. Most came from Britain, but the group also included converts from Switzerland, Denmark, South Africa and East India, a sign of how far the gospel had already spread.",
-   "stamp": null,
-   "gems": [
-    "IND"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Most emigrants then came from Britain."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Danish converts sailed with them."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Swiss converts sailed with them."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 2,
-     "gem": false,
-     "fact": "South African emigrants were in the company."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Listed as East India."
-    }
-   ]
-  },
-  {
-   "id": "bible-mountains",
-   "bank": "bible",
-   "display_text": "Pin a present-day country holding a Bible mountain whose site is agreed, or part of the land of Ararat.",
-   "text_original": "A present-day country holding a Bible mountain whose site is agreed, or part of the land of Ararat where the ark rested (Genesis 8:4)",
+   "display_text": "Pin a present-day country where an Old Testament woman lived or ruled.",
+   "text_original": "Pin a present-day country where an Old Testament woman lived or ruled.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Genesis 8:4; Deuteronomy 3; 34; 1 Kings 18",
+   "era": "Patriarchs to exile",
+   "citation": "Genesis 24, 29; Exodus 1-2; Joshua 2; Judges 4; Ruth 1; 1 Kings 10, 16-17; Esther 1-2",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/3?lang=eng",
-    "https://en.wikipedia.org/wiki/Mount_Hermon",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/8?lang=eng",
-    "https://en.wikipedia.org/wiki/Urartu",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/ararat?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/4?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/2?lang=eng"
    ],
    "difficulty": 2,
-   "note": "Places in the West Bank or Gaza, such as Bethlehem, Hebron, Jericho or Gaza city, count as Palestine, which is not an answer.",
-   "summary": "Several Bible mountains can still be located today. Elijah challenged the prophets of Baal on Mount Carmel in Israel, and Moses viewed the promised land from Mount Nebo in Jordan before he died. Noah's ark rested on the mountains of Ararat (Genesis 8:4), the land of the ancient kingdom of Urartu, which at its height spread across parts of Turkey, Armenia, Iran and nearby countries.",
+   "note": null,
+   "summary": "Rahab, Deborah, Ruth, Jezebel, Esther and the queen of Sheba each ruled or lived in lands beyond the usual map of Israel. Nine present-day countries hold the homes of Old Testament women.",
    "stamp": null,
    "gems": [
-    "AZE",
-    "GEO",
-    "IRQ"
+    "TUR"
    ],
    "gem_forced": false,
    "answers": [
     {
      "code": "ISR",
      "name": "Israel",
-     "commonness": 5,
+     "commonness": 4,
      "gem": false,
-     "fact": "Mount Carmel and Mount Tabor are in Israel."
+     "fact": "The Shunammite lived at Shunem, and Jael killed Sisera near Kedesh (2 Kings 4, Judges 4)."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Mount Ararat and the Urartian capital at Van are in eastern Turkey."
-    },
-    {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 3,
      "gem": false,
-     "fact": "Yerevan grew from the Urartian fortress of Erebuni."
+     "fact": "Hagar was Egyptian, and midwives Shiphrah and Puah served there (Genesis 16, Exodus 1)."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 3,
      "gem": false,
-     "fact": "Mount Nebo, where Moses viewed the promised land, is in Jordan."
+     "fact": "Rahab lived at Jericho and Deborah judged under a palm near Bethel (Joshua 2, Judges 4:5)."
     },
     {
      "code": "IRN",
      "name": "Iran",
      "commonness": 2,
      "gem": false,
-     "fact": "Urartu reached into north-west Iran around Lake Urmia."
+     "fact": "Queens Vashti and Esther lived at Shushan (Esther 1-2)."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Sarai lived in Ur of the Chaldees before the journey to Haran (Gen 11:28-31)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Ruth came from Moab (Ruth 1)."
     },
     {
      "code": "LBN",
      "name": "Lebanon",
      "commonness": 2,
      "gem": false,
-     "fact": "Mount Hermon's summit ridge lies along Lebanon's border."
+     "fact": "Jezebel was a princess of Sidon, and a widow of Zarephath fed Elijah (1 Kings 16:31, 17:9)."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "SAU",
+     "name": "Saudi Arabia",
      "commonness": 2,
      "gem": false,
-     "fact": "Mount Hermon's summit ridge is shared with Syria."
+     "fact": "Zipporah, wife of Moses, was a daughter of the priest of Midian (Exodus 2:21)."
     },
     {
-     "code": "AZE",
-     "name": "Azerbaijan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "At its peak Urartu took in Nakhchivan."
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The queen of Sheba, in southwest Arabia, visited Solomon (1 Kings 10)."
     },
     {
-     "code": "GEO",
-     "name": "Georgia",
+     "code": "TUR",
+     "name": "Turkey",
      "commonness": 1,
      "gem": true,
-     "fact": "At its widest Urartu reached southern Georgia."
+     "fact": "Rebekah, Rachel and Leah came from Haran, in southeastern Turkey (Genesis 24, 29)."
+    }
+   ]
+  },
+  {
+   "id": "bible-mountains",
+   "bank": "bible",
+   "display_text": "Pin an Asian country or territory with a Church stake.",
+   "text_original": "Pin an Asian country or territory with a Church stake.",
+   "accepts": "country_or_territory",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Asia",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Hong Kong counts as a territory.",
+   "summary": "The Philippines, Japan and Korea first, then Taiwan, Thailand and the rest of southern Asia. This test fits 13 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "BHR",
+    "SGP"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Asian: 141 stakes, 905,082 members."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Asian: 22 stakes, 132,000 members."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Asian: 12 stakes, 89,092 members."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Asian: 16 stakes, 63,425 members."
+    },
+    {
+     "code": "ARE",
+     "name": "United Arab Emirates",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Abu Dhabi/Dubai area stake; 2,002 members at year-end 2025."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asian: 4 stakes, 24,930 members."
+    },
+    {
+     "code": "IDN",
+     "name": "Indonesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asian: 2 stakes, 7,655 members."
+    },
+    {
+     "code": "IND",
+     "name": "India",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asian: 4 stakes, 15,664 members."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asian: 2 stakes, 18,070 members."
+    },
+    {
+     "code": "MNG",
+     "name": "Mongolia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asian: 2 stakes, 13,250 members."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asian: 4 stakes, 24,825 members."
+    },
+    {
+     "code": "BHR",
+     "name": "Bahrain",
      "commonness": 1,
      "gem": true,
-     "fact": "Urartian lands touched the far north of Iraq."
+     "fact": "Asian: 1 stake, 231 members."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Asian: 1 stake, 3,262 members."
     }
    ]
   }

@@ -4,408 +4,655 @@
   {
    "id": "temples-second-dedicated-1987-2000",
    "bank": "temples",
-   "display_text": "Pin a country whose second dedicated temple was dedicated between 1987 and 2000.",
-   "text_original": "Pin a country whose second dedicated temple was dedicated between 1987 and 2000.",
-   "accepts": "country",
+   "display_text": "Pin a country or territory outside the US whose first temple was dedicated before 2000.",
+   "text_original": "Pin a country or territory outside the US whose first temple was dedicated before 2000.",
+   "accepts": "country_or_territory",
    "topic": "temples",
-   "era": "1987-2000",
-   "citation": "ChurchofJesusChristTemples.org chronology and milestones, read 27 Oct 2026",
+   "era": "Before 2000, outside the US",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://churchofjesuschristtemples.org/statistics/milestones/"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "A country's second temple, counting only temples now in operation, usually means the Church there has outgrown one temple. Germany's second, in Frankfurt, was dedicated on 28 August 1987, the earliest in this set.",
+   "difficulty": 1,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. The US is left out because its first temple dates to 1836.",
+   "summary": "Before 2000, two dozen countries outside the US received a temple, mostly in the 1980s and 1999. 25 places fit, with first dedications from Aug 1923 to Aug 1999.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "JPN"
+    "HKG"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico Temple, dedicated Dec 1983."
+    },
     {
      "code": "AUS",
      "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "Adelaide Australia (15 June 2000)."
+     "fact": "Sydney Australia Temple, dedicated Sep 1984."
     },
     {
      "code": "BRA",
      "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "Recife Brazil (15 December 2000)."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Toronto Ontario (25 August 1990)."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Preston England (7 June 1998)."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Colonia Juárez Chihuahua Mexico (6 March 1999)."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Frankfurt Germany (28 August 1987); Freiberg, dedicated in 1985 in then East Germany, was the first."
+     "fact": "Sao Paulo Brazil Temple, dedicated Oct 1978."
     },
     {
      "code": "JPN",
      "name": "Japan",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Fukuoka Japan (11 June 2000)."
-    }
-   ]
-  },
-  {
-   "id": "ot-zechariah-9-burden",
-   "bank": "ot",
-   "display_text": "Pin a country holding a place named in Zechariah 9, from Damascus and Tyre to Gaza and Greece",
-   "text_original": "A present-day country holding a place named in Zechariah 9 (Hadrach, Damascus, Hamath, Tyre, Zidon, the Philistine cities, Greece)",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Zechariah 9:1-13",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/zech/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hamath?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/greece?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Zechariah 9 opens with a burden on Damascus and Hamath in Syria, on Tyre and Zidon, and on the Philistine cities of Ashkelon, Gaza, Ekron and Ashdod. The same chapter foretells the king coming lowly on an ass and names Greece, by its Hebrew name Javan, as a foe Judah will overcome.",
-   "stamp": null,
-   "gems": [
-    "GRC"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "ISR",
-     "name": "Israel",
      "commonness": 4,
      "gem": false,
-     "fact": "Ashkelon, Ekron and Ashdod are Philistine cities in Israel (Zechariah 9:5-6)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tyrus and Zidon are named, and Tyre will be devoured with fire (Zechariah 9:2-4)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The burden falls on Damascus, and Hamath borders it (Zechariah 9:1-2)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Gaza shall be very sorrowful (Zechariah 9:5)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 2,
-     "gem": true,
-     "fact": "The Lord will raise Zion's sons against thy sons, O Greece (Zechariah 9:13)."
-    }
-   ]
-  },
-  {
-   "id": "temples-two-plus-new-since-2016",
-   "bank": "temples",
-   "display_text": "Pin a country where two or more new temples were dedicated from 2016 through October 2026.",
-   "text_original": "A country where two or more new temples were dedicated from 2016 through October 2026 (rededications not counted).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2016-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Since 2016 the countries dedicating two or more new temples are the United States, Brazil, the Philippines, Argentina, Peru, Guatemala, Chile and Japan. Mexico does not qualify: Tijuana was dedicated in December 2015 and Puebla in 2024 is its only new temple since. Canada, Colombia, Ecuador and Honduras each added just one.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "CHL",
-    "JPN"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Dozens of new temples dedicated 2016-2026."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Fortaleza 2019, Belém and Rio de Janeiro 2022, Brasília 2023, Salvador 2024, Belo Horizonte 2026."
+     "fact": "Tokyo Japan Temple, dedicated Oct 1980."
     },
     {
      "code": "PHL",
      "name": "Philippines",
      "commonness": 4,
      "gem": false,
-     "fact": "Urdaneta 2024; Alabang, Bacolod and Davao 2026."
+     "fact": "Manila Philippines Temple, dedicated Sep 1984."
     },
     {
      "code": "ARG",
      "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "Mendoza and Salta 2024, Bahía Blanca 2025."
+     "fact": "Buenos Aires Argentina Temple, dedicated Jan 1986."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Cardston Alberta Temple, dedicated Aug 1923."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bern Switzerland Temple, dedicated Sep 1955."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Santiago Chile Temple, dedicated Sep 1983."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Freiberg Germany Temple, dedicated Jun 1985."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Madrid Spain Temple, dedicated Mar 1999."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 3,
+     "gem": false,
+     "fact": "London England Temple, dedicated Sep 1958."
     },
     {
      "code": "GTM",
      "name": "Guatemala",
      "commonness": 3,
      "gem": false,
-     "fact": "Cobán 2024, Miraflores Guatemala City 2026."
+     "fact": "Guatemala City Guatemala Temple, dedicated Dec 1984."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Seoul Korea Temple, dedicated Dec 1985."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hamilton New Zealand Temple, dedicated Apr 1958."
     },
     {
      "code": "PER",
      "name": "Peru",
      "commonness": 3,
      "gem": false,
-     "fact": "Arequipa 2019, Lima Peru Los Olivos 2024."
+     "fact": "Lima Peru Temple, dedicated Jan 1986."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple, dedicated Aug 1985."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Papeete Tahiti Temple, dedicated Oct 1983."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Stockholm Sweden Temple, dedicated Jul 1985."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple, dedicated Nov 1984."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Hong Kong China Temple, dedicated May 1996."
+    }
+   ]
+  },
+  {
+   "id": "ot-zechariah-9-burden",
+   "bank": "ot",
+   "display_text": "Pin a Latin American country with more than 10 Church stakes.",
+   "text_original": "Pin a Latin American country with more than 10 Church stakes.",
+   "accepts": "country",
+   "topic": "church growth",
+   "era": "over 10 stakes",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": "Latin America means Mexico, Central America, the Caribbean and South America.",
+   "summary": "Uses year-end 2025 Church figures for each country. 16 countries pass the cut-off for this region.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "NIC"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "289 stakes at year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "231 stakes at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 4,
+     "gem": false,
+     "fact": "80 stakes at year-end 2025."
     },
     {
      "code": "CHL",
      "name": "Chile",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Concepción 2018, Antofagasta 2025."
+     "commonness": 4,
+     "gem": false,
+     "fact": "81 stakes at year-end 2025."
     },
     {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 4,
+     "gem": false,
+     "fact": "44 stakes at year-end 2025."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "51 stakes at year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "118 stakes at year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "33 stakes at year-end 2025."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "32 stakes at year-end 2025."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "22 stakes at year-end 2025."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "31 stakes at year-end 2025."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "22 stakes at year-end 2025."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 3,
+     "gem": false,
+     "fact": "18 stakes at year-end 2025."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "33 stakes at year-end 2025."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
+     "gem": false,
+     "fact": "11 stakes at year-end 2025."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
      "gem": true,
-     "fact": "Sapporo 2016, Okinawa 2023."
+     "fact": "12 stakes at year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "temples-two-plus-new-since-2016",
+   "bank": "temples",
+   "display_text": "Pin an African country whose official language got a full Book of Mormon in the 2000s.",
+   "text_original": "Pin an African country whose official language got a full Book of Mormon in the 2000s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "2000s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Counts a language's first complete translation. Botswana and Zimbabwe score through Tswana.",
+   "summary": "Africa's big translation decade: Swahili, Malagasy, Amharic, Igbo and Xhosa in 2000, Tswana and Zulu in 2003, Lingala in 2004 and Yoruba in 2007. Those languages are official or national in eleven African countries.",
+   "stamp": null,
+   "gems": [
+    "BWA",
+    "COG"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Igbo (2000) and Yoruba (2007) are national languages here."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Zulu (selections 1987) and Xhosa (2000) are official here, among others."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Swahili (selections 1982) and Lingala (selections 1988) are national languages here."
+    },
+    {
+     "code": "ETH",
+     "name": "Ethiopia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Amharic (2000) is the federal working language."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Malagasy (selections 1986) is official here."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Xhosa (2000) and Tswana (2003) are official in Zimbabwe; both first came out in full then."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Tswana (2003) is a national language here."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Lingala (selections 1988) is a national language here."
     }
    ]
   },
   {
    "id": "global-west-africa-any-stake",
    "bank": "global",
-   "display_text": "Pin a West African country where the Church has at least one stake as of October 2026.",
-   "text_original": "A West African country where the Church has at least one stake as of October 2026.",
+   "display_text": "Pin a European country Joseph F. Smith visited as Church president.",
+   "text_original": "Pin a European country Joseph F. Smith visited as Church president.",
    "accepts": "country",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
+   "topic": "church leadership",
+   "era": "1900s",
+   "citation": "Newsroom world travels of Church presidents; Global Histories",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cote-divoire?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/sierra-leone?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/liberia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/togo?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/benin?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cape-verde?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/senegal?lang=eng",
-    "https://unstats.un.org/unsd/methodology/m49/"
+    "https://newsroom.churchofjesuschrist.org/article/world-travels-of-church-presidents",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Eight West African countries have stakes: Nigeria (80), Ghana (31), Ivory Coast (23), Sierra Leone (11), Liberia (7), Cape Verde (4), Togo (3) and Benin (2). The work is young in the region's French-speaking Sahel: Senegal, Mali, Guinea and Burkina Faso have only small branches.",
+   "note": "Two trips, 1906 and 1910. Newsroom lists eight countries; Global Histories add Belgium (Antwerp, 1906).",
+   "summary": "Joseph F. Smith was the first sitting Church president to visit Europe. He toured the missions in the summers of 1906 and 1910, speaking to Saints in the Netherlands, Germany, Switzerland, France, England, Scandinavia and Belgium.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CPV"
+    "BEL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "31 stakes."
+     "fact": "First visit by a sitting Church president, 1906."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 5,
-     "gem": false,
-     "fact": "80 stakes."
-    },
-    {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "23 stakes."
+     "fact": "Bern, 19 August 1906."
     },
     {
-     "code": "LBR",
-     "name": "Liberia",
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Berlin, 12 August 1906."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "7 stakes."
+     "fact": "27 July 1910: the first Church president to visit Denmark."
     },
     {
-     "code": "SLE",
-     "name": "Sierra Leone",
+     "code": "FRA",
+     "name": "France",
      "commonness": 3,
      "gem": false,
-     "fact": "11 stakes."
+     "fact": "On the 1906 itinerary."
     },
     {
-     "code": "BEN",
-     "name": "Benin",
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "On both the 1906 and 1910 itineraries."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Stockholm, July 1910."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
      "commonness": 2,
      "gem": false,
-     "fact": "2 stakes."
+     "fact": "On the 1910 itinerary."
     },
     {
-     "code": "TGO",
-     "name": "Togo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "3 stakes."
-    },
-    {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 1,
      "gem": true,
-     "fact": "4 stakes."
+     "fact": "Antwerp, 5 August 1906."
     }
    ]
   },
   {
    "id": "pioneer-west-south-europe-dedications-1966-98",
    "bank": "pioneer",
-   "display_text": "Pin a Western or Southern European country dedicated or rededicated for the preaching of the gospel between 1966 and 1998.",
-   "text_original": "A Western or Southern European country that a Church leader dedicated or rededicated for the preaching of the gospel between 1966 and 1998.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1966-1998",
-   "citation": "Global Histories chronologies: Italy, Austria, Netherlands, Belgium, Iceland, Ireland, Denmark; Church News (Spain 2009, Greece 1999); Global Histories Portugal overview",
+   "display_text": "Pin a country or territory with a temple that lies entirely south of the Equator.",
+   "text_original": "Pin a country or territory with a temple that lies entirely south of the Equator.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Equator; Wikipedia Southern Hemisphere",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/spain/es-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/portugal/pt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/austria/at-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ireland/ie-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.thechurchnews.com/2009/3/21/23230525/church-in-spain-marks-40-years/",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/portugal/pt-overview?lang=eng",
-    "https://www.thechurchnews.com/1999/6/12/23248512/meetinghouse-is-dedicated-first-in-greece"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Equator",
+    "https://en.wikipedia.org/wiki/Southern_Hemisphere"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Southern Europe opened to full-time missionaries in the 1960s and 1970s: Italy was rededicated in 1966, Spain dedicated in 1969, Greece in 1972 and Portugal in 1975. Later apostolic prayers covered Iceland (1977), Ireland (1985), Austria and the Netherlands (1992), and rededications of Belgium and Denmark (1998). Yugoslavia (1985) is not a single modern country.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026. Countries the Equator crosses do not count. Territories count.",
+   "summary": "Fourteen temple lands sit wholly in the Southern Hemisphere, from the Andes to Africa and the South Pacific. Every answer has a dedicated temple as of 26 Oct 2026; 14 fit, and Zimbabwe is the rarest pick (Harare Zimbabwe Temple, 2026).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "DNK",
-    "GRC"
+    "ZWE"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 4,
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 5,
      "gem": false,
-     "fact": "Marion G. Romney dedicated Spain from a hill in Casa de Campo, Madrid, in 1969."
+     "fact": "Buenos Aires Argentina Temple (1986). Wholly in the Southern Hemisphere."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
      "gem": false,
-     "fact": "Rededicated at Torre Pellice on November 10, 1966, after the Italian Mission was organized."
+     "fact": "Sydney Australia Temple (1984). Wholly in the Southern Hemisphere."
     },
     {
-     "code": "PRT",
-     "name": "Portugal",
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Santiago Chile Temple (1983). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Hamilton New Zealand Temple (1958). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru Temple (1986). Just south of the Equator."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple (1985). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
      "commonness": 3,
      "gem": false,
-     "fact": "Thomas S. Monson dedicated Portugal near the Sintra Mountains in 1975."
+     "fact": "Papeete Tahiti Temple (1983). Wholly in the Southern Hemisphere."
     },
     {
-     "code": "AUT",
-     "name": "Austria",
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple (1983). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Montevideo Uruguay Temple (2001). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple (1983). Wholly in the Southern Hemisphere."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 2,
      "gem": false,
-     "fact": "Howard W. Hunter dedicated Austria from the Kahlenberg above Vienna on September 12, 1992."
+     "fact": "Cochabamba Bolivia Temple (2000). Wholly in the Southern Hemisphere."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 2,
      "gem": false,
-     "fact": "Jeffrey R. Holland rededicated Belgium at Tervuren on May 26, 1998."
+     "fact": "Suva Fiji Temple (2000). Wholly in the Southern Hemisphere."
     },
     {
-     "code": "IRL",
-     "name": "Ireland",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "Neal A. Maxwell dedicated Ireland on October 23, 1985, near the site of the first baptism of 1840."
+     "fact": "Asunción Paraguay Temple (2002). Wholly in the Southern Hemisphere."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Joseph B. Wirthlin dedicated Iceland from Oskjuhlid in Reykjavik on September 18, 1977."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "L. Tom Perry dedicated the Netherlands on September 10, 1992."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "ZWE",
+     "name": "Zimbabwe",
      "commonness": 1,
      "gem": true,
-     "fact": "Thomas S. Monson rededicated Denmark for the preaching of the gospel in 1998."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Gordon B. Hinckley dedicated Greece for the preaching of the gospel in 1972."
+     "fact": "Harare Zimbabwe Temple (2026). Wholly in the Southern Hemisphere."
     }
    ]
   }

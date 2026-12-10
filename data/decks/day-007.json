@@ -4,118 +4,333 @@
   {
    "id": "history-dedicator-hinckley-asiapac",
    "bank": "history2",
-   "display_text": "Pin a country or territory in Asia or the Pacific with a temple standing today that Gordon B. Hinckley dedicated or rededicated.",
-   "text_original": "Pin a country or territory in Asia or the Pacific where Gordon B. Hinckley dedicated or rededicated a temple now in use (as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1983-2008",
-   "citation": "ChurchofJesusChristTemples.org chronological list (dedicated-by column), read 26 Oct 2026",
+   "display_text": "Pin a country outside the Americas with more than 50,000 Church members.",
+   "text_original": "Pin a country outside the Americas with more than 50,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/japan?lang=eng"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Gordon B. Hinckley dedicated many temples in Asia and the Pacific. In 1983 he dedicated Apia Samoa, Nuku'alofa Tonga and Papeete Tahiti, followed by Sydney, Manila and Taipei in 1984, Seoul in 1985 and Hong Kong in 1996. In 2000 he added Adelaide, Melbourne, Fukuoka Japan and Suva Fiji.",
+   "difficulty": 3,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Outside the Americas, 17 countries pass 50,000 members. 17 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FJI",
-    "PYF"
+    "PRT",
+    "TWN",
+    "ZWE"
    ],
    "gem_forced": false,
    "answers": [
     {
      "code": "PHL",
      "name": "Philippines",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "Manila Philippines (1984)."
+     "fact": "905,082 members at year-end 2025."
     },
     {
      "code": "AUS",
      "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "165,272 members at year-end 2025."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "190,066 members at year-end 2025."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "274,043 members at year-end 2025."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "Sydney Australia (1984); Adelaide Australia (2000); Melbourne Australia (2000); and others."
+     "fact": "160,000 members at year-end 2025."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 3,
+     "gem": false,
+     "fact": "123,000 members at year-end 2025."
     },
     {
      "code": "JPN",
      "name": "Japan",
      "commonness": 3,
      "gem": false,
-     "fact": "Fukuoka Japan (2000)."
+     "fact": "132,000 members at year-end 2025."
     },
     {
-     "code": "HKG",
-     "name": "Hong Kong",
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "121,000 members at year-end 2025."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 2,
      "gem": false,
-     "fact": "Hong Kong China (1996)."
+     "fact": "71,182 members at year-end 2025."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 2,
+     "gem": false,
+     "fact": "72,000 members at year-end 2025."
     },
     {
      "code": "KOR",
      "name": "South Korea",
      "commonness": 2,
      "gem": false,
-     "fact": "Seoul Korea (1985)."
+     "fact": "89,092 members at year-end 2025."
     },
     {
      "code": "TON",
      "name": "Tonga",
      "commonness": 2,
      "gem": false,
-     "fact": "Nuku'alofa Tonga (1983)."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Taipei Taiwan (1984)."
+     "fact": "70,000 members at year-end 2025."
     },
     {
      "code": "WSM",
      "name": "Samoa",
      "commonness": 2,
      "gem": false,
-     "fact": "Apia Samoa (1983); Apia Samoa (rededicated 2005)."
+     "fact": "91,000 members at year-end 2025."
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Suva Fiji (2000)."
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "79,000 members at year-end 2025."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "PRT",
+     "name": "Portugal",
      "commonness": 1,
      "gem": true,
-     "fact": "Papeete Tahiti (1983)."
+     "fact": "50,341 members at year-end 2025."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "63,425 members at year-end 2025."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 1,
+     "gem": true,
+     "fact": "52,430 members at year-end 2025."
     }
    ]
   },
   {
    "id": "history-first-temple-monson-era",
    "bank": "history2",
-   "display_text": "Pin a country whose first temple was dedicated while Thomas S. Monson was Church president.",
-   "text_original": "A country whose first temple was dedicated while Thomas S. Monson was Church president.",
+   "display_text": "Pin a present-day country with a port still called what Acts called it.",
+   "text_original": "Pin a present-day country with a port still called what Acts called it.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "2008-2018",
-   "citation": "Church temple list (first dedication per country) and presidency dates",
+   "topic": "Bible",
+   "era": "Acts, about AD 35 to 62",
+   "citation": "Acts 13; 21; 27 to 28",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "Thomas S. Monson was President of the Church from 2008 to 2018. In those years Panama (2008), Ukraine (2010), El Salvador (2011), Honduras (2013) and France (2017) each received their first temple. President Monson dedicated Panama City and Kyiv himself, and Henry B. Eyring dedicated Paris.",
+   "note": "Israel scores for sites inside Israel. The West Bank and Gaza do not count.",
+   "summary": "Several harbors in Acts still work as ports under the same name: Alexandria, Tyre, Sidon, Paphos, Syracuse, Jaffa, Rhodes and Thessaloniki. Caesarea and Patara keep their names too.",
+   "stamp": null,
+   "gems": [
+    "CYP",
+    "TUR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Alexandria is still a major port."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Rhodes and Thessaloniki are still ports."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Syracuse is still a port."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Jaffa (Joppa) is still a working port; Caesarea keeps its name."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tyre and Sidon are still ports."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Paphos is still a harbor town."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Patara (Acts 21:1) still goes by the name Patara; its old harbor has silted up."
+    }
+   ]
+  },
+  {
+   "id": "saints-v4-29-top-five-membership",
+   "bank": "draft",
+   "display_text": "Pin a country or territory where French is official that has more than 10,000 Church members.",
+   "text_original": "Pin a country or territory where French is official that has more than 10,000 Church members.",
+   "accepts": "country_or_territory",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_countries_where_French_is_an_official_language",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. French is official or co-official; territories count.",
+   "summary": "Canada and France first, then Africa and the Caribbean, then the Pacific. This test fits 9 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PAN",
-    "UKR"
+    "VUT"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 5,
+     "gem": false,
+     "fact": "French is official: 56 stakes, 212,000 members."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 4,
+     "gem": false,
+     "fact": "French is official: 23 stakes, 71,182 members."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 4,
+     "gem": false,
+     "fact": "French is official: 44 stakes, 160,000 members."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 3,
+     "gem": false,
+     "fact": "French is official: 10 stakes, 40,546 members."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 5 stakes, 15,482 members."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 5 stakes, 27,550 members."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 5 stakes, 20,395 members."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 11 stakes, 30,350 members."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French is official: 2 stakes, 14,042 members."
+    }
+   ]
+  },
+  {
+   "id": "bible-foreign-queens",
+   "bank": "bible",
+   "display_text": "Pin a European country whose first temple was dedicated after 1980.",
+   "text_original": "Pin a European country whose first temple was dedicated after 1980.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "After 1980, Europe",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 1,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated.",
+   "summary": "Ten European countries had a first temple after 1980, from Germany in 1985 to Italy and Portugal in 2019. Only Switzerland and the UK came earlier.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "SWE"
    ],
    "gem_forced": false,
    "answers": [
@@ -124,299 +339,137 @@
      "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "Paris France, 2017."
+     "fact": "Paris France Temple, dedicated May 2017."
     },
     {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Rome Italy Temple, dedicated Mar 2019."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Freiberg Germany Temple, dedicated Jun 1985."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Madrid Spain Temple, dedicated Mar 1999."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lisbon Portugal Temple, dedicated Sep 2019."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 2,
      "gem": false,
-     "fact": "Tegucigalpa Honduras, 2013."
+     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
     },
     {
-     "code": "SLV",
-     "name": "El Salvador",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 2,
      "gem": false,
-     "fact": "San Salvador El Salvador, 2011."
+     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Panama City Panama, 2008."
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
     },
     {
      "code": "UKR",
      "name": "Ukraine",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Kyiv Ukraine, 2010."
-    }
-   ]
-  },
-  {
-   "id": "saints-v4-29-top-five-membership",
-   "bank": "draft",
-   "display_text": "Pin a country that Saints names as one of the five with the most Latter-day Saints in the mid-1990s.",
-   "text_original": "Saints vol. 4 ch. 29 (mid-1990s): these were the five countries with the most Latter-day Saints. Pin one.",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "mid-1990s",
-   "citation": "Saints vol. 4 ch. 29",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=eng"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "In the mid-1990s the five countries with the most Latter-day Saints were the United States, Mexico, Brazil, Chile and the Philippines, in that order. The Philippines was fifth with about 360,000 members. Four of the top five were outside the United States.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "CHL",
-    "PHL"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Second largest."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Largest by far."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Third largest."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
-     "gem": true,
-     "fact": "Fourth largest."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": true,
-     "fact": "Fifth, with about 360,000 members."
-    }
-   ]
-  },
-  {
-   "id": "bible-foreign-queens",
-   "bank": "bible",
-   "display_text": "Pin a country that was home to a foreign queen named in the Bible (not Sheba).",
-   "text_original": "A present-day country home to a foreign queen named in the Bible (not Sheba)",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "1 Kings 11; 16; Esther 1-2; Daniel 5; Acts 8",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://en.wikipedia.org/wiki/Kandake",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/ethiopia?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Several queens from other nations appear in scripture. Jezebel, daughter of the king of the Sidonians, married King Ahab of Israel (1 Kings 16:31), and Vashti and Esther were queens at Shushan in Persia. In Babylon, Belshazzar's queen urged him to call for Daniel, and in Acts a treasurer of Candace, queen of the Ethiopians, was baptized by Philip (Acts 8:27-38).",
-   "stamp": null,
-   "gems": [
-    "SDN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Vashti and Esther were queens at Shushan (Esther 1-2)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Tahpenes was queen to the Pharaoh who sheltered Hadad (1 Kings 11:19)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Jezebel was the daughter of the king of the Sidonians (1 Kings 16:31)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
      "commonness": 2,
      "gem": false,
-     "fact": "Belshazzar's queen advised calling Daniel in Babylon (Daniel 5:10)."
+     "fact": "Kyiv Ukraine Temple, dedicated Aug 2010."
     },
     {
-     "code": "SDN",
-     "name": "Sudan",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 1,
      "gem": true,
-     "fact": "Candace was a title of the queens of Kush at Meroe (Acts 8:27)."
+     "fact": "Stockholm Sweden Temple, dedicated Jul 1985."
     }
    ]
   },
   {
    "id": "scripture-african-languages",
    "bank": "scripture",
-   "display_text": "Pin a sub-Saharan African country where an African language with Book of Mormon text is official or widely spoken.",
-   "text_original": "A sub-Saharan African country where an African language with Book of Mormon text (Afrikaans, Swahili, Zulu, Shona, Twi, Yoruba...) is official or widely spoken",
+   "display_text": "Pin a European country whose official language started out with Book of Mormon selections.",
+   "text_original": "Pin a European country whose official language started out with Book of Mormon selections.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1972-2007",
-   "citation": "Church News translation list",
+   "topic": "scripture translation",
+   "era": "1875 to 1981",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
     "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
-    "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
-    "https://en.wikipedia.org/wiki/Languages_of_Rwanda",
-    "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/wa.json"
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Book of Mormon text now exists in many African languages, from Afrikaans (1972) to Yoruba (2007). Swahili, with a full edition in 2000, reaches Kenya, Tanzania, Uganda and beyond. Nigeria has Efik, Igbo and Yoruba, and Ghana has Fante and Twi.",
+   "note": "Selections came first; full translations followed later.",
+   "summary": "Spanish (1875), Greek and Hungarian (1979), Bulgarian (1980) and Romanian (1981) all began as selections before a full translation. Six European countries use one as an official language.",
    "stamp": null,
    "gems": [
-    "BEN",
-    "LSO",
-    "NAM",
-    "RWA"
+    "MDA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 5,
      "gem": false,
-     "fact": "Fante (full 2003) and Twi (2005) both have the Book of Mormon."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 5,
      "gem": false,
-     "fact": "Efik (1983), Igbo (2000) and Yoruba (2007) all have Book of Mormon text."
+     "fact": "Greek (selections 1979) is official here."
     },
     {
-     "code": "COD",
-     "name": "DR Congo",
+     "code": "BGR",
+     "name": "Bulgaria",
      "commonness": 4,
      "gem": false,
-     "fact": "Lingala (full 2004) and Swahili are national languages there."
+     "fact": "Bulgarian (selections 1980) is official here."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "HUN",
+     "name": "Hungary",
      "commonness": 4,
      "gem": false,
-     "fact": "Swahili (full 2000) and Kisii (selections 1983) cover Kenya."
+     "fact": "Hungarian (selections 1979) is official here."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "ROU",
+     "name": "Romania",
      "commonness": 4,
      "gem": false,
-     "fact": "Afrikaans (1972), Zulu, Xhosa and Setswana all have Book of Mormon text."
+     "fact": "Romanian (selections 1981) is official here."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Malagasy selections came in 1986 and the full text in 2000."
-    },
-    {
-     "code": "TZA",
-     "name": "Tanzania",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Swahili, with a full Book of Mormon in 2000, is Tanzania's national language."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Shona selections came in 1988 and the full text in 1999."
-    },
-    {
-     "code": "BWA",
-     "name": "Botswana",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Setswana got the Book of Mormon in 2003."
-    },
-    {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lingala, with a full Book of Mormon in 2004, is a recognized national language there."
-    },
-    {
-     "code": "ETH",
-     "name": "Ethiopia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Amharic Book of Mormon appeared in 2000."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Swahili, with a full Book of Mormon in 2000, is an official language of Uganda."
-    },
-    {
-     "code": "BEN",
-     "name": "Benin",
+     "code": "MDA",
+     "name": "Moldova",
      "commonness": 1,
      "gem": true,
-     "fact": "Yoruba, translated 2007, is spoken in southern Benin."
-    },
-    {
-     "code": "LSO",
-     "name": "Lesotho",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Sesotho text is available from 1 Nephi through Mosiah 8; the full translation is in progress."
-    },
-    {
-     "code": "NAM",
-     "name": "Namibia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Afrikaans, translated 1972, is one of Namibia's recognized national languages."
-    },
-    {
-     "code": "RWA",
-     "name": "Rwanda",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Swahili, with a full Book of Mormon in 2000, became an official language of Rwanda in 2017."
+     "fact": "Romanian (selections 1981) is official here."
     }
    ]
   }

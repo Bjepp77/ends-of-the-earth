@@ -1,8 +1,8 @@
 // Answer reveal (owner, 2026-11-23): on a country reveal every answer country lights up in the colour of
 // the scoring tier it would earn (R.tierFor), with an outline that thickens as answers get rarer, and a
 // legend names the tiers. Colours and alphas come from G.TIER_COLORS / G.TIER_ALPHA; none are added here.
-import * as R from './rules.js?v=6a4545d269';
-import * as G from './game.js?v=6a4545d269';
+import * as R from './rules.js?v=bc4c9af468';
+import * as G from './game.js?v=bc4c9af468';
 
 // Outline width per tier, px: rarer answers get a heavier line, so the tier reads without colour.
 export const ANSWER_LINE_WIDTH = { 'home-ward': 0.8, stake: 1.2, mission: 1.6, isles: 2, ends: 2.4 };
@@ -19,6 +19,22 @@ const MAX_ZOOM = 5;
 // Gap in px kept between the framed answers and the top of the covering card, as in reveal().
 const COVER_GAP = 8;
 const EMPTY = { type: 'FeatureCollection', features: [] };
+// Largest edge padding in px, and the share of the map height it may take.
+const EDGE_MAX = 80;
+const EDGE_SHARE = 8;
+// Map height in px always left free between the top pad and the cover card. With none, MapLibre's fitBounds
+// throws "Invalid LngLat object: (NaN, -90)" and the reveal stops before the button reads NEXT PROMPT.
+export const MIN_FRAME_PX = 24;
+
+// Camera padding for a reveal: an edge on every side, and below, the part of the map under the cover card
+// (from viewport y coverTop) plus a gap, capped so MIN_FRAME_PX of map height always stays free.
+export function revealPadding(container, coverTop) {
+  const box = container.getBoundingClientRect();
+  const edge = Math.min(EDGE_MAX, Math.round(box.height / EDGE_SHARE));
+  const wanted = Math.max(edge, Math.round(box.bottom - coverTop) + COVER_GAP);
+  const bottom = Math.max(0, Math.min(wanted, Math.round(box.height) - edge - MIN_FRAME_PX));
+  return { top: edge, left: edge, right: edge, bottom };
+}
 
 // Match a paint value on the feature's tier.
 function byTier(values, fallback) {
@@ -55,9 +71,7 @@ export function createAnswerMap(map, byCode, container) {
     if (pin) framed.push(pin);
     if (!framed.length) return;
     map.resize(); // the reveal layout may have just changed the map's size
-    const box = container.getBoundingClientRect();
-    const edge = Math.min(80, Math.round(box.height / 8));
-    const padding = { top: edge, left: edge, right: edge, bottom: Math.max(edge, Math.round(box.bottom - coverTop) + COVER_GAP) };
+    const padding = revealPadding(container, coverTop);
     let bounds = framedBox(framed);
     // A short phone map (375 x 667) cannot hold every answer above the card even at minZoom, so the
     // pinned country is framed alone: it must stay on the map and above the card first.

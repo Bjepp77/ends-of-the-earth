@@ -29,328 +29,424 @@
    "answers": []
   },
   {
-   "id": "hf-first-native-mission-president",
-   "bank": "sites-history",
-   "display_text": "Pin a country whose chronology names its first native mission president, called between 1975 and 2005.",
-   "text_original": "A country whose chronology names the first citizen of that country to be called as a mission president (1975-2005).",
+   "id": "tb-first-in-region",
+   "bank": "sites-temples",
+   "display_text": "Pin a former Soviet republic an apostle dedicated for missionary work in the 1990s.",
+   "text_original": "Pin a former Soviet republic an apostle dedicated for missionary work in the 1990s.",
    "accepts": "country",
-   "topic": "people",
-   "era": "1975-2005",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "apostles",
+   "era": "1990s",
+   "citation": "Global Histories chronologies; Church News 1993 and 2006",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/peru/pe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ecuador/ec-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/estonia/ee-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/russia/ru-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/armenia/ar-chronology?lang=eng",
     "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/latvia/lv-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/lithuania/lt-chronology?lang=eng",
     "https://www.churchofjesuschrist.org/study/history/global-histories/belarus/by-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ivory-coast/ci-chronology?lang=eng"
+    "https://www.thechurchnews.com/1993/6/12/23258270/4-european-lands-dedicated",
+    "https://www.thechurchnews.com/2006/11/25/23233961/gospel-taking-root-in-republic-of-georgia/"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Local leadership matured as native members took charge of missions: a Korean led the Pusan Mission in 1975, Jose Armando Sousa opened Peru Lima North in 1977, Costa Rican and Ecuadorian presidents followed in 1985, and Ukrainians, Belarusians and Ivorians led missions from 1996 to 2005.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Russia's 1990 prayer was a rededication. Moldova (2001), Kazakhstan and Kyrgyzstan (2003) were dedicated later.",
+   "summary": "As the Soviet Union opened and then broke apart, Apostles went in person to dedicate its former republics. Eight received a dedicatory prayer between 1990 and 1999, from Estonia and Russia in April 1990 to Georgia in March 1999.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BLR"
+    "BLR",
+    "GEO"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 4,
-     "gem": false,
-     "fact": "1975: the first Korean to serve as a mission president was called to preside over the newly organized Korean Pusan Mission."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "January 1, 1977: Jose Armando Sousa, the first Peruvian mission president, was assigned to the new Peru Lima North Mission."
-    },
-    {
-     "code": "CIV",
-     "name": "Ivory Coast",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2005: Norbert K. Ounleu began presiding over the Cote d'Ivoire Abidjan Mission, the first Ivorian mission president."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "July 1985: Manuel Najera, the first Costa Rican called as a mission president, was assigned to Honduras."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "July 1985: Cesar Hugo Cacuango became the first Ecuadorian to serve as a mission president, in Maracaibo, Venezuela."
-    },
     {
      "code": "UKR",
      "name": "Ukraine",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Elder Boyd K. Packer dedicated Ukraine in Kyiv on 12 September 1991."
+    },
+    {
+     "code": "EST",
+     "name": "Estonia",
      "commonness": 3,
      "gem": false,
-     "fact": "1996: Oleksandr Manzhos was called as president of the Ukraine Donetsk Mission, the first mission president from independent Ukraine."
+     "fact": "Elder Russell M. Nelson dedicated Estonia in Tallinn on 25 April 1990."
+    },
+    {
+     "code": "ARM",
+     "name": "Armenia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Elder Dallin H. Oaks dedicated Armenia in Yerevan on 24 June 1991."
+    },
+    {
+     "code": "LTU",
+     "name": "Lithuania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Elder M. Russell Ballard dedicated Lithuania on 20 May 1993."
+    },
+    {
+     "code": "LVA",
+     "name": "Latvia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Elder James E. Faust dedicated Latvia on 17 March 1993."
     },
     {
      "code": "BLR",
      "name": "Belarus",
-     "commonness": 2,
+     "commonness": 1,
      "gem": true,
-     "fact": "July 2004: Mikhail Davydik was called as the first mission president from Belarus, to the Russia Samara Mission."
+     "fact": "Elder Russell M. Nelson dedicated Belarus on 11 May 1993."
+    },
+    {
+     "code": "GEO",
+     "name": "Georgia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Elder Jeffrey R. Holland dedicated Georgia on 15 March 1999."
     }
    ]
   },
   {
-   "id": "tb-first-in-region",
-   "bank": "sites-temples",
-   "display_text": "Pin a country that was home to the first temple in its part of the world, outside the US.",
-   "text_original": "A country that holds the first temple built in its continent or region outside the United States (Europe, Asia, Africa, South America, Central America, the Caribbean, the South Pacific, or outside the US at all).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1923-2000",
-   "citation": "ChurchofJesusChristTemples.org chronology cross-checked with the Church's official temple list, read 3 Nov 2026",
+   "id": "hf-first-native-mission-president",
+   "bank": "sites-history",
+   "display_text": "Pin a Pacific country or territory with a Church mission headquarters when World War I ended.",
+   "text_original": "Pin a Pacific country or territory with a Church mission headquarters when World War I ended.",
+   "accepts": "country_or_territory",
+   "topic": "Church history",
+   "era": "November 1918",
+   "citation": "Wikipedia, List of missions (LDS Church), By date of formation table",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/List_of_missions_(LDS_Church)"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Temples spread beyond the United States one region at a time, starting with Canada in 1923. Each country here holds the first temple of a continent or region.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 2,
+   "note": "Missions open 11 Nov 1918; the HQ country counts. Japan counts as Pacific. Honolulu scores as the US.",
+   "summary": "World War I ended on 11 November 1918. Wikipedia's formation table shows the Church's Pacific missions open that day, from Australia and New Zealand to Samoa, Tonga, Tahiti and a Japan Mission that ran until 1924.",
+   "stamp": null,
    "gems": [
-    "DOM",
-    "GTM"
+    "JPN"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
      "gem": false,
-     "fact": "São Paulo Brazil (dedicated 1978), the first temple in South America."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Cardston Alberta (dedicated 1923), the first temple outside the United States."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Bern Switzerland (dedicated 1955), the first temple in Europe."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tokyo Japan (dedicated 1980), the first temple in Asia."
+     "fact": "The Australian Mission was open in 1918."
     },
     {
      "code": "NZL",
      "name": "New Zealand",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The New Zealand Mission, organized 1898, was open."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
      "commonness": 3,
      "gem": false,
-     "fact": "Hamilton New Zealand (dedicated 1958), the first temple in the South Pacific."
+     "fact": "The Samoan Mission, organized 1888, was open."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
      "gem": false,
-     "fact": "Johannesburg South Africa (dedicated 1985), the first temple in Africa."
+     "fact": "The Tahitian Mission was open (Papeete)."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "TON",
+     "name": "Tonga",
      "commonness": 2,
-     "gem": true,
-     "fact": "Santo Domingo Dominican Republic (dedicated 2000), the first temple in the Caribbean."
+     "gem": false,
+     "fact": "The Tongan Mission, organized 1916, was open."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 1,
      "gem": true,
-     "fact": "Guatemala City Guatemala (dedicated 1984), the first temple in Central America."
+     "fact": "The Japan Mission, organized 1901, ran until 1924."
     }
    ]
   },
   {
    "id": "hg-native-missionaries-1952-69",
    "bank": "sites-history",
-   "display_text": "Pin a country that sent out its first full-time missionary from among its own members between 1952 and 1969.",
-   "text_original": "A country whose first full-time missionary called from among its own members began service between 1952 and 1969.",
+   "display_text": "Pin a country touching the North Sea with a Church stake.",
+   "text_original": "Pin a country touching the North Sea with a Church stake.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1952-1969",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/japan/jp-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/fiji/fj-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/taiwan/tw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/North_Sea",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": "Each of these countries called its first missionary from its own members between 1952 and 1969.",
-   "summary": "A country's own members serving missions marks a turning point. Costa Rica and Japan called their first in 1952, Fiji in 1955, South Korea in 1956, Taiwan in 1959, South Africa in 1966, Bolivia in 1968 and Thailand in 1969.",
-   "stamp": null,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Britain and the Low Countries, Germany, then Denmark and Norway; France has a coast here too. This test fits 7 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FJI"
+    "DNK"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Touches the North Sea: 41 stakes, 190,066 members."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1952 Hide Kishigami became the first missionary called from Japan to teach the Japanese people."
+     "fact": "Touches the North Sea: 14 stakes, 42,000 members."
     },
     {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "FRA",
+     "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1956 Lee Young Bum became the first full-time missionary from South Korea."
+     "fact": "Touches the North Sea: 10 stakes, 40,546 members."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "NLD",
+     "name": "Netherlands",
      "commonness": 3,
      "gem": false,
-     "fact": "On August 14, 1968, Carlos Pedraja became the first full-time missionary called from Bolivia."
+     "fact": "Touches the North Sea: 3 stakes, 9,027 members."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In 1952 Sister Arredondo and Sister Peralta became the first missionaries from Costa Rica."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In January 1969 a Thai convert became the first local full-time missionary in Thailand."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In 1959 Chiu Siou-ping (Donna) became the first local missionary from Taiwan."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "On February 7, 1966, the first young missionaries from South Africa were called."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 2,
+     "gem": false,
+     "fact": "Touches the North Sea: 2 stakes, 7,164 members."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the North Sea: 2 stakes, 4,547 members."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 1,
      "gem": true,
-     "fact": "In 1955 a Fijian member left to serve a mission in Samoa, becoming the first full-time missionary from Fiji."
+     "fact": "Touches the North Sea: 2 stakes, 4,426 members."
     }
    ]
   },
   {
    "id": "bible-twelve-and-barnabas",
    "bank": "bible",
-   "display_text": "Pin a country where the New Testament itself places one of the Twelve or Barnabas, Paul aside.",
-   "text_original": "A present-day country where the New Testament itself places one of the Twelve or Barnabas, Paul aside",
+   "display_text": "Pin an Asian country whose official language first got a Book of Mormon in the 1980s.",
+   "text_original": "Pin an Asian country whose official language first got a Book of Mormon in the 1980s.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Matthew 15:21-23; John 10:40; 11:7-16; Acts 8:14; 9:36-43; 13-14; 15:39; Galatians 2:11; Revelation 1:9",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/john/10?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Set Paul aside and the Twelve still travel. Peter raised Tabitha at Joppa and went to Samaria with John, John wrote from Patmos, and Barnabas sailed home to Cyprus (Acts 15:39). The Gospels place the disciples beyond the Jordan with Jesus and in the coasts of Tyre and Sidon (Matthew 15:21).",
+   "note": "Chinese counts from 1965. Dari counts as Persian. Israel scores 0: its Hebrew edition is out of print.",
+   "summary": "Arabic selections and Vietnamese arrived in 1980; Russian, Hindi, Telugu, Tamil, Khmer and Lao followed in 1981 and 1982, then Sinhala, Persian, Bengali, Tagalog and Urdu. Chinese in simplified script (1983) adds China. Together they reach 25 Asian countries.",
    "stamp": null,
    "gems": [
-    "JOR",
-    "LBN"
+    "AFG",
+    "KGZ",
+    "LAO"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "PHL",
+     "name": "Philippines",
      "commonness": 5,
      "gem": false,
-     "fact": "Peter raised Tabitha at Joppa and stayed with Simon the tanner (Acts 9:36-43)."
+     "fact": "Tagalog (Filipino) (selections 1987) is official here."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "IND",
+     "name": "India",
      "commonness": 4,
      "gem": false,
-     "fact": "Peter and John were sent to the new believers in Samaria (Acts 8:14)."
+     "fact": "Hindi (1982) and Tamil (selections 1982) are official here, among others."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "SAU",
+     "name": "Saudi Arabia",
      "commonness": 4,
      "gem": false,
-     "fact": "Peter was rebuked by Paul at Antioch, and Barnabas preached across Pisidia and Lycaonia (Galatians 2:11; Acts 13-14)."
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 3,
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 4,
      "gem": false,
-     "fact": "Barnabas took Mark and sailed to his home island of Cyprus (Acts 15:39)."
+     "fact": "Tamil (selections 1982) and Chinese (Simplified) (selections 1983) are official here."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "ARE",
+     "name": "United Arab Emirates",
      "commonness": 3,
      "gem": false,
-     "fact": "John wrote Revelation on the isle of Patmos (Revelation 1:9)."
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "BGD",
+     "name": "Bangladesh",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bengali (selections 1985) is official here."
+    },
+    {
+     "code": "IRN",
+     "name": "Iran",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Persian (Farsi) (selections 1983) is official here."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
      "code": "JOR",
      "name": "Jordan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The disciples were with Jesus beyond Jordan when word came of Lazarus (John 10:40; 11:7-16)."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Khmer (selections 1982) is official here."
+    },
+    {
+     "code": "VNM",
+     "name": "Vietnam",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Vietnamese (selections 1980) is official here."
+    },
+    {
+     "code": "BHR",
+     "name": "Bahrain",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "KAZ",
+     "name": "Kazakhstan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Russian (1981) is official alongside Kazakh."
+    },
+    {
+     "code": "KWT",
+     "name": "Kuwait",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
     },
     {
      "code": "LBN",
      "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "LKA",
+     "name": "Sri Lanka",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tamil (selections 1982) and Sinhala (selections 1983) are official here."
+    },
+    {
+     "code": "OMN",
+     "name": "Oman",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Urdu (selections 1988) is a national language here."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "QAT",
+     "name": "Qatar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "AFG",
+     "name": "Afghanistan",
      "commonness": 1,
      "gem": true,
-     "fact": "The disciples were with Jesus in the coasts of Tyre and Sidon when the Canaanite woman came (Matthew 15:21-23)."
+     "fact": "Persian (Dari) is official in Afghanistan; Persian selections came out in 1983."
+    },
+    {
+     "code": "KGZ",
+     "name": "Kyrgyzstan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Russian (1981) is official alongside Kyrgyz."
+    },
+    {
+     "code": "LAO",
+     "name": "Laos",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Lao (selections 1982) is official here."
     }
    ]
   }

@@ -2,459 +2,427 @@
  "day": 21,
  "prompts": [
   {
-   "id": "global-pacific-islands-any-stake",
-   "bank": "global",
-   "display_text": "Pin a Pacific island country or territory (not Australia, NZ or Hawaii) with at least one stake as of October 2026.",
-   "text_original": "A Pacific island country or territory (not Australia or New Zealand; Hawaii counts as USA) where the Church has at least one stake as of October 2026.",
-   "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/samoa?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/tonga?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/marshall-islands?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/new-caledonia?lang=eng"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Twelve Pacific island countries and territories have stakes. Tonga (21) and Samoa (20) lead, followed by French Polynesia, Papua New Guinea, American Samoa, Fiji and Kiribati. Vanuatu, the Marshall Islands, Guam, Micronesia and New Caledonia have 1 or 2 stakes each. The Cook Islands and Solomon Islands have districts only.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "FSM",
-    "MHL",
-    "NCL"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 5,
-     "gem": false,
-     "fact": "21 stakes."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 5,
-     "gem": false,
-     "fact": "20 stakes."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 4,
-     "gem": false,
-     "fact": "4 stakes."
-    },
-    {
-     "code": "ASM",
-     "name": "American Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "5 stakes."
-    },
-    {
-     "code": "PNG",
-     "name": "Papua New Guinea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "6 stakes."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "11 stakes."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake."
-    },
-    {
-     "code": "KIR",
-     "name": "Kiribati",
-     "commonness": 2,
-     "gem": false,
-     "fact": "4 stakes."
-    },
-    {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 stakes."
-    },
-    {
-     "code": "FSM",
-     "name": "Micronesia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake."
-    },
-    {
-     "code": "MHL",
-     "name": "Marshall Islands",
-     "commonness": 1,
-     "gem": true,
-     "fact": "2 stakes."
-    },
-    {
-     "code": "NCL",
-     "name": "New Caledonia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake."
-    }
-   ]
-  },
-  {
-   "id": "temples-second-dedicated-2010-2026",
+   "id": "temples-new-2016-18",
    "bank": "temples",
-   "display_text": "Pin a country whose second dedicated temple was dedicated in 2010 or later.",
-   "text_original": "Pin a country whose second dedicated temple was dedicated in 2010 or later.",
+   "display_text": "Pin an African country with more than 20,000 Church members.",
+   "text_original": "Pin an African country with more than 20,000 Church members.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "2010-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and milestones, read 27 Oct 2026",
+   "topic": "membership",
+   "era": "over 20,000 members",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://churchofjesuschristtemples.org/statistics/milestones/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
    ],
    "difficulty": 2,
    "note": null,
-   "summary": "A country's second temple, counting only temples now in operation, usually means the Church there has outgrown one temple. New Zealand's second, in Auckland, was dedicated on 13 April 2025, the latest in this set.",
+   "summary": "Uses year-end 2025 Church figures for each country. 12 countries pass the cut-off for this region.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "HND"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Cebu City Philippines (13 June 2010)."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Córdoba Argentina (17 May 2015)."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Concepción Chile (28 October 2018)."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Barranquilla Colombia (9 December 2018)."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Quito Ecuador (20 November 2022)."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Quetzaltenango Guatemala (11 December 2011)."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Auckland New Zealand (13 April 2025)."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Trujillo Peru (21 June 2015)."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Durban South Africa (16 February 2020)."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": true,
-     "fact": "San Pedro Sula Honduras (13 October 2024)."
-    }
-   ]
-  },
-  {
-   "id": "global-wfp-unicef-gifts",
-   "bank": "global",
-   "display_text": "Pin a country named in the Church's 2022 World Food Programme or 2023 or 2026 UNICEF gifts",
-   "text_original": "The Church gave US$32 million to the World Food Programme in September 2022, and US$10 million (August 2023) and US$25 million (May 2026) to UNICEF for mothers and children. A country named as receiving help from one of these three gifts.",
-   "accepts": "country",
-   "topic": "humanitarian aid",
-   "era": "2022-2026",
-   "citation": "Newsroom 2022 WFP; Church News 2023-08-17; Church News 2026-05-20",
-   "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/article/church-of-jesus-christ-32-million-world-food-programme",
-    "https://www.thechurchnews.com/global/2023/8/17/23811733/10-million-donation-unicef-mothers-children-central-african-republic-mail-haiti-mozambique",
-    "https://www.thechurchnews.com/living-faith/2026/05/20/church-of-jesus-christ-unicef-donation-25-million-child-nutrition/"
-   ],
-   "difficulty": 2,
-   "note": "Somaliland is scored as part of Somalia.",
-   "summary": "In 2022 the Church gave the World Food Programme US$32 million for hunger in nine countries from Afghanistan to Yemen. UNICEF received US$10 million in 2023 for mothers and children in four countries and US$25 million in 2026 for child nutrition in five more.",
-   "stamp": null,
-   "gems": [
-    "CAF",
-    "MLI",
-    "SLE"
+    "MDG",
+    "UGA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 4,
      "gem": false,
-     "fact": "WFP 2022 and UNICEF 2023."
+     "fact": "123,000 members at year-end 2025."
     },
     {
-     "code": "AFG",
-     "name": "Afghanistan",
-     "commonness": 3,
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
      "gem": false,
-     "fact": "WFP 2022 food aid."
+     "fact": "274,043 members at year-end 2025."
     },
     {
      "code": "COD",
-     "name": "DR Congo",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "WFP 2022 and UNICEF 2026."
-    },
-    {
-     "code": "ETH",
-     "name": "Ethiopia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "WFP 2022 food aid."
+     "fact": "160,000 members at year-end 2025."
     },
     {
      "code": "KEN",
      "name": "Kenya",
      "commonness": 3,
      "gem": false,
-     "fact": "WFP 2022 and UNICEF 2026."
+     "fact": "24,547 members at year-end 2025."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 3,
      "gem": false,
-     "fact": "WFP 2022 (northeast) and UNICEF 2026."
+     "fact": "79,000 members at year-end 2025."
     },
     {
-     "code": "SOM",
-     "name": "Somalia",
-     "commonness": 3,
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 2,
      "gem": false,
-     "fact": "WFP 2022 food aid. The gift went to Somalia, which this map splits; a Somaliland pin scores as Somalia."
+     "fact": "71,182 members at year-end 2025."
     },
     {
-     "code": "YEM",
-     "name": "Yemen",
-     "commonness": 3,
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 2,
      "gem": false,
-     "fact": "WFP 2022 food aid."
+     "fact": "26,000 members at year-end 2025."
     },
     {
      "code": "MOZ",
      "name": "Mozambique",
      "commonness": 2,
      "gem": false,
-     "fact": "UNICEF 2023 maternal and child health."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 2,
-     "gem": false,
-     "fact": "UNICEF 2026 child nutrition."
-    },
-    {
-     "code": "SSD",
-     "name": "South Sudan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "WFP 2022 food aid."
-    },
-    {
-     "code": "CAF",
-     "name": "Central African Republic",
-     "commonness": 1,
-     "gem": true,
-     "fact": "UNICEF 2023 maternal and child health."
-    },
-    {
-     "code": "MLI",
-     "name": "Mali",
-     "commonness": 1,
-     "gem": true,
-     "fact": "UNICEF 2023 maternal and child health."
+     "fact": "39,282 members at year-end 2025."
     },
     {
      "code": "SLE",
      "name": "Sierra Leone",
+     "commonness": 2,
+     "gem": false,
+     "fact": "42,000 members at year-end 2025."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "52,430 members at year-end 2025."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
      "commonness": 1,
      "gem": true,
-     "fact": "UNICEF 2026 child nutrition."
-    }
-   ]
-  },
-  {
-   "id": "temples-new-2016-18",
-   "bank": "temples",
-   "display_text": "Pin a country where a new temple was dedicated from 2016 through 2018 (not counting rededications).",
-   "text_original": "Pin a country where a new temple was dedicated from 2016 through 2018 (not counting rededications).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2016-2018",
-   "citation": "ChurchofJesusChristTemples.org temple chronology, read 27 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "From 2016 through 2018, new temples were dedicated in Sapporo, Japan (2016), Paris, France (2017), Concepcion, Chile (2018) and Barranquilla, Colombia (2018), alongside eight in the United States. Paris was the first temple in France.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "COL"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States of America",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Cedar City Utah, 2017; Fort Collins Colorado, 2016; Hartford Connecticut, 2016; and 5 more."
+     "fact": "20,395 members at year-end 2025."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Concepción Chile, 2018."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Paris France, 2017."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Sapporo Japan, 2016."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 2,
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 1,
      "gem": true,
-     "fact": "Barranquilla Colombia, 2018."
+     "fact": "26,304 members at year-end 2025."
     }
    ]
   },
   {
-   "id": "bible-prophet-meets-king",
-   "bank": "bible",
-   "display_text": "Pin a country where the Bible records a prophet speaking face to face with a king.",
-   "text_original": "A present-day country where the Bible records a prophet speaking in person to a king",
+   "id": "temples-second-dedicated-2010-2026",
+   "bank": "temples",
+   "display_text": "Pin a present-day country where someone was baptized in the New Testament.",
+   "text_original": "Pin a present-day country where someone was baptized in the New Testament.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Exodus 5:1; Numbers 22-24; 1 Samuel 13:13; 2 Samuel 12; 1 Kings 22:10-17; 2 Kings 20; Jeremiah 38; Daniel 2; 2 Kings 3:8-14",
+   "era": "Gospels and Acts",
+   "citation": "John 1; Acts 8 to 19",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/22?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/38?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/3?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/19?lang=eng"
    ],
-   "difficulty": 1,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Prophets often had to face kings. Moses confronted Pharaoh in Egypt, Daniel interpreted Nebuchadnezzar's dream in Babylon, and Nathan, Isaiah and Jeremiah all spoke hard truths to kings in Jerusalem. Samuel rebuked Saul at Gilgal, Micaiah defied Ahab at Samaria (1 Kings 22), and Balaam blessed Israel in front of Balak on the hills of Moab.",
+   "difficulty": 3,
+   "note": "The Jordan baptism site counts for Jordan, and for Palestine on the west bank.",
+   "summary": "Jesus was baptized at Bethany beyond the Jordan. In Acts, converts were baptized in Samaria, on the Gaza road, at Damascus, at Caesarea, at Philippi and at Ephesus.",
    "stamp": null,
    "gems": [
-    "JOR"
+    "TUR"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Moses and Aaron stood before Pharaoh and said, Let my people go (Exodus 5:1)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Daniel told Nebuchadnezzar his dream and its meaning at Babylon (Daniel 2)."
-    },
     {
      "code": "ISR",
      "name": "Israel",
      "commonness": 4,
      "gem": false,
-     "fact": "Nathan rebuked David, Isaiah healed Hezekiah, and Jeremiah warned Zedekiah, all in Jerusalem (2 Samuel 12; 2 Kings 20; Jeremiah 38)."
+     "fact": "Cornelius and his household were baptized at Caesarea."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Jesus was baptized at Bethany beyond the Jordan, a site on the east bank."
     },
     {
      "code": "PSE",
      "name": "Palestine",
      "commonness": 3,
      "gem": false,
-     "fact": "Samuel rebuked Saul at Gilgal, and Micaiah told Ahab the truth at the gate of Samaria (1 Samuel 13:13; 1 Kings 22:10-17)."
+     "fact": "Philip baptized in Samaria, and the Jordan baptism site is on the west bank."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 2,
+     "gem": false,
+     "fact": "Lydia and the jailer were baptized at Philippi."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Ananias baptized Saul at Damascus."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 1,
      "gem": true,
-     "fact": "Balaam blessed Israel to the face of Balak king of Moab on the heights above the Jordan (Numbers 22-24). Elisha also spoke with Jehoshaphat and Jehoram in the wilderness of Edom (2 Kings 3:8-14)."
+     "fact": "John's disciples were baptized again at Ephesus."
+    }
+   ]
+  },
+  {
+   "id": "global-wfp-unicef-gifts",
+   "bank": "global",
+   "display_text": "Pin a Southern Hemisphere country or territory with a Church mission when World War II began.",
+   "text_original": "Pin a Southern Hemisphere country or territory with a Church mission when World War II began.",
+   "accepts": "country_or_territory",
+   "topic": "Church history",
+   "era": "September 1939",
+   "citation": "Wikipedia, List of missions of the Church (By date of formation table, organized and discontinued dates)",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Missions open on 1 Sep 1939 per the source (HQ country counts); headquarters in the Southern Hemisphere only.",
+   "summary": "When World War II began in September 1939, the Church's missions in the southern half of the world were Australian, New Zealand, South African, Samoan, Tongan, Tahitian, Brazilian and Argentine. Wikipedia's formation table shows each as open.",
+   "stamp": null,
+   "gems": [
+    "PYF"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The Australasian Mission was open in 1939."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Brazilian Mission, organized in 1935, was open in 1939."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Argentine Mission, organized in 1935, was open in 1939."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The New Zealand Mission was open in 1939."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The South African Mission was open in 1939."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tongan Mission, organized in 1916, was open in 1939."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Samoan Mission was open in 1939."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "The Tahitian Mission was open in 1939."
+    }
+   ]
+  },
+  {
+   "id": "global-pacific-islands-any-stake",
+   "bank": "global",
+   "display_text": "Pin a country whose first temple was dedicated before 1980.",
+   "text_original": "Pin a country whose first temple was dedicated before 1980.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Before 1980",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 1,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. The US first is the Kirtland Temple of 1836.",
+   "summary": "Only a handful of countries had a temple before 1980. 6 places fit, with first dedications from Mar 1836 to Oct 1978.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "NZL"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Kirtland Temple, dedicated Mar 1836."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sao Paulo Brazil Temple, dedicated Oct 1978."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Cardston Alberta Temple, dedicated Aug 1923."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bern Switzerland Temple, dedicated Sep 1955."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 3,
+     "gem": false,
+     "fact": "London England Temple, dedicated Sep 1958."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Hamilton New Zealand Temple, dedicated Apr 1958."
+    }
+   ]
+  },
+  {
+   "id": "bible-prophet-meets-king",
+   "bank": "bible",
+   "display_text": "Pin a landlocked country whose official language got a full Book of Mormon in the 2000s.",
+   "text_original": "Pin a landlocked country whose official language got a full Book of Mormon in the 2000s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "2000s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 3,
+   "note": "Counts a language's first complete translation. Serbian appears as 2007 or 2008; both are in the 2000s.",
+   "summary": "Landlocked countries with a 2000s first complete Book of Mormon include Armenia (Eastern Armenian), Ethiopia (Amharic), Botswana (Tswana), Mongolia, Serbia and Kosovo (Serbian), Uganda and Rwanda (Swahili) and Paraguay (Guarani, 2009).",
+   "stamp": null,
+   "gems": [
+    "PRY",
+    "RWA",
+    "ZWE"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ETH",
+     "name": "Ethiopia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Amharic (2000) is the federal working language."
+    },
+    {
+     "code": "MNG",
+     "name": "Mongolia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mongolian (2001) is official here."
+    },
+    {
+     "code": "ARM",
+     "name": "Armenia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Armenian (Eastern) (2000) is official here."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tswana (2003) is a national language here."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "SRB",
+     "name": "Serbia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Serbian (2008) is official here."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Guarani is official in Bolivia; its first full edition came in 2009."
+    },
+    {
+     "code": "XKX",
+     "name": "Kosovo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Serbian (2008) is official here."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Guarani (selections 1982) is official here."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Xhosa (2000) and Tswana (2003) are official in Zimbabwe; both first came out in full then."
     }
    ]
   }

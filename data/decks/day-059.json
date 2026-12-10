@@ -29,375 +29,332 @@
    "answers": []
   },
   {
-   "id": "bible-same-name-cities",
-   "bank": "bible",
-   "display_text": "Pin a country with a city that still goes by the same name it has in the Bible.",
-   "text_original": "A present-day country with a city that is still a city under the same name it carries in the Bible",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old and New Testament",
-   "citation": "Acts 18:24; Numbers 21:30; Job 6:19; Esther 1:2; Wikipedia, Tayma and Madaba",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/job/6?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/1?lang=eng",
-    "https://en.wikipedia.org/wiki/Tayma",
-    "https://en.wikipedia.org/wiki/Madaba"
-   ],
-   "difficulty": 1,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Many Bible cities never stopped being cities. Jerusalem, Damascus, Athens, Rome and Alexandria are all living places under their scripture names. Lesser known survivors include Madaba in Jordan, the Medeba of Numbers 21:30, Shush in Iran, the Shushan of Esther, and Tayma in Saudi Arabia, the Tema of Job 6:19.",
-   "stamp": null,
-   "gems": [
-    "IRN",
-    "JOR",
-    "SAU"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Jerusalem, Nazareth and Beersheba are all living cities today under their Bible names."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Athens and Corinth, where Paul preached, are still Greek cities (Acts 17-18)."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Rome, where Acts ends, is still Italy's capital (Acts 28:16)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Jericho, Bethlehem and Hebron are West Bank cities still called by their Bible names."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Damascus, where Saul was baptized, is still Syria's capital (Acts 9)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Alexandria, home city of Apollos, is still Egypt's second city (Acts 18:24)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Tyre and Sidon remain Lebanese coastal cities (Matthew 15:21)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Tarsus, Paul's birthplace, is a city in southern Turkey today (Acts 21:39)."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Paphos, where Paul met Sergius Paulus, is still a Cypriot town (Acts 13:6)."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Shush is the Shushan of Esther 1:2 and Nehemiah 1:1."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Madaba is the Medeba of Numbers 21:30 and still carries the name."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Tayma in northwest Arabia is the Tema of Job 6:19 and Isaiah 21:14."
-    }
-   ]
-  },
-  {
-   "id": "hf-nelson-ministry-tours-2018-19",
-   "bank": "sites-history",
-   "display_text": "Pin a country where President Russell M. Nelson met with Saints on a 2018 or 2019 ministry tour, temple dedications excluded.",
-   "text_original": "A country where Church President Russell M. Nelson spoke to or met with members on a ministry tour in 2018 or 2019 (not a temple dedication).",
-   "accepts": "country",
-   "topic": "visits",
-   "era": "2018-2019",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/dominican-republic/do-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/peru/pe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/paraguay/py-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uruguay/uy-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/colombia/co-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/singapore/sg-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Puerto Rico (Sept 2, 2018) omitted as a territory.",
-   "summary": "In his first two years as Church President, Russell M. Nelson circled the globe several times. He spoke in Spanish in Santo Domingo, met Peru's president in Lima, addressed stake broadcasts in Bolivia, Paraguay and Uruguay, and visited Bangkok, Bengaluru, Singapore, Apia and Bogota.",
-   "stamp": null,
-   "gems": [
-    "WSM"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 5,
-     "gem": false,
-     "fact": "October 20, 2018: Peru's president Martin Vizcarra met President Nelson at the presidential palace; Nelson spoke in Spanish to thousands of Saints in Lima."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "August 25, 2019: President Nelson presided at a devotional in Bogota with more than 10,000 Colombian Saints."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 4,
-     "gem": false,
-     "fact": "September 1, 2018: President Nelson met with Saints in Santo Domingo and delivered his entire address in Spanish."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "October 21, 2018: President Nelson visited El Alto on his South American trip and spoke at a devotional broadcast to all stakes."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 3,
-     "gem": false,
-     "fact": "April 19, 2018: President Nelson and Elder Jeffrey R. Holland spoke to Saints at a devotional in Bengaluru."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "October 22, 2018: President Nelson's talk to members in Asuncion was broadcast to all stakes in Paraguay."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 3,
-     "gem": false,
-     "fact": "November 20, 2019: President Nelson visited Singapore as part of his Southeast Asia ministry and spoke in Bukit Timah."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "April 20, 2018: President Nelson and his wife Wendy visited Bangkok and spoke to members."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "October 25, 2018: President Nelson spoke to members in Uruguay from a large center in Montevideo, broadcast throughout the country."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 2,
-     "gem": true,
-     "fact": "May 18, 2019: President and Sister Nelson spoke with Samoa's prime minister at a devotional for Saints in Apia."
-    }
-   ]
-  },
-  {
    "id": "tc-capital-without-temple",
    "bank": "sites-temples",
-   "display_text": "Pin a country with a dedicated temple whose capital has no temple at any stage.",
-   "text_original": "A country with at least one dedicated temple but no temple at any stage named for its capital city (as of November 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1923-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "display_text": "Pin a South Pacific country or territory President Nelson visited on his 2019 tour.",
+   "text_original": "Pin a South Pacific country or territory President Nelson visited on his 2019 tour.",
+   "accepts": "country_or_territory",
+   "topic": "church leadership",
+   "era": "2019",
+   "citation": "Newsroom, 25 May 2019, President Nelson's 2019 Pacific Ministry",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://newsroom.churchofjesuschrist.org/article/president-nelson-2019-pacific-ministry",
+    "https://www.thechurchnews.com/2020/12/30/23217873/president-nelsons-global-ministry-3-year-tenure-world-travels-central-message/"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "Five temple countries have no temple, built or planned, in their capital. Australia (Canberra), Canada (Ottawa), Germany (Berlin) and the Netherlands (Amsterdam) all built in bigger cities instead. Côte d'Ivoire's temple is in Abidjan, not the official capital Yamoussoukro. Bolivia is left out because its capital status is split between Sucre and La Paz.",
+   "note": "May 2019. Hawaii (Kona) was a stop but is US soil. French Polynesia is a territory and counts.",
+   "summary": "From 16 to 25 May 2019, Russell M. Nelson and Elder Gerrit W. Gong ministered in Hawaii, Samoa, Australia, New Zealand, Fiji, Tonga and Tahiti. He announced a temple site in Auckland and met prime ministers and a king.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CIV",
-    "NLD"
+    "PYF"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
      "code": "AUS",
      "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "5 dedicated, none in the capital Canberra."
+     "fact": "Sydney: 8,000 members at the International Convention Centre."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Wellington and Auckland, where he announced the temple site."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 3,
+     "gem": false,
+     "fact": "A devotional on 22 May."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia: he met the prime minister and head of state."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Nuku'alofa: he met the king and queen."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Tahiti was the last of the seven Pacific stops."
+    }
+   ]
+  },
+  {
+   "id": "hf-nelson-ministry-tours-2018-19",
+   "bank": "sites-history",
+   "display_text": "Pin a European country whose official language first got a Book of Mormon in the 1980s.",
+   "text_original": "Pin a European country whose official language first got a Book of Mormon in the 1980s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Each language counts from its first edition, selections or full. Catalan is official only in Andorra.",
+   "summary": "Europe's 1980s additions: Bulgarian selections (1980), then Russian, Polish, Romanian selections, Catalan and Icelandic, all in 1981. That covers Russia and Belarus, Poland, Romania and Moldova, Bulgaria, Iceland and tiny Andorra.",
+   "stamp": null,
+   "gems": [
+    "AND",
+    "MDA"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "POL",
+     "name": "Poland",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Polish (1981) is official here."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Russian (1981) is official here."
+    },
+    {
+     "code": "BGR",
+     "name": "Bulgaria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bulgarian (selections 1980) is official here."
+    },
+    {
+     "code": "ISL",
+     "name": "Iceland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Icelandic (1981) is official here."
+    },
+    {
+     "code": "ROU",
+     "name": "Romania",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Romanian (selections 1981) is official here."
+    },
+    {
+     "code": "BLR",
+     "name": "Belarus",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Russian (1981) is official here."
+    },
+    {
+     "code": "AND",
+     "name": "Andorra",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Catalan (1981) is official here."
+    },
+    {
+     "code": "MDA",
+     "name": "Moldova",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Romanian (selections 1981) is official here."
+    }
+   ]
+  },
+  {
+   "id": "bible-same-name-cities",
+   "bank": "bible",
+   "display_text": "Pin a North American country with more than 100,000 Church members.",
+   "text_original": "Pin a North American country with more than 100,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "over 100,000 members",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": "Central America and the Caribbean count as North America.",
+   "summary": "Uses year-end 2025 Church figures for each country. 8 countries pass the cut-off for this region.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "DOM",
+    "NIC"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "1,572,287 members at year-end 2025."
+    },
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "6,930,000 members at year-end 2025."
     },
     {
      "code": "CAN",
      "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "9 dedicated, none in the capital Ottawa."
+     "fact": "212,000 members at year-end 2025."
     },
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "297,143 members at year-end 2025."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 3,
      "gem": false,
-     "fact": "2 dedicated, none in the capital Berlin."
+     "fact": "197,073 members at year-end 2025."
     },
     {
-     "code": "CIV",
-     "name": "Côte d'Ivoire",
-     "commonness": 2,
-     "gem": true,
-     "fact": "1 dedicated, none in the capital Yamoussoukro."
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "132,399 members at year-end 2025."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 1,
      "gem": true,
-     "fact": "1 dedicated, none in the capital Amsterdam."
+     "fact": "156,358 members at year-end 2025."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
+     "gem": true,
+     "fact": "107,000 members at year-end 2025."
     }
    ]
   },
   {
    "id": "people-twelve-young-missions",
    "bank": "people",
-   "display_text": "Pin a country where a current member of the First Presidency or Twelve served his full-time mission as a young man (October 2026).",
-   "text_original": "A country where a member of the First Presidency or Quorum of the Twelve Apostles, as of October 2026, served his full-time mission as a young man.",
+   "display_text": "Pin a Latin American country with a temple and a Pacific coast.",
+   "text_original": "Pin a Latin American country with a temple and a Pacific coast.",
    "accepts": "country",
-   "topic": "church leadership",
-   "era": "1960-1980",
-   "citation": "Official leader biographies, churchofjesuschrist.org/learn and Church News, read 4 Nov 2026 (Holland died 27 Dec 2025; Causse and Gilbert called 2025-26)",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Pacific Ocean",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/jeffrey-r-holland?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/david-a-bednar?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/quentin-l-cook?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/d-todd-christofferson?lang=eng",
-    "https://www.thechurchnews.com/2009/4/18/23230335/elder-neil-l-andersen",
-    "https://www.churchofjesuschrist.org/learn/ronald-a-rasband?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/gary-e-stevenson?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/dale-g-renlund?lang=eng",
-    "https://www.churchofjesuschrist.org/study/liahona/2010/05/news-of-the-church/elder-gerrit-w-gong?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/ulisses-soares?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/clark-g-gilbert?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Pacific_Ocean"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "As of October 2026, ten of the fifteen men in the First Presidency and Quorum of the Twelve served full-time missions as young men, in nine countries from the United Kingdom and Germany to Argentina, Japan, Sweden, Taiwan and Brazil. The official biographies of Dallin H. Oaks, Henry B. Eyring, Dieter F. Uchtdorf, Patrick Kearon and Gerald Causse list no young full-time mission. Jeffrey R. Holland, who served in Britain, died December 27, 2025.",
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026. Honduras counts through the Gulf of Fonseca.",
+   "summary": "The Pacific coast of Latin America runs from Mexico to Chile. Every answer has a dedicated temple as of 26 Oct 2026; 11 fit, and El Salvador is the rarest pick (San Salvador El Salvador Temple, 2011).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "SWE",
-    "TWN"
+    "SLV"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Quentin L. Cook served as a full-time missionary in the British Mission."
+     "fact": "Mexico City Mexico Temple (1983). Has a Pacific coast."
     },
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Ronald A. Rasband served in the Eastern States Mission, 1970-72."
+     "fact": "Santiago Chile Temple (1983). Has a Pacific coast."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). Has a Pacific coast."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru Temple (1986). Has a Pacific coast."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "D. Todd Christofferson served in Argentina."
+     "fact": "Bogotá Colombia Temple (1999). Has a Pacific coast."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 3,
      "gem": false,
-     "fact": "Ulisses Soares served in the Brazil Rio de Janeiro Mission."
+     "fact": "San José Costa Rica Temple (2000). Has a Pacific coast."
     },
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 3,
      "gem": false,
-     "fact": "David A. Bednar served in southern Germany."
+     "fact": "Guayaquil Ecuador Temple (1999). Has a Pacific coast."
     },
     {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Neil L. Andersen served in the Paris France Mission, 1970-72."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Gary E. Stevenson served in the Japan Fukuoka Mission; Clark G. Gilbert served in the Japan Kobe Mission."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 2,
-     "gem": true,
-     "fact": "Dale G. Renlund served in Sweden."
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple (2013). Has a Pacific coast."
     },
     {
-     "code": "TWN",
-     "name": "Taiwan",
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 2,
+     "gem": false,
+     "fact": "Managua Nicaragua Temple (2026). Has a Pacific coast."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). Has a Pacific coast."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 1,
      "gem": true,
-     "fact": "Gerrit W. Gong served in the Taiwan Mission, 1973-75."
+     "fact": "San Salvador El Salvador Temple (2011). Has a Pacific coast."
     }
    ]
   }

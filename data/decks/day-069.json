@@ -31,284 +31,489 @@
   {
    "id": "tc-more-coming-than-built",
    "bank": "sites-temples",
-   "display_text": "Pin a non-US country with more temples on the way than already dedicated.",
-   "text_original": "A country outside the United States with more temples announced or under construction than dedicated (as of November 2026).",
-   "accepts": "country",
+   "display_text": "Pin a country or territory outside the Americas whose first temple was dedicated before 2000.",
+   "text_original": "Pin a country or territory outside the Americas whose first temple was dedicated before 2000.",
+   "accepts": "country_or_territory",
    "topic": "temples",
-   "era": "2000-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "era": "before 2000",
+   "citation": "Church temple chronology, as of 26 Oct 2026",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Six countries have more temples in the pipeline than in operation. Nigeria leads with one dedicated temple and six more coming. Peru, the Philippines, Ghana, Bolivia and DR Congo also have more planned than built.",
+   "difficulty": 1,
+   "note": "Only first dedications count. French Polynesia and Hong Kong are territories.",
+   "summary": "Sixteen countries and territories outside the Americas had a temple before 2000, from Switzerland in 1955 to Spain in 1999.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BOL",
-    "COD"
+    "SWE"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "PER",
-     "name": "Peru",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "4 dedicated against 6 under construction or announced."
+     "fact": "First temple: Sydney Australia Temple, dedicated 20 Sep 1984."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Freiberg Germany Temple, dedicated 29 Jun 1985."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Madrid Spain Temple, dedicated 19 Mar 1999."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: London England Temple, dedicated 7 Sep 1958."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Tokyo Japan Temple, dedicated 27 Oct 1980."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Hamilton New Zealand Temple, dedicated 20 Apr 1958."
     },
     {
      "code": "PHL",
      "name": "Philippines",
      "commonness": 4,
      "gem": false,
-     "fact": "6 dedicated against 8 under construction or announced."
+     "fact": "First temple: Manila Philippines Temple, dedicated 25 Sep 1984."
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 3,
      "gem": false,
-     "fact": "1 dedicated against 2 under construction or announced."
+     "fact": "First temple: Bern Switzerland Temple, dedicated 11 Sep 1955."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "KOR",
+     "name": "South Korea",
      "commonness": 3,
      "gem": false,
-     "fact": "1 dedicated against 6 under construction or announced."
+     "fact": "First temple: Seoul Korea Temple, dedicated 14 Dec 1985."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "1 dedicated against 2 under construction or announced."
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "First temple: Taipei Taiwan Temple, dedicated 17 Nov 1984."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "First temple: Apia Samoa Temple, dedicated 5 Aug 1983."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "First temple: Johannesburg South Africa Temple, dedicated 24 Aug 1985."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
      "commonness": 2,
+     "gem": false,
+     "fact": "First temple: Hong Kong China Temple, dedicated 26 May 1996."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "First temple: Papeete Tahiti Temple, dedicated 27 Oct 1983."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "First temple: Nuku'alofa Tonga Temple, dedicated 9 Aug 1983."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 1,
      "gem": true,
-     "fact": "1 dedicated against 3 under construction or announced."
+     "fact": "First temple: Stockholm Sweden Temple, dedicated 2 Jul 1985."
     }
    ]
   },
   {
    "id": "he-recognition-latam-asia-1952-68",
    "bank": "sites-history",
-   "display_text": "Pin a Latin American or East Asian country that gave the Church legal or official recognition 1952-1968.",
-   "text_original": "A Latin American or East Asian country whose government granted the Church legal or official recognition between 1952 and 1968.",
+   "display_text": "Pin a present-day country Abraham lived in or traveled through.",
+   "text_original": "Pin a present-day country Abraham lived in or traveled through.",
    "accepts": "country",
-   "topic": "legal",
-   "era": "1952-1968",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "Bible",
+   "era": "Patriarchs",
+   "citation": "Genesis 11-25; Ur and Harran (Wikipedia)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uruguay/uy-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/peru/pe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/el-salvador/sv-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/15?lang=eng",
+    "https://en.wikipedia.org/wiki/Ur",
+    "https://en.wikipedia.org/wiki/Harran"
    ],
-   "difficulty": 2,
-   "note": "Western European recognition (1952-74), African recognition and post-communist recognition are separate prompts.",
-   "summary": "Legal recognition let the Church own property and station missionaries. Uruguay granted it in 1952, Peru in 1956, South Korea in 1957, the Philippines in 1961, Guatemala in 1966 and El Salvador in 1968.",
+   "difficulty": 1,
+   "note": null,
+   "summary": "Abraham left Ur, settled at Haran, then went down to Canaan and for a time to Egypt (Genesis 11-13). Six present-day countries hold places the story clearly names, from Ur in the south of Iraq to Hobah beyond Damascus.",
    "stamp": null,
    "gems": [
-    "SLV"
+    "SYR"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Abraham lived in the Negev, at Beersheba and Gerar (Genesis 20-22)."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "1957: with help from district president Kim Ho Jik, the Church secured legal recognition from the Republic of Korea."
+     "fact": "He went down to Egypt in a famine (Genesis 12:10)."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 4,
      "gem": false,
-     "fact": "1961: the government of the Philippines granted legal recognition to the Church."
+     "fact": "He was born in Ur of the Chaldees, in southern Iraq (Genesis 11:28)."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 3,
      "gem": false,
-     "fact": "November 1966: the Church received official recognition from the Guatemalan government."
+     "fact": "He built altars at Shechem and Bethel and lived at Hebron (Genesis 12-13, 23)."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "July 11, 1956: the Church secured legal recognition in Peru."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "August 21, 1952: the Church was granted legal recognition in Uruguay."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
+     "code": "TUR",
+     "name": "Turkey",
      "commonness": 2,
+     "gem": false,
+     "fact": "His family settled at Haran, in southeastern Turkey (Genesis 11:31)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 1,
      "gem": true,
-     "fact": "May 3, 1968: the Church was officially recognized by the Ministry of the Interior."
+     "fact": "He chased Lot's captors to Hobah, north of Damascus (Genesis 14:15)."
     }
    ]
   },
   {
    "id": "global-french-official-25k",
    "bank": "global",
-   "display_text": "Pin a country or territory where French is an official language and the Church has more than 25,000 members (end of 2025).",
-   "text_original": "A country or territory where French is an official language and the Church had more than 25,000 members at the end of 2025 (latest figures as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (membership, 31 Dec 2025); Wikipedia country infoboxes (official languages)",
+   "display_text": "Pin a Latin American country with more than one temple.",
+   "text_original": "Pin a Latin American country with more than one temple.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Latin America",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/canada?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/france?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/haiti?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cote-divoire?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/french-polynesia?lang=eng",
-    "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
-    "https://en.wikipedia.org/wiki/Canada",
-    "https://en.wikipedia.org/wiki/France",
-    "https://en.wikipedia.org/wiki/Haiti",
-    "https://en.wikipedia.org/wiki/Ivory_Coast",
-    "https://en.wikipedia.org/wiki/French_Polynesia"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Latin_America"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "French is official in six places where the Church had more than 25,000 members at the end of 2025: the Democratic Republic of the Congo, Canada, France, Haiti, Cote d'Ivoire and French Polynesia. Madagascar (20,395), Vanuatu (14,042), Switzerland (9,630) and Belgium (7,164) are French-speaking but smaller.",
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Nine Latin American countries have more than one temple. Every answer has a dedicated temple as of 26 Oct 2026; 9 fit, and Honduras is the rarest pick (Tegucigalpa Honduras Temple, 2013).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PYF"
+    "HND"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico and Colonia Juárez Chihuahua Mexico temples (first 1983). In Latin America."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "French official; 159,771 members."
+     "fact": "Buenos Aires Argentina and Córdoba Argentina temples (first 1986). In Latin America."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "French; 40,546 members."
+     "fact": "São Paulo Brazil and Recife Brazil temples (first 1978). In Latin America."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "French and English official; 211,581 members."
+     "fact": "Santiago Chile and Concepción Chile temples (first 1983). In Latin America."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 3,
      "gem": false,
-     "fact": "French and Haitian Creole; 27,550 members."
+     "fact": "Guatemala City Guatemala and Quetzaltenango Guatemala temples (first 1984). In Latin America."
     },
     {
-     "code": "CIV",
-     "name": "Cote d'Ivoire",
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lima Peru and Trujillo Peru temples (first 1986). In Latin America."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 2,
      "gem": false,
-     "fact": "French; 71,182 members."
+     "fact": "Bogotá Colombia and Barranquilla Colombia temples (first 1999). In Latin America."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Guayaquil Ecuador and Quito Ecuador temples (first 1999). In Latin America."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 1,
      "gem": true,
-     "fact": "French official in this French territory; 30,350 members."
+     "fact": "Tegucigalpa Honduras and San Pedro Sula Honduras temples (first 2013). In Latin America."
     }
    ]
   },
   {
    "id": "pioneer-melanesia-micronesia-first-missionaries-1954-77",
    "bank": "pioneer",
-   "display_text": "Pin a Melanesian or Micronesian island country where the first Latter-day Saint missionaries arrived between 1954 and 1977.",
-   "text_original": "A Melanesian or Micronesian island country where the first Latter-day Saint missionaries arrived between 1954 and 1977.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1954-1977",
-   "citation": "Global Histories chronologies: Fiji, Papua New Guinea, Vanuatu, Kiribati, Micronesia, Marshall Islands",
+   "display_text": "Pin a country or territory in Oceania whose official language got a Book of Mormon before 1900.",
+   "text_original": "Pin a country or territory in Oceania whose official language got a Book of Mormon before 1900.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1800s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/fiji/fj-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/papua-new-guinea/pg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/vanuatu/vu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/kiribati/ki-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/micronesia/fm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/marshall-islands/mh-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "While Polynesia had Latter-day Saint missions from the 1840s, the Church reached Melanesia and Micronesia much later: Fiji in 1954, Papua New Guinea briefly in 1961, then Vanuatu and Kiribati in 1975 and Pohnpei and Majuro in 1976-77.",
+   "difficulty": 2,
+   "note": "Each language counts from its first edition. Samoan (1903) and Tongan (1946) came later, but both lands have English too.",
+   "summary": "English (1830), French (1852) and Hawaiian (1855) reach across Oceania, and Maori (1889) covers New Zealand. Any country or territory there where English or French is official scores, from Australia to Wallis and Futuna.",
    "stamp": null,
    "gems": [
-    "FSM",
-    "MHL"
+    "NRU",
+    "TUV",
+    "WLF"
    ],
    "gem_forced": false,
    "answers": [
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 5,
+     "gem": false,
+     "fact": "English (1830) and Maori (1889) are official here."
+    },
     {
      "code": "FJI",
      "name": "Fiji",
      "commonness": 4,
      "gem": false,
-     "fact": "Elders Boyd Harris and Sheldon Abbot, newly arrived, met the Saints in Suva on September 5, 1954."
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "ASM",
+     "name": "American Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "PLW",
+     "name": "Palau",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
     },
     {
      "code": "PNG",
      "name": "Papua New Guinea",
      "commonness": 3,
      "gem": false,
-     "fact": "The first missionaries labored in Port Moresby and Lae in 1961 before being withdrawn; work resumed in 1980."
-    },
-    {
-     "code": "KIR",
-     "name": "Kiribati",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The first six missionaries arrived in Tarawa in October 1975 and baptized 20 people within six weeks."
+     "fact": "English (1830) is official here."
     },
     {
      "code": "VUT",
      "name": "Vanuatu",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "COK",
+     "name": "Cook Islands",
      "commonness": 2,
      "gem": false,
-     "fact": "Tongan elders began missionary work in the New Hebrides at Port Vila on January 12, 1975."
+     "fact": "English (1830) is official here."
     },
     {
      "code": "FSM",
-     "name": "Micronesia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Missionaries began preaching on Pohnpei in October 1976."
+     "name": "Federated States of Micronesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
     },
     {
-     "code": "MHL",
-     "name": "Marshall Islands",
+     "code": "GUM",
+     "name": "Guam",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "MNP",
+     "name": "Northern Mariana Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "NCL",
+     "name": "New Caledonia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "NFK",
+     "name": "Norfolk Island",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "NIU",
+     "name": "Niue",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "PCN",
+     "name": "Pitcairn Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "SLB",
+     "name": "Solomon Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "NRU",
+     "name": "Nauru",
      "commonness": 1,
      "gem": true,
-     "fact": "Missionaries began preaching on Majuro on February 3, 1977."
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "TUV",
+     "name": "Tuvalu",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "WLF",
+     "name": "Wallis and Futuna",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) is official here."
     }
    ]
   }

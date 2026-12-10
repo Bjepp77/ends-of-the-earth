@@ -29,353 +29,660 @@
    "answers": []
   },
   {
-   "id": "hf-hinckley-visits-2000-2003",
+   "id": "hd-meetinghouse-pre-1900",
    "bank": "sites-history",
-   "display_text": "Pin a country where President Gordon B. Hinckley met the Saints on a visit between 2000 and 2003, dedications excluded.",
-   "text_original": "A country where Church President Gordon B. Hinckley met with members on a visit between 2000 and 2003 (not a temple dedication).",
+   "display_text": "Pin a landlocked country with a Church stake.",
+   "text_original": "Pin a landlocked country with a Church stake.",
    "accepts": "country",
-   "topic": "visits",
-   "era": "2000-2003",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/singapore/sg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/kiribati/ki-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/panama/pa-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/jamaica/jm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/russia/ru-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/trinidad-tobago/tt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/vanuatu/vu-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/bolivia?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/paraguay?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": "Hinckley 1996, 1998 and 2005 trips are separate prompts.",
-   "summary": "Into his 90s Hinckley kept traveling: Singapore, Thailand, Tarawa and Panama in 2000; Jamaica, Trinidad, Iceland, Moscow and Kyiv in 2002; Kiritimati Island and Vanuatu in 2003. In Jamaica he was the first Church President ever to visit.",
-   "stamp": null,
+   "difficulty": 3,
+   "note": "Stake counts at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Landlocked countries on four continents have stakes. 12 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ISL",
-    "KIR",
-    "TTO",
-    "VUT"
+    "MWI"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 5,
-     "gem": false,
-     "fact": "September 10, 2002: President Hinckley met with 2,200 Latter-day Saints and guests in Moscow."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 4,
      "gem": false,
-     "fact": "June 2000: President and Sister Hinckley visited Thailand and spoke at the Thailand Air Force Convention Center."
+     "fact": "33 stakes, 236,000 members, year-end 2025."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "September 9, 2002: President Hinckley met about 3,200 Saints and guests at the Palace Ukraine concert hall in Kyiv."
+     "fact": "5 stakes, 9,630 members, year-end 2025."
     },
     {
-     "code": "JAM",
-     "name": "Jamaica",
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 3,
      "gem": false,
-     "fact": "May 15, 2002: Hinckley became the first Church President to visit Jamaica."
+     "fact": "2 stakes, 4,753 members, year-end 2025."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 3,
      "gem": false,
-     "fact": "December 18, 2000: 5,000 members gathered to meet President Hinckley on his second visit in three years."
+     "fact": "11 stakes, 106,345 members, year-end 2025."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "ZWE",
+     "name": "Zimbabwe",
      "commonness": 3,
      "gem": false,
-     "fact": "January 30, 2000: President Hinckley and Elder Boyd K. Packer visited Singapore; Saints held a special fireside."
+     "fact": "12 stakes, 52,430 members, year-end 2025."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
+     "code": "BWA",
+     "name": "Botswana",
      "commonness": 2,
-     "gem": true,
-     "fact": "September 11, 2002: after meeting Iceland's president, Hinckley met with members and visitors in Reykjavik."
+     "gem": false,
+     "fact": "1 stakes, 5,465 members, year-end 2025."
     },
     {
-     "code": "KIR",
-     "name": "Kiribati",
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 2,
-     "gem": true,
-     "fact": "January 26, 2000: Hinckley visited Saints on Tarawa during a Pacific tour; June 19, 2003 he visited Kiritimati Island."
+     "gem": false,
+     "fact": "1 stakes, 2,628 members, year-end 2025."
     },
     {
-     "code": "TTO",
-     "name": "Trinidad and Tobago",
+     "code": "HUN",
+     "name": "Hungary",
      "commonness": 2,
-     "gem": true,
-     "fact": "May 20, 2002: nearly 900 Saints gathered to hear Hinckley; he also met prime minister Patrick Manning."
+     "gem": false,
+     "fact": "1 stakes, 5,274 members, year-end 2025."
     },
     {
-     "code": "VUT",
-     "name": "Vanuatu",
+     "code": "MNG",
+     "name": "Mongolia",
      "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 13,250 members, year-end 2025."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "4 stakes, 26,304 members, year-end 2025."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 7,823 members, year-end 2025."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 1,
      "gem": true,
-     "fact": "June 2003: President Hinckley visited Vanuatu and met with members."
+     "fact": "2 stakes, 7,857 members, year-end 2025."
     }
    ]
   },
   {
-   "id": "hd-meetinghouse-pre-1900",
+   "id": "hf-hinckley-visits-2000-2003",
    "bank": "sites-history",
-   "display_text": "Pin a country where the Saints built or were given a meetinghouse before 1900.",
-   "text_original": "A country where the Church built, acquired or dedicated a meetinghouse before 1900.",
+   "display_text": "Pin a present-day country in the story of Judah's last kings and Jerusalem's fall.",
+   "text_original": "Pin a present-day country in the story of Judah's last kings and Jerusalem's fall.",
    "accepts": "country",
-   "topic": "buildings",
-   "era": "1840-1899",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "Bible",
+   "era": "Exile",
+   "citation": "2 Kings 23-25; Jeremiah 40-46",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/wales/wa-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/canada/ca-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=eng",
+    "https://en.wikipedia.org/wiki/Riblah",
+    "https://en.wikipedia.org/wiki/Carchemish"
    ],
    "difficulty": 2,
    "note": null,
-   "summary": "Most 19th-century Saints met in homes and rented halls, but a few lands had a Church meetinghouse before 1900: the Gadfield Elm Chapel in England (1840), Calcutta (1851), Christiania (1871), Samoa (1888), Alberta (1888) and Tonga (1892).",
+   "summary": "Judah's last kings were caught between Egypt and Babylon. Pharaoh Necho killed Josiah, Babylon burned Jerusalem, and Jeremiah's people fled to Egypt. The story touches seven present-day countries.",
    "stamp": null,
    "gems": [
-    "IND",
-    "TON"
+    "SYR",
+    "TUR"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Zedekiah and the people were carried to Babylon (2 Kings 25:7)."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Jerusalem fell and was burned by Babylon in 586 BC (2 Kings 25)."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1888 the Lees Creek Branch in Alberta erected and dedicated its first meetinghouse."
+     "fact": "Necho took Jehoahaz there, and Jeremiah's refugees fled there (Jeremiah 43)."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "In 1840 the United Brethren deeded the Gadfield Elm Chapel to the Church, the first Church-owned meetinghouse in Europe; Dan Jones dedicated the Llanelli meetinghouse in Wales in 1849."
-    },
-    {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 3,
      "gem": false,
-     "fact": "The Christiania Conference House, the first Church-built meetinghouse and office in Europe, was dedicated in 1871."
+     "fact": "Zedekiah was caught near Jericho, and Gedaliah ruled from Mizpah (2 Kings 25:5, 23)."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
      "gem": false,
-     "fact": "The first meetinghouse constructed in Samoa was dedicated at Aunuu on October 28, 1888."
+     "fact": "Judeans fled to Moab and Ammon, and Ishmael escaped to the Ammonites (Jeremiah 40-41)."
     },
     {
-     "code": "IND",
-     "name": "India",
-     "commonness": 2,
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 1,
      "gem": true,
-     "fact": "In 1851 an architect and builder in Calcutta constructed the first Church meetinghouse in Asia."
+     "fact": "Nebuchadnezzar judged Zedekiah at Riblah, near Homs (2 Kings 25:6)."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 2,
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 1,
      "gem": true,
-     "fact": "On May 15, 1892, missionaries Butler and Smoot dedicated a newly completed meetinghouse and mission home at Mua."
+     "fact": "Babylon beat Necho at Carchemish, on today's Turkey-Syria border (Jeremiah 46:2)."
     }
    ]
   },
   {
    "id": "temples-alps",
    "bank": "temples",
-   "display_text": "Pin an Alpine country (the Alps run through it) with a temple dedicated, under construction or announced (as of October 2026).",
-   "text_original": "A country the Alps extend into that has a temple dedicated, under construction or announced (as of October 2026).",
+   "display_text": "Pin an Alpine country whose official language got a Book of Mormon in the 1850s.",
+   "text_original": "Pin an Alpine country whose official language got a Book of Mormon in the 1850s.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "2026",
-   "citation": "ChurchofJesusChristTemples.org chronology; Alps geography",
+   "topic": "scripture translation",
+   "era": "1850s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://en.wikipedia.org/wiki/Alps",
-    "https://www.britannica.com/place/Alps"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The Alps run through eight countries. Five have a temple at some stage as of October 2026: Switzerland, Germany, Italy and France with dedicated temples, and Austria with the Vienna temple under construction. Slovenia, Liechtenstein and Monaco have none.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Each language counts from its first edition. The eight Alpine states are the Alpine Convention members.",
+   "summary": "Danish came in 1851, then German, French, Italian and Welsh in 1852. Seven of the eight Alpine states have one of those as an official language, from France and Italy to Liechtenstein and Monaco. Slovenia is the exception because Slovene only came in 2002.",
+   "stamp": null,
    "gems": [
-    "AUT"
+    "LIE",
+    "MCO"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Bern Switzerland Temple (1955), the first in Europe."
-    },
     {
      "code": "DEU",
      "name": "Germany",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "Bavarian Alps; Freiberg (1985) and Frankfurt (1987) temples."
+     "fact": "German (1852) is official here."
     },
     {
      "code": "FRA",
      "name": "France",
+     "commonness": 5,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 4,
      "gem": false,
-     "fact": "French Alps; Paris France Temple (2017)."
+     "fact": "German (1852) is official here."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "German (1852) and French (1852) are official here, among others."
     },
     {
      "code": "ITA",
      "name": "Italy",
      "commonness": 4,
      "gem": false,
-     "fact": "Rome Italy Temple (2019); Milan temple announced."
+     "fact": "Italian (1852) is official here."
     },
     {
-     "code": "AUT",
-     "name": "Austria",
-     "commonness": 2,
+     "code": "LIE",
+     "name": "Liechtenstein",
+     "commonness": 1,
      "gem": true,
-     "fact": "Vienna Austria Temple under construction."
+     "fact": "German (1852) is official here."
+    },
+    {
+     "code": "MCO",
+     "name": "Monaco",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) is official here."
     }
    ]
   },
   {
    "id": "global-africa-presence-before-1978",
    "bank": "global",
-   "display_text": "Pin an African country where Latter-day Saints lived or groups met in the Church's name before the 1978 revelation.",
-   "text_original": "Before the June 1978 revelation on the priesthood, the Church already had members or self-organized groups of believers in several African countries. Pin an African country where Latter-day Saints were baptized or where groups met in the name of the Church before 1978.",
-   "accepts": "country",
-   "topic": "church growth",
-   "era": "1853-1977",
-   "citation": "Global Histories chronologies: South Africa, Mauritius, Namibia, Zimbabwe, Uganda, Ghana, Nigeria, Zambia, Kenya, Liberia, Cote d'Ivoire",
+   "display_text": "Pin a country or territory outside the US that has a temple.",
+   "text_original": "Pin a country or territory outside the US that has a temple.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mauritius/mu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/namibia/na-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/zimbabwe/zw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uganda/ug-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ghana/gh-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nigeria/ng-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/zambia/zm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/kenya/ke-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/liberia/lr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ivory-coast/ci-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Long before 1978 Latter-day Saints lived or met in Africa: South Africa from 1853, Mauritius from 1856, Namibia and Zimbabwe in the late 1920s, and self-organized groups in Ghana and Nigeria in the 1960s. Expatriate Saints also met in homes in Zambia (1943), Liberia (1950s), Kenya and Uganda (1960s) and Cote d'Ivoire (1970s).",
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026. Puerto Rico and Guam are US territories.",
+   "summary": "The US has the most temples, but every other temple country scores here. Every answer has a dedicated temple as of 26 Oct 2026; 53 fit, and Portugal is the rarest pick (Lisbon Portugal Temple, 2019).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CIV",
-    "MUS",
-    "NAM",
-    "UGA",
-    "ZMB"
+    "PRT"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Missionaries arrived in Cape Town in 1853, and South Africa had branches for more than a century before 1978."
+     "fact": "São Paulo Brazil Temple (1978). Outside the US."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico Temple (1983). Outside the US."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Buenos Aires Argentina Temple (1986). Outside the US."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sydney Australia Temple (1984). Outside the US."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Cardston Alberta Temple (1923). Outside the US."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Santiago Chile Temple (1983). Outside the US."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bogotá Colombia Temple (1999). Outside the US."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Freiberg Germany Temple (1985). Outside the US."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paris France Temple (2017). Outside the US."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England Temple (1958). Outside the US."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). Outside the US."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple (1980). Outside the US."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Hamilton New Zealand Temple (1958). Outside the US."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru Temple (1986). Outside the US."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines Temple (1984). Outside the US."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bern Switzerland Temple (1955). Outside the US."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 3,
+     "gem": false,
+     "fact": "San José Costa Rica Temple (2000). Outside the US."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Santo Domingo Dominican Republic Temple (2000). Outside the US."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Guayaquil Ecuador Temple (1999). Outside the US."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Madrid Spain Temple (1999). Outside the US."
     },
     {
      "code": "GHA",
      "name": "Ghana",
-     "commonness": 4,
+     "commonness": 3,
      "gem": false,
-     "fact": "In the 1960s Ghanaians who had read Church literature organized their own congregations and wrote to Salt Lake City asking for missionaries."
+     "fact": "Accra Ghana Temple (2004). Outside the US."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hong Kong China Temple (1996). Outside the US."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple (2013). Outside the US."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Rome Italy Temple (2019). Outside the US."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Seoul Korea Temple (1985). Outside the US."
     },
     {
      "code": "NGA",
      "name": "Nigeria",
-     "commonness": 4,
+     "commonness": 3,
      "gem": false,
-     "fact": "In the 1960s Nigerians formed self-organized groups using the Church's name and petitioned Church leaders for missionaries."
+     "fact": "Aba Nigeria Temple (2005). Outside the US."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). Outside the US."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Papeete Tahiti Temple (1983). Outside the US."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple (2011). Outside the US."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Stockholm Sweden Temple (1985). Outside the US."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bangkok Thailand Temple (2023). Outside the US."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple (1983). Outside the US."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple (1983). Outside the US."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple (1985). Outside the US."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Cochabamba Bolivia Temple (2000). Outside the US."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Abidjan Ivory Coast Temple (2025). Outside the US."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). Outside the US."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Praia Cape Verde Temple (2022). Outside the US."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Copenhagen Denmark Temple (2004). Outside the US."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Helsinki Finland Temple (2006). Outside the US."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Suva Fiji Temple (2000). Outside the US."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Port-au-Prince Haiti Temple (2019). Outside the US."
     },
     {
      "code": "KEN",
      "name": "Kenya",
      "commonness": 2,
      "gem": false,
-     "fact": "In the 1960s small groups of American expatriate Latter-day Saints met in each other's homes in Nairobi."
+     "fact": "Nairobi Kenya Temple (2025). Outside the US."
     },
     {
-     "code": "LBR",
-     "name": "Liberia",
+     "code": "KHM",
+     "name": "Cambodia",
      "commonness": 2,
      "gem": false,
-     "fact": "From the 1950s Church members from abroad occasionally held meetings in their homes while living in Monrovia."
+     "fact": "Phnom Penh Cambodia Temple (2026). Outside the US."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Managua Nicaragua Temple (2026). Outside the US."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple (2002). Outside the US."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asunción Paraguay Temple (2002). Outside the US."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple (1984). Outside the US."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kyiv Ukraine Temple (2010). Outside the US."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Montevideo Uruguay Temple (2001). Outside the US."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple (2000). Outside the US."
     },
     {
      "code": "ZWE",
      "name": "Zimbabwe",
      "commonness": 2,
      "gem": false,
-     "fact": "The Jubber family and other members in Rhodesia gathered from about 1928 to 1930, and a Rhodesia District was later organized."
+     "fact": "Harare Zimbabwe Temple (2026). Outside the US."
     },
     {
-     "code": "CIV",
-     "name": "Cote d'Ivoire",
+     "code": "PRT",
+     "name": "Portugal",
      "commonness": 1,
      "gem": true,
-     "fact": "In the 1970s Saints from abroad living in Cote d'Ivoire held Sunday School meetings, sometimes joined by Ivorian children."
-    },
-    {
-     "code": "MUS",
-     "name": "Mauritius",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Missionaries preached on Mauritius as early as 1856."
-    },
-    {
-     "code": "NAM",
-     "name": "Namibia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Baptisms took place at Karibib in 1927 and 1928 through the Ratcliff family in what was then South West Africa."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 1,
-     "gem": true,
-     "fact": "From 1969 to 1973 expatriate members held Church meetings in Uganda."
-    },
-    {
-     "code": "ZMB",
-     "name": "Zambia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "In 1943 the first known Sunday School meetings in Northern Rhodesia were held in the Frederick J. and Georgina Spear home in Luanshya."
+     "fact": "Lisbon Portugal Temple (2019). Outside the US."
     }
    ]
   }

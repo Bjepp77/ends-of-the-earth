@@ -2,413 +2,471 @@
  "day": 29,
  "prompts": [
   {
-   "id": "global-africa-asia-ten-plus-stakes",
-   "bank": "global",
-   "display_text": "Pin an African or Asian country where the Church has 10 or more stakes as of October 2026.",
-   "text_original": "An African or Asian country where the Church has 10 or more stakes as of October 2026 (year-end 2025 figures).",
-   "accepts": "country",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/japan?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/south-korea?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/taiwan?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/sierra-leone?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/mozambique?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Twelve countries in Africa and Asia have 10 or more stakes. The Philippines (141) and Nigeria (80) dwarf the rest; the Democratic Republic of the Congo, Ghana, Ivory Coast, Japan and South Africa follow. Taiwan, South Korea, Zimbabwe, Sierra Leone and Mozambique round out the list. Kenya, Thailand, India and Hong Kong each have 4.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "MOZ"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 5,
-     "gem": false,
-     "fact": "31 stakes."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 5,
-     "gem": false,
-     "fact": "80 stakes."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
-     "gem": false,
-     "fact": "141 stakes."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 4,
-     "gem": false,
-     "fact": "44 stakes."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "22 stakes."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 4,
-     "gem": false,
-     "fact": "18 stakes."
-    },
-    {
-     "code": "CIV",
-     "name": "Ivory Coast",
-     "commonness": 3,
-     "gem": false,
-     "fact": "23 stakes."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "12 stakes."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "16 stakes."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 3,
-     "gem": false,
-     "fact": "12 stakes."
-    },
-    {
-     "code": "SLE",
-     "name": "Sierra Leone",
-     "commonness": 2,
-     "gem": false,
-     "fact": "11 stakes."
-    },
-    {
-     "code": "MOZ",
-     "name": "Mozambique",
-     "commonness": 1,
-     "gem": true,
-     "fact": "10 stakes."
-    }
-   ]
-  },
-  {
    "id": "history-temples-dedicated-1984",
    "bank": "history2",
-   "display_text": "Pin a country where a new temple was dedicated in 1984 (not rededications).",
-   "text_original": "A country where a new temple was dedicated in 1984 (not counting rededications).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1984",
-   "citation": "ChurchofJesusChristTemples.org chronological list (original dedication dates), read 26 Oct 2026",
+   "display_text": "Pin a country or territory outside the US with a Church mission in 1947.",
+   "text_original": "Pin a country or territory outside the US with a Church mission in 1947.",
+   "accepts": "country_or_territory",
+   "topic": "Church history",
+   "era": "July 1947",
+   "citation": "Wikipedia, List of missions (LDS Church), By date of formation table",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/List_of_missions_(LDS_Church)"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "In 1984 new temples were dedicated in Asia, the Pacific and Latin America as well as the United States. Gordon B. Hinckley dedicated Sydney Australia, Manila Philippines, Taipei Taiwan and Guatemala City Guatemala that year, and Boise Idaho and Dallas Texas were also dedicated.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "GTM",
-    "TWN"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Boise Idaho; Dallas Texas (dedicated 1984)."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Sydney Australia (dedicated 1984)."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Manila Philippines (dedicated 1984)."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Guatemala City Guatemala (dedicated 1984)."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Taipei Taiwan (dedicated 1984)."
-    }
-   ]
-  },
-  {
-   "id": "ot-genesis-14-war-of-kings",
-   "bank": "ot",
-   "display_text": "Pin a country holding a kingdom or battle site in the war of the kings, Genesis 14",
-   "text_original": "A present-day country holding a kingdom or battle site in the war of the kings in Genesis 14: the eastern kings of Shinar and Elam, the peoples they smote from Ashteroth Karnaim to mount Seir and El-paran, the vale of Siddim by the salt sea, and Abram's pursuit to Dan and Hobah near Damascus",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Genesis 14",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/paran?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/seir?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": "The salt sea (Dead Sea) is shared by Israel, Jordan and the West Bank, so all three count for the vale of Siddim.",
-   "summary": "Four eastern kings led by Chedorlaomer of Elam crushed a revolt by five cities of the plain, swept through Bashan, Moab, Seir and Kadesh, and carried Lot away from Sodom. Abram armed 318 servants, pursued them to Dan and beyond Damascus, rescued Lot, and paid tithes to Melchizedek king of Salem (Gen 14).",
+   "note": "Missions open 24 Jul 1947; HQ country counts. The Pacific Administrative Mission is not scored separately.",
+   "summary": "In July 1947 the Church marked 100 years since the pioneers entered the Salt Lake Valley. Wikipedia's formation table shows the missions open then, in Europe, the Pacific, South Africa and the Americas.",
    "stamp": null,
    "gems": [
-    "EGY",
-    "PSE"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Amraphel was king of Shinar, the land of Babylon (Gen 14:1)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The kings smote the Amorites at Hazezon-tamar, which is Engedi, and Abram pursued them unto Dan (Gen 14:7, 14; 2 Chr 20:2)."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Chedorlaomer, who led the war, was king of Elam (Gen 14:1, 4-5)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "They smote the Zuzims in Ham and the Horites in their mount Seir (Gen 14:5-6)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "They smote the Rephaims in Ashteroth Karnaim, and Abram chased them to Hobah, on the left hand of Damascus (Gen 14:5, 15)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Horites were smitten in mount Seir unto El-paran, the wilderness of Paran in the central Sinai peninsula (Gen 14:6; Bible Dictionary, Paran)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The battle was in the vale of Siddim, which is the salt sea (Gen 14:3); the Dead Sea's northwest shore is in the West Bank."
-    }
-   ]
-  },
-  {
-   "id": "dc-hyde-1841-journey-stops",
-   "bank": "dc",
-   "display_text": "Pin a country where Orson Hyde stopped on his 1841 trip to dedicate the Holy Land (marked map stops).",
-   "text_original": "A country holding a city where Orson Hyde stopped on his 1841 mission journey from London to Jerusalem and back to Trieste, as mapped by the Joseph Smith Papers (Jerusalem itself not counted).",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1840s",
-   "citation": "Joseph Smith Papers map, Orson Hyde's mission travels June-December 1841; Saints vol. 1 ch. 36",
-   "source_urls": [
-    "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf",
-    "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again",
-    "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Only the cities marked on the JSP map count. The Danube leg (Austria, Hungary, Serbia, Bulgaria, Romania) has no marked stops.",
-   "summary": "In 1840 Orson Hyde saw London, Amsterdam, Constantinople and Jerusalem in vision and was sent to dedicate the Holy Land. He crossed Europe, sailed by way of Smyrna and Beirut to Jaffa, and prayed on the Mount of Olives on October 24, 1841. He returned through Egypt, Trieste and Germany and reached Nauvoo in December 1842.",
-   "stamp": null,
-   "gems": [
-    "ITA"
+    "NLD"
    ],
    "gem_forced": false,
    "answers": [
     {
      "code": "GBR",
      "name": "United Kingdom",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "London, where he departed in June 1841 after helping the Twelve in England."
+     "fact": "The British Mission and the European Mission were run from England."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "Jaffa, where he landed in October 1841 before going inland to Jerusalem."
+     "fact": "The Australian Mission was open."
     },
     {
      "code": "DEU",
      "name": "Germany",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "Mainz, Frankfurt and Regensburg, where he boarded a Danube steamer in August 1841."
+     "fact": "The West German and East German Missions, organized 1938, were open."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 3,
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
      "gem": false,
-     "fact": "Damietta, Cairo and Alexandria on the way home, November 1841."
+     "fact": "The Mexican Mission, organized 1901, was open (HQ Mexico City)."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 3,
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
      "gem": false,
-     "fact": "Constantinople (Istanbul) and Smyrna (Izmir)."
+     "fact": "The New Zealand Mission was open."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Argentine Mission, organized 1935, was open (Buenos Aires)."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Brazilian Mission, organized 1935, was open (Sao Paulo)."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Canadian and Western Canadian Missions were open."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Swiss Mission was open."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Danish Mission was open."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The French Mission, organized 1923, was open."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Norwegian Mission was open."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Swedish Mission was open."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Samoan Mission was open."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The South African Mission, organized 1903, was open."
+    },
+    {
+     "code": "CZE",
+     "name": "Czechia",
      "commonness": 2,
      "gem": false,
-     "fact": "Beirut, on the sea route from Smyrna to Jaffa."
+     "fact": "The Czechoslovak Mission, organized 1929, ran until 1950."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tahitian Mission was open."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tongan Mission was open."
     },
     {
      "code": "NLD",
      "name": "Netherlands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Rotterdam, Amsterdam and Arnhem."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
      "commonness": 1,
      "gem": true,
-     "fact": "Trieste, then Austrian and now in Italy, reached in December 1841."
+     "fact": "The Netherlands Mission was still on the table."
     }
    ]
   },
   {
    "id": "ot-foreign-gods-homelands",
    "bank": "ot",
-   "display_text": "Pin a country that was home to a foreign god named in the Old Testament, from Chemosh to Dagon",
-   "text_original": "A present-day country holding the home city or land of a foreign god named in the Old Testament: Chemosh of Moab, Milcom of Ammon, Ashtoreth of the Zidonians, Dagon of Ashdod and Gaza, Baal-zebub of Ekron, Rimmon of Damascus, Ashima of Hamath, Nisroch of Nineveh, Nergal of Cuth, Bel and Nebo of Babylon, and the gods of Egypt",
+   "display_text": "Pin a country the Prime Meridian crosses whose language got a Book of Mormon before 1900.",
+   "text_original": "Pin a country the Prime Meridian crosses whose language got a Book of Mormon before 1900.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "1 Samuel 5; 1 Kings 11; 2 Kings 1, 5, 17, 19; Judges 16; Isaiah 46; Exodus 12",
+   "topic": "scripture translation",
+   "era": "1800s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/46?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": "Gaza is in Palestine; Ashdod and Ekron are in Israel.",
-   "summary": "The Old Testament names many gods of Israel's neighbours: Chemosh of Moab, Milcom of Ammon, Ashtoreth of Zidon, Dagon of the Philistines, Rimmon of Damascus and Nisroch of Nineveh. The ark toppled Dagon's image at Ashdod, Samson pulled down Dagon's house at Gaza, and Isaiah mocked Bel and Nebo of Babylon (1 Sam 5; Judg 16; Isa 46).",
+   "note": "Algeria scores 0: Arabic only came in 1980.",
+   "summary": "The Prime Meridian crosses the United Kingdom, France, Spain, Algeria, Mali, Burkina Faso, Togo and Ghana. All but Algeria have an official language with a Book of Mormon before 1900: English, French or Spanish.",
    "stamp": null,
    "gems": [
-    "PSE"
+    "BFA",
+    "TGO"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 5,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) and Welsh (1852) are official here."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "MLI",
+     "name": "Mali",
+     "commonness": 4,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "BFA",
+     "name": "Burkina Faso",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) is official here."
+    }
+   ]
+  },
+  {
+   "id": "ot-genesis-14-war-of-kings",
+   "bank": "ot",
+   "display_text": "Pin a country touching the Caribbean Sea with more than 10 Church stakes.",
+   "text_original": "Pin a country touching the Caribbean Sea with more than 10 Church stakes.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Caribbean_Sea",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Start with Mexico and Guatemala, then trace the Caribbean coast of Central America and northern South America. This test fits 7 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "DOM"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 231 stakes, 1,572,287 members."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 32 stakes, 223,090 members."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 51 stakes, 297,143 members."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 31 stakes, 197,073 members."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 12 stakes, 107,000 members."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 33 stakes, 179,389 members."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Touches the Caribbean Sea: 22 stakes, 156,358 members."
+    }
+   ]
+  },
+  {
+   "id": "dc-hyde-1841-journey-stops",
+   "bank": "dc",
+   "display_text": "Pin a present-day country tied to King Solomon's trade routes.",
+   "text_original": "Pin a present-day country tied to King Solomon's trade routes.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Kings",
+   "citation": "1 Kings 5, 9-10; 2 Chronicles 8",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/8?lang=eng",
+    "https://en.wikipedia.org/wiki/Tadmor",
+    "https://en.wikipedia.org/wiki/Cilicia"
+   ],
+   "difficulty": 3,
+   "note": "Jerusalem scores for both Israel and Palestine.",
+   "summary": "Solomon bought cedar from Hiram, chariots and horses from Egypt and Kue, and received gold and spices from Arabia and Sheba, while his fortress cities guarded the roads. Eight present-day countries lie on those routes.",
+   "stamp": null,
+   "gems": [
+    "TUR"
+   ],
+   "gem_forced": false,
    "answers": [
     {
      "code": "EGY",
      "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "The Lord said he would execute judgment against all the gods of Egypt (Ex 12:12)."
+     "fact": "Horses and chariots came out of Egypt (1 Kings 10:28-29)."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 4,
      "gem": false,
-     "fact": "Chemosh was the abomination of Moab and Milcom the abomination of the Ammonites (1 Kgs 11:5, 7)."
+     "fact": "Solomon fortified Hazor, Megiddo and Gezer to guard the routes (1 Kings 9:15)."
     },
     {
      "code": "LBN",
      "name": "Lebanon",
      "commonness": 4,
      "gem": false,
-     "fact": "Solomon went after Ashtoreth the goddess of the Zidonians (1 Kgs 11:5)."
+     "fact": "Hiram of Tyre sent cedar and cypress from Lebanon (1 Kings 5:8-10)."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 3,
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
      "gem": false,
-     "fact": "Sennacherib was slain worshipping in the house of Nisroch his god at Nineveh; Bel and Nebo were gods of Babylon (2 Kgs 19:36-37; Isa 46:1)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Philistines set the ark in the house of Dagon at Ashdod, and Baal-zebub was the god of Ekron (1 Sam 5:2; 2 Kgs 1:2)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Naaman's master worshipped in the house of Rimmon at Damascus, and the men of Hamath made Ashima (2 Kgs 5:18; 17:30)."
+     "fact": "Ezion-geber on the Gulf of Aqaba, Solomon's Red Sea port, is placed at Aqaba (1 Kgs 9:26)."
     },
     {
      "code": "PSE",
      "name": "Palestine",
      "commonness": 2,
+     "gem": false,
+     "fact": "Solomon built Beth-horon and Baalath to guard the roads (1 Kings 9:17)."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The kings of Arabia brought gold and silver (1 Kings 10:15)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Solomon built Tadmor (Palmyra) and store cities in the wilderness (2 Chronicles 8:4)."
+    },
+    {
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The queen of Sheba, in southwest Arabia, brought spices and gold (1 Kings 10:1-10)."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 1,
      "gem": true,
-     "fact": "The lords of the Philistines gathered at Gaza to sacrifice to Dagon when Samson was captured (Judg 16:21-23)."
+     "fact": "His horses came from Kue, ancient Cilicia in southern Turkey (1 Kings 10:28)."
+    }
+   ]
+  },
+  {
+   "id": "global-africa-asia-ten-plus-stakes",
+   "bank": "global",
+   "display_text": "Pin an Asian country or territory that has a temple.",
+   "text_original": "Pin an Asian country or territory that has a temple.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Asia",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Asia"
+   ],
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026. Hong Kong counts as a territory.",
+   "summary": "Asia's dedicated temples run from Japan and Korea to Thailand and Cambodia. Every answer has a dedicated temple as of 26 Oct 2026; 7 fit, and Cambodia is the rarest pick (Phnom Penh Cambodia Temple, 2026).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "KHM"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Manila Philippines Temple (1984). In Asia."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple (1980). In Asia."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Seoul Korea Temple (1985). In Asia."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hong Kong China Temple (1996). In Asia."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bangkok Thailand Temple (2023). In Asia."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple (1984). In Asia."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Phnom Penh Cambodia Temple (2026). In Asia."
     }
    ]
   }

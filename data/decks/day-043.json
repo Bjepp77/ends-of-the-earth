@@ -4,109 +4,382 @@
   {
    "id": "membership-500k-plus",
    "bank": "draft",
-   "display_text": "Pin a country with 500,000 or more Church members (end of 2025).",
-   "text_original": "Pin a country with 500,000 or more Church members (end of 2025).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "newsroom country pages, 31 Dec 2025",
+   "display_text": "Pin an Asian country or territory that got its first stake before 2000.",
+   "text_original": "Pin an Asian country or territory that got its first stake before 2000.",
+   "accepts": "country_or_territory",
+   "topic": "church growth",
+   "era": "before 2000",
+   "citation": "Church News first stakes list (2010); Church growth blog first-stake list (2011); Wikipedia country articles",
    "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/united-states",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/brazil",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/mexico",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/philippines",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/peru",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/chile",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/argentina"
+    "https://www.thechurchnews.com/2010/2/11/23228851/first-stakes/",
+    "https://ldschurchgrowth.blogspot.com/2011/06/list-of-countries-with-lds-stakes-and.html",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Thailand",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Singapore"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "At the end of 2025 seven countries had 500,000 or more Church members. The United States led with about 6.93 million, followed by Brazil and Mexico at about 1.57 million each, then the Philippines, Peru, Chile and Argentina.",
+   "difficulty": 2,
+   "note": "Stakes as of 26 Oct 2026. First stake means the first one organized in that country or territory.",
+   "summary": "Asia's first stake was Tokyo in 1970. Seoul and Manila followed in 1973, Taipei and Hong Kong in 1976, then Singapore and Bangkok in 1995.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ARG",
-    "CHL",
-    "PER"
+    "THA"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "JPN",
+     "name": "Japan",
      "commonness": 5,
      "gem": false,
-     "fact": "About 1.57 million members, just ahead of Mexico."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "About 1.57 million members."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "About 6.93 million members."
+     "fact": "Tokyo Stake, 15 Mar 1970, the first in Asia."
     },
     {
      "code": "PHL",
      "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Manila Stake, 20 May 1973."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
      "commonness": 4,
      "gem": false,
-     "fact": "About 905,000 members."
+     "fact": "Seoul Stake, 8 Mar 1973."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "SGP",
+     "name": "Singapore",
      "commonness": 3,
-     "gem": true,
-     "fact": "About 506,000 members."
+     "gem": false,
+     "fact": "Singapore Stake, 26 Feb 1995."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "TWN",
+     "name": "Taiwan",
      "commonness": 3,
-     "gem": true,
-     "fact": "About 624,000 members."
+     "gem": false,
+     "fact": "Taipei Taiwan Stake, 22 Apr 1976."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Hong Kong Stake, 25 Apr 1976."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 1,
      "gem": true,
-     "fact": "About 668,000 members."
+     "fact": "Bangkok Thailand Stake, 18 Jun 1995."
     }
    ]
   },
   {
    "id": "ot-solomon-builds-wives-allies",
    "bank": "ot",
-   "display_text": "Pin a country holding a city Solomon built, or the home of one of his wives or allies, such as Hiram of Tyre (not Sheba).",
-   "text_original": "A present-day country holding a city Solomon built or fortified, or the homeland of one of his wives or royal allies (Kings and Chronicles; not the queen of Sheba). Trade lands of disputed site, such as Ophir and Tarshish, are not asked.",
+   "display_text": "Pin an East African country with a Church stake.",
+   "text_original": "Pin an East African country with a Church stake.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "1 Kings 3-11; 2 Chronicles 8-9",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hamath?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hittites?lang=eng"
+    "https://en.wikipedia.org/wiki/United_Nations_geoscheme_for_Africa",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": "Jerusalem is scored as Israel, as in the other Bible prompts; Beth-horon the nether is in the West Bank.",
-   "summary": "Solomon fortified Hazor, Megiddo and Gezer, built Tadmor and store cities in Hamath, and traded cedar with Hiram of Tyre. He married Pharaoh's daughter and many foreign wives from Moab, Ammon, Edom, Zidon and the Hittites (1 Kgs 3-11; 2 Chr 8-9).",
+   "difficulty": 3,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Kenya and Uganda, then Tanzania, then southeast Africa and Madagascar. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "TZA"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Eastern Africa (UN geoscheme): 12 stakes, 52,430 members."
+    },
+    {
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Eastern Africa (UN geoscheme): 10 stakes, 39,282 members."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Eastern Africa (UN geoscheme): 4 stakes, 26,304 members."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Eastern Africa (UN geoscheme): 4 stakes, 24,547 members."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Eastern Africa (UN geoscheme): 5 stakes, 20,395 members."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Eastern Africa (UN geoscheme): 2 stakes, 7,857 members."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Eastern Africa (UN geoscheme): 1 stake, 7,823 members."
+    },
+    {
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Eastern Africa (UN geoscheme): 1 stake, 6,259 members."
+    }
+   ]
+  },
+  {
+   "id": "temples-borders-france",
+   "bank": "temples",
+   "display_text": "Pin a European country or territory whose official language got a Book of Mormon before 1900.",
+   "text_original": "Pin a European country or territory whose official language got a Book of Mormon before 1900.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1800s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 1,
+   "note": "Each language counts from its first edition. English (1830) brings in Ireland, Malta and Britain.",
+   "summary": "After English in 1830, the Book of Mormon was translated into Danish in 1851, German, French, Italian and Welsh in 1852, Spanish selections in 1875, Swedish in 1878 and Dutch in 1890. Any European country or territory where one of those or English is official scores, from Ireland and Malta to Monaco and the Faroe Islands.",
    "stamp": null,
    "gems": [
-    "PSE",
-    "TUR"
+    "ALA",
+    "MLT",
+    "SMR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 5,
+     "gem": false,
+     "fact": "German (1852) is official here."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 5,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) and Welsh (1852) are official here."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Italian (1852) is official here."
+    },
+    {
+     "code": "AUT",
+     "name": "Austria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "German (1852) is official here."
+    },
+    {
+     "code": "BEL",
+     "name": "Belgium",
+     "commonness": 3,
+     "gem": false,
+     "fact": "German (1852) and French (1852) are official here, among others."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "German (1852) and French (1852) are official here, among others."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Danish (1851) is official here."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Dutch (1890) is official here."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "FRO",
+     "name": "Faroe Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Danish (1851) is official here."
+    },
+    {
+     "code": "GGY",
+     "name": "Guernsey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "GIB",
+     "name": "Gibraltar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "IMN",
+     "name": "Isle of Man",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "IRL",
+     "name": "Ireland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "JEY",
+     "name": "Jersey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "LIE",
+     "name": "Liechtenstein",
+     "commonness": 2,
+     "gem": false,
+     "fact": "German (1852) is official here."
+    },
+    {
+     "code": "LUX",
+     "name": "Luxembourg",
+     "commonness": 2,
+     "gem": false,
+     "fact": "German (1852) and French (1852) are official here."
+    },
+    {
+     "code": "MCO",
+     "name": "Monaco",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "VAT",
+     "name": "Vatican City",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Italian (1852) is official here."
+    },
+    {
+     "code": "ALA",
+     "name": "Åland",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "MLT",
+     "name": "Malta",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "SMR",
+     "name": "San Marino",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Italian (1852) is official here."
+    }
+   ]
+  },
+  {
+   "id": "global-central-america-five-plus-stakes",
+   "bank": "global",
+   "display_text": "Pin a present-day country Elijah or Elisha traveled to or through.",
+   "text_original": "Pin a present-day country Elijah or Elisha traveled to or through.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Kings",
+   "citation": "1 Kings 17-19; 2 Kings 2-8",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/5?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/8?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": "Horeb is placed at Mount Sinai in Egypt by tradition. Its exact site is debated.",
+   "summary": "Elijah called down fire on Mount Carmel, fed a widow at Zarephath and heard God at Horeb, and Elisha healed Naaman and visited Damascus. The two prophets' travels cover six present-day countries.",
+   "stamp": null,
+   "gems": [
+    "SYR"
    ],
    "gem_forced": false,
    "answers": [
@@ -115,284 +388,107 @@
      "name": "Israel",
      "commonness": 5,
      "gem": false,
-     "fact": "Solomon built Hazor, Megiddo and Gezer (1 Kgs 9:15) and the temple at Jerusalem."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 4,
-     "gem": false,
-     "fact": "He married Pharaoh's daughter, who brought Gezer as a dowry (1 Kgs 3:1; 9:16)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Hiram king of Tyre sent cedars of Lebanon for the temple, and Solomon loved women of the Zidonians (1 Kgs 5:1-10; 11:1)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "He loved women of the Moabites, Ammonites and Edomites (1 Kgs 11:1); Naamah the Ammonitess bore Rehoboam (1 Kgs 14:21)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "He built Tadmor in the wilderness and store cities in Hamath (2 Chr 8:3-4)."
+     "fact": "Elijah met the prophets of Baal on Mount Carmel (1 Kings 18)."
     },
     {
      "code": "PSE",
      "name": "Palestine",
-     "commonness": 1,
-     "gem": true,
-     "fact": "He built Beth-horon the nether, now in the West Bank (1 Kgs 9:17)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 1,
-     "gem": true,
-     "fact": "He loved Hittite women (1 Kgs 11:1); the Bible Dictionary says the Hittite empire reached into Asia Minor."
-    }
-   ]
-  },
-  {
-   "id": "temples-borders-france",
-   "bank": "temples",
-   "display_text": "Pin a country bordering France (overseas France included) with a temple dedicated, under construction or announced.",
-   "text_original": "A country that shares a land border with France (overseas France included: French Guiana and Saint Martin) and has a temple at any stage, dedicated, under construction or announced (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1955-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://en.wikipedia.org/wiki/Borders_of_France"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Of France's land neighbours, Germany, Spain, Italy and Switzerland have dedicated temples and Belgium has one under construction in Brussels. The surprise is Brazil: French Guiana is part of France, so France's longest land border is with Brazil, which has twelve dedicated temples. Luxembourg, Monaco, Andorra and Suriname have none.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "BRA"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "DEU",
-     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "Freiberg 1985, Frankfurt 1987, Hamburg announced."
+     "fact": "Elijah and Elisha worked in Samaria, Bethel, Jericho and Dothan."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Madrid 1999; Barcelona under construction."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Rome 2019; Milan announced."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Bern Switzerland Temple dedicated 1955."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 2,
      "gem": false,
-     "fact": "Brussels Belgium Temple under construction."
+     "fact": "By tradition Elijah went to Horeb, Mount Sinai (1 Kings 19:8)."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 2,
      "gem": false,
-     "fact": "The Kingdom of the Netherlands borders France on Saint Martin/Sint Maarten; The Hague Netherlands Temple dedicated 2002."
+     "fact": "Elijah came from Gilead and was taken up east of the Jordan (2 Kings 2)."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Elijah lived with the widow at Zarephath, near Sidon (1 Kings 17:9-24)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 1,
      "gem": true,
-     "fact": "Brazil borders French Guiana; São Paulo 1978 and eleven more temples."
-    }
-   ]
-  },
-  {
-   "id": "global-central-america-five-plus-stakes",
-   "bank": "global",
-   "display_text": "Pin a Central American country (Guatemala to Panama) with 5 or more stakes as of October 2026.",
-   "text_original": "A Central American country (Guatemala to Panama) where the Church has 5 or more stakes as of October 2026.",
-   "accepts": "country",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/guatemala?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/panama?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/belize?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Six of the seven Central American countries have 5 or more stakes: Guatemala (51), Honduras (31), El Salvador (22), Nicaragua (12), Costa Rica (10) and Panama (7). Belize, the smallest, has a district but no stake.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "PAN"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 5,
-     "gem": false,
-     "fact": "51 stakes; about 297,000 members."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 4,
-     "gem": false,
-     "fact": "31 stakes; about 197,000 members."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 4,
-     "gem": false,
-     "fact": "22 stakes; about 132,000 members."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 3,
-     "gem": false,
-     "fact": "10 stakes; about 58,000 members."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 3,
-     "gem": false,
-     "fact": "12 stakes; about 107,000 members."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": true,
-     "fact": "7 stakes; about 64,000 members."
+     "fact": "Elisha went to Damascus and healed Naaman, a Syrian captain (2 Kings 5, 8)."
     }
    ]
   },
   {
    "id": "scripture-first-full-1990s",
    "bank": "scripture",
-   "display_text": "Pin a country whose official or national language received its first complete Book of Mormon during the 1990s.",
-   "text_original": "The 1990s brought first complete Book of Mormon editions in several languages, from Hungarian (1991) to Haitian Creole (1999). Pin a country where an official or national language received its first complete Book of Mormon in the 1990s.",
+   "display_text": "Pin a country the Tropic of Capricorn crosses whose first temple came before 2010.",
+   "text_original": "Pin a country the Tropic of Capricorn crosses whose first temple came before 2010.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1990-1999",
-   "citation": "Global Histories chronologies: Hungary, Ukraine, Romania, Albania, Bulgaria, Zimbabwe, Haiti, Philippines",
+   "topic": "temples",
+   "era": "Before 2010, Tropic of Capricorn",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/romania/ro-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/albania/al-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bulgaria/bg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/zimbabwe/zw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/haiti/ht-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://en.wikipedia.org/wiki/Romanian_language"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "As the Church entered Eastern Europe after 1989, the Book of Mormon followed: Hungarian in 1991, Ukrainian in 1997, Romanian in 1998, Albanian and Bulgarian in 1999. The same decade brought full editions in Shona for Zimbabwe, Haitian Creole for Haiti and three Philippine languages in 1998.",
-   "stamp": null,
+   "difficulty": 3,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Namibia, Botswana, Mozambique and Madagascar have no temple.",
+   "summary": "The Tropic of Capricorn crosses ten countries, and six had a first temple before 2010: Brazil, Chile, Argentina, Australia, South Africa and Paraguay.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "MDA"
+    "ZAF"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Sao Paulo Brazil Temple, dedicated Oct 1978."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "Complete Tagalog, Cebuano and Pangasinan editions were published in 1998."
+     "fact": "Sydney Australia Temple, dedicated Sep 1984."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "The complete Haitian Creole translation was published in 1999."
+     "fact": "Buenos Aires Argentina Temple, dedicated Jan 1986."
     },
     {
-     "code": "HUN",
-     "name": "Hungary",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "The Hungarian Book of Mormon was distributed in December 1991."
+     "fact": "Santiago Chile Temple, dedicated Sep 1983."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Ukrainian Book of Mormon was published in 1997."
-    },
-    {
-     "code": "ALB",
-     "name": "Albania",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "The Albanian Book of Mormon became available in November 1999."
+     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
     },
     {
-     "code": "BGR",
-     "name": "Bulgaria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Bulgarian Book of Mormon was published in 1999."
-    },
-    {
-     "code": "ROU",
-     "name": "Romania",
-     "commonness": 2,
-     "gem": false,
-     "fact": "A complete Romanian translation was published in October 1998."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The first full Shona edition was published in 1999."
-    },
-    {
-     "code": "MDA",
-     "name": "Moldova",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 1,
      "gem": true,
-     "fact": "Romanian, Moldova's official language, received its complete Book of Mormon in 1998."
+     "fact": "Johannesburg South Africa Temple, dedicated Aug 1985."
     }
    ]
   }

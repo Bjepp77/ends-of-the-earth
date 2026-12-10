@@ -29,99 +29,167 @@
    "answers": []
   },
   {
-   "id": "pioneer-south-america-first-preaching-pre-1951",
-   "bank": "pioneer",
-   "display_text": "Pin a South American country where a Latter-day Saint missionary first preached the gospel before 1951.",
-   "text_original": "A South American country where a Latter-day Saint missionary first preached the gospel before 1951.",
+   "id": "hc-asia-dedications-1901-96",
+   "bank": "sites-history",
+   "display_text": "Pin a present-day country where an Old Testament figure fled for safety.",
+   "text_original": "Pin a present-day country where an Old Testament figure fled for safety.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1851-1950",
-   "citation": "Global Histories chronologies: Chile, Argentina, Bolivia, Brazil, Uruguay, Paraguay",
+   "topic": "Bible",
+   "era": "Patriarchs and kings",
+   "citation": "Genesis 27; Exodus 2; 1 Samuel 21-27; 1 Kings 11, 17; Jeremiah 40",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/chile/cl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/argentina/ar-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/brazil/br-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uruguay/uy-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/paraguay/py-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/11?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=eng"
    ],
-   "difficulty": 1,
+   "difficulty": 2,
    "note": null,
-   "summary": "Parley P. Pratt preached in Chile as early as 1851, but lasting work in South America began in Argentina in 1925 and spread to Brazil, Bolivia, Uruguay and Paraguay before 1951. Peru (1956), Ecuador (1965), Colombia and Venezuela (1966) opened later.",
+   "summary": "Jacob fled Esau, Moses fled Pharaoh, David fled Saul and Elijah fled Ahab. Seven present-day countries gave Old Testament figures refuge.",
    "stamp": null,
    "gems": [
-    "BOL",
-    "PRY"
+    "JOR"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 5,
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 4,
      "gem": false,
-     "fact": "Missionaries led by Melvin J. Ballard began work in Buenos Aires in 1925."
+     "fact": "Jeroboam fled to Egypt from Solomon (1 Kings 11:40)."
     },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "David fled to Achish of Gath and lived at Ziklag (1 Samuel 21, 27)."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 3,
+     "gem": false,
+     "fact": "David hid in the wilderness of Ziph and Maon (1 Samuel 23)."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Elijah lived at Zarephath, in the land of Zidon, hiding from Ahab (1 Kings 17:9)."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Moses fled Pharaoh to Midian, in northwest Arabia (Exodus 2:15)."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Jacob fled Esau to Haran (Genesis 27:43)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "David's parents sheltered in Moab, and Judeans fled to Moab and Ammon (1 Samuel 22:3, Jeremiah 40:11)."
+    }
+   ]
+  },
+  {
+   "id": "pioneer-south-america-first-preaching-pre-1951",
+   "bank": "pioneer",
+   "display_text": "Pin a South American country with more than one temple.",
+   "text_original": "Pin a South American country with more than one temple.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia South America",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/South_America"
+   ],
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Six South American countries have more than one temple; Bolivia, Paraguay, Uruguay and Venezuela have one. Every answer has a dedicated temple as of 26 Oct 2026; 6 fit, and Ecuador is the rarest pick (Guayaquil Ecuador Temple, 1999).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "ECU"
+   ],
+   "gem_forced": false,
+   "answers": [
     {
      "code": "BRA",
      "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Missionary work began among German-speaking settlers at Joinville in 1928."
+     "fact": "São Paulo Brazil and Recife Brazil temples (first 1978). In South America."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Buenos Aires Argentina and Córdoba Argentina temples (first 1986). In South America."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru and Trujillo Peru temples (first 1986). In South America."
     },
     {
      "code": "CHL",
      "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Parley P. Pratt preached in Valparaiso and Quillota in 1851-52."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
      "commonness": 3,
      "gem": false,
-     "fact": "The first missionaries of the Uruguayan Mission arrived in Montevideo in October 1947."
+     "fact": "Santiago Chile and Concepción Chile temples (first 1983). In South America."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 2,
-     "gem": true,
-     "fact": "J. Vernon Sharp became the first missionary to preach in Bolivia in April 1927."
+     "gem": false,
+     "fact": "Bogotá Colombia and Barranquilla Colombia temples (first 1999). In South America."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 1,
      "gem": true,
-     "fact": "Missionaries were preaching in Asuncion by January 1950, after the first branch of 1948."
+     "fact": "Guayaquil Ecuador and Quito Ecuador temples (first 1999). In South America."
     }
    ]
   },
   {
    "id": "global-caribbean-any-stake",
    "bank": "global",
-   "display_text": "Pin a Caribbean island country or territory where the Church has at least one stake as of October 2026.",
-   "text_original": "A Caribbean island country or territory where the Church has at least one stake as of October 2026.",
+   "display_text": "Pin a North American country or territory with a Church stake.",
+   "text_original": "Pin a North American country or territory with a Church stake.",
    "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/dominican-republic?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/haiti?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/puerto-rico?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/jamaica?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/trinidad-and-tobago?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/bahamas?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/barbados?lang=eng",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/guadeloupe",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/martinique"
+    "https://en.wikipedia.org/wiki/North_America",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Five Caribbean islands have stakes. The Dominican Republic dominates with 22 stakes and about 156,000 members; Puerto Rico and Haiti have 5 each, and Jamaica and Trinidad and Tobago have one apiece. The Bahamas, Barbados, Aruba, Guadeloupe and Martinique have districts but no stake, and the Church lists no stake in Cuba.",
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Territories count.",
+   "summary": "Mexico and Central America, then the Caribbean islands. This test fits 14 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
     "TTO"
@@ -129,187 +197,184 @@
    "gem_forced": false,
    "answers": [
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "22 stakes; about 156,000 members and a temple in Santo Domingo."
+     "fact": "North American: 1742 stakes, 6,930,000 members."
     },
     {
-     "code": "PRI",
-     "name": "Puerto Rico",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 4,
      "gem": false,
-     "fact": "5 stakes; temple in San Juan."
+     "fact": "North American: 51 stakes, 297,143 members."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "North American: 231 stakes, 1,572,287 members."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "North American: 56 stakes, 212,000 members."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "North American: 22 stakes, 156,358 members."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "North American: 31 stakes, 197,073 members."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 2,
+     "gem": false,
+     "fact": "North American: 10 stakes, 58,373 members."
     },
     {
      "code": "HTI",
      "name": "Haiti",
-     "commonness": 3,
+     "commonness": 2,
      "gem": false,
-     "fact": "5 stakes; temple in Port-au-Prince."
+     "fact": "North American: 5 stakes, 27,550 members."
     },
     {
      "code": "JAM",
      "name": "Jamaica",
      "commonness": 2,
      "gem": false,
-     "fact": "1 stake, organized 2014."
+     "fact": "North American: 1 stake, 7,856 members."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "North American: 12 stakes, 107,000 members."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 2,
+     "gem": false,
+     "fact": "North American: 7 stakes, 64,000 members."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "North American: 5 stakes, 27,000 members."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "North American: 22 stakes, 132,399 members."
     },
     {
      "code": "TTO",
      "name": "Trinidad and Tobago",
      "commonness": 1,
      "gem": true,
-     "fact": "1 stake, served from a mission based abroad."
-    }
-   ]
-  },
-  {
-   "id": "hc-asia-dedications-1901-96",
-   "bank": "sites-history",
-   "display_text": "Pin an Asian country that a Church leader dedicated for the preaching of the gospel between 1901 and 1996.",
-   "text_original": "An Asian country dedicated for the preaching of the gospel between 1901 and 1996.",
-   "accepts": "country",
-   "topic": "dedications",
-   "era": "1901-1996",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/japan/jp-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/singapore/sg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mongolia/mn-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/malaysia/my-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cambodia/kh-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Heber J. Grant opened Asia at Yokohama in 1901. Joseph Fielding Smith dedicated Korea and the Philippines in 1955, Gordon B. Hinckley Thailand in 1966 and Cambodia in 1996, Ezra Taft Benson Singapore in 1969, Neal A. Maxwell Mongolia in 1993 and Joseph B. Wirthlin Malaysia in 1996.",
-   "stamp": null,
-   "gems": [
-    "KHM",
-    "MNG",
-    "MYS",
-    "SGP"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 5,
-     "gem": false,
-     "fact": "On September 1, 1901, Heber J. Grant dedicated Japan for the preaching of the gospel in Yokohama."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
-     "gem": false,
-     "fact": "In 1955 Joseph Fielding Smith of the Quorum of the Twelve dedicated the Philippines for the preaching of the gospel."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 4,
-     "gem": false,
-     "fact": "In 1955 Joseph Fielding Smith of the Quorum of the Twelve dedicated South Korea for the preaching of the gospel."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In 1966 Gordon B. Hinckley of the Quorum of the Twelve dedicated Thailand for the preaching of the gospel in Bangkok."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1996 Church President Gordon B. Hinckley offered a dedicatory prayer over the land of Cambodia."
-    },
-    {
-     "code": "MNG",
-     "name": "Mongolia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1993 Elder Neal A. Maxwell climbed Zaisan Hill in Ulaanbaatar to dedicate Mongolia for the preaching of the gospel."
-    },
-    {
-     "code": "MYS",
-     "name": "Malaysia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1996 Elder Joseph B. Wirthlin of the Quorum of the Twelve dedicated Malaysia for the preaching of the restored gospel."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1969 Elder Ezra Taft Benson offered a dedicatory prayer for the preaching of the gospel in Singapore."
+     "fact": "North American: 1 stake, 3,458 members."
     }
    ]
   },
   {
    "id": "temples-spanish-speaking-before-1990",
    "bank": "temples",
-   "display_text": "Pin a Spanish-speaking country where a temple was dedicated before 1990.",
-   "text_original": "A Spanish-speaking country where a temple was dedicated before 1990.",
+   "display_text": "Pin a country with a temple whose official language got a full Book of Mormon since 2000.",
+   "text_original": "Pin a country with a temple whose official language got a full Book of Mormon since 2000.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1983-1986",
-   "citation": "ChurchofJesusChristTemples.org chronology",
+   "topic": "scripture translation",
+   "era": "2000s to 2020s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list; temples chronology",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory",
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Five Spanish-speaking countries had temples before 1990, all dedicated within three years: Santiago Chile and Mexico City in 1983, Guatemala City in 1984, and Lima and Buenos Aires in January 1986. Spain's first temple came in 1999.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Temples dedicated by 26 Oct 2026. Zimbabwe counts via Tswana and Xhosa.",
+   "summary": "Some temple lands waited for a complete Book of Mormon in their own official language. Kenya's Swahili (2000), Cambodia's Khmer (2001), South Africa's Xhosa and Tswana, and Tshiluba (2024) in DR Congo came after 1999.",
+   "stamp": null,
    "gems": [
-    "ARG"
+    "COD"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 4,
      "gem": false,
-     "fact": "Mexico City Mexico Temple, December 1983."
+     "fact": "Swahili (2000) is official here; temple dedicated 2025."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Zulu (2003) and Xhosa (2000) and Tswana (2003) is official here; temple dedicated 1985."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
      "commonness": 3,
      "gem": false,
-     "fact": "Santiago Chile Temple, September 1983."
+     "fact": "Khmer (2001) is official here; temple dedicated 2026."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 3,
      "gem": false,
-     "fact": "Guatemala City Guatemala Temple, December 1984."
+     "fact": "Guarani (2009) is official here; temple dedicated 2002."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Lima Peru Temple, January 1986."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 2,
+     "gem": false,
+     "fact": "Bolivia has a temple, and an official Indigenous language gained a full Book of Mormon after 2000."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Quichua (Ecuador) (2011) is official here; temple dedicated 1999."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tswana (2003) and Xhosa (2000) is official here; temple dedicated 2026."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 1,
      "gem": true,
-     "fact": "Buenos Aires Argentina Temple, January 1986."
+     "fact": "Tshiluba (2024) is official here; temple dedicated 2019."
     }
    ]
   }

@@ -4,469 +4,597 @@
   {
    "id": "temples-africa-dedicated",
    "bank": "draft",
-   "display_text": "Pin an African country with a dedicated temple.",
-   "text_original": "Pin an African country with at least one dedicated temple (as of October 2026).",
+   "display_text": "Pin a coastal country whose official language got a full Book of Mormon since 2010.",
+   "text_original": "Pin a coastal country whose official language got a full Book of Mormon since 2010.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1985-2026",
-   "citation": "temple list, 26 Oct 2026",
+   "topic": "scripture translation",
+   "era": "2010s to 2020s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Africa's first temple was dedicated in Johannesburg, South Africa, in 1985. Accra, Ghana (2004) and Aba, Nigeria (2005) followed. Since 2019 the pace has picked up, with temples in Kinshasa, Praia, Nairobi, Abidjan and, in 2026, Harare.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 3,
+   "note": "Only full editions since 2010 count. Singapore counts via Malay, DR Congo via Tshiluba.",
+   "summary": "A complete Book of Mormon reached Malay in 2013, Persian in 2015, Georgian in 2018, Burmese in 2019, Maltese in 2024 and Tshiluba in 2024, plus Ecuador's Quichua in 2011. All are official in a country with a coast.",
+   "stamp": null,
    "gems": [
-    "CPV"
+    "MLT"
    ],
    "gem_forced": false,
    "answers": [
     {
+     "code": "IRN",
+     "name": "Iran",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Persian (Farsi) (2015) is official here."
+    },
+    {
+     "code": "GEO",
+     "name": "Georgia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Georgian (2018) is official here."
+    },
+    {
+     "code": "MMR",
+     "name": "Myanmar",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Burmese (2019) is official here."
+    },
+    {
+     "code": "MYS",
+     "name": "Malaysia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Malay (2013) is official here."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Malay (2013) is official here."
+    },
+    {
      "code": "ZAF",
      "name": "South Africa",
-     "commonness": 5,
+     "commonness": 3,
      "gem": false,
-     "fact": "Johannesburg, 1985, Africa's first."
+     "fact": "A coastal country where an official language received a full Book of Mormon after 2010."
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 4,
+     "code": "BRN",
+     "name": "Brunei",
+     "commonness": 2,
      "gem": false,
-     "fact": "Accra, 2004."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Aba, 2005."
+     "fact": "Malay (2013) is official here."
     },
     {
      "code": "COD",
      "name": "Democratic Republic of the Congo",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Kinshasa, 2019."
-    },
-    {
-     "code": "CIV",
-     "name": "Cote d'Ivoire",
      "commonness": 2,
      "gem": false,
-     "fact": "Abidjan, 2025."
+     "fact": "Tshiluba (2024) is official here."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 2,
      "gem": false,
-     "fact": "Nairobi, 2025."
+     "fact": "Quichua (Ecuador) (2011) is official here."
     },
     {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Harare, 2026."
-    },
-    {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "MLT",
+     "name": "Malta",
      "commonness": 1,
      "gem": true,
-     "fact": "Praia, 2022."
+     "fact": "Maltese (2024) is official here."
     }
    ]
   },
   {
    "id": "bible-acts-hometowns",
    "bank": "bible",
-   "display_text": "Pin a present-day country that was home to a person named in Acts.",
-   "text_original": "A present-day country that was home to a person named in Acts",
+   "display_text": "Pin an island nation with a Church stake.",
+   "text_original": "Pin an island nation with a Church stake.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Acts 4; 8; 13; 16; 18; 21",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=eng",
-    "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/ethiopia?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/col/4?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "The book of Acts names believers from all around the Mediterranean, showing how far the early Church reached. Barnabas came from Cyprus, Apollos from Alexandria in Egypt, Timothy from Lystra in Turkey, and Tabitha lived at Joppa. Even a treasurer of Candace, queen of the Ethiopians, whose land of Kush was centered in today's Sudan, was taught by Philip and baptized (Acts 8:27-38).",
-   "stamp": null,
-   "gems": [
-    "SDN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Paul came from Tarsus, Timothy from Lystra and Gaius from Derbe (Acts 21:39; 16:1; 20:4)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tabitha lived at Joppa and Aeneas at Lydda (Acts 9:32-36)."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Barnabas was a Levite from Cyprus (Acts 4:36)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apollos was born in Alexandria (Acts 18:24)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Dionysius and Damaris believed at Athens; Aristarchus came from Thessalonica and Sopater from Berea (Acts 17:34; 20:4)."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Aquila and Priscilla had just come from Italy (Acts 18:2)."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lucius of Cyrene led the church at Antioch (Acts 13:1)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Simon lived in Samaria (Acts 8:9), in the West Bank."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Ananias, who baptised Paul, lived in Damascus (Acts 9:10)."
-    },
-    {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The eunuch served Candace, a queen of Kush, centred on Meroe in Sudan (Acts 8:27)."
-    }
-   ]
-  },
-  {
-   "id": "bible-prophet-places",
-   "bank": "bible",
-   "display_text": "Pin a present-day country where an Old Testament prophet lived or travelled (Moses counts; Sinai aside).",
-   "text_original": "A present-day country where an Old Testament prophet lived or travelled (Moses counts; Sinai aside)",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Exodus 2; Deuteronomy 34; 1 Kings 17-18; 2 Kings 8; Jonah; Daniel; Jeremiah 43",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=eng",
-    "https://en.wikipedia.org/wiki/Midian",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/43?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_island_countries",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Old Testament prophets often served far from home. Moses was raised in Egypt and fled to Midian in Arabia, Elijah stayed with a widow at Zarephath in Sidon's territory, and Jonah was sent to preach in Nineveh. Ezekiel and Daniel lived in Babylonia, and Jeremiah was taken to Tahpanhes in Egypt (Jeremiah 43:7).",
-   "stamp": null,
-   "gems": [
-    "LBN",
-    "SYR"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Moses was born and raised in Egypt, and Jeremiah was taken to Tahpanhes (Exodus 2; Jeremiah 43:7)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Elijah challenged the prophets of Baal on Mount Carmel (1 Kings 18)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Jonah preached in Nineveh; Ezekiel and Daniel lived in Babylonia."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Moses died in Moab after viewing Canaan from Nebo, and Elijah came from Tishbe in Gilead (Deuteronomy 34:5; 1 Kings 17:1)."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Daniel saw a vision at Shushan by the river Ulai (Daniel 8:2)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Elisha healed the waters at Jericho (2 Kings 2:19-22), in the West Bank."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Moses fled to Midian, in north-west Arabia, and married Zipporah (Exodus 2:15-21)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Elijah stayed with the widow of Zarephath, in Sidon's territory (1 Kings 17:9)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Elisha went to Damascus while Ben-hadad lay sick (2 Kings 8:7)."
-    }
-   ]
-  },
-  {
-   "id": "scripture-translations-1979",
-   "bank": "scripture",
-   "display_text": "Pin a country where Croatian, Greek, Hungarian, Peruvian Quechua, Kekchi or Quiche is official or Indigenous.",
-   "text_original": "A country where a language first given Book of Mormon text in 1979 is official or Indigenous (Croatian, Greek, Hungarian, Peruvian Quechua, Kekchi, Quiche)",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1979",
-   "citation": "Church News translation list",
-   "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/Languages_of_Belize"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "In 1979 Book of Mormon text came out in six new languages: Croatian, Greek, Hungarian, Peruvian Quechua, and the Mayan languages Kekchi and Quiche from Guatemala. Several began as selections; the full Greek text followed in 1987 and the full Hungarian in 1991.",
-   "stamp": null,
-   "gems": [
-    "BIH",
-    "BLZ",
-    "CYP"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Greek selections appeared in 1979 and the full text in 1987."
-    },
-    {
-     "code": "HRV",
-     "name": "Croatia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The Croatian Book of Mormon appeared in 1979."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Hungarian selections appeared in 1979 and the full text in 1991."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Kekchi and Quiche, Mayan languages of Guatemala, both got selections in 1979."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Quechua (Peru) selections appeared in 1979."
-    },
-    {
-     "code": "BIH",
-     "name": "Bosnia and Herzegovina",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Croatian, translated 1979, is one of Bosnia's official languages."
-    },
-    {
-     "code": "BLZ",
-     "name": "Belize",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Kekchi (Q'eqchi'), translated 1979, is an Indigenous Mayan language of Belize."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Greek, translated 1979, is an official language of Cyprus."
-    }
-   ]
-  },
-  {
-   "id": "temples-nato-dedicated",
-   "bank": "temples",
-   "display_text": "Pin a NATO member country with at least one dedicated temple (as of October 2026).",
-   "text_original": "A NATO member country with at least one dedicated temple (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1955-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://www.nato.int/cps/en/natohq/nato_countries.htm"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Twelve NATO members have a dedicated temple: the United States, Canada, the United Kingdom, France, Germany, Spain, Italy, Portugal, the Netherlands, Denmark, Finland and Sweden. Norway, Belgium and Hungary have temples announced or under construction but none dedicated yet. Switzerland has a temple but is not in NATO.",
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Islands count: Japan, the Philippines and Pacific nations come to mind first, then Caribbean and Atlantic islands. This test fits 23 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "SWE"
+    "BHR",
+    "FSM",
+    "MHL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "PHL",
+     "name": "Philippines",
      "commonness": 5,
      "gem": false,
-     "fact": "Founding NATO member; most temples of any country."
+     "fact": "Island nation: 141 stakes, 905,082 members."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 4,
      "gem": false,
-     "fact": "Cardston Alberta Temple dedicated 1923, eight more since."
+     "fact": "Island nation: 22 stakes, 156,358 members."
     },
     {
      "code": "GBR",
      "name": "United Kingdom",
      "commonness": 4,
      "gem": false,
-     "fact": "London England 1958 and Preston England 1998."
+     "fact": "Island nation: 41 stakes, 190,066 members."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island nation: 22 stakes, 132,000 members."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island nation: 28 stakes, 121,000 members."
+    },
+    {
+     "code": "PNG",
+     "name": "Papua New Guinea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island nation: 6 stakes, 47,000 members."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island nation: 21 stakes, 70,000 members."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island nation: 16 stakes, 63,425 members."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Island nation: 20 stakes, 91,000 members."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 4 stakes, 18,030 members."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 4 stakes, 24,847 members."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 5 stakes, 27,550 members."
+    },
+    {
+     "code": "IDN",
+     "name": "Indonesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 2 stakes, 7,655 members."
+    },
+    {
+     "code": "IRL",
+     "name": "Ireland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 1 stake, 4,923 members."
+    },
+    {
+     "code": "JAM",
+     "name": "Jamaica",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 1 stake, 7,856 members."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 4 stakes, 23,585 members."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 5 stakes, 20,395 members."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 1 stake, 3,262 members."
+    },
+    {
+     "code": "TTO",
+     "name": "Trinidad and Tobago",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 1 stake, 3,458 members."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Island nation: 2 stakes, 14,042 members."
+    },
+    {
+     "code": "BHR",
+     "name": "Bahrain",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Island nation: 1 stake, 231 members."
+    },
+    {
+     "code": "FSM",
+     "name": "Federated States of Micronesia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Island nation: 1 stake, 6,241 members."
+    },
+    {
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Island nation: 2 stakes, 6,927 members."
+    }
+   ]
+  },
+  {
+   "id": "bible-prophet-places",
+   "bank": "bible",
+   "display_text": "Pin a present-day country on the Red Sea, whose shore Lehi's family followed.",
+   "text_original": "Pin a present-day country on the Red Sea, whose shore Lehi's family followed.",
+   "accepts": "country",
+   "topic": "scripture geography",
+   "era": "Lehi's journey, about 600 BC",
+   "citation": "1 Nephi 2:5; 16:14",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=eng",
+    "https://en.wikipedia.org/wiki/Red_Sea"
+   ],
+   "difficulty": 2,
+   "note": "Israel and Jordan touch the sea only at Aqaba. Djibouti sits at its southern end. West Bank and Gaza do not count for Israel.",
+   "summary": "Lehi took his family into the wilderness near the shore of the Red Sea and traveled along its borders. Eight countries have a coast on the Red Sea today.",
+   "stamp": null,
+   "gems": [
+    "DJI"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Its Red Sea coast runs along the Sinai and the eastern desert."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Its long west coast is the likeliest shore Lehi followed."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Eilat reaches the Gulf of Aqaba."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Port Sudan lies on its coast."
+    },
+    {
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Its western coast lies on the southern Red Sea."
+    },
+    {
+     "code": "ERI",
+     "name": "Eritrea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Massawa lies on its coast."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Aqaba is its only seaport."
+    },
+    {
+     "code": "DJI",
+     "name": "Djibouti",
+     "commonness": 1,
+     "gem": true,
+     "fact": "It sits on the strait at the sea's southern end."
+    }
+   ]
+  },
+  {
+   "id": "scripture-translations-1979",
+   "bank": "scripture",
+   "display_text": "Pin a South American country where the first mission was headquartered before 1980.",
+   "text_original": "Pin a South American country where the first mission was headquartered before 1980.",
+   "accepts": "country",
+   "topic": "missionary work",
+   "era": "before 1980",
+   "citation": "Wikipedia list of missions; Church Global Histories",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints",
+    "https://www.churchofjesuschrist.org/study/history/global-histories",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Bolivia"
+   ],
+   "difficulty": 2,
+   "note": "Dates are for the first mission with headquarters in the country.",
+   "summary": "Missions came to South America through Buenos Aires in 1925, then Brazil in 1935 and Uruguay in 1947. The Andes Mission in Lima, 1959, started a wave that reached Paraguay in 1977.",
+   "stamp": null,
+   "gems": [
+    "VEN"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Brazilian Mission, 1935."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 4,
+     "gem": false,
+     "fact": "South American Mission, Buenos Aires, 1925 or 1926."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Chilean Mission, 1961."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Andes Mission, Lima, 1959."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Bolivia La Paz Mission, 1966."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Bogota mission, 1971 or earlier."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Ecuador Mission, Quito, 1970."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Paraguay Asuncion Mission, 1977."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Uruguayan Mission, Montevideo, 1947."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Caracas mission, 1968 or 1971."
+    }
+   ]
+  },
+  {
+   "id": "temples-nato-dedicated",
+   "bank": "temples",
+   "display_text": "Pin a country with a temple and more than 50 million people.",
+   "text_original": "Pin a country with a temple and more than 50 million people.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and dependencies by population",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+   ],
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026. Populations from Wikipedia's list; Spain is just under 50 million.",
+   "summary": "Sixteen temple lands have more than 50 million people. Every answer has a dedicated temple as of 26 Oct 2026; 16 fit, and Democratic Republic of the Congo is the rarest pick (Kinshasa Democratic Republic of the Congo Temple, 2019).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "COD",
+    "THA"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico Temple (1983). About 131 million people."
+    },
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "St. George Utah Temple (1877). About 342 million people."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "São Paulo Brazil Temple (1978). About 214 million people."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England Temple (1958). About 68 million people."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple (1980). About 122 million people."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines Temple (1984). About 115 million people."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bogotá Colombia Temple (1999). About 53 million people."
     },
     {
      "code": "DEU",
      "name": "Germany",
      "commonness": 3,
      "gem": false,
-     "fact": "Freiberg 1985 and Frankfurt 1987."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Madrid Spain Temple dedicated 1999."
+     "fact": "Freiberg Germany Temple (1985). About 83 million people."
     },
     {
      "code": "FRA",
      "name": "France",
      "commonness": 3,
      "gem": false,
-     "fact": "Paris France Temple dedicated 2017."
+     "fact": "Paris France Temple (2017). About 69 million people."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple (1985). About 64 million people."
     },
     {
      "code": "ITA",
      "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Rome Italy Temple dedicated 2019."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
      "commonness": 2,
      "gem": false,
-     "fact": "Copenhagen Denmark Temple dedicated 2004."
+     "fact": "Rome Italy Temple (2019). About 59 million people."
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 2,
      "gem": false,
-     "fact": "Helsinki Finland Temple dedicated 2006; NATO member since 2023."
+     "fact": "Nairobi Kenya Temple (2025). About 54 million people."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "KOR",
+     "name": "South Korea",
      "commonness": 2,
      "gem": false,
-     "fact": "The Hague Netherlands Temple dedicated 2002."
+     "fact": "Seoul Korea Temple (1985). About 51 million people."
     },
     {
-     "code": "PRT",
-     "name": "Portugal",
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 2,
      "gem": false,
-     "fact": "Lisbon Portugal Temple dedicated 2019."
+     "fact": "Aba Nigeria Temple (2005). About 224 million people."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 1,
      "gem": true,
-     "fact": "Stockholm Sweden Temple dedicated 1985; NATO member since 2024."
+     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). About 116 million people."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Bangkok Thailand Temple (2023). About 70 million people."
     }
    ]
   }

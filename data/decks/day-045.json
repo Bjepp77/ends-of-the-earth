@@ -2,359 +2,439 @@
  "day": 45,
  "prompts": [
   {
-   "id": "temples-world-cup-winners",
-   "bank": "temples",
-   "display_text": "Pin a men's FIFA World Cup winning country with a temple dedicated, under construction or announced (as of October 2026).",
-   "text_original": "A country whose men's national team has won the FIFA World Cup (through 2022) and that has a temple dedicated, under construction or announced (as of October 2026).",
+   "id": "missions-ten-plus",
+   "bank": "draft",
+   "display_text": "Pin a South American country with more than 100,000 Church members.",
+   "text_original": "Pin a South American country with more than 100,000 Church members.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "2026",
-   "citation": "ChurchofJesusChristTemples.org chronology; FIFA World Cup records",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.fifa.com/en/tournaments/mens/worldcup",
-    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/chile?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/argentina?lang=eng"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Every men's World Cup winner has a temple as of October 2026. Brazil, Argentina, Germany, Italy, France, Spain and England (United Kingdom) all have dedicated temples, and Uruguay, the first champion in 1930, dedicated its Montevideo temple in 2001.",
+   "difficulty": 2,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "South America holds ten countries above 100,000 members. 10 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
     "URY"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Three titles, latest 2022; Buenos Aires temple (1986)."
-    },
     {
      "code": "BRA",
      "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Five titles; 12 dedicated temples."
+     "fact": "1,573,360 members at year-end 2025."
     },
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Four titles; Freiberg (1985) and Frankfurt (1987) temples."
+     "fact": "624,203 members at year-end 2025."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 4,
      "gem": false,
-     "fact": "Two titles; Paris France Temple (2017)."
+     "fact": "668,000 members at year-end 2025."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Four titles; Rome Italy Temple (2019)."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "Won in 2010; Madrid temple (1999)."
+     "fact": "506,000 members at year-end 2025."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "England won in 1966; London (1958) and Preston (1998) temples."
+     "fact": "236,000 members at year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "223,090 members at year-end 2025."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "106,345 members at year-end 2025."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "179,389 members at year-end 2025."
     },
     {
      "code": "URY",
      "name": "Uruguay",
-     "commonness": 2,
+     "commonness": 1,
      "gem": true,
-     "fact": "Won in 1930 and 1950; Montevideo temple (2001)."
+     "fact": "112,449 members at year-end 2025."
     }
    ]
   },
   {
    "id": "ot-josiah-and-pharaoh-necho",
    "bank": "ot",
-   "display_text": "Pin a country holding a place in Josiah's reforms, his death at Megiddo, or Pharaoh Necho's march",
-   "text_original": "A present-day country holding a place or kingdom named in Josiah's reforms and death and their aftermath (2 Kings 23; 2 Chronicles 35:20-36:4): Bethel and Samaria's high places, Megiddo, Necho's march against the king of Assyria toward Carchemish by Euphrates, Riblah in Hamath, and Egypt",
+   "display_text": "Pin a present-day country on the Arabian Peninsula, which Lehi's family crossed.",
+   "text_original": "Pin a present-day country on the Arabian Peninsula, which Lehi's family crossed.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "2 Kings 23; 2 Chronicles 35:20-36:4",
+   "topic": "scripture geography",
+   "era": "Lehi's journey, about 600 BC",
+   "citation": "1 Nephi 2; 16; 17",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/35?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/36?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hamath?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-6?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/carchemish?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng",
+    "https://en.wikipedia.org/wiki/Arabian_Peninsula"
    ],
-   "difficulty": 3,
-   "note": "Bethel and Samaria are in the West Bank (Palestine); Megiddo is in Israel.",
-   "summary": "King Josiah of Judah purged idolatry from Jerusalem to Bethel and the cities of Samaria. When Pharaoh Necho marched north toward Carchemish to aid the king of Assyria, Josiah met him at Megiddo and was slain. Necho then bound Josiah's son Jehoahaz at Riblah and carried him to Egypt (2 Kgs 23; 2 Chr 35).",
+   "difficulty": 1,
+   "note": "Jordan and Iraq count because their southern parts lie on the peninsula.",
+   "summary": "Lehi's family left Jerusalem, traveled near the Red Sea, buried Ishmael at Nahom, and then went nearly eastward to Bountiful by the sea. That journey lay on the Arabian Peninsula, which holds seven countries fully and two in part.",
    "stamp": null,
    "gems": [
-    "TUR"
+    "BHR",
+    "IRQ"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "SAU",
+     "name": "Saudi Arabia",
      "commonness": 5,
      "gem": false,
-     "fact": "Pharaoh-nechoh king of Egypt came up, and he carried Jehoahaz to Egypt, where he died (2 Kgs 23:29, 34)."
+     "fact": "Most of the peninsula, and most of Lehi's trail by the Red Sea, lies here."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "OMN",
+     "name": "Oman",
      "commonness": 4,
      "gem": false,
-     "fact": "Josiah went against Necho and was slain at Megiddo (2 Kgs 23:29; 2 Chr 35:22-24)."
+     "fact": "Its southern coast is a leading candidate for Bountiful."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Nahom area and a possible Bountiful lie on its coast or border."
+    },
+    {
+     "code": "ARE",
+     "name": "United Arab Emirates",
      "commonness": 3,
      "gem": false,
-     "fact": "Josiah broke down the altar at Bethel and the high places in the cities of Samaria (2 Kgs 23:15, 19)."
+     "fact": "It occupies the peninsula's eastern shore."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 2,
      "gem": false,
-     "fact": "Necho put Jehoahaz in bands at Riblah in the land of Hamath (2 Kgs 23:33)."
+     "fact": "Its southern desert lies on the peninsula."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "KWT",
+     "name": "Kuwait",
+     "commonness": 2,
+     "gem": false,
+     "fact": "It sits at the peninsula's northeast corner."
+    },
+    {
+     "code": "QAT",
+     "name": "Qatar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "It juts into the Gulf from the peninsula."
+    },
+    {
+     "code": "BHR",
+     "name": "Bahrain",
      "commonness": 1,
      "gem": true,
-     "fact": "Necho came to fight against Carchemish by Euphrates (2 Chr 35:20); the ruins of Carchemish lie at Turkey's border with Syria; Church Bible Maps 5, 6 and 9 plot Carchemish on the upper Euphrates."
-    }
-   ]
-  },
-  {
-   "id": "missions-ten-plus",
-   "bank": "draft",
-   "display_text": "Pin a country with ten or more of the Church's missions (end of 2025).",
-   "text_original": "Pin a country with ten or more of the Church's missions (end of 2025).",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "2025",
-   "citation": "newsroom country pages, 31 Dec 2025",
-   "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/united-states",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/brazil",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/mexico",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/philippines",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/peru",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/argentina",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/chile",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/nigeria"
-   ],
-   "difficulty": 2,
-   "note": "Next below the line: Guatemala, Japan, Ecuador and DR Congo with 7 each.",
-   "summary": "At the end of 2025 the United States had 120 of the Church's missions. Brazil (37), Mexico (34) and the Philippines (26) came next, and Peru, Argentina, Chile and Nigeria had 11 or more each. Nigeria and the Philippines were the only countries outside the Americas with ten or more.",
-   "stamp": null,
-   "gems": [
-    "NGA"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "120 missions."
+     "fact": "This island nation lies off the peninsula's east coast."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "37 missions."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "34 missions."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "26 missions."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 2,
-     "gem": false,
-     "fact": "14 missions."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 2,
-     "gem": false,
-     "fact": "11 missions."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 2,
-     "gem": false,
-     "fact": "15 missions."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 1,
      "gem": true,
-     "fact": "11 missions."
+     "fact": "Its southern desert lies on the peninsula."
     }
    ]
   },
   {
    "id": "ot-jordan-river-lands",
    "bank": "ot",
-   "display_text": "Pin a country holding part of the Jordan River, the sea of Chinnereth, or the Hermon springs that feed it",
-   "text_original": "A present-day country holding part of the Jordan River, the river Israel crossed under Joshua and Naaman washed in, including its sea of Chinnereth (Galilee) and the springs of Mount Hermon that feed it",
+   "display_text": "Pin a G7 member with a temple.",
+   "text_original": "Pin a G7 member with a temple.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Joshua 3; 2 Kings 5; Bible Dictionary Jordan",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Group of Seven",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/jordan-river?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hermon?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Group_of_Seven"
    ],
-   "difficulty": 2,
-   "note": "Mount Hermon sits on the Lebanon-Syria border, and its springs feed the Jordan, so both count, as in the Song of Solomon prompt.",
-   "summary": "The Jordan River gathers springs on the slopes of Mount Hermon, flows through the sea of Chinnereth (Galilee), and winds down to the salt sea. Israel crossed it on dry ground at Jericho under Joshua, Elijah and Elisha parted it, and Naaman the Syrian was healed by dipping in it seven times (Josh 3; 2 Kgs 2, 5).",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "All seven G7 nations have dedicated temples. Every answer has a dedicated temple as of 26 Oct 2026; 7 fit, and Italy is the rarest pick (Rome Italy Temple, 2019).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "LBN"
+    "ITA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "The Jordan runs through the sea of Chinnereth, the Sea of Galilee, which lies in Israel (Deut 3:17; Bible Dictionary, Jordan River)."
+     "fact": "St. George Utah Temple (1877). G7 member."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 5,
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
      "gem": false,
-     "fact": "The river forms Jordan's western border; Israel camped on its east bank before crossing (Josh 3:1)."
+     "fact": "Cardston Alberta Temple (1923). G7 member."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England Temple (1958). G7 member."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
      "commonness": 3,
      "gem": false,
-     "fact": "The lower river near Jericho, where the waters stood up as an heap for Israel, borders the West Bank (Josh 3:16)."
+     "fact": "Paris France Temple (2017). G7 member."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tokyo Japan Temple (1980). G7 member."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 2,
      "gem": false,
-     "fact": "The Bible Dictionary says the Jordan is formed by several springs rising in Mount Hermon, a mountain on the Syria-Lebanon border."
+     "fact": "Freiberg Germany Temple (1985). G7 member."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "ITA",
+     "name": "Italy",
      "commonness": 1,
      "gem": true,
-     "fact": "Those Hermon springs feed the Jordan, and Mount Hermon's western slopes lie in Lebanon (Bible Dictionary, Jordan River and Hermon)."
+     "fact": "Rome Italy Temple (2019). G7 member."
+    }
+   ]
+  },
+  {
+   "id": "temples-world-cup-winners",
+   "bank": "temples",
+   "display_text": "Pin a country or territory on the Caribbean Sea whose first temple came after 1990.",
+   "text_original": "Pin a country or territory on the Caribbean Sea whose first temple came after 1990.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "After 1990, Caribbean Sea",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Puerto Rico counts as a territory.",
+   "summary": "Nine places on the Caribbean coast got their first temple after 1990, from Colombia in 1999 to Nicaragua in 2026. Mexico and Guatemala came earlier.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "HND"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Santo Domingo Dominican Republic Temple, dedicated Sep 2000."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "San Juan Puerto Rico Temple, dedicated Jan 2023."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 3,
+     "gem": false,
+     "fact": "San Jose Costa Rica Temple, dedicated Jun 2000."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple, dedicated Aug 2008."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Port-au-Prince Haiti Temple, dedicated Sep 2019."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Managua Nicaragua Temple, dedicated Oct 2026."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Tegucigalpa Honduras Temple, dedicated Mar 2013."
     }
    ]
   },
   {
    "id": "global-spanish-speaking-ten-to-nineteen-stakes",
    "bank": "global",
-   "display_text": "Pin a Spanish-speaking country where the Church has 10 to 19 stakes as of October 2026.",
-   "text_original": "A Spanish-speaking country where the Church has between 10 and 19 stakes as of October 2026 (year-end 2025 figures).",
+   "display_text": "Pin an East African country whose official language first got a Book of Mormon in the 1980s.",
+   "text_original": "Pin an East African country whose official language first got a Book of Mormon in the 1980s.",
    "accepts": "country",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/uruguay?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/spain?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/nicaragua?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/paraguay?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/costa-rica?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/panama?lang=eng",
-    "https://en.wikipedia.org/wiki/List_of_countries_where_Spanish_is_an_official_language"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Most Spanish-speaking countries have either 20 or more stakes (Mexico, Argentina, Chile, Peru, Guatemala and others) or fewer than 10 (Panama, Cuba, Equatorial Guinea). Five sit in between: Uruguay (18), Spain (17), Nicaragua (12), Paraguay (11) and Costa Rica (10). Puerto Rico, a territory, has 5.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 2,
+   "note": "Each language counts from its first edition. Rwanda scores through Swahili (1982), Zimbabwe through Shona (1988).",
+   "summary": "Swahili selections appeared in 1982, Malagasy in 1986 and Shona in 1988, while Arabic came in 1980. Swahili is official in Kenya, Tanzania, Uganda and Rwanda, Malagasy in Madagascar, Shona in Zimbabwe, and Arabic in Comoros, Djibouti and Somalia.",
+   "stamp": null,
    "gems": [
-    "CRI",
-    "PRY"
+    "COM",
+    "DJI",
+    "SOM"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "TZA",
+     "name": "Tanzania",
      "commonness": 4,
      "gem": false,
-     "fact": "17 stakes."
+     "fact": "Swahili (selections 1982) is official here."
     },
     {
-     "code": "NIC",
-     "name": "Nicaragua",
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Swahili (selections 1982) is official here."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
      "commonness": 3,
      "gem": false,
-     "fact": "12 stakes."
+     "fact": "Malagasy (selections 1986) is official here."
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
+     "code": "RWA",
+     "name": "Rwanda",
      "commonness": 3,
      "gem": false,
-     "fact": "18 stakes."
+     "fact": "Swahili (selections 1982) is official here."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
+     "code": "ZWE",
+     "name": "Zimbabwe",
      "commonness": 2,
-     "gem": true,
-     "fact": "10 stakes."
+     "gem": false,
+     "fact": "Shona (selections 1988) is official here."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
+     "code": "COM",
+     "name": "Comoros",
+     "commonness": 1,
      "gem": true,
-     "fact": "11 stakes."
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "DJI",
+     "name": "Djibouti",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Arabic (selections 1980) is official here."
+    },
+    {
+     "code": "SOM",
+     "name": "Somalia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Arabic (selections 1980) is official here."
     }
    ]
   }

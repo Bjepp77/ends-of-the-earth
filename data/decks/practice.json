@@ -5,180 +5,73 @@
   {
    "id": "scripture-translations-1875-1886",
    "bank": "scripture",
-   "display_text": "Pin a country where Spanish or Swedish is an official language.",
-   "text_original": "A country where Spanish or Swedish, both given the Book of Mormon from 1875 to 1886, is an official language",
+   "display_text": "Pin a present-day country on the route of Paul's voyage to Rome.",
+   "text_original": "Pin a present-day country on the route of Paul's voyage to Rome.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1875-1886",
-   "citation": "Church News translation list; Encyclopedia of Mormonism",
+   "topic": "Bible",
+   "era": "Acts 27 to 28, about AD 60",
+   "citation": "Acts 27:1-28:16",
    "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://scripturecentral.org/archive/articles/encyclopedia-entry/book-ofmormontranslations"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
    ],
    "difficulty": 1,
-   "note": null,
-   "summary": "Spanish selections from the Book of Mormon came out in 1875, and the full Spanish translation in 1886. That opened the book to readers in Spain, most of Latin America and Equatorial Guinea. Swedish got its edition in 1878, serving Sweden and Swedish speakers in Finland.",
+   "note": "Israel scores for sites inside Israel. The West Bank and Gaza do not count.",
+   "summary": "Paul sailed as a prisoner from Caesarea to Rome. The ship called at Sidon, sailed under Cyprus, changed ships at Myra, sheltered on Crete, was wrecked on Malta, and landed at Puteoli in Italy.",
    "stamp": null,
    "gems": [
-    "CUB",
-    "FIN",
-    "GNQ"
+    "LBN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ESP",
-     "name": "Spain",
+     "code": "ITA",
+     "name": "Italy",
      "commonness": 5,
      "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
+     "fact": "The ship landed at Puteoli and Paul walked on to Rome."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 4,
      "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
+     "fact": "The ship sheltered at Fair Havens on Crete and passed Clauda."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "MLT",
+     "name": "Malta",
      "commonness": 4,
      "gem": false,
-     "fact": "The Swedish Book of Mormon appeared in 1878."
+     "fact": "Wrecked on Melita, where Paul stayed three months."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 3,
      "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
+     "fact": "Paul boarded at Caesarea to begin the voyage."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "TUR",
+     "name": "Turkey",
      "commonness": 3,
      "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
+     "fact": "The ship changed at Myra in Lycia and passed Cnidus."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "CYP",
+     "name": "Cyprus",
      "commonness": 2,
      "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
+     "fact": "The ship sailed under Cyprus because of contrary winds."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "CUB",
-     "name": "Cuba",
+     "code": "LBN",
+     "name": "Lebanon",
      "commonness": 1,
      "gem": true,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Swedish, translated 1878, is co-official with Finnish."
-    },
-    {
-     "code": "GNQ",
-     "name": "Equatorial Guinea",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Spanish selections came in 1875 and the full Spanish Book of Mormon in 1886; Spanish is official here."
+     "fact": "The ship touched at Sidon, where Julius let Paul visit friends."
     }
    ]
   }

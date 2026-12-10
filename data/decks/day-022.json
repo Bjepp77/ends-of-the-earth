@@ -2,521 +2,377 @@
  "day": 22,
  "prompts": [
   {
-   "id": "scripture-red-sea-shore",
-   "bank": "scripture",
-   "display_text": "Pin a present-day country on the Red Sea, whose shore Lehi's family followed (1 Nephi 2:5).",
-   "text_original": "Lehi's family traveled 'by the borders near the shore of the Red Sea' (1 Nephi 2:5). Pin a country on the Red Sea",
+   "id": "history-temples-dedicated-2010-15",
+   "bank": "history2",
+   "display_text": "Pin a European country with a Church mission in 1951.",
+   "text_original": "Pin a European country with a Church mission in 1951.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "about 600 BC",
-   "citation": "1 Nephi 2:5",
+   "topic": "Church history",
+   "era": "April 1951",
+   "citation": "Wikipedia, List of missions of the Church (By date of formation table, organized and discontinued dates)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=eng",
-    "https://en.wikipedia.org/wiki/Red_Sea",
-    "https://en.wikipedia.org/wiki/Gulf_of_Aqaba",
-    "https://en.wikipedia.org/wiki/Port_Sudan",
-    "https://en.wikipedia.org/wiki/Bab-el-Mandeb",
-    "https://en.wikipedia.org/wiki/Eritrea"
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": "Places in the West Bank or Gaza, such as Bethlehem, Hebron, Jericho or Gaza city, count as Palestine, which is not an answer.",
-   "summary": "Warned in a dream that people sought his life, Lehi left his home and lands with his family about 600 BC and traveled near the shore of the Red Sea (1 Nephi 2:1-5). After three days they camped in a valley by a river he named Laman, which emptied into the Red Sea (1 Nephi 2:6-8).",
+   "difficulty": 2,
+   "note": "Missions open on 9 Apr 1951 per the source (HQ country counts); West and East German Missions both counted for Germany.",
+   "summary": "David O. McKay became Church president in April 1951. Wikipedia's formation table shows nine European missions open then, including the new Finnish Mission, organized in 1947. The Czechoslovak Mission had closed in 1950.",
    "stamp": null,
    "gems": [
-    "DJI",
-    "ERI"
+    "FIN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 5,
      "gem": false,
-     "fact": "Egypt's eastern coast lies on the Red Sea and the Gulf of Suez."
+     "fact": "The West and East German Missions were both open in 1951."
     },
     {
-     "code": "SAU",
-     "name": "Saudi Arabia",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "Has a long Red Sea coast on the Arabian side."
+     "fact": "The British Mission was open in 1951."
     },
     {
-     "code": "SDN",
-     "name": "Sudan",
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The French Mission was open in 1951."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 3,
      "gem": false,
-     "fact": "Has a Red Sea coast around Port Sudan."
+     "fact": "The Swiss Mission was open in 1951."
     },
     {
-     "code": "YEM",
-     "name": "Yemen",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "Holds the southern Arabian shore of the Red Sea down to the Bab-el-Mandeb strait."
+     "fact": "The Danish Mission was open in 1951."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Netherlands Mission was open in 1951."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Swedish Mission was open in 1951."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
      "commonness": 2,
      "gem": false,
-     "fact": "Touches the Red Sea at Eilat on the Gulf of Aqaba."
+     "fact": "The Norwegian Mission was open in 1951."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Touches the Red Sea at Aqaba on the Gulf of Aqaba."
-    },
-    {
-     "code": "DJI",
-     "name": "Djibouti",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 1,
      "gem": true,
-     "fact": "Sits at the Red Sea's southern mouth, the Bab-el-Mandeb."
-    },
-    {
-     "code": "ERI",
-     "name": "Eritrea",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Has an extensive Red Sea coastline, including the Dahlak Archipelago."
+     "fact": "The Finnish Mission, organized in 1947, was open in 1951."
     }
    ]
   },
   {
-   "id": "history-temples-dedicated-2010-15",
-   "bank": "history2",
-   "display_text": "Pin a country where a new temple was dedicated from 2010 to 2015 (not rededications).",
-   "text_original": "A country where a new temple was dedicated from 2010 through 2015 (not counting rededications).",
+   "id": "scripture-red-sea-shore",
+   "bank": "scripture",
+   "display_text": "Pin a former Yugoslav country where an apostle offered a prayer of dedication.",
+   "text_original": "Pin a former Yugoslav country where an apostle offered a prayer of dedication.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "2010-2015",
-   "citation": "ChurchofJesusChristTemples.org chronological list (original dedication dates) and the Church temple list, read 26 Oct 2026",
+   "topic": "apostles",
+   "era": "2010",
+   "citation": "Church News, 23 Sep 2010",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://thechurchnews.com/archives/2010-09-23/elder-nelson-pronounces-blessings-on-six-balkan-nations-62114"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "From 2010 to 2015 first temples were dedicated in Ukraine (Kyiv, 2010), El Salvador (San Salvador, 2011) and Honduras (Tegucigalpa, 2013). Other new temples included Cebu City Philippines, Vancouver and Calgary in Canada, Manaus Brazil, and Tijuana Mexico, Córdoba Argentina and Trujillo Peru in 2015.",
+   "difficulty": 3,
+   "note": "Serbia 2001, the other six in Sept 2010. Church News listed six nations on the 2010 trip.",
+   "summary": "After Yugoslavia broke apart, apostles offered prayers in its successor nations: Elder Holland in Serbia in 2001, and Elder Nelson in six others in September 2010. Monson had prayed for Yugoslavia as a whole in 1985.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "UKR"
+    "XKX"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The Gila Valley Arizona (2010); Kansas City Missouri and Brigham City Utah (2012); Gilbert Arizona, Fort Lauderdale Florida and Phoenix Arizona (2014); Payson Utah and Indianapolis Indiana (2015)."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "HRV",
+     "name": "Croatia",
      "commonness": 4,
      "gem": false,
-     "fact": "Manaus Brazil (2012)."
+     "fact": "Elder Nelson blessed Croatia and its people on this trip."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "SRB",
+     "name": "Serbia",
      "commonness": 4,
      "gem": false,
-     "fact": "Vancouver British Columbia (2010); Calgary Alberta (2012)."
+     "fact": "Elder Holland dedicated Serbia in 2001."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tijuana Mexico (2015)."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
      "commonness": 3,
      "gem": false,
-     "fact": "Córdoba Argentina (2015)."
+     "fact": "He dedicated Bosnia and Herzegovina in Sarajevo on 8 September."
     },
     {
-     "code": "PER",
-     "name": "Peru",
+     "code": "SVN",
+     "name": "Slovenia",
      "commonness": 3,
      "gem": false,
-     "fact": "Trujillo Peru (2015)."
+     "fact": "He blessed Slovenia in Ljubljana on 6 September."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Cebu City Philippines (2010)."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "MKD",
+     "name": "North Macedonia",
      "commonness": 2,
      "gem": false,
-     "fact": "Quetzaltenango Guatemala (2011)."
+     "fact": "He dedicated Macedonia from Mount Vodno at Skopje on 9 September."
     },
     {
-     "code": "HND",
-     "name": "Honduras",
+     "code": "MNE",
+     "name": "Montenegro",
      "commonness": 2,
      "gem": false,
-     "fact": "Tegucigalpa Honduras (2013)."
+     "fact": "He offered a blessing in Podgorica."
     },
     {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Salvador El Salvador (2011)."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "XKX",
+     "name": "Kosovo",
      "commonness": 1,
      "gem": true,
-     "fact": "Kyiv Ukraine (2010)."
+     "fact": "He blessed Kosovo at Germia Park in Pristina on 8 September."
     }
    ]
   },
   {
    "id": "scripture-pacific-languages",
    "bank": "scripture",
-   "display_text": "Pin a Pacific country or territory whose Indigenous language has Book of Mormon text.",
-   "text_original": "A Pacific country or territory whose Indigenous language has a Book of Mormon translation or selections",
-   "accepts": "country_or_territory",
-   "topic": "scripture geography",
-   "era": "1855-2015",
-   "citation": "Church News translation list",
+   "display_text": "Pin a country that borders France and has a Church stake.",
+   "text_original": "Pin a country that borders France and has a Church stake.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://rsc.byu.edu/coming-forth-book-mormon/every-nation-kindred-tongue-people"
+    "https://en.wikipedia.org/wiki/France",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints",
+    "https://en.wikipedia.org/wiki/France"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The Book of Mormon has a long history in Pacific languages. Hawaiian came first, in 1855, translated by George Q. Cannon, followed by Maori (1889), Samoan (1903), Tahitian (1904) and Tongan (1946). Later translations reached Fiji, Kiribati, the Marshall Islands, Micronesia and other islands.",
-   "stamp": null,
+   "difficulty": 3,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Brazil and the Netherlands count via French Guiana and Saint Martin.",
+   "summary": "Spain, Italy, Switzerland, Germany and Belgium, plus the overseas borders with Brazil and Saint Martin. This test fits 7 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "GUM",
-    "MNP",
-    "NIU",
-    "PLW"
+    "BRA",
+    "NLD"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 5,
      "gem": false,
-     "fact": "Maori got the Book of Mormon in 1889."
+     "fact": "Borders France: 17 stakes, 72,000 members."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 5,
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
      "gem": false,
-     "fact": "Tongan got the Book of Mormon in 1946."
+     "fact": "Borders France: 14 stakes, 42,000 members."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 5,
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
      "gem": false,
-     "fact": "Samoan got the Book of Mormon in 1903."
+     "fact": "Borders France: 10 stakes, 30,105 members."
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 3,
      "gem": false,
-     "fact": "Fijian got the Book of Mormon in 1980."
+     "fact": "Borders France: 2 stakes, 7,164 members."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 3,
      "gem": false,
-     "fact": "Tahitian got the Book of Mormon in 1904."
+     "fact": "Borders France: 5 stakes, 9,630 members."
     },
     {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Hawaiian, translated by George Q. Cannon, appeared in 1855."
-    },
-    {
-     "code": "ASM",
-     "name": "American Samoa",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Samoan, translated 1903, is the territory's own language."
-    },
-    {
-     "code": "COK",
-     "name": "Cook Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Rarotongan got the Book of Mormon in 1965."
-    },
-    {
-     "code": "FSM",
-     "name": "Micronesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Pohnpeian, Chuukese, Yapese and Kosraean all have Book of Mormon text."
-    },
-    {
-     "code": "KIR",
-     "name": "Kiribati",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kiribati selections came in 1988 and the full text in 2001."
-    },
-    {
-     "code": "MHL",
-     "name": "Marshall Islands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Marshallese selections came in 1984 and the full text in 2003."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 1,
      "gem": true,
-     "fact": "Chamorro selections appeared in 1989."
+     "fact": "Borders France through French Guiana. 289 stakes, 1,573,360 members."
     },
     {
-     "code": "MNP",
-     "name": "Northern Mariana Islands",
+     "code": "NLD",
+     "name": "Netherlands",
      "commonness": 1,
      "gem": true,
-     "fact": "Chamorro, given selections in 1989, is Indigenous here too."
-    },
-    {
-     "code": "NIU",
-     "name": "Niue",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Niuean selections appeared in 1981."
-    },
-    {
-     "code": "PLW",
-     "name": "Palau",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Palauan selections appeared in 1988."
+     "fact": "Shares the island of Saint Martin with France. 3 stakes, 9,027 members."
     }
    ]
   },
   {
    "id": "bible-capitals",
    "bank": "bible",
-   "display_text": "Pin a country with a Bible city that is or was a nation's or kingdom's capital (not Jerusalem).",
-   "text_original": "A present-day country holding a city named in the Bible that is or was the capital of a nation or kingdom (not Jerusalem)",
+   "display_text": "Pin a Tropic of Cancer country whose official language got a Book of Mormon before 1900.",
+   "text_original": "Pin a Tropic of Cancer country whose official language got a Book of Mormon before 1900.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Genesis 14; Joshua 11; 1 Samuel 27; 2 Samuel 12; 1 Kings 5; 2 Kings 16; Esther; Jonah; Jeremiah 46; Acts 17; Romans 1",
+   "topic": "scripture translation",
+   "era": "1800s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng",
-    "https://en.wikipedia.org/wiki/Amman",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/27?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=eng",
-    "https://www.livius.org/articles/place/antioch-antakya/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Many Bible stories take place in royal cities. Nineveh and Babylon were capitals in today's Iraq, Shushan in Iran was a Persian royal seat in the book of Esther, and Damascus was the capital of Aram and is the capital of Syria today. Tyre was the seat of King Hiram, who supplied cedar for Solomon's temple, and Rabbah of the Ammonites is modern Amman in Jordan.",
+   "difficulty": 2,
+   "note": "Each language counts from its first edition. Western Sahara, also crossed, is disputed and not scored.",
+   "summary": "The Tropic of Cancer crosses 17 countries. Spanish (selections 1875), English (1830) and French (1852) are the only pre-1900 languages among them, which gives Mexico, India, the Bahamas, Mali, Niger and Chad. Arabic (1980) and Chinese (1965) came later.",
    "stamp": null,
    "gems": [
-    "JOR"
+    "MLI",
+    "NER",
+    "TCD"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Nineveh of Assyria and Babylon were both capitals in Iraq."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Rome is the destination of Acts and of Paul's letter."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "IND",
+     "name": "India",
      "commonness": 4,
      "gem": false,
-     "fact": "Noph (Memphis) and No (Thebes) were Egyptian capitals (Jeremiah 46)."
+     "fact": "English (1830) is official here."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Paul preached at the Areopagus in Athens (Acts 17)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Damascus, capital of Aram and of Syria today, appears from Genesis to Acts."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "BHS",
+     "name": "The Bahamas",
      "commonness": 3,
      "gem": false,
-     "fact": "Shushan (Susa) was a Persian royal seat in Esther."
+     "fact": "English (1830) is official here."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Hazor was the head of the northern kingdoms (Joshua 11:10), Achish was king of Gath (1 Samuel 27:2), and Ashdod was a Philistine seat."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tyre was the seat of King Hiram (1 Kings 5)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Hebron was David's first capital (2 Samuel 2:11), in the West Bank."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Antioch (named in Acts 11:19) was the main seat of the Seleucid kingdom; it is modern Antakya."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "MLI",
+     "name": "Mali",
      "commonness": 1,
      "gem": true,
-     "fact": "Rabbah of the Ammonites is modern Amman (2 Samuel 12:26)."
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "NER",
+     "name": "Niger",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) is official here."
     }
    ]
   },
   {
-   "id": "hg-native-missionaries-1980-97",
-   "bank": "sites-history",
-   "display_text": "Pin a country that sent out its first full-time missionary from among its own members between 1980 and 1997.",
-   "text_original": "A country whose first full-time missionary called from among its own members began service between 1980 and 1997.",
+   "id": "temples-tropic-of-capricorn",
+   "bank": "temples",
+   "display_text": "Pin an African country whose first temple was dedicated this century.",
+   "text_original": "Pin an African country whose first temple was dedicated this century.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1980-1997",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "temples",
+   "era": "Africa, 2000 onward",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/dominican-republic/do-overview?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/haiti/ht-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belize/bz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/d-r-congo/cd-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cameroon/cm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mongolia/mn-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cambodia/kh-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
    "difficulty": 2,
-   "note": "Each of these countries called its first missionary from its own members between 1980 and 1997.",
-   "summary": "The Dominican Republic called its first missionaries in 1980, Haiti in 1981, Belize in 1987, the DR Congo in 1991, Ukraine in 1992, Cameroon in 1994, Mongolia in 1995 and Cambodia in 1997.",
-   "stamp": null,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. South Africa's 1985 temple is the only older African first.",
+   "summary": "Africa's temples before 2000 stood only in South Africa; every other country's came after. 7 places fit, with first dedications from Jan 2004 to Mar 2026.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BLZ",
-    "CMR",
-    "HTI",
-    "KHM",
-    "MNG"
+    "CPV"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Accra Ghana Temple, dedicated Jan 2004."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Aba Nigeria Temple, dedicated Aug 2005."
+    },
+    {
      "code": "COD",
-     "name": "DR Congo",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1991 the first Congolese missionaries were called to serve in the Zaire Kinshasa Mission."
+     "fact": "Kinshasa Democratic Republic of the Congo Temple, dedicated Apr 2019."
     },
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1980 three members became the first full-time missionaries called from the Dominican Republic, serving abroad."
+     "fact": "Nairobi Kenya Temple, dedicated May 2025."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 3,
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 2,
      "gem": false,
-     "fact": "In 1992 Oleksiy Roms began service in London as the first full-time missionary called from Ukraine."
+     "fact": "Abidjan Ivory Coast Temple, dedicated May 2025."
     },
     {
-     "code": "BLZ",
-     "name": "Belize",
+     "code": "ZWE",
+     "name": "Zimbabwe",
      "commonness": 2,
-     "gem": true,
-     "fact": "In 1987 Hilberto Casanova was the first missionary called from Belize, serving in the Honduras Tegucigalpa Mission."
+     "gem": false,
+     "fact": "Harare Zimbabwe Temple, dedicated Mar 2026."
     },
     {
-     "code": "CMR",
-     "name": "Cameroon",
-     "commonness": 2,
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 1,
      "gem": true,
-     "fact": "On November 3, 1994, the first three missionaries from Cameroon were called."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": true,
-     "fact": "On August 30, 1981, in Provo, Fritzner Joseph became the first full-time missionary called from Haiti."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "On April 30, 1997, Suy Chhay Leang, the first full-time missionary from Cambodia, was called to the Idaho Pocatello Mission."
-    },
-    {
-     "code": "MNG",
-     "name": "Mongolia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1995 Batchimeg Magsar and Soyolmaa Urtnasan were the first full-time missionaries from Mongolia."
+     "fact": "Praia Cape Verde Temple, dedicated Jun 2022."
     }
    ]
   }

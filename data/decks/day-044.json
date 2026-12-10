@@ -2,422 +2,617 @@
  "day": 44,
  "prompts": [
   {
-   "id": "global-own-mission-1970-1989",
-   "bank": "global",
-   "display_text": "Pin a Latin American or Caribbean country or territory that got its first Church mission headquarters there between 1970 and 1989.",
-   "text_original": "Between 1970 and 1989 the Church placed mission headquarters in many Latin American and Caribbean lands for the first time. Pin a Latin American or Caribbean country or territory that got its first Church mission headquartered there between 1970 and 1989.",
+   "id": "ot-song-of-solomon-places",
+   "bank": "ot",
+   "display_text": "Pin a country or territory where English is official that has a Church stake.",
+   "text_original": "Pin a country or territory where English is official that has a Church stake.",
    "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "1970-1989",
-   "citation": "Global Histories chronologies: Ecuador, Colombia, El Salvador, Paraguay, Puerto Rico, Dominican Republic, Honduras, Haiti, Barbados, Jamaica, Nicaragua, Panama",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ecuador/ec-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/colombia/co-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/el-salvador/sv-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/paraguay/py-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/puerto-rico/pr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/dominican-republic/do-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/haiti/ht-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/jamaica/jm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nicaragua/ni-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/panama/pa-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/honduras/hn-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/barbados/bb-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_where_English_is_an_official_language",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "From 1970 to 1989 the Church gave a first mission headquarters to Ecuador (1970), Colombia (1971), El Salvador (1976), Paraguay (1977), Puerto Rico (1979), the Dominican Republic and Honduras (1980), Barbados and Haiti (1984), Jamaica (1985), and Nicaragua and Panama (1989). Costa Rica is not an answer: it had hosted the Central American Mission headquarters since 1965.",
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Territories count.",
+   "summary": "Add Africa, the Pacific islands and Hong Kong, Guam and Puerto Rico to the English-speaking world. This test fits 36 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BRB"
+    "BWA",
+    "CMR",
+    "FSM",
+    "HKG",
+    "MHL",
+    "TTO"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "English is official: 1742 stakes, 6,930,000 members."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "The Santo Domingo Dominican Republic Mission was organized January 1, 1980."
+     "fact": "English is official: 40 stakes, 165,272 members."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
      "gem": false,
-     "fact": "The Colombia Mission was created in Bogota in July 1971 from the Colombia-Venezuela Mission."
+     "fact": "English is official: 56 stakes, 212,000 members."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
      "gem": false,
-     "fact": "The Ecuador Mission was organized in Quito in August 1970."
+     "fact": "English is official: 41 stakes, 190,066 members."
     },
     {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 3,
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
      "gem": false,
-     "fact": "The Honduras Tegucigalpa Mission began operations February 4, 1980."
+     "fact": "English is official: 80 stakes, 274,043 members."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 3,
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
      "gem": false,
-     "fact": "The Haiti Port-au-Prince Mission was organized August 4, 1984."
+     "fact": "English is official: 141 stakes, 905,082 members."
     },
     {
-     "code": "NIC",
-     "name": "Nicaragua",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 3,
      "gem": false,
-     "fact": "The Nicaragua Managua Mission was organized October 15, 1989."
+     "fact": "English is official: 31 stakes, 123,000 members."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "NZL",
+     "name": "New Zealand",
      "commonness": 3,
      "gem": false,
-     "fact": "The Panama City Mission was created July 1, 1989."
+     "fact": "English is official: 28 stakes, 121,000 members."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "TON",
+     "name": "Tonga",
      "commonness": 3,
      "gem": false,
-     "fact": "The Paraguay Asuncion Mission was created July 1, 1977."
+     "fact": "English is official: 21 stakes, 70,000 members."
     },
     {
-     "code": "SLV",
-     "name": "El Salvador",
+     "code": "WSM",
+     "name": "Samoa",
      "commonness": 3,
      "gem": false,
-     "fact": "The El Salvador San Salvador Mission was organized July 1, 1976."
+     "fact": "English is official: 20 stakes, 91,000 members."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English is official: 18 stakes, 79,000 members."
+    },
+    {
+     "code": "ASM",
+     "name": "American Samoa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 5 stakes, 17,646 members."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 4 stakes, 24,847 members."
+    },
+    {
+     "code": "GUM",
+     "name": "Guam",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 1 stake, 2,768 members."
+    },
+    {
+     "code": "IND",
+     "name": "India",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 4 stakes, 15,664 members."
+    },
+    {
+     "code": "IRL",
+     "name": "Ireland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 1 stake, 4,923 members."
     },
     {
      "code": "JAM",
      "name": "Jamaica",
      "commonness": 2,
      "gem": false,
-     "fact": "The Jamaica Kingston Mission was organized July 1, 1985."
+     "fact": "English is official: 1 stake, 7,856 members."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 4 stakes, 24,547 members."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 4 stakes, 23,585 members."
+    },
+    {
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 7 stakes, 26,000 members."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 2 stakes, 7,857 members."
+    },
+    {
+     "code": "PNG",
+     "name": "Papua New Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 6 stakes, 47,000 members."
     },
     {
      "code": "PRI",
      "name": "Puerto Rico",
      "commonness": 2,
      "gem": false,
-     "fact": "The Puerto Rico San Juan Mission was created July 7, 1979."
-    },
-    {
-     "code": "BRB",
-     "name": "Barbados",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Barbados became the headquarters of the West Indies Mission on June 26, 1984."
-    }
-   ]
-  },
-  {
-   "id": "temples-cold-war-communist",
-   "bank": "temples",
-   "display_text": "Pin a country with a temple at any stage (as of October 2026) that was wholly or partly communist-ruled in the Cold War.",
-   "text_original": "A country with a temple at any stage (dedicated, under construction or announced, as of October 2026) that, in whole or in part, had a communist government during the Cold War. Germany counts because Freiberg lay in East Germany.",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1985-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology; Church Global Histories",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/overview?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/overview?lang=eng",
-    "https://en.wikipedia.org/wiki/List_of_communist_states"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The Freiberg Germany Temple, dedicated in 1985, was the first temple built inside a communist state. Since then temples have been dedicated in Ukraine, Hong Kong and Cambodia, with others under construction in Hungary and Congo-Brazzaville and announced for Russia, Shanghai, Mongolia, Angola and Mozambique (as of October 2026).",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "MNG"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Freiberg Germany Temple (1985) was built in East Germany."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Kyiv Ukraine Temple (2010); former Soviet republic."
-    },
-    {
-     "code": "CHN",
-     "name": "China",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Shanghai temple announced; Hong Kong China Temple dedicated 1996."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Budapest Hungary Temple under construction; Warsaw Pact state."
-    },
-    {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "A temple in Russia is announced; former Soviet Union."
-    },
-    {
-     "code": "AGO",
-     "name": "Angola",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Luanda Angola Temple announced (2023); People's Republic of Angola 1975-1992."
-    },
-    {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Brazzaville Republic of the Congo Temple under construction; People's Republic of the Congo 1969-1992."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Phnom Penh Cambodia Temple (2026); communist governments 1975-1989."
-    },
-    {
-     "code": "MOZ",
-     "name": "Mozambique",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Beira and Maputo Mozambique temples announced; People's Republic of Mozambique 1975-1990."
-    },
-    {
-     "code": "MNG",
-     "name": "Mongolia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Ulaanbaatar Mongolia Temple announced; Soviet-aligned people's republic until 1990."
-    }
-   ]
-  },
-  {
-   "id": "sites-asia-1850s",
-   "bank": "sites",
-   "display_text": "Pin an Asian country or territory where Church missionaries preached in the 1850s.",
-   "text_original": "In 1852 the First Presidency called more than a hundred men to missions abroad, including India, Siam and China. Pin an Asian country or territory where Church missionaries went in the 1850s.",
-   "accepts": "country_or_territory",
-   "topic": "missionary work",
-   "era": "1850s",
-   "citation": "Global Histories chronologies: India, Thailand, Hong Kong, Singapore, Malaysia; Newsroom facts and statistics: Sri Lanka; Saints vol. 2",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hong-kong/hk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/singapore/sg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/malaysia/my-chronology?lang=eng",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/sri-lanka"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "The 1852 mission calls sent elders across Asia. They reached Hong Kong and Ceylon in 1853, Singapore, Penang and Bangkok in 1854, and stations across British India, though few converts were made and the missions soon closed.",
-   "stamp": null,
-   "gems": [
-    "LKA"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Missionaries served in British India from the early 1850s, with sporadic missions from 1857 at Calcutta, Lahore and Srinagar."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Missionaries arrived in Hong Kong in April 1853."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Elam Luddington reached Bangkok, then the Kingdom of Siam, on April 6, 1854."
-    },
-    {
-     "code": "MYS",
-     "name": "Malaysia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Luddington preached in Penang and Malacca in 1854."
+     "fact": "English is official: 5 stakes, 27,000 members."
     },
     {
      "code": "SGP",
      "name": "Singapore",
      "commonness": 2,
      "gem": false,
-     "fact": "Luddington passed through Singapore in March 1854 on his way to Siam."
+     "fact": "English is official: 1 stake, 3,262 members."
     },
     {
-     "code": "LKA",
-     "name": "Sri Lanka",
+     "code": "SLE",
+     "name": "Sierra Leone",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 11 stakes, 42,000 members."
+    },
+    {
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 1 stake, 6,259 members."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 4 stakes, 26,304 members."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 2 stakes, 14,042 members."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 1 stake, 7,823 members."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English is official: 12 stakes, 52,430 members."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
      "commonness": 1,
      "gem": true,
-     "fact": "Missionaries reached Ceylon, now Sri Lanka, in May 1853."
+     "fact": "English is official: 1 stake, 5,465 members."
+    },
+    {
+     "code": "CMR",
+     "name": "Cameroon",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English is official: 1 stake, 3,673 members."
+    },
+    {
+     "code": "FSM",
+     "name": "Federated States of Micronesia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English is official: 1 stake, 6,241 members."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English is official: 4 stakes, 24,930 members."
+    },
+    {
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English is official: 2 stakes, 6,927 members."
+    },
+    {
+     "code": "TTO",
+     "name": "Trinidad and Tobago",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English is official: 1 stake, 3,458 members."
+    }
+   ]
+  },
+  {
+   "id": "temples-cold-war-communist",
+   "bank": "temples",
+   "display_text": "Pin an African country whose official language first got a Book of Mormon in the 1930s.",
+   "text_original": "Pin an African country whose official language first got a Book of Mormon in the 1930s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1930s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Portuguese appeared in 1939.",
+   "summary": "Portuguese was the only 1930s language that is official in Africa; it came out in 1939. Angola, Mozambique, Cape Verde, Guinea-Bissau, Sao Tome and Principe, and Equatorial Guinea all use it officially.",
+   "stamp": null,
+   "gems": [
+    "GNB",
+    "GNQ",
+    "STP"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "AGO",
+     "name": "Angola",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "GNB",
+     "name": "Guinea-Bissau",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "STP",
+     "name": "São Tomé and Príncipe",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Portuguese (1939) is official here."
+    }
+   ]
+  },
+  {
+   "id": "sites-asia-1850s",
+   "bank": "sites",
+   "display_text": "Pin an island country or territory whose first temple was dedicated in the 1980s.",
+   "text_original": "Pin an island country or territory whose first temple was dedicated in the 1980s.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "1980s, island",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated.",
+   "summary": "Island temples of the 1980s covered East Asia and Polynesia. 6 places fit, with first dedications from Oct 1980 to Nov 1984.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "TON"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple, dedicated Oct 1980."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines Temple, dedicated Sep 1984."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Papeete Tahiti Temple, dedicated Oct 1983."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple, dedicated Nov 1984."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Nuku'alofa Tonga Temple, dedicated Aug 1983."
     }
    ]
   },
   {
    "id": "global-africa-20k-50k",
    "bank": "global",
-   "display_text": "Pin an African country where the Church has between 20,000 and 50,000 members (end of 2025).",
-   "text_original": "An African country where the Church had between 20,000 and 50,000 members at the end of 2025 (latest figures as of October 2026).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (31 Dec 2025)",
+   "display_text": "Pin a country or territory outside the Americas with a Church mission when World War I began.",
+   "text_original": "Pin a country or territory outside the Americas with a Church mission when World War I began.",
+   "accepts": "country_or_territory",
+   "topic": "Church history",
+   "era": "July 1914",
+   "citation": "Wikipedia, List of missions of the Church (By date of formation table, organized and discontinued dates)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/sierra-leone?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/mozambique?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/uganda?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/liberia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/kenya?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/madagascar?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "At the end of 2025 six African countries sat in the 20,000 to 50,000 member band: Sierra Leone (41,775), Mozambique (39,282), Uganda (26,304), Liberia (25,767), Kenya (24,547) and Madagascar (20,395). Zimbabwe (52,430) was just above the band, and Cabo Verde (16,334) just below.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Missions open on 28 Jul 1914 per the source (HQ country counts); the host country of each mission's headquarters decides.",
+   "summary": "When World War I began in July 1914, the Church had missions across Europe, the Pacific, Africa and Japan. Wikipedia's formation table lists which were open. The French Mission closed in September 1914.",
+   "stamp": null,
    "gems": [
-    "LBR",
-    "MDG",
-    "MOZ"
+    "PYF"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The British Mission was open in 1914."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "24,547 members, 2 missions."
+     "fact": "The Australasian Mission was open in 1914."
     },
     {
-     "code": "SLE",
-     "name": "Sierra Leone",
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The French Mission, organized in 1912, was open until September 1914."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 3,
      "gem": false,
-     "fact": "41,775 members, 2 missions."
+     "fact": "The Swiss Mission was open in 1914."
     },
     {
-     "code": "UGA",
-     "name": "Uganda",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "26,304 members, 1 mission."
+     "fact": "The Scandinavian Mission, based in Copenhagen, was open in 1914."
     },
     {
-     "code": "LBR",
-     "name": "Liberia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "25,767 members, 1 mission."
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Japan Mission, organized in 1901, ran until 1924."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 2,
-     "gem": true,
-     "fact": "20,395 members, 2 missions."
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Netherlands Mission was open in 1914."
     },
     {
-     "code": "MOZ",
-     "name": "Mozambique",
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The New Zealand Mission, organized in 1898, was open in 1914."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Swedish Mission, organized in 1905, was open in 1914."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
      "commonness": 2,
+     "gem": false,
+     "fact": "The Samoan Mission was open in 1914."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The South African Mission, reorganized in 1903, was open in 1914."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
      "gem": true,
-     "fact": "39,282 members, 2 missions."
+     "fact": "The Tahitian Mission was open in 1914."
     }
    ]
   },
   {
-   "id": "ot-song-of-solomon-places",
-   "bank": "ot",
-   "display_text": "Pin a country holding a place in the Song of Solomon, such as Engedi or Lebanon, or Egypt for its chariots; not Tirzah or Kedar.",
-   "text_original": "A present-day country holding a place named in the Song of Solomon: Lebanon and the tops of Amana, Shenir and Hermon, the tower of Lebanon toward Damascus, Engedi, Carmel and Sharon, Heshbon and Gilead, or Pharaoh's chariots (Tirzah and the tents of Kedar are left out: their sites are not fixed in Church sources)",
+   "id": "global-own-mission-1970-1989",
+   "bank": "global",
+   "display_text": "Pin a present-day country home to a foreign king in the Old Testament.",
+   "text_original": "Pin a present-day country home to a foreign king in the Old Testament.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Song of Solomon 1-7",
+   "era": "Patriarchs to exile",
+   "citation": "Genesis 20; Exodus 5; 1 Kings 5, 15; 2 Kings 19; Ezra 1; Daniel 1; Esther 1",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/song/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/song/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/song/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/song/6?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/song/7?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/20?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/5?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/20?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/1?lang=eng"
    ],
-   "difficulty": 3,
-   "note": "Mount Hermon (Shenir) sits on the Lebanon-Syria border, so both count. Jerusalem is scored as Israel.",
-   "summary": "The Song of Solomon draws its imagery from the whole land: the vineyards of Engedi, the rose of Sharon, the cedars of Lebanon, the heights of Hermon, the pools of Heshbon and the goats of Gilead. It also borrows Pharaoh's chariots (Song 1-7).",
+   "difficulty": 1,
+   "note": null,
+   "summary": "Pharaoh, Nebuchadnezzar, Cyrus, Hiram, Ben-hadad and Balak all met Israel's leaders as foreign kings. Nine present-day countries were home to kings in the Old Testament.",
    "stamp": null,
    "gems": [
-    "EGY",
-    "JOR",
-    "SYR"
+    "SDN"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Pharaoh met Joseph and Moses, and Shishak and Necho later fought Judah."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Nebuchadnezzar and Sennacherib ruled from Babylon and Nineveh."
+    },
+    {
+     "code": "IRN",
+     "name": "Iran",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Cyrus, Darius and Ahasuerus were kings of Persia."
+    },
     {
      "code": "ISR",
      "name": "Israel",
-     "commonness": 5,
+     "commonness": 3,
      "gem": false,
-     "fact": "Camphire in the vineyards of Engedi, the rose of Sharon, and a head like Carmel (Song 1:14; 2:1; 7:5)."
+     "fact": "Achish king of Gath and Jabin king of Hazor were foreign kings (1 Samuel 21, Judges 4)."
     },
     {
      "code": "LBN",
      "name": "Lebanon",
-     "commonness": 4,
+     "commonness": 3,
      "gem": false,
-     "fact": "Come with me from Lebanon; the tower of Lebanon looks toward Damascus (Song 4:8; 7:4)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 3,
-     "gem": true,
-     "fact": "She is likened to a company of horses in Pharaoh's chariots (Song 1:9)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
-     "gem": true,
-     "fact": "Her eyes are like the fishpools in Heshbon, and her hair as a flock of goats from mount Gilead (Song 4:1; 7:4)."
+     "fact": "Hiram of Tyre sent cedar and workmen to David and Solomon (1 Kings 5)."
     },
     {
      "code": "SYR",
      "name": "Syria",
      "commonness": 3,
+     "gem": false,
+     "fact": "Ben-hadad, Hazael and Rezin reigned at Damascus (1 Kings 20, 2 Kings 8, 16)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Balak of Moab, Eglon and Hanun of Ammon were kings there (Numbers 22, Judges 3, 2 Samuel 10)."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The king of Jericho searched for Rahab's spies (Joshua 2:2-3)."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 1,
      "gem": true,
-     "fact": "The tower of Lebanon looketh toward Damascus, and the bride is called from the top of Shenir and Hermon (Song 4:8; 7:4)."
+     "fact": "Tirhakah king of Ethiopia (Cush) came against Sennacherib (2 Kings 19:9)."
     }
    ]
   }
