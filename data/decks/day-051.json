@@ -31,372 +31,367 @@
   {
    "id": "tb-city-in-name",
    "bank": "sites-temples",
-   "display_text": "Pin a country outside the US with City in a temple name. Mexico City is the easy one.",
-   "text_original": "A country outside the United States with a temple (any stage, as of November 2026) whose official name includes the word \"City\".",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1983-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology cross-checked with the Church's official temple list, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Some temple names include the word City because the city itself does. Outside the US these include Mexico City, Guatemala City and Cebu City.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "ARG",
-    "NGA"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Mexico City Mexico (dedicated 1983); Mexico City Benemérito Mexico (announced)."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Guatemala City Guatemala (dedicated 1984); Miraflores Guatemala City Guatemala (dedicated 2026)."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Panama City Panama (dedicated 2008)."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Cebu City Philippines (dedicated 2010); Tacloban City Philippines (under construction); Tuguegarao City Philippines (announced)."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Buenos Aires City Center Argentina (announced)."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Benin City Nigeria (under construction)."
-    }
-   ]
-  },
-  {
-   "id": "ha-nelson-dedications-apostle",
-   "bank": "sites-history",
-   "display_text": "Pin a land Russell M. Nelson dedicated for the preaching of the gospel while an Apostle.",
-   "text_original": "A country Russell M. Nelson, while serving in the Quorum of the Twelve, dedicated or rededicated for the preaching of the gospel.",
+   "display_text": "Pin a European country where the first mission was headquartered in the 1990s.",
+   "text_original": "Pin a European country where the first mission was headquartered in the 1990s.",
    "accepts": "country",
    "topic": "missionary work",
-   "era": "1990-2010",
-   "citation": "Church History Department, Global Histories country chronologies, read 3 Nov 2026",
+   "era": "1990s",
+   "citation": "Wikipedia list of missions; Church Global Histories",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/romania/ro-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bulgaria/bg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/czech-republic/cz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/estonia/ee-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/el-salvador/sv-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/honduras/hn-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/namibia/na-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/zambia/zm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bosnia-herzegovina/ba-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints",
+    "https://www.churchofjesuschrist.org/study/history/global-histories"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "As a member of the Twelve, Russell M. Nelson offered prayers dedicating many nations for the preaching of the gospel. Several came in early 1990, just weeks after communist rule ended in Eastern Europe, and others followed in Africa, Central America and the Pacific.",
+   "difficulty": 3,
+   "note": "First mission headquartered in the country. Czech Republic had one in 1929, so is not counted.",
+   "summary": "After the Iron Curtain fell, missions with headquarters in Budapest, Warsaw, Athens, Sofia, Moscow, Kyiv, Bucharest, Riga, Tirana and Ljubljana opened between 1990 and 1999.",
    "stamp": null,
    "gems": [
-    "BIH",
-    "NAM",
-    "PYF",
-    "ZMB"
+    "ALB",
+    "LVA"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Russia Moscow Mission, 1992."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Ukraine Kyiv Mission, 1992."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Greece Athens Mission, 1990."
+    },
+    {
+     "code": "HUN",
+     "name": "Hungary",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hungary Budapest Mission, 1990."
+    },
+    {
+     "code": "POL",
+     "name": "Poland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Poland Warsaw Mission, 1 Jul 1990."
+    },
     {
      "code": "BGR",
      "name": "Bulgaria",
-     "commonness": 4,
+     "commonness": 2,
      "gem": false,
-     "fact": "February 13, 1990, Sofia: dedicated Bulgaria for the preaching of the gospel."
-    },
-    {
-     "code": "CZE",
-     "name": "Czech Republic",
-     "commonness": 4,
-     "gem": false,
-     "fact": "February 6, 1990, Prague: rededicated Czechoslovakia for the preaching of the gospel."
+     "fact": "Bulgaria Sofia Mission, 1991."
     },
     {
      "code": "ROU",
      "name": "Romania",
-     "commonness": 4,
-     "gem": false,
-     "fact": "February 8, 1990, Bucharest: dedicated Romania in Cismigiu Park, weeks after the Romanian Revolution."
-    },
-    {
-     "code": "EST",
-     "name": "Estonia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "April 25, 1990, Tallinn: dedicated Estonia above the Lauluvaljak amphitheater."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1991, Tegucigalpa: dedicated Honduras on the mountain El Picacho."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "April 7, 1990, San Salvador: dedicated El Salvador for the preaching of the gospel."
-    },
-    {
-     "code": "BIH",
-     "name": "Bosnia and Herzegovina",
      "commonness": 2,
-     "gem": true,
-     "fact": "September 8, 2010, Sarajevo: dedicated the country at Vraca Memorial Park."
+     "gem": false,
+     "fact": "Romania Bucharest Mission, 1993."
     },
     {
-     "code": "NAM",
-     "name": "Namibia",
-     "commonness": 2,
+     "code": "ALB",
+     "name": "Albania",
+     "commonness": 1,
      "gem": true,
-     "fact": "August 22, 1992, Windhoek: dedicated Namibia for the preaching of the restored gospel."
+     "fact": "Albania Tirana Mission, 1996."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
+     "code": "LVA",
+     "name": "Latvia",
+     "commonness": 1,
      "gem": true,
-     "fact": "1994, Papeete: dedicated the country at the 150th anniversary of the Church there."
-    },
-    {
-     "code": "ZMB",
-     "name": "Zambia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "August 20, 1992: dedicated Zambia for the preaching of the gospel."
+     "fact": "Riga mission, 1993."
     }
    ]
   },
   {
    "id": "pioneer-mckay-pacific-tour-1955",
    "bank": "pioneer",
-   "display_text": "Pin a South Pacific country or territory President David O. McKay visited on his 1955 tour.",
-   "text_original": "In January and February 1955, David O. McKay became the first Church president to tour the South Pacific missions, choosing a temple site in New Zealand along the way. Pin a South Pacific country or territory he visited on that tour.",
-   "accepts": "country_or_territory",
-   "topic": "church leadership",
-   "era": "1950s",
-   "citation": "Global Histories chronologies; Church newsroom; Ensign Dec. 1998",
+   "display_text": "Pin a Central American country an apostle dedicated for missionary work in the 1990s.",
+   "text_original": "Pin a Central American country an apostle dedicated for missionary work in the 1990s.",
+   "accepts": "country",
+   "topic": "apostles",
+   "era": "1990s",
+   "citation": "Church Global Histories chronologies for the seven Central American countries",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/fiji/fj-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/american-samoa/as-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cook-islands/ck-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng",
-    "https://newsroom.churchofjesuschrist.org/article/local-history-hamilton-new-zealand-temple",
-    "https://www.churchofjesuschrist.org/study/ensign/1998/12/australia-coming-out-of-obscurity-down-under?lang=eng"
+    "https://www.churchofjesuschrist.org/study/history/global-histories/el-salvador/sv-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/nicaragua/ni-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/honduras/hn-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/panama/pa-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/belize/bz-chronology?lang=eng"
    ],
    "difficulty": 2,
-   "note": "Hawaii counts as USA but lies in the North Pacific, so it is outside this South Pacific prompt.",
-   "summary": "Early in 1955, President David O. McKay and his wife, Emma Ray, flew through the South Pacific, meeting Saints in Fiji, Tonga, both Samoas, the Cook Islands and Tahiti before visiting New Zealand and Australia. In New Zealand he quietly chose the hill near Hamilton where the first temple in the Southern Hemisphere would rise.",
+   "note": "Guatemala's 1991 prayer was a rededication. Every Central American country counts; Mexico is not Central America.",
+   "summary": "Spencer W. Kimball dedicated all of Central America in 1952. After the Church grew there, Apostles returned between 1990 and 1992 and offered a dedicatory prayer for each of the seven countries in turn, a rededication in Guatemala's case.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "COK"
+    "BLZ"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Elder Marvin J. Ashton rededicated Guatemala on 19 October 1991 in Quetzaltenango."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 4,
      "gem": false,
-     "fact": "First Church president to visit Australia, 1955."
+     "fact": "Elder Boyd K. Packer dedicated Costa Rica on 22 August 1992."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Visited the Hamilton college project and chose the temple site; announced Feb. 17, 1955."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 3,
      "gem": false,
-     "fact": "Visited Tongatapu and Vava'u and spoke of a future temple."
+     "fact": "Elder Russell M. Nelson dedicated Honduras on El Picacho on 1 June 1991."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 3,
      "gem": false,
-     "fact": "Met Saints in Pesega and Sauniatu, January 14-17, 1955."
+     "fact": "Elder Howard W. Hunter dedicated Panama on 24 August 1991."
     },
     {
-     "code": "ASM",
-     "name": "American Samoa",
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Elder Russell M. Nelson dedicated El Salvador on 7 April 1990."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 2,
      "gem": false,
-     "fact": "Met Saints in Pago Pago and Mapusaga, January 14, 1955."
+     "fact": "Elders Richard G. Scott and Russell M. Nelson dedicated Nicaragua on 9 April 1990."
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Spoke to Saints in Suva, January 9, 1955."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "First Church president to visit Tahiti, January 18-20, 1955."
-    },
-    {
-     "code": "COK",
-     "name": "Cook Islands",
+     "code": "BLZ",
+     "name": "Belize",
      "commonness": 1,
      "gem": true,
-     "fact": "Held a one-hour meeting with 66 members at Aitutaki while his plane refueled."
+     "fact": "Elder Russell M. Nelson offered the dedicatory prayer for Belize on 7 December 1992."
+    }
+   ]
+  },
+  {
+   "id": "ha-nelson-dedications-apostle",
+   "bank": "sites-history",
+   "display_text": "Pin an Asian country whose official language got a full Book of Mormon in the 2010s.",
+   "text_original": "Pin an Asian country whose official language got a full Book of Mormon in the 2010s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "2010s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "First complete translation counts. Georgian is 2018 or 2019, both in the 2010s. Dari counts as Persian.",
+   "summary": "Asia's 2010s translations: Lao (2012), Malay (2013), Persian (2015), Nepali (2017), Georgian (2018) and Burmese (2019). Malay is official in Malaysia, Brunei and Singapore, so nine Asian countries score.",
+   "stamp": null,
+   "gems": [
+    "AFG",
+    "BRN",
+    "MMR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MYS",
+     "name": "Malaysia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Malay (2013) is official here."
+    },
+    {
+     "code": "NPL",
+     "name": "Nepal",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Nepali (2017) is official here."
+    },
+    {
+     "code": "GEO",
+     "name": "Georgia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Georgian (2018) is official here."
+    },
+    {
+     "code": "IRN",
+     "name": "Iran",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Persian (Farsi) (selections 1983) is official here."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Malay (2013) is a national language here."
+    },
+    {
+     "code": "LAO",
+     "name": "Laos",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Lao (selections 1982) is official here."
+    },
+    {
+     "code": "AFG",
+     "name": "Afghanistan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Persian (Dari) is official in Afghanistan; the first full Persian edition came in 2015."
+    },
+    {
+     "code": "BRN",
+     "name": "Brunei",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Malay (2013) is official here."
+    },
+    {
+     "code": "MMR",
+     "name": "Myanmar",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Burmese (2019) is official here."
     }
    ]
   },
   {
    "id": "ha-wwi-missionaries-withdrawn",
    "bank": "sites-history",
-   "display_text": "Pin a European country where World War I sent foreign missionaries home and local Saints carried on.",
-   "text_original": "A European country where World War I (1914-18) forced the Church to evacuate, release or sharply reduce its foreign missionaries.",
+   "display_text": "Pin a landlocked country with a Church stake.",
+   "text_original": "Pin a landlocked country with a Church stake.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1914-1919",
-   "citation": "Church History Department, Global Histories country chronologies, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/austria/at-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_landlocked_countries",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "When World War I began in 1914, the Church pulled most American missionaries out of Europe. Local members kept branches alive, served as missionaries at home, and in Germany baptized more than 500 converts during the war.",
-   "stamp": null,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Picture Bolivia and Paraguay in South America, Alpine Europe, and southern or eastern Africa. This test fits 12 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AUT",
-    "DNK",
-    "HUN",
-    "ISL",
-    "NOR"
+    "BWA",
+    "MWI",
+    "ZMB"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 5,
-     "gem": false,
-     "fact": "1914-19: all North American missionaries left; local members served and baptized more than 500 converts."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 4,
      "gem": false,
-     "fact": "1914-18: fewer American missionaries were called and local members began to serve as missionaries."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1914-18: full-time missionaries were evacuated; Saints held sacrament meetings in homes."
+     "fact": "Landlocked: 33 stakes, 236,000 members."
     },
     {
      "code": "CHE",
      "name": "Switzerland",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "August 30, 1914, Basel: mission president Hyrum W. Valentine was told to release all missionaries."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "August 1914: the French Mission was absorbed into other missions and all missionaries left France."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1914-19: missionaries were reassigned to safer missions; local members were called to serve."
+     "fact": "Landlocked: 5 stakes, 9,630 members."
     },
     {
      "code": "AUT",
      "name": "Austria",
-     "commonness": 2,
-     "gem": true,
-     "fact": "August 1914: all missionaries in Austria were evacuated."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked: 2 stakes, 4,753 members."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "MNG",
+     "name": "Mongolia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked: 2 stakes, 13,250 members."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Landlocked: 12 stakes, 52,430 members."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
      "commonness": 2,
-     "gem": true,
-     "fact": "October 1914: many missionaries not native to Denmark were sent home."
+     "gem": false,
+     "fact": "Landlocked: 1 stake, 2,628 members."
     },
     {
      "code": "HUN",
      "name": "Hungary",
      "commonness": 2,
-     "gem": true,
-     "fact": "August 10, 1914: the outbreak of war led to the evacuation of all missionaries."
+     "gem": false,
+     "fact": "Landlocked: 1 stake, 5,274 members."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
-     "gem": true,
-     "fact": "1914: as the war began, missionary work in Iceland was discontinued."
+     "gem": false,
+     "fact": "Landlocked: 11 stakes, 106,345 members."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "UGA",
+     "name": "Uganda",
      "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked: 4 stakes, 26,304 members."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 1,
      "gem": true,
-     "fact": "1914-18: fewer North American missionaries; local members became home missionaries."
+     "fact": "Landlocked: 1 stake, 5,465 members."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Landlocked: 2 stakes, 7,857 members."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Landlocked: 1 stake, 7,823 members."
     }
    ]
   }

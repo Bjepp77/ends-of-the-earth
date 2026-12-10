@@ -2,433 +2,509 @@
  "day": 32,
  "prompts": [
   {
-   "id": "temples-un-security-council-permanent",
-   "bank": "temples",
-   "display_text": "Pin a permanent member of the UN Security Council with a temple dedicated, under construction or announced (as of October 2026).",
-   "text_original": "A permanent member of the United Nations Security Council with a temple dedicated, under construction or announced (as of October 2026).",
+   "id": "ot-psalm-83-confederacy",
+   "bank": "ot",
+   "display_text": "Pin a present-day country where a woman of the New Testament lived.",
+   "text_original": "Pin a present-day country where a woman of the New Testament lived.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "2026",
-   "citation": "ChurchofJesusChristTemples.org chronology; UN Security Council membership",
+   "topic": "Bible",
+   "era": "Gospels and Acts",
+   "citation": "Mark 7; John 4; John 11; Acts 8; 16 to 18",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://main.un.org/securitycouncil/en/content/current-members"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng"
    ],
-   "difficulty": 1,
+   "difficulty": 2,
    "note": null,
-   "summary": "All five permanent members of the UN Security Council have a temple at some stage as of October 2026. The United States, the United Kingdom and France have dedicated temples, China has the Hong Kong temple with Shanghai announced, and Russia has an announced temple with no city named.",
-   "stamp": "as of 26 Oct 2026",
+   "summary": "Mary and Martha lived at Bethany, a Samaritan woman met Jesus at Sychar, and a Greek woman of Syrophoenicia asked him to heal her daughter. Lydia came from Thyatira, Damaris lived at Athens, Priscilla came from Italy, and Candace ruled in Africa.",
+   "stamp": null,
    "gems": [
-    "RUS"
+    "SDN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 5,
      "gem": false,
-     "fact": "More than 100 dedicated temples, from St. George (1877) on."
+     "fact": "Mary Magdalene followed Jesus from Galilee, and Tabitha lived at Joppa."
     },
     {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 4,
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 3,
      "gem": false,
-     "fact": "Paris France Temple (2017)."
+     "fact": "Damaris believed at Athens."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 3,
      "gem": false,
-     "fact": "London (1958) and Preston (1998) temples; Birmingham under construction."
+     "fact": "Mary and Martha lived at Bethany, and the Samaritan woman lived near Sychar."
     },
     {
-     "code": "CHN",
-     "name": "China",
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lydia was a seller of purple from Thyatira."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
      "commonness": 2,
      "gem": false,
-     "fact": "Hong Kong China Temple (1996); Shanghai temple announced in 2020."
+     "fact": "Priscilla and her husband Aquila had come from Italy."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "A Syrophoenician woman begged Jesus to heal her daughter."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
      "commonness": 1,
      "gem": true,
-     "fact": "A temple in Russia was announced in 2018; no site named yet."
+     "fact": "Candace was queen of the Ethiopians, meaning Kush."
     }
    ]
   },
   {
    "id": "global-africa-5k-20k",
    "bank": "global",
-   "display_text": "Pin an African country where the Church has between 5,000 and 20,000 members (end of 2025).",
-   "text_original": "An African country where the Church had between 5,000 and 20,000 members at the end of 2025 (latest figures as of October 2026).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (31 Dec 2025)",
+   "display_text": "Pin a country or territory whose official language first got a Book of Mormon in the 1890s.",
+   "text_original": "Pin a country or territory whose official language first got a Book of Mormon in the 1890s.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1890s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cape-verde?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/republic-of-the-congo?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/angola?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/togo?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/benin?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/malawi?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/zambia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/botswana?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/tanzania?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Nine African countries had between 5,000 and 20,000 members at the end of 2025: Cabo Verde (16,334), the Republic of the Congo (15,482), Angola (8,779), Togo (8,349), Benin (8,286), Malawi (7,857), Zambia (7,823), Tanzania (6,259) and Botswana (5,465). Cameroon (3,673) and Rwanda (3,625) were still under 4,000; Ethiopia has no published count.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 2,
+   "note": "Maori (1889) just misses. Caribbean Netherlands means Bonaire, Saba and Sint Eustatius.",
+   "summary": "Dutch is the only language whose first Book of Mormon came out in the 1890s (1890). Dutch is official in the Netherlands, Belgium and Suriname, and in four Caribbean territories: Aruba, Curacao, Sint Maarten and the Caribbean Netherlands.",
+   "stamp": null,
    "gems": [
-    "BEN",
-    "TGO"
+    "BES",
+    "SXM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "AGO",
-     "name": "Angola",
-     "commonness": 3,
+     "code": "BEL",
+     "name": "Belgium",
+     "commonness": 5,
      "gem": false,
-     "fact": "8,779 members."
+     "fact": "Dutch (1890) is official here."
     },
     {
-     "code": "ZMB",
-     "name": "Zambia",
-     "commonness": 3,
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 5,
      "gem": false,
-     "fact": "7,823 members."
+     "fact": "Dutch (1890) is official here."
     },
     {
-     "code": "BWA",
-     "name": "Botswana",
-     "commonness": 2,
+     "code": "ABW",
+     "name": "Aruba",
+     "commonness": 4,
      "gem": false,
-     "fact": "5,465 members."
+     "fact": "Dutch (1890) is official here."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 2,
+     "code": "CUW",
+     "name": "Curaçao",
+     "commonness": 4,
      "gem": false,
-     "fact": "15,482 members."
+     "fact": "Dutch (1890) is official here."
     },
     {
-     "code": "CPV",
-     "name": "Cabo Verde",
-     "commonness": 2,
+     "code": "SUR",
+     "name": "Suriname",
+     "commonness": 4,
      "gem": false,
-     "fact": "16,334 members (latest published figure)."
+     "fact": "Dutch (1890) is official here."
     },
     {
-     "code": "MWI",
-     "name": "Malawi",
-     "commonness": 2,
-     "gem": false,
-     "fact": "7,857 members."
-    },
-    {
-     "code": "TZA",
-     "name": "Tanzania",
-     "commonness": 2,
-     "gem": false,
-     "fact": "6,259 members."
-    },
-    {
-     "code": "BEN",
-     "name": "Benin",
+     "code": "BES",
+     "name": "Caribbean Netherlands",
      "commonness": 1,
      "gem": true,
-     "fact": "8,286 members."
+     "fact": "Dutch (1890) is official here."
     },
     {
-     "code": "TGO",
-     "name": "Togo",
+     "code": "SXM",
+     "name": "Sint Maarten",
      "commonness": 1,
      "gem": true,
-     "fact": "8,349 members."
+     "fact": "Dutch (1890) is official here."
     }
    ]
   },
   {
    "id": "scripture-revised-translations",
    "bank": "scripture",
-   "display_text": "Pin a country or territory whose Church chronology records a revised or new Book of Mormon translation in its language.",
-   "text_original": "Translations age, and the Church has issued new or revised Book of Mormon translations in several languages. Pin a country or territory whose Church chronology records a revised or new translation of the Book of Mormon in its language.",
+   "display_text": "Pin a country or territory with a temple and fewer than 10 million people.",
+   "text_original": "Pin a country or territory with a temple and fewer than 10 million people.",
    "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1917-2026",
-   "citation": "Global Histories chronologies: New Zealand, Russia, Hong Kong, Italy, Switzerland, Sweden, South Korea, Ukraine, Guatemala",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and dependencies by population",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/russia/ru-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hong-kong/hk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Translations get revised. The Maori Book of Mormon was reworked in 1917-19, Italian in 1951-65 by the Swiss Mission, Spanish in 1994, Korean in 2005, Chinese in 2007-08, Swedish in 2008 and Russian in 2012. Each revision aimed at clearer, more current language for members.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026. Territories count.",
+   "summary": "Eighteen temple lands have fewer than 10 million people, from tiny islands to European and Central American states. Every answer has a dedicated temple as of 26 Oct 2026; 18 fit, and Denmark is the rarest pick (Copenhagen Denmark Temple, 2004).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "HKG"
+    "DNK"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "A new Russian translation of the Book of Mormon was published in 2012."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Swiss Mission translated and published new Italian editions in 1951-65."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "New Korean translations of all three books were released in 2005."
-    },
-    {
      "code": "NZL",
      "name": "New Zealand",
-     "commonness": 3,
+     "commonness": 5,
      "gem": false,
-     "fact": "Matthew Cowley, Stuart Meha and William Duncan Sr. revised the Maori translation in 1917-19."
+     "fact": "Hamilton New Zealand Temple (1958). About about 5.4 million people."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 4,
+     "gem": false,
+     "fact": "San José Costa Rica Temple (2000). About about 5.2 million people."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Papeete Tahiti Temple (1983). About about 280,000 people."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple (1983). About about 100,000 people."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Apia Samoa Temple (1983). About about 205,000 people."
     },
     {
      "code": "CHE",
      "name": "Switzerland",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "The Swiss Mission produced the new Italian editions of 1951-65."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": false,
-     "fact": "A new Spanish translation of the triple combination was released in February 1994."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 2,
-     "gem": false,
-     "fact": "New Swedish editions of the Book of Mormon and other scriptures came out in 2008."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "A revised Ukrainian Book of Mormon appeared in 2005."
+     "fact": "Bern Switzerland Temple (1955). About about 9.2 million people."
     },
     {
      "code": "HKG",
      "name": "Hong Kong",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hong Kong China Temple (1996). About about 7.5 million people."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). About about 4.1 million people."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 3,
+     "gem": false,
+     "fact": "San Juan Puerto Rico Temple (2023). About about 3.2 million people."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple (2011). About about 6.0 million people."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Montevideo Uruguay Temple (2001). About about 3.5 million people."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Praia Cape Verde Temple (2022). About about 490,000 people."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Helsinki Finland Temple (2006). About about 5.7 million people."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Suva Fiji Temple (2000). About about 900,000 people."
+    },
+    {
+     "code": "GUM",
+     "name": "Guam",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Yigo Guam Temple (2022). About about 170,000 people."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Managua Nicaragua Temple (2026). About about 6.9 million people."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asunción Paraguay Temple (2002). About about 6.1 million people."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 1,
      "gem": true,
-     "fact": "A revised Chinese translation in traditional and simplified characters was published in 2007-08."
+     "fact": "Copenhagen Denmark Temple (2004). About about 6.0 million people."
     }
    ]
   },
   {
-   "id": "ot-psalm-83-confederacy",
-   "bank": "ot",
-   "display_text": "Pin a country holding the homeland of a people Psalm 83 names as Israel's enemies, such as Edom, Moab or Midian.",
-   "text_original": "A present-day country holding the homeland of a people in the confederacy against Israel in Psalm 83:6-11 (Edom, the Ishmaelites, Moab, the Hagarenes, Gebal, Ammon, Amalek, the Philistines, Tyre, Assur), or a people or place the psalm recalls from earlier victories (Midian, the brook Kison, En-dor)",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Psalm 83",
+   "id": "temples-un-security-council-permanent",
+   "bank": "temples",
+   "display_text": "Pin a country or territory outside the Americas whose first temple was dedicated before 1990.",
+   "text_original": "Pin a country or territory outside the Americas whose first temple was dedicated before 1990.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "before 1990",
+   "citation": "Church temples chronology, first dedicated temple per country (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/83?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/midianites?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/amalek?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/paran?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 3,
-   "note": "Philistine Gaza is in Palestine; Philistine Ashdod, Ashkelon, Ekron and Gath are in Israel, so both count.",
-   "summary": "Psalm 83, a psalm of Asaph, describes nations that took crafty counsel to cut Israel off: Edom, the Ishmaelites, Moab, the Hagarenes, Gebal, Ammon, Amalek, the Philistines and Tyre, helped by Assur. The psalmist asks the Lord to deal with them as with Midian and with Sisera and Jabin at the brook Kison (Ps 83).",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Only the first dedication counts. French Polynesia is a territory.",
+   "summary": "Counts the first temple ever dedicated in each country, with rededications ignored. 14 places fit this prompt, from Switzerland to South Korea.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PSE",
-    "SAU"
+    "PYF",
+    "SWE"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 5,
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
      "gem": false,
-     "fact": "Edom, Moab and Ammon are in the confederacy (Ps 83:6-7)."
+     "fact": "Sydney Australia Temple, dedicated 1984, was its first."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England Temple, dedicated 1958, was its first."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple, dedicated 1980, was its first."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Seoul Korea Temple, dedicated 1985, was its first."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Hamilton New Zealand Temple, dedicated 1958, was its first."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines Temple, dedicated 1984, was its first."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 3,
      "gem": false,
-     "fact": "Amalek is in the confederacy (Ps 83:7); the Bible Dictionary places Amalek in the desert of Paran, the central Sinai."
+     "fact": "Bern Switzerland Temple, dedicated 1955, was its first."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 3,
      "gem": false,
-     "fact": "Assur also is joined with them (Ps 83:8)."
+     "fact": "Freiberg Germany Temple, dedicated 1985, was its first."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "TON",
+     "name": "Tonga",
      "commonness": 3,
      "gem": false,
-     "fact": "Philistine Ashdod, Ashkelon, Ekron and Gath lie in Israel (Ps 83:7); Sisera fell at the brook Kison (Ps 83:9)."
+     "fact": "Nuku'alofa Tonga Temple, dedicated 1983, was its first."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "TWN",
+     "name": "Taiwan",
      "commonness": 3,
      "gem": false,
-     "fact": "The inhabitants of Tyre join the confederacy (Ps 83:7)."
+     "fact": "Taipei Taiwan Temple, dedicated 1984, was its first."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple, dedicated 1983, was its first."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple, dedicated 1985, was its first."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
      "gem": true,
-     "fact": "The Philistines are in the confederacy; their city Gaza is in the Gaza Strip (Ps 83:7)."
+     "fact": "Papeete Tahiti Temple, dedicated 1983, was its first."
     },
     {
-     "code": "SAU",
-     "name": "Saudi Arabia",
-     "commonness": 2,
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 1,
      "gem": true,
-     "fact": "The psalm recalls the Midianites (Ps 83:9); Church Bible Map 9 plots Midian east of the Gulf of Aqaba."
+     "fact": "Stockholm Sweden Temple, dedicated 1985, was its first."
     }
    ]
   },
   {
    "id": "global-africa-five-plus-stakes",
    "bank": "global",
-   "display_text": "Pin an African country where the Church has 5 or more stakes as of October 2026.",
-   "text_original": "An African country where the Church has 5 or more stakes (as of October 2026, year-end 2025 figures).",
+   "display_text": "Pin a country that borders Brazil and has a Church stake.",
+   "text_original": "Pin a country that borders Brazil and has a Church stake.",
    "accepts": "country",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025) and Global Histories overviews, read 4 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/madagascar?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/republic-of-the-congo?lang=eng"
+    "https://en.wikipedia.org/wiki/Brazil",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Eleven African countries have 5 or more stakes. Nigeria leads with 80, followed by the Democratic Republic of the Congo (44), Ghana (31), Ivory Coast (23) and South Africa (18). Smaller but fast-growing stake networks exist in Zimbabwe, Sierra Leone, Mozambique, Liberia, Madagascar and the Republic of the Congo.",
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. France counts via French Guiana.",
+   "summary": "Brazil touches nearly every South American country; France gets there through French Guiana. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "COG",
-    "MDG"
+    "FRA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 5,
      "gem": false,
-     "fact": "31 stakes; about 123,000 members."
+     "fact": "Borders Brazil: 80 stakes, 506,000 members."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 5,
-     "gem": false,
-     "fact": "80 stakes, the most in Africa; about 274,000 members."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 4,
      "gem": false,
-     "fact": "44 stakes; about 160,000 members."
+     "fact": "Borders Brazil: 32 stakes, 223,090 members."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 4,
      "gem": false,
-     "fact": "18 stakes; about 79,000 members."
+     "fact": "Borders Brazil: 118 stakes, 668,000 members."
     },
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "23 stakes; about 71,000 members."
+     "fact": "Borders Brazil: 33 stakes, 236,000 members."
     },
     {
-     "code": "ZWE",
-     "name": "Zimbabwe",
+     "code": "VEN",
+     "name": "Venezuela",
      "commonness": 3,
      "gem": false,
-     "fact": "12 stakes; about 52,000 members."
+     "fact": "Borders Brazil: 33 stakes, 179,389 members."
     },
     {
-     "code": "LBR",
-     "name": "Liberia",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "7 stakes; about 26,000 members."
+     "fact": "Borders Brazil: 11 stakes, 106,345 members."
     },
     {
-     "code": "MOZ",
-     "name": "Mozambique",
+     "code": "URY",
+     "name": "Uruguay",
      "commonness": 2,
      "gem": false,
-     "fact": "10 stakes; about 39,000 members."
+     "fact": "Borders Brazil: 18 stakes, 112,449 members."
     },
     {
-     "code": "SLE",
-     "name": "Sierra Leone",
-     "commonness": 2,
-     "gem": false,
-     "fact": "11 stakes; about 42,000 members."
-    },
-    {
-     "code": "COG",
-     "name": "Republic of the Congo",
+     "code": "FRA",
+     "name": "France",
      "commonness": 1,
      "gem": true,
-     "fact": "5 stakes; about 15,000 members."
-    },
-    {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 1,
-     "gem": true,
-     "fact": "5 stakes; about 20,000 members."
+     "fact": "Borders Brazil through French Guiana. 10 stakes, 40,546 members."
     }
    ]
   }

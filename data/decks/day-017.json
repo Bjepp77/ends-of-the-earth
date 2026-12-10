@@ -4,23 +4,316 @@
   {
    "id": "temples-europe-dedicated",
    "bank": "draft",
-   "display_text": "Pin a European country with a dedicated temple.",
-   "text_original": "Pin a European country with at least one dedicated temple (as of October 2026).",
+   "display_text": "Pin a European country with more than 10,000 Church members.",
+   "text_original": "Pin a European country with more than 10,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "over 10,000 members",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": "Russia is counted as Europe.",
+   "summary": "Uses year-end 2025 Church figures for each country. 8 countries pass the cut-off for this region.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "UKR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "190,066 members at year-end 2025."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 3,
+     "gem": false,
+     "fact": "42,000 members at year-end 2025."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "72,000 members at year-end 2025."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 3,
+     "gem": false,
+     "fact": "40,546 members at year-end 2025."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 3,
+     "gem": false,
+     "fact": "30,105 members at year-end 2025."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 3,
+     "gem": false,
+     "fact": "50,341 members at year-end 2025."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "18,306 members at year-end 2025."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 1,
+     "gem": true,
+     "fact": "10,014 members at year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "saints-v4-04-latam-1940s-50s",
+   "bank": "history2",
+   "display_text": "Pin a country where English and French, both early Book of Mormon languages, are official.",
+   "text_original": "Pin a country where English and French, both early Book of Mormon languages, are official.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1800s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Both languages have a Book of Mormon: English since 1830, French since 1852.",
+   "summary": "English had a Book of Mormon in 1830 and French in 1852. Six countries make both official: Canada, Cameroon, Burundi, Rwanda, Seychelles and Vanuatu.",
+   "stamp": null,
+   "gems": [
+    "SYC",
+    "VUT"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 5,
+     "gem": false,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "BDI",
+     "name": "Burundi",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "CMR",
+     "name": "Cameroon",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "SYC",
+     "name": "Seychelles",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English (1830) and French (1852) are official here."
+    }
+   ]
+  },
+  {
+   "id": "bible-genesis-cities",
+   "bank": "bible",
+   "display_text": "Pin a country with a temple that lies in the Amazon basin.",
+   "text_original": "Pin a country with a temple that lies in the Amazon basin.",
    "accepts": "country",
    "topic": "temples",
-   "era": "1955-2026",
-   "citation": "temple list, 26 Oct 2026",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Amazon basin",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Amazon_basin"
+   ],
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "The Amazon basin spreads across eight countries; six of them have dedicated temples. Every answer has a dedicated temple as of 26 Oct 2026; 6 fit, and Bolivia is the rarest pick (Cochabamba Bolivia Temple, 2000).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "BOL"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "São Paulo Brazil Temple (1978). Part of the Amazon basin."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bogotá Colombia Temple (1999). Part of the Amazon basin."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru Temple (1986). Part of the Amazon basin."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Guayaquil Ecuador Temple (1999). Part of the Amazon basin."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple (2000). Part of the Amazon basin."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Cochabamba Bolivia Temple (2000). Part of the Amazon basin."
+    }
+   ]
+  },
+  {
+   "id": "saints-v4-07-south-america-missions-1963",
+   "bank": "draft",
+   "display_text": "Pin a country entirely south of the Equator with more than 100,000 Church members.",
+   "text_original": "Pin a country entirely south of the Equator with more than 100,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Equator",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Think of the southern Americas and Australasia. Brazil is not one: the Equator crosses it. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "PRY"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Entirely south of the Equator: 40 stakes, 165,272 members."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Entirely south of the Equator: 81 stakes, 624,203 members."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Entirely south of the Equator: 28 stakes, 121,000 members."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Entirely south of the Equator: 80 stakes, 506,000 members."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Entirely south of the Equator: 118 stakes, 668,000 members."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Entirely south of the Equator: 33 stakes, 236,000 members."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Entirely south of the Equator: 18 stakes, 112,449 members."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Entirely south of the Equator: 11 stakes, 106,345 members."
+    }
+   ]
+  },
+  {
+   "id": "temples-largest-city-not-capital",
+   "bank": "temples",
+   "display_text": "Pin a European country whose first temple was dedicated before 2010.",
+   "text_original": "Pin a European country whose first temple was dedicated before 2010.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Europe, before 2010",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
     "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Europe's first temple was dedicated near Bern, Switzerland, in 1955, followed by London in 1958. As of October 2026, twelve European countries had a dedicated temple, the most recent being Rome, Italy, and Lisbon, Portugal, both in 2019.",
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. France, Italy, Portugal and Ukraine came later.",
+   "summary": "Europe's first temples came in a slow arc from Bern in 1955 to Helsinki in 2006. 8 places fit, with first dedications from Sep 1955 to Oct 2006.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FIN",
-    "UKR"
+    "FIN"
    ],
    "gem_forced": false,
    "answers": [
@@ -29,400 +322,56 @@
      "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "Bern, 1955, Europe's first."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Freiberg and Frankfurt."
+     "fact": "Bern Switzerland Temple, dedicated Sep 1955."
     },
     {
      "code": "GBR",
      "name": "United Kingdom",
      "commonness": 4,
      "gem": false,
-     "fact": "London 1958, Preston 1998."
+     "fact": "London England Temple, dedicated Sep 1958."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Freiberg Germany Temple, dedicated Jun 1985."
     },
     {
      "code": "ESP",
      "name": "Spain",
      "commonness": 3,
      "gem": false,
-     "fact": "Madrid, 1999."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Paris, 2017."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Rome, 2019."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Stockholm, 1985."
+     "fact": "Madrid Spain Temple, dedicated Mar 1999."
     },
     {
      "code": "DNK",
      "name": "Denmark",
      "commonness": 2,
      "gem": false,
-     "fact": "Copenhagen, 2004."
+     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
     },
     {
      "code": "NLD",
      "name": "Netherlands",
      "commonness": 2,
      "gem": false,
-     "fact": "The Hague, 2002."
+     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
     },
     {
-     "code": "PRT",
-     "name": "Portugal",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 2,
      "gem": false,
-     "fact": "Lisbon, 2019."
+     "fact": "Stockholm Sweden Temple, dedicated Jul 1985."
     },
     {
      "code": "FIN",
      "name": "Finland",
      "commonness": 1,
      "gem": true,
-     "fact": "Helsinki, 2006."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Kyiv, 2010."
-    }
-   ]
-  },
-  {
-   "id": "saints-v4-04-latam-1940s-50s",
-   "bank": "history2",
-   "display_text": "Pin a Spanish-speaking country that Saints names as reached after Argentina, in the 1940s and 1950s.",
-   "text_original": "Saints vol. 4 ch. 4: after Argentina, the gospel spread to these Spanish-speaking countries in the 1940s and 1950s. Pin one.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1940s-1950s",
-   "citation": "Saints vol. 4 ch. 4",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Saints volume 4 tells how the Church, after missionaries arrived in Argentina in the 1920s, spread to its Spanish-speaking neighbors. Missionaries entered Uruguay, Guatemala, Costa Rica and El Salvador in the 1940s, and preaching began in Chile, Peru, Honduras, Panama and Paraguay in the 1950s. In 1959 Elder Spencer W. Kimball toured South America to assess the needs of the growing Church there.",
-   "stamp": null,
-   "gems": [
-    "PRY"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Named as opened to preaching in the 1950s; part of the Argentine Mission from 1955."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Named as opened to preaching in the 1950s."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Named as entered by missionaries in the 1940s."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Named as entered by missionaries in the 1940s."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named as entered by missionaries in the 1940s."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named as opened to preaching in the 1950s."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named as opened to preaching in the 1950s."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named as entered by missionaries in the 1940s."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named as opened to preaching in the 1950s."
-    }
-   ]
-  },
-  {
-   "id": "bible-genesis-cities",
-   "bank": "bible",
-   "display_text": "Pin a present-day country with a city named in Genesis whose site is agreed.",
-   "text_original": "A present-day country with a city named in Genesis whose site is agreed",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Genesis 10-46",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng",
-    "https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Genesis moves across the ancient Near East. Abraham's family set out from Ur, stopped at Haran, and Abraham and Isaac lived around Beersheba. Damascus appears in Abraham's story (Genesis 14:15), Joseph married the daughter of the priest of On in Egypt, and Jacob named Mahanaim and Penuel east of the Jordan (Genesis 32).",
-   "stamp": null,
-   "gems": [
-    "JOR",
-    "LBN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Ur, Babel and Nineveh are all in Iraq."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Joseph married the daughter of the priest of On, Heliopolis (Genesis 41:45)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Beersheba is central to Abraham and Isaac's stories."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Damascus is named in Genesis 14:15 and 15:2."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Haran lies in south-east Turkey."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Hebron (Genesis 23:2) is in the West Bank."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Jacob named Mahanaim and Penuel, east of the Jordan (Genesis 32)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Sidon marks Canaan's border (Genesis 10:19)."
-    }
-   ]
-  },
-  {
-   "id": "saints-v4-07-south-america-missions-1963",
-   "bank": "draft",
-   "display_text": "Pin a country that Saints names as covered by the South American missions by 1963.",
-   "text_original": "Saints vol. 4 ch. 7: by 1963 the Church's South American missions covered these countries. Pin one.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1963",
-   "citation": "Saints vol. 4 ch. 7",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/07-children-of-the-same-god?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "By 1963 the Church's missions in South America covered six countries. Brazil and Argentina had two missions each, Uruguay and Chile had one each, and Peru and Bolivia shared one. The first South American mission had opened in Buenos Aires, Argentina, in 1925.",
-   "stamp": null,
-   "gems": [
-    "BOL"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Had two missions; the first South American mission opened in Buenos Aires in 1925."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Had two missions by then."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Had its own mission."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Shared one mission with Bolivia."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Had its own mission."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Shared one mission with Peru."
-    }
-   ]
-  },
-  {
-   "id": "temples-largest-city-not-capital",
-   "bank": "temples",
-   "display_text": "Pin a country whose largest city is not its capital and gives its name to a dedicated temple (Manhattan counts).",
-   "text_original": "A country whose largest city is not its national capital and whose largest city gives its name to a dedicated temple (as of October 2026). Manhattan counts for New York City.",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1984-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://en.wikipedia.org/wiki/List_of_countries_whose_capital_is_not_their_largest_city"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Several countries keep their capital in a smaller city while the biggest city hosts a temple: Sydney, São Paulo, Toronto, New York (Manhattan), Johannesburg, Auckland and Abidjan. Lagos and Santa Cruz are also their countries' largest cities, but their temples are still under construction as of October 2026.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "CIV"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Sydney Australia Temple dedicated 1984; capital is Canberra."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "São Paulo Brazil Temple dedicated 1978; capital is Brasília."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Toronto Ontario Temple dedicated 1990; capital is Ottawa."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guayaquil Ecuador Temple dedicated 1999; Guayaquil is the largest city, Quito the capital."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Manhattan New York Temple, in New York City; capital is Washington, D.C."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Johannesburg South Africa Temple dedicated 1985; Pretoria is the executive capital."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Auckland New Zealand Temple dedicated 2025; capital is Wellington."
-    },
-    {
-     "code": "CIV",
-     "name": "Ivory Coast",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Abidjan Ivory Coast Temple dedicated 2025; Yamoussoukro is the capital."
+     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
     }
    ]
   }

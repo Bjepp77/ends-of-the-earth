@@ -29,289 +29,248 @@
    "answers": []
   },
   {
-   "id": "hp-continental-emigrants",
-   "bank": "sites-history",
-   "display_text": "Pin a European homeland, outside the British Isles, of 19th-century converts who sailed for Zion in Utah.",
-   "text_original": "A country in continental Europe or Scandinavia (not the British Isles) whose 19th-century converts emigrated to gather with the Saints in Utah.",
-   "accepts": "country",
-   "topic": "gathering",
-   "era": "1852-1900",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "id": "temples-borders-brazil",
+   "bank": "sites-temples",
+   "display_text": "Pin a Nordic country or territory whose official language has a Book of Mormon.",
+   "text_original": "Pin a Nordic country or territory whose official language has a Book of Mormon.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "before 1960",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-overview?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-overview?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-overview?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 1,
-   "note": null,
-   "summary": "In the 1800s thousands of European converts left home to gather with the Saints in Utah. Denmark alone sent more than 12,000 by 1900, and Swedes, Norwegians, Swiss, Germans, Dutch, Icelanders, Italians and Belgians followed. Their departures emptied many young branches back home.",
+   "note": "Each language counts from its first edition. Greenland has no official language with a Book of Mormon.",
+   "summary": "Danish came in 1851, Swedish in 1878, Norwegian in 1950, Finnish in 1954 and Icelandic in 1981. Denmark, Sweden, Norway, Finland and Iceland score, along with the Faroe Islands and the Aland Islands.",
    "stamp": null,
    "gems": [
-    "BEL",
-    "ISL",
-    "ITA"
+    "ALA",
+    "FRO"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
      "code": "DNK",
      "name": "Denmark",
      "commonness": 5,
      "gem": false,
-     "fact": "The first group of Saints left Denmark for Utah in 1852; by the end of the century over 12,000 had emigrated."
+     "fact": "Danish (1851) is official here."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Swedish (1878) and Finnish (1954) are official here."
     },
     {
      "code": "NOR",
      "name": "Norway",
      "commonness": 4,
      "gem": false,
-     "fact": "Nearly half of the thousands who joined in Norway in the 1800s immigrated and helped build up the Church in Utah."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Many early Swedish converts immigrated to Utah to help build new settlements there."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The first Swiss Saints immigrated to the United States in 1854."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The German Mission was discontinued in 1855 after most German Saints immigrated to Utah."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The first of many Dutch converts immigrated to Utah in 1863."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Many early members from the branches in Antwerp, Liege and Brussels soon immigrated to Utah."
+     "fact": "Norwegian (1950) is official here."
     },
     {
      "code": "ISL",
      "name": "Iceland",
      "commonness": 2,
-     "gem": true,
-     "fact": "In 1854 the first Icelandic Saints moved to Spanish Fork, Utah; at least 379 more followed over 60 years."
+     "gem": false,
+     "fact": "Icelandic (1981) is official here."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 2,
+     "code": "ALA",
+     "name": "Åland",
+     "commonness": 1,
      "gem": true,
-     "fact": "From 1854 to 1871 converts from the Waldensian faith emigrated to Salt Lake City, many with help from the Perpetual Emigrating Fund."
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "FRO",
+     "name": "Faroe Islands",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Danish (1851) is official here."
     }
    ]
   },
   {
-   "id": "temples-borders-brazil",
-   "bank": "sites-temples",
-   "display_text": "Pin one of Brazil's neighbours that has a dedicated temple.",
-   "text_original": "A country that borders Brazil and has at least one dedicated temple (as of November 2026).",
+   "id": "hp-continental-emigrants",
+   "bank": "sites-history",
+   "display_text": "Pin an African country with more than 10 Church stakes.",
+   "text_original": "Pin an African country with more than 10 Church stakes.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1986-2025",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Seven countries bordering Brazil have dedicated temples, beginning with Lima and Buenos Aires in 1986. Ecuador and Chile have temples but do not border Brazil. Guyana, Suriname and French Guiana have none.",
+   "note": "Stake counts at year-end 2025, as of 26 Oct 2026.",
+   "summary": "A stake is a group of congregations, and several African countries now have many. 7 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BOL",
-    "COL",
-    "PRY",
-    "URY",
-    "VEN"
+    "SLE"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 5,
      "gem": false,
-     "fact": "Buenos Aires Argentina (1986), Córdoba Argentina (2015), Salta Argentina (2024) and others."
+     "fact": "80 stakes, 274,043 members, year-end 2025."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 5,
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 4,
      "gem": false,
-     "fact": "Lima Peru (1986), Trujillo Peru (2015), Arequipa Peru (2019) and others."
+     "fact": "44 stakes, 160,000 members, year-end 2025."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 3,
-     "gem": true,
-     "fact": "Cochabamba Bolivia (2000)."
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "31 stakes, 123,000 members, year-end 2025."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 3,
-     "gem": true,
-     "fact": "Bogotá Colombia (1999), Barranquilla Colombia (2018)."
+     "gem": false,
+     "fact": "23 stakes, 71,182 members, year-end 2025."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 3,
-     "gem": true,
-     "fact": "Asunción Paraguay (2002)."
+     "gem": false,
+     "fact": "18 stakes, 79,000 members, year-end 2025."
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 3,
-     "gem": true,
-     "fact": "Montevideo Uruguay (2001)."
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "12 stakes, 52,430 members, year-end 2025."
     },
     {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 3,
+     "code": "SLE",
+     "name": "Sierra Leone",
+     "commonness": 1,
      "gem": true,
-     "fact": "Caracas Venezuela (2000)."
+     "fact": "11 stakes, 42,000 members, year-end 2025."
     }
    ]
   },
   {
    "id": "hp-apostles-open-lands",
    "bank": "sites-history",
-   "display_text": "Pin a country where an Apostle came in person to open the work or dedicate the land, 1837 to 1857.",
-   "text_original": "A country where a member of the Quorum of the Twelve personally opened missionary work or dedicated the land between 1837 and 1857.",
+   "display_text": "Pin a country outside the Americas with more than one temple.",
+   "text_original": "Pin a country outside the Americas with more than one temple.",
    "accepts": "country",
-   "topic": "apostles",
-   "era": "1837-1857",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Americas",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/chile/cl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Americas"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Early Apostles often went themselves to open new lands. Heber C. Kimball led the first mission to England in 1837; Erastus Snow, Lorenzo Snow, John Taylor and Parley P. Pratt opened work in Scandinavia, Italy, Switzerland, France, Germany and Chile around 1850; and Ezra T. Benson helped dedicate Sweden in 1857.",
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Seven countries outside the Americas have more than one temple. Every answer has a dedicated temple as of 26 Oct 2026; 7 fit, and South Africa is the rarest pick (Johannesburg South Africa Temple, 1985).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "DEU",
-    "SWE"
+    "ZAF"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Manila Philippines and Cebu City Philippines temples (first 1984). Outside the Americas."
+    },
     {
      "code": "GBR",
      "name": "United Kingdom",
-     "commonness": 5,
-     "gem": false,
-     "fact": "In 1837 Heber C. Kimball led the first Latter-day Saint missionaries to England, landing at Liverpool and preaching in Preston."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1850 Elder Erastus Snow arrived in Copenhagen and organized the Scandinavian Mission."
+     "fact": "London England and Preston England temples (first 1958). Outside the Americas."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
      "gem": false,
-     "fact": "In 1851 Lorenzo Snow visited Switzerland and dedicated the land in Geneva."
+     "fact": "Tokyo Japan and Fukuoka Japan temples (first 1980). Outside the Americas."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1851-52 Apostle Parley P. Pratt and his wife Phoebe served a five-month mission in Chile."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In 1850 John Taylor dedicated France for the preaching of the gospel on a beach north of Boulogne-sur-Mer."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In 1850 Lorenzo Snow and companions dedicated Italy for the preaching of the gospel at Torre Pellice."
+     "fact": "Sydney Australia and Adelaide Australia temples (first 1984). Outside the Americas."
     },
     {
      "code": "DEU",
      "name": "Germany",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1851 Elder John Taylor joined George P. Dykes preaching in Hamburg."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Freiberg Germany and Frankfurt Germany temples (first 1985). Outside the Americas."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "NZL",
+     "name": "New Zealand",
      "commonness": 2,
+     "gem": false,
+     "fact": "Hamilton New Zealand and Auckland New Zealand temples (first 1958). Outside the Americas."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 1,
      "gem": true,
-     "fact": "In 1857 Elder Ezra T. Benson, with mission president Carl Widerborg and John M. Kay, dedicated Sweden in Stockholm."
+     "fact": "Johannesburg South Africa and Durban South Africa temples (first 1985). Outside the Americas."
     }
    ]
   },
   {
    "id": "bible-wildernesses",
    "bank": "bible",
-   "display_text": "Pin a country that holds a wilderness the Bible names, the wilderness of Sinai aside.",
-   "text_original": "A present-day country that holds a wilderness the Bible names, Sinai aside",
+   "display_text": "Pin a present-day country touched by Jerusalem's fall to Babylon.",
+   "text_original": "Pin a present-day country touched by Jerusalem's fall to Babylon.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old and New Testament",
-   "citation": "Genesis 16:7; 21:14; Exodus 13:20; Deuteronomy 2:8, 26; 1 Samuel 23:14; 24:1; 1 Kings 19:15; 2 Kings 3:8; 2 Chronicles 20:20; Matthew 3:1",
+   "topic": "scripture geography",
+   "era": "About 587 BC",
+   "citation": "2 Kings 25; Jeremiah 40",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/24?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=eng",
+    "https://en.wikipedia.org/wiki/Riblah"
    ],
-   "difficulty": 2,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Wilderness in the Bible is any dry grazing land, and it has many names. Hagar fled toward Shur on the Egyptian border and later wandered near Beersheba, David hid from Saul at Ziph and Engedi, and John preached in the wilderness of Judaea (Matthew 3:1). Israel marched through the wilderness of Moab, and Elijah was sent to the wilderness of Damascus (1 Kings 19:15).",
+   "difficulty": 3,
+   "note": null,
+   "summary": "Babylon besieged and burned Jerusalem, and King Zedekiah was taken to Riblah, then to Babylon. Jews who stayed fled to Moab, Ammon, Edom and Egypt. Lehi had left Jerusalem not long before.",
    "stamp": null,
    "gems": [
     "SYR"
@@ -319,39 +278,46 @@
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 5,
      "gem": false,
-     "fact": "Hagar fled toward the wilderness of Shur, and Israel camped at the edge of the wilderness of Etham (Genesis 16:7; Exodus 13:20)."
+     "fact": "Babylon stood here, and the captives were taken to it."
     },
     {
      "code": "ISR",
      "name": "Israel",
-     "commonness": 5,
+     "commonness": 4,
      "gem": false,
-     "fact": "Hagar wandered in the wilderness of Beersheba, and David hid in the wildernesses of Ziph and Engedi (Genesis 21:14; 1 Samuel 23:14; 24:1)."
+     "fact": "The fall and burning of Jerusalem is part of this land."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The remaining people fled to Egypt for fear of the Chaldeans."
     },
     {
      "code": "PSE",
      "name": "Palestine",
-     "commonness": 4,
+     "commonness": 3,
      "gem": false,
-     "fact": "John the Baptist preached in the wilderness of Judaea, and Jehoshaphat marched into the wilderness of Tekoa (Matthew 3:1; 2 Chronicles 20:20)."
+     "fact": "Jerusalem, Mizpah and Jericho lie partly in the West Bank."
     },
     {
      "code": "JOR",
      "name": "Jordan",
-     "commonness": 3,
+     "commonness": 2,
      "gem": false,
-     "fact": "Israel passed through the wilderness of Moab and sent messengers from Kedemoth (Deuteronomy 2:8, 26)."
+     "fact": "Jews scattered to Moab and Ammon, in Jordan today."
     },
     {
      "code": "SYR",
      "name": "Syria",
      "commonness": 1,
      "gem": true,
-     "fact": "The Lord sent Elijah to the wilderness of Damascus to anoint Hazael (1 Kings 19:15)."
+     "fact": "Riblah, where Zedekiah was judged, lies on the Syrian side of the border."
     }
    ]
   }

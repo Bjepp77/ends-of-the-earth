@@ -2,431 +2,450 @@
  "day": 36,
  "prompts": [
   {
-   "id": "global-africa-two-plus-missions-2025",
-   "bank": "global",
-   "display_text": "Pin an African country with two or more missions of the Church (end of 2025).",
-   "text_original": "An African country with two or more missions of the Church at the end of 2025 (latest figures as of October 2026).",
+   "id": "pioneer-wwi-missionaries-withdrawn",
+   "bank": "pioneer",
+   "display_text": "Pin a Tropic of Capricorn country whose official language has a Book of Mormon.",
+   "text_original": "Pin a Tropic of Capricorn country whose official language has a Book of Mormon.",
    "accepts": "country",
-   "topic": "missions",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (31 Dec 2025)",
+   "topic": "scripture translation",
+   "era": "1830 to 2024",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/south-africa?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cote-divoire?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/sierra-leone?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/kenya?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/mozambique?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/madagascar?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "At the end of 2025 ten African countries had two or more missions. Nigeria led with 11, followed by the Democratic Republic of the Congo (7), Ghana (6), South Africa and Ivory Coast (4 each), and Sierra Leone, Zimbabwe, Kenya, Mozambique and Madagascar (2 each). Every other African country had one mission or none.",
+   "difficulty": 2,
+   "note": "Languages: English, Spanish, Portuguese, Afrikaans, Tswana, Malagasy, Guarani and others.",
+   "summary": "The Tropic of Capricorn crosses ten countries: Brazil, Paraguay, Argentina, Chile, Australia, Namibia, Botswana, South Africa, Mozambique and Madagascar. Each has an official language with a Book of Mormon.",
    "stamp": null,
    "gems": [
+    "BWA",
     "MDG"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 5,
      "gem": false,
-     "fact": "6 missions, 122,978 members."
+     "fact": "English (1830) is official here."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "11 missions, 274,043 members."
+     "fact": "Portuguese (1939) is official here."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "7 missions, 159,771 members."
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
      "code": "ZAF",
      "name": "South Africa",
      "commonness": 4,
      "gem": false,
-     "fact": "4 missions."
-    },
-    {
-     "code": "CIV",
-     "name": "Ivory Coast",
-     "commonness": 3,
-     "gem": false,
-     "fact": "4 missions."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2 missions, 24,547 members."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2 missions, 52,430 members."
+     "fact": "English (1830) and Afrikaans (1972) are official here, among others."
     },
     {
      "code": "MOZ",
      "name": "Mozambique",
      "commonness": 2,
      "gem": false,
-     "fact": "2 missions, 39,282 members."
+     "fact": "Portuguese (1939) is official here."
     },
     {
-     "code": "SLE",
-     "name": "Sierra Leone",
+     "code": "NAM",
+     "name": "Namibia",
      "commonness": 2,
      "gem": false,
-     "fact": "2 missions, 41,775 members."
+     "fact": "English (1830) and Afrikaans (1972) are official here."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) and Guarani (selections 1982) are official here."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English (1830) and Tswana (2003) are official here."
     },
     {
      "code": "MDG",
      "name": "Madagascar",
      "commonness": 1,
      "gem": true,
-     "fact": "2 missions, 20,395 members."
+     "fact": "French (1852) and Malagasy (selections 1986) are official here."
     }
    ]
   },
   {
    "id": "scripture-missionary-translators",
    "bank": "scripture",
-   "display_text": "Pin a country whose Church chronology records a foreign missionary leading or overseeing its first Book of Mormon translation.",
-   "text_original": "Several early Book of Mormon translations were led by missionaries from abroad who learned the language. Pin a country whose Church chronology records a foreign missionary or mission president leading or overseeing its first Book of Mormon translation.",
-   "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1851-1991",
-   "citation": "Global Histories chronologies: Japan, Hawaii, Mexico, Germany, Hungary",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/japan/jp-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mexico/mx-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Many of the earliest translations were missionary projects. Alma O. Taylor spent five years on the Japanese Book of Mormon (1904-09), George Q. Cannon learned Hawaiian well enough to translate it with Jonathan Napela, Daniel W. Jones began the Spanish work in 1874, and John Taylor directed the German translation in Hamburg.",
-   "stamp": null,
-   "gems": [
-    "HUN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Alma O. Taylor oversaw the first Japanese translation, 1904-1909."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 4,
-     "gem": false,
-     "fact": "George Q. Cannon translated into Hawaiian with Jonathan Napela, finishing in 1854."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Under John Taylor's direction, George P. Dykes and George Viett began the German translation in 1851."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Brigham Young asked Daniel W. Jones and Henry Brizzee to translate portions into Spanish in 1874-75."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Arthur Gaeth, Czechoslovak Mission president, revived the Hungarian translation with a local member in 1931."
-    }
-   ]
-  },
-  {
-   "id": "pioneer-wwi-missionaries-withdrawn",
-   "bank": "pioneer",
-   "display_text": "Pin a European country other than the UK whose Church missionaries left when World War I began in 1914.",
-   "text_original": "When World War I broke out in 1914, Church leaders released the missionaries serving in continental Europe but left those in Great Britain in place. Pin a European country whose Church Global Histories chronology records its missionaries leaving or being evacuated when the war began.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1910s",
-   "citation": "Saints vol. 3 ch. 11; Global Histories chronologies",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/austria/at-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/romania/ro-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Great Britain does not count: its missionaries stayed. Norway does not either: its chronology records only that fewer were sent.",
-   "summary": "At the start of World War I, the First Presidency told European leaders to release German and French missionaries, and mission president Hyrum M. Smith then pulled missionaries out of the rest of continental Europe. Missionaries in Great Britain stayed. Local Saints across the continent led branches and preached on their own until the war ended.",
-   "stamp": null,
-   "gems": [
-    "ISL",
-    "ROU"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 5,
-     "gem": false,
-     "fact": "All North American missionaries left Germany during World War I; local members were called to preach (GH Germany, 1914-1919)."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 5,
-     "gem": false,
-     "fact": "All missionaries left; the French Mission was absorbed, August 1914."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Full-time missionaries were evacuated from Belgium during the war (GH Belgium, 1914-18)."
-    },
-    {
-     "code": "AUT",
-     "name": "Austria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "All missionaries evacuated, August 1914."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Mission president told to release all missionaries, August 30, 1914."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Missionaries not native to Denmark sent home, October 1914."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Missionaries serving in the Netherlands were reassigned to safer missions (GH Netherlands, 1914-19)."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Missionaries from the United States left Sweden in October 1914; local Saints took over the branches."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 2,
-     "gem": false,
-     "fact": "All missionaries evacuated, August 10, 1914."
-    },
-    {
-     "code": "ISL",
-     "name": "Iceland",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Missionary work discontinued in 1914."
-    },
-    {
-     "code": "ROU",
-     "name": "Romania",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Last missionary in Brasso (Brasov) left after the war began."
-    }
-   ]
-  },
-  {
-   "id": "temples-spanish-first-2001-on",
-   "bank": "temples",
-   "display_text": "Pin a Spanish-speaking country whose first temple was dedicated in 2001 or later (as of October 2026).",
-   "text_original": "A Spanish-speaking country whose first temple was dedicated in 2001 or later (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2001-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
-   "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Six Spanish-speaking countries received their first temple after 2000: Uruguay (2001), Paraguay (2002), Panama (2008), El Salvador (2011), Honduras (2013) and Nicaragua, whose Managua temple was dedicated in October 2026. Every other Spanish-speaking country with a temple had one by 2000.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "NIC"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tegucigalpa Honduras Temple dedicated 2013."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 4,
-     "gem": false,
-     "fact": "San Salvador El Salvador Temple dedicated 2011."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Panama City Panama Temple dedicated 2008."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Asunción Paraguay Temple dedicated 2002."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Montevideo Uruguay Temple dedicated 2001."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Managua Nicaragua Temple dedicated October 2026."
-    }
-   ]
-  },
-  {
-   "id": "sites-labor-missionaries",
-   "bank": "sites",
-   "display_text": "Pin a country or territory where Church labor missionaries built chapels, schools or a temple in the 1950s or 1960s.",
-   "text_original": "In the 1950s and 1960s the Church called young men as labor or building missionaries, trained in construction, to raise chapels, schools and even a temple abroad. Pin a country or territory where labor missionaries built Church buildings in that era.",
+   "display_text": "Pin a Southern Hemisphere country or territory whose first temple came before 1990.",
+   "text_original": "Pin a Southern Hemisphere country or territory whose first temple came before 1990.",
    "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "1950s-1960s",
-   "citation": "Global Histories chronologies: New Zealand, Australia, Scotland, Northern Ireland, Uruguay, Austria, Cook Islands, Peru; Samoa overview",
+   "topic": "temples",
+   "era": "Before 1990, Southern Hemisphere",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/scotland/xs-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/northern-ireland/xi-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uruguay/uy-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/austria/at-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cook-islands/ck-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/peru/pe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-overview?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "The building missionary program of the 1950s and 1960s sent young men trained in construction to raise Church buildings. In New Zealand they built the Hamilton temple and Church College; in Australia they built 19 chapels; others worked in Britain, Uruguay, Austria, Peru, Samoa and the Cook Islands.",
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Brazil counts: nearly all of it lies south of the Equator.",
+   "summary": "Ten places south of the Equator had a first temple before 1990, from New Zealand in 1958 to Argentina in 1986.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "COK"
+    "PYF"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Labor missionaries built much of the Hamilton temple and the Church College of New Zealand, dedicated in 1958."
+     "fact": "Sao Paulo Brazil Temple, dedicated Oct 1978."
     },
     {
      "code": "AUS",
      "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "From 1956 labor missionaries were trained in construction and built 19 chapels across the country."
+     "fact": "Sydney Australia Temple, dedicated Sep 1984."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "In the 1960s labor missionaries and members built meetinghouses across Scotland, Northern Ireland and the rest of Great Britain."
+     "fact": "Buenos Aires Argentina Temple, dedicated Jan 1986."
     },
     {
-     "code": "AUT",
-     "name": "Austria",
-     "commonness": 2,
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
      "gem": false,
-     "fact": "Graz Branch members and labor missionaries built the Graz chapel from 1963 to 1965."
+     "fact": "Santiago Chile Temple, dedicated Sep 1983."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hamilton New Zealand Temple, dedicated Apr 1958."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple, dedicated Aug 1985."
     },
     {
      "code": "PER",
      "name": "Peru",
      "commonness": 2,
      "gem": false,
-     "fact": "On June 24, 1962, two members were called as building-construction missionaries under the building program begun in 1961."
+     "fact": "Lima Peru Temple, dedicated Jan 1986."
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
+     "code": "TON",
+     "name": "Tonga",
      "commonness": 2,
      "gem": false,
-     "fact": "In 1961 the Church built the Carrasco block in Montevideo to house building missionaries."
+     "fact": "Nuku'alofa Tonga Temple, dedicated Aug 1983."
     },
     {
      "code": "WSM",
      "name": "Samoa",
      "commonness": 2,
      "gem": false,
-     "fact": "After World War II many Samoans served as labor missionaries, and Samoan labor missionaries built the first Cook Islands chapels."
+     "fact": "Apia Samoa Temple, dedicated Aug 1983."
     },
     {
-     "code": "COK",
-     "name": "Cook Islands",
+     "code": "PYF",
+     "name": "French Polynesia",
      "commonness": 1,
      "gem": true,
-     "fact": "Samoan labor missionaries built the first purpose-built meetinghouses at Avarua and Aitutaki, dedicated 1955 and 1958."
+     "fact": "Papeete Tahiti Temple, dedicated Oct 1983."
+    }
+   ]
+  },
+  {
+   "id": "global-africa-two-plus-missions-2025",
+   "bank": "global",
+   "display_text": "Pin an African country where the first mission was headquartered before 2000.",
+   "text_original": "Pin an African country where the first mission was headquartered before 2000.",
+   "accepts": "country",
+   "topic": "missionary work",
+   "era": "before 2000",
+   "citation": "Wikipedia list of missions; Church chronologies",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/nigeria/ng-chronology",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Ivory_Coast"
+   ],
+   "difficulty": 3,
+   "note": "First mission with headquarters in the country; Nigeria 1980 or 1983, Ivory Coast 1992 or 1993.",
+   "summary": "South Africa had the Church's first African mission in 1853. Not until 1980 did another African country host a mission headquarters, and by 1998 ten countries had done so.",
+   "stamp": null,
+   "gems": [
+    "CIV"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 5,
+     "gem": false,
+     "fact": "South African Mission, 1853."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Africa West Mission, 1980 or 1983."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Ghana Accra Mission, 1985."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Kenya Nairobi Mission, 1991."
+    },
+    {
+     "code": "COD",
+     "name": "DR Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Zaire Kinshasa Mission, 1987."
+    },
+    {
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Liberia Monrovia Mission, 1988."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Madagascar Antananarivo Mission, 1998."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Zimbabwe Harare Mission, 1987."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Abidjan mission, 1992 or 1993."
+    }
+   ]
+  },
+  {
+   "id": "temples-spanish-first-2001-on",
+   "bank": "temples",
+   "display_text": "Pin a Latin American country with more than 200,000 Church members.",
+   "text_original": "Pin a Latin American country with more than 200,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/mexico?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/chile?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Nine Latin American countries pass 200,000 members. 9 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "COL"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "1,573,360 members at year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "1,572,287 members at year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "668,000 members at year-end 2025."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
+     "gem": false,
+     "fact": "624,203 members at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 2,
+     "gem": false,
+     "fact": "506,000 members at year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "236,000 members at year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 2,
+     "gem": false,
+     "fact": "297,143 members at year-end 2025."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "223,090 members at year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "sites-labor-missionaries",
+   "bank": "sites",
+   "display_text": "Pin a present-day country holding a people the prophet Amos spoke about.",
+   "text_original": "Pin a present-day country holding a people the prophet Amos spoke about.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Prophets",
+   "citation": "Amos 1-2, 6, 9",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/1?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/9?lang=eng",
+    "https://en.wikipedia.org/wiki/Caphtor"
+   ],
+   "difficulty": 3,
+   "note": "Cush scores along the Nile south of Egypt.",
+   "summary": "Amos opens by judging the neighbors of Israel: Damascus, Gaza, Tyre, Edom, Ammon and Moab. At the close he reminds Israel of Egypt, the Ethiopians and Caphtor. Eight present-day countries hold these peoples.",
+   "stamp": null,
+   "gems": [
+    "LBN"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Philistine cities Ashdod and Ashkelon, and Judah and Israel, are addressed (Amos 1-2)."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Amos recalls bringing Israel up from Egypt (Amos 9:7)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Edom, Ammon and Moab are judged (Amos 1:11-2:3)."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Gaza heads Amos's list of judged cities (Amos 1:6-7)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Damascus and Hamath are condemned (Amos 1:3-5, 6:2)."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 2,
+     "gem": false,
+     "fact": "God brought the Philistines from Caphtor, usually placed at Crete (Amos 9:7)."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Amos asks if Israel is not like the Ethiopians, meaning Cush (Amos 9:7)."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Tyre is judged for selling captives to Edom (Amos 1:9-10)."
     }
    ]
   }

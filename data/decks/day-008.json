@@ -4,425 +4,577 @@
   {
    "id": "history-temples-dedicated-2025",
    "bank": "history2",
-   "display_text": "Pin a country where a new temple was dedicated in 2025 (not rededications).",
-   "text_original": "A country where a temple was dedicated in 2025 (not counting rededications).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2025",
-   "citation": "Church temple list (original dedication dates), 26 Oct 2026",
+   "display_text": "Pin a country or territory in Oceania with more than 20,000 Church members.",
+   "text_original": "Pin a country or territory in Oceania with more than 20,000 Church members.",
+   "accepts": "country_or_territory",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/tonga?lang=eng"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Temples dedicated in 2025 reached Africa, the Pacific and the Americas. Abidjan and Nairobi were the first temples in Côte d'Ivoire and Kenya, and Auckland New Zealand, Antofagasta Chile and Bahía Blanca Argentina were also dedicated. Four new temples were dedicated in the United States, including Elko Nevada and Farmington New Mexico.",
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Oceania's Church includes large Polynesian populations. 8 places fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CIV",
-    "KEN"
+    "KIR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 5,
      "gem": false,
-     "fact": "Elko Nevada, Farmington New Mexico, Grand Junction Colorado and 1 more dedicated in 2025."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Bahía Blanca Argentina dedicated in 2025."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Antofagasta Chile dedicated in 2025."
+     "fact": "165,272 members at year-end 2025."
     },
     {
      "code": "NZL",
      "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "121,000 members at year-end 2025."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 4,
+     "gem": false,
+     "fact": "70,000 members at year-end 2025."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "91,000 members at year-end 2025."
+    },
+    {
+     "code": "PNG",
+     "name": "Papua New Guinea",
      "commonness": 3,
      "gem": false,
-     "fact": "Auckland New Zealand dedicated in 2025."
+     "fact": "47,000 members at year-end 2025."
     },
     {
-     "code": "CIV",
-     "name": "Côte d'Ivoire",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Abidjan Ivory Coast dedicated in 2025."
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "30,350 members at year-end 2025."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "24,847 members at year-end 2025."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
      "commonness": 1,
      "gem": true,
-     "fact": "Nairobi Kenya dedicated in 2025."
+     "fact": "23,585 members at year-end 2025."
     }
    ]
   },
   {
    "id": "temples-first-2010-on",
    "bank": "draft",
-   "display_text": "Pin a country or territory whose first temple was dedicated in 2010 or later.",
-   "text_original": "Pin a country or territory whose first temple was dedicated in 2010 or later.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "2010-2026",
-   "citation": "temple list, 26 Oct 2026",
+   "display_text": "Pin a country the Arctic Circle crosses that has a Church stake.",
+   "text_original": "Pin a country the Arctic Circle crosses that has a Church stake.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Arctic_Circle",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Since 2010 temples have reached many new nations. Kyiv, Ukraine (2010) was the first in the former Soviet Union, and later came Paris (2017), Rome (2019), Kinshasa (2019) and Bangkok (2023). In 2026 Zimbabwe, Cambodia and Nicaragua each got their first temple.",
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Greenland is not scored.",
+   "summary": "Think of Norway, Sweden, Finland and Russia, then Alaska and northern Canada. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CPV",
-    "GUM",
-    "KHM",
-    "NIC"
+    "CAN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Arctic Circle crosses it: 2 stakes, 4,547 members."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
      "commonness": 4,
      "gem": false,
-     "fact": "Paris, 2017."
+     "fact": "Arctic Circle crosses it: 2 stakes, 18,306 members."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 4,
      "gem": false,
-     "fact": "Rome, 2019."
+     "fact": "Arctic Circle crosses it: 4 stakes, 9,569 members."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 3,
      "gem": false,
-     "fact": "Kinshasa, 2019."
+     "fact": "Arctic Circle crosses it: 3 stakes, 5,024 members."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 3,
      "gem": false,
-     "fact": "Kyiv, 2010, the first in the former Soviet Union."
+     "fact": "Alaska lies north of the Arctic Circle. 1742 stakes, 6,930,000 members."
     },
     {
-     "code": "CIV",
-     "name": "Cote d'Ivoire",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Abidjan, 2025."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tegucigalpa, 2013."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Port-au-Prince, 2019."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Nairobi, 2025."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Juan, 2023."
-    },
-    {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lisbon, 2019."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Salvador, 2011."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Bangkok, 2023."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Harare, 2026."
-    },
-    {
-     "code": "CPV",
-     "name": "Cape Verde",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 1,
      "gem": true,
-     "fact": "Praia, 2022."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Yigo, 2022."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Phnom Penh, 2026."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Managua, 2026."
+     "fact": "Arctic Circle crosses it: 56 stakes, 212,000 members."
     }
    ]
   },
   {
    "id": "saints-v4-23-first-stakes-kimball",
    "bank": "draft",
-   "display_text": "Pin a country or territory that Saints names as getting its first stake under Spencer W. Kimball (1973-1985).",
-   "text_original": "Saints vol. 4 ch. 23: these places got their first stakes during Spencer W. Kimball's presidency (1973-1985). Pin one.",
+   "display_text": "Pin a French-speaking country or territory whose first temple came after 1950.",
+   "text_original": "Pin a French-speaking country or territory whose first temple came after 1950.",
    "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "1973-1985",
-   "citation": "Saints vol. 4 ch. 23",
+   "topic": "temples",
+   "era": "After 1950, French-speaking",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/23-every-effort?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Spencer W. Kimball was President of the Church from 1973 to 1985. During those years Bolivia, Colombia, Nicaragua, Paraguay, Puerto Rico and Venezuela each had its first stake organized.",
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. French is an official language.",
+   "summary": "Six places where French is an official language had a first temple after 1950. Canada is French-speaking too but its Cardston Temple is from 1923.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "NIC",
-    "PRI"
+    "CIV"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "FRA",
+     "name": "France",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Paris France Temple, dedicated May 2017."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bern Switzerland Temple, dedicated Sep 1955."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "First stake organized in the Kimball years."
+     "fact": "Kinshasa Democratic Republic of the Congo Temple, dedicated Apr 2019."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
+     "code": "PYF",
+     "name": "French Polynesia",
      "commonness": 3,
      "gem": false,
-     "fact": "First stake organized in the Kimball years."
+     "fact": "Papeete Tahiti Temple, dedicated Oct 1983."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 2,
      "gem": false,
-     "fact": "First stake organized in the Kimball years."
+     "fact": "Port-au-Prince Haiti Temple, dedicated Sep 2019."
     },
     {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "First stake organized in the Kimball years."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 1,
      "gem": true,
-     "fact": "First stake organized in the Kimball years."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
-     "commonness": 1,
-     "gem": true,
-     "fact": "A US territory; first stake organized in the Kimball years."
+     "fact": "Abidjan Ivory Coast Temple, dedicated May 2025."
     }
    ]
   },
   {
    "id": "saints-v4-19-kennedy-recognition",
    "bank": "draft",
-   "display_text": "Pin a country where, Saints says, David Kennedy won or sought official recognition for the Church in the late 1970s.",
-   "text_original": "Saints vol. 4 ch. 19 (late 1970s): David Kennedy had won official recognition for the Church, or was seeking it, in these countries. Pin one.",
-   "accepts": "country",
-   "topic": "church diplomacy",
-   "era": "about 1978",
-   "citation": "Saints vol. 4 ch. 19",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "In the late 1970s David Kennedy worked to win official government recognition for the Church in other countries. He had already gained it in Portugal and in Poland, which was unusual for a communist state at the time. He was still seeking it in India, Sri Lanka, Pakistan, Hungary, Romania and Greece.",
-   "stamp": null,
-   "gems": [
-    "LKA",
-    "PAK",
-    "ROU"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Recognition already won."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Recognition being sought."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Recognition being sought."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Recognition being sought."
-    },
-    {
-     "code": "POL",
-     "name": "Poland",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Recognition already won, unusual for a communist state then."
-    },
-    {
-     "code": "LKA",
-     "name": "Sri Lanka",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Recognition being sought."
-    },
-    {
-     "code": "PAK",
-     "name": "Pakistan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Recognition being sought."
-    },
-    {
-     "code": "ROU",
-     "name": "Romania",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Recognition being sought."
-    }
-   ]
-  },
-  {
-   "id": "saints-v3-11-oceania-1915",
-   "bank": "history2",
-   "display_text": "Pin a country or territory that Saints names in the Church's growth across Oceania about 1915.",
-   "text_original": "Saints vol. 3 ch. 11 (about 1915): the Church was expanding in Oceania. Pin a country or territory it names: strong branches, a reopened mission, or a mission press.",
+   "display_text": "Pin a country or territory with an official Austronesian language that has a Book of Mormon.",
+   "text_original": "Pin a country or territory with an official Austronesian language that has a Book of Mormon.",
    "accepts": "country_or_territory",
-   "topic": "missionary work",
-   "era": "1915",
-   "citation": "Saints vol. 3 ch. 11",
+   "topic": "scripture translation",
+   "era": "all eras",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "Around 1915, while Europe was at war, the Church was growing in the Pacific. Saints in New Zealand, Australia and Samoa met in strong branches with Relief Societies, Sunday Schools and choirs, and the Maori Agricultural College had opened in Hastings, New Zealand, in 1913. The Church was taking root again in Tonga, and the Tahiti Mission printed a Church periodical in Tahitian on its own press.",
+   "note": "Hawaiian is official in Hawaii, which counts for the United States. Micronesia is not scored.",
+   "summary": "Austronesian languages stretch from Madagascar to Hawaii and the Pacific. The Church has the Book of Mormon in Maori, Samoan, Tongan, Fijian, Indonesian, Malay, Tagalog, Malagasy, Marshallese, Palauan, Chamorro, Kiribati, Niuean, Rarotongan and Hawaiian, so 19 countries and territories score.",
    "stamp": null,
    "gems": [
-    "PYF"
+    "BRN",
+    "MDG"
    ],
    "gem_forced": false,
    "answers": [
     {
      "code": "NZL",
      "name": "New Zealand",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "Strong branches; the Maori Agricultural College opened in Hastings in 1913."
+     "fact": "Maori (1889) is official here."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 3,
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
      "gem": false,
-     "fact": "Named as having strong branches."
+     "fact": "Tagalog (Filipino) (selections 1987) is official here."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Fijian (1980) is official here."
+    },
+    {
+     "code": "IDN",
+     "name": "Indonesia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Indonesian (1977) is official here."
     },
     {
      "code": "TON",
      "name": "Tonga",
-     "commonness": 2,
+     "commonness": 4,
      "gem": false,
-     "fact": "Taking root again after more than ten years closed to missionaries."
+     "fact": "Tongan (1946) is official here."
+    },
+    {
+     "code": "MYS",
+     "name": "Malaysia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Malay (2013) is official here."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Malay (2013) is a national language here."
     },
     {
      "code": "USA",
-     "name": "United States",
-     "commonness": 2,
+     "name": "United States of America",
+     "commonness": 3,
      "gem": false,
-     "fact": "Hawaii: the Saints there and the Church school at Laie."
+     "fact": "Hawaiian (1855) is official in Hawaii."
     },
     {
      "code": "WSM",
      "name": "Samoa",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "Named as having strong branches (Samoa)."
+     "fact": "Samoan (1903) is official here."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "ASM",
+     "name": "American Samoa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Samoan (1903) is official here."
+    },
+    {
+     "code": "COK",
+     "name": "Cook Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Rarotongan (Cook Islands Maori) (1965) is official here."
+    },
+    {
+     "code": "GUM",
+     "name": "Guam",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Chamorro (selections 1989) is official here."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kiribati (Gilbertese) (selections 1988) is official here."
+    },
+    {
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Marshallese (selections 1984) is official here."
+    },
+    {
+     "code": "MNP",
+     "name": "Northern Mariana Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Chamorro (selections 1989) is official here."
+    },
+    {
+     "code": "NIU",
+     "name": "Niue",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Niuean (selections 1981) is official here."
+    },
+    {
+     "code": "PLW",
+     "name": "Palau",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Palauan (selections 1988) is official here."
+    },
+    {
+     "code": "BRN",
+     "name": "Brunei",
      "commonness": 1,
      "gem": true,
-     "fact": "The Tahiti Mission ran its own printing press."
+     "fact": "Malay (2013) is official here."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Malagasy (selections 1986) is official here."
+    }
+   ]
+  },
+  {
+   "id": "saints-v3-11-oceania-1915",
+   "bank": "history2",
+   "display_text": "Pin a present-day country or territory on the sea Paul crossed to reach Rome.",
+   "text_original": "Pin a present-day country or territory on the sea Paul crossed to reach Rome.",
+   "accepts": "country_or_territory",
+   "topic": "Bible",
+   "era": "Paul's voyage to Rome",
+   "citation": "Acts 27 to 28",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": "Gibraltar and the two British base areas on Cyprus count as territories. Northern Cyprus is not a game answer.",
+   "summary": "Paul crossed the Mediterranean as a prisoner. Today 22 countries and 3 territories have a coast on that sea, from Spain around to Morocco.",
+   "stamp": null,
+   "gems": [
+    "BIH",
+    "ESB",
+    "GIB",
+    "MCO",
+    "MNE",
+    "SVN",
+    "WSB"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Paul landed at Puteoli on its Mediterranean coast."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Nile delta coast runs from Alexandria to Gaza."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Its Mediterranean coast runs from Gibraltar to France."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paul sailed past Crete and the Greek coast."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paul's ship passed its southern coast."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Paul's ship sailed under the island."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Riviera and Marseille lie on its coast."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Paul boarded ship at Caesarea."
+    },
+    {
+     "code": "MLT",
+     "name": "Malta",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Paul was wrecked on Melita."
+    },
+    {
+     "code": "ALB",
+     "name": "Albania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "It has Adriatic and Ionian coast."
+    },
+    {
+     "code": "DZA",
+     "name": "Algeria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Algiers lies on its coast."
+    },
+    {
+     "code": "HRV",
+     "name": "Croatia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Its Adriatic coast is part of the Mediterranean."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Paul's ship touched at Sidon."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Cyrene and Tripoli lie on its coast."
+    },
+    {
+     "code": "MAR",
+     "name": "Morocco",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Its northern coast faces the Mediterranean."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Gaza has a Mediterranean coast."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Latakia lies on its coast."
+    },
+    {
+     "code": "TUN",
+     "name": "Tunisia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tunis and Carthage lie on its coast."
+    },
+    {
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
+     "commonness": 1,
+     "gem": true,
+     "fact": "It has a small coast at Neum."
+    },
+    {
+     "code": "ESB",
+     "name": "Dhekelia Cantonment",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Dhekelia base area sits on Cyprus's southeastern coast."
+    },
+    {
+     "code": "GIB",
+     "name": "Gibraltar",
+     "commonness": 1,
+     "gem": true,
+     "fact": "This British territory guards the Strait of Gibraltar."
+    },
+    {
+     "code": "MCO",
+     "name": "Monaco",
+     "commonness": 1,
+     "gem": true,
+     "fact": "This city-state sits on the Riviera."
+    },
+    {
+     "code": "MNE",
+     "name": "Montenegro",
+     "commonness": 1,
+     "gem": true,
+     "fact": "It has coast at Kotor and Bar."
+    },
+    {
+     "code": "SVN",
+     "name": "Slovenia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "It has a short coast near Koper."
+    },
+    {
+     "code": "WSB",
+     "name": "Akrotiri Sovereign Base Area",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Akrotiri base area sits on Cyprus's southern coast."
     }
    ]
   }

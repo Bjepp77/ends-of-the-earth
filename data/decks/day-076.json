@@ -29,304 +29,420 @@
    "answers": []
   },
   {
-   "id": "hc-africa-legal-recognition-1982-2003",
-   "bank": "sites-history",
-   "display_text": "Pin an African country whose government officially recognized or registered the Church between 1982 and 2003.",
-   "text_original": "An African country that granted the Church official legal recognition or registration between 1982 and 2003.",
-   "accepts": "country",
-   "topic": "recognition",
-   "era": "1982-2003",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "id": "tb-southeast-asia",
+   "bank": "sites-temples",
+   "display_text": "Pin a country or territory outside the Americas that got its first stake in the 1970s.",
+   "text_original": "Pin a country or territory outside the Americas that got its first stake in the 1970s.",
+   "accepts": "country_or_territory",
+   "topic": "church growth",
+   "era": "1970s",
+   "citation": "Church News first stakes list (2010); Church growth blog first-stake list (2011); Wikipedia country articles",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nigeria/ng-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/liberia/lr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/namibia/na-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/kenya/ke-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/republic-of-the-congo/cg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uganda/ug-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/zambia/zm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/benin/bj-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/angola/ao-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cameroon/cm-chronology?lang=eng"
+    "https://www.thechurchnews.com/2010/2/11/23228851/first-stakes/",
+    "https://ldschurchgrowth.blogspot.com/2011/06/list-of-countries-with-lds-stakes-and.html",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Norway",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Japan"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Legal recognition unlocked missionaries and meetinghouses across Africa: Nigeria in 1982, Liberia in 1987, newly independent Namibia in 1990, Uganda and the Republic of the Congo in 1991, Zambia and Angola in 1992, Cameroon in 1993 and Benin in 2003.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Stakes as of 26 Oct 2026. First stake means the first one organized in that country or territory.",
+   "summary": "Between Tokyo in March 1970 and Helsinki in 1977, the Church organized a first stake in a dozen more places beyond the Americas, across Asia, Europe, Africa and Tahiti.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AGO",
-    "BEN",
-    "CMR",
-    "COG",
-    "NAM",
-    "ZMB"
+    "NOR",
+    "PYF"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Tokyo Stake, 15 Mar 1970."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "On August 5, 1982, the Nigerian government officially recognized the Church in Lagos."
+     "fact": "Paris Stake, 16 Nov 1975."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Seoul Stake, 8 Mar 1973."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Stake, 20 May 1973."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Transvaal Stake, Mar 1970, the first stake in Africa."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "Kenya had not legally recognized the Church in 1985, so members met privately; recognition came in 1991 and Elder Faust dedicated the land that year."
+     "fact": "Copenhagen Stake, 16 Jun 1974."
     },
     {
-     "code": "LBR",
-     "name": "Liberia",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 3,
      "gem": false,
-     "fact": "On May 12, 1987, the Church was officially recognized in Liberia."
+     "fact": "Stockholm Stake, 20 Apr 1975."
     },
     {
-     "code": "UGA",
-     "name": "Uganda",
+     "code": "TWN",
+     "name": "Taiwan",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1991 the Church was officially registered in Kampala and Jinja; on June 16, 1992, it received nationwide recognition."
+     "fact": "Taipei Taiwan Stake, 22 Apr 1976."
     },
     {
-     "code": "AGO",
-     "name": "Angola",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 2,
-     "gem": true,
-     "fact": "On October 15, 1992, the official gazette Diario da Republica published legal recognition of the Church."
+     "gem": false,
+     "fact": "Brussels Stake, 20 Feb 1977."
     },
     {
-     "code": "BEN",
-     "name": "Benin",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 2,
-     "gem": true,
-     "fact": "On March 7, 2003, the Church received official recognition in Benin."
+     "gem": false,
+     "fact": "Helsinki Stake, 16 Oct 1977."
     },
     {
-     "code": "CMR",
-     "name": "Cameroon",
+     "code": "HKG",
+     "name": "Hong Kong",
      "commonness": 2,
-     "gem": true,
-     "fact": "In 1993 President Paul Biya approved the Church's request for legal recognition, when about 30 people had been baptized."
+     "gem": false,
+     "fact": "Hong Kong Stake, 25 Apr 1976."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 2,
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 1,
      "gem": true,
-     "fact": "On October 15, 1991, the Church was officially recognized by the Congolese government."
+     "fact": "Oslo Norway Stake, 22 May 1977."
     },
     {
-     "code": "NAM",
-     "name": "Namibia",
-     "commonness": 2,
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
      "gem": true,
-     "fact": "On May 11, 1990, the Church was registered by the new Namibian government."
-    },
-    {
-     "code": "ZMB",
-     "name": "Zambia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "On July 27, 1992, the government of Zambia formally recognized the Church."
+     "fact": "Tahiti Stake, Papeete, 14 May 1972."
     }
    ]
   },
   {
-   "id": "tb-southeast-asia",
-   "bank": "sites-temples",
-   "display_text": "Pin a Southeast Asian country with a temple, finished or still planned.",
-   "text_original": "A country in Southeast Asia with a temple at any stage (dedicated, under construction or announced), as of November 2026.",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1984-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology cross-checked with the Church's official temple list, read 3 Nov 2026",
+   "id": "hc-africa-legal-recognition-1982-2003",
+   "bank": "sites-history",
+   "display_text": "Pin a country or territory President Hinckley visited on his 2000 Pacific and Asia trip.",
+   "text_original": "Pin a country or territory President Hinckley visited on his 2000 Pacific and Asia trip.",
+   "accepts": "country_or_territory",
+   "topic": "church leadership",
+   "era": "2000",
+   "citation": "Church News, 1 Jul 2000; Newsroom world travels of Church presidents",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.thechurchnews.com/2000/7/1/23246191/we-have-been-on-a-long-journey-151-but-it-was-a-great-occasion",
+    "https://newsroom.churchofjesuschrist.org/article/world-travels-of-church-presidents"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "The Philippines has the most temples in Southeast Asia by far. Thailand and Cambodia now have dedicated temples, and more are coming in the region.",
+   "difficulty": 3,
+   "note": "June 2000. American Samoa and New Caledonia are territories and count. as of 26 Oct 2026.",
+   "summary": "In June 2000 Gordon B. Hinckley dedicated temples in Fukuoka, Adelaide, Melbourne and Suva on one long trip. He also met members in Thailand, New Caledonia and American Samoa before flying home.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "IDN",
-    "KHM"
+    "NCL"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
      "gem": false,
-     "fact": "Manila Philippines (dedicated 1984) and over a dozen more at every stage."
+     "fact": "He dedicated the Adelaide and Melbourne temples and spoke in Darwin."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He dedicated the Fukuoka Japan Temple on 11 June 2000."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 3,
      "gem": false,
-     "fact": "Singapore (under construction)."
+     "fact": "He dedicated the Suva Fiji Temple on 18 June 2000."
     },
     {
      "code": "THA",
      "name": "Thailand",
      "commonness": 3,
      "gem": false,
-     "fact": "Bangkok Thailand (dedicated 2023)."
+     "fact": "He met 2,600 members in Bangkok."
     },
     {
-     "code": "IDN",
-     "name": "Indonesia",
+     "code": "ASM",
+     "name": "American Samoa",
      "commonness": 2,
-     "gem": true,
-     "fact": "Jakarta Indonesia (announced)."
+     "gem": false,
+     "fact": "On the way home he presided at a meeting in Pago Pago."
     },
     {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
+     "code": "NCL",
+     "name": "New Caledonia",
+     "commonness": 1,
      "gem": true,
-     "fact": "Phnom Penh Cambodia (dedicated 2026)."
+     "fact": "He met about 1,000 members in New Caledonia."
     }
    ]
   },
   {
    "id": "hd-dc-translated-pre-1900",
    "bank": "sites-history",
-   "display_text": "Pin a country whose language had a printed Doctrine and Covenants before 1900 (not the Book of Mormon).",
-   "text_original": "A country where the Doctrine and Covenants was published in a local language before 1900.",
-   "accepts": "country",
-   "topic": "scripture",
-   "era": "1851-1899",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "display_text": "Pin a country or territory where Spanish is official that has a Church stake.",
+   "text_original": "Pin a country or territory where Spanish is official that has a Church stake.",
+   "accepts": "country_or_territory",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/wales/wa-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_Spanish_is_an_official_language",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 3,
-   "note": "Difficulty 3: the Swedish edition was printed in Salt Lake City; Germany and Switzerland share the 1876 German edition.",
-   "summary": "The Book of Mormon was translated early and often, but the Doctrine and Covenants reached only a few languages before 1900: Welsh (1851-52), Danish (1852), German (1876) and Swedish (1888).",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Territories count.",
+   "summary": "Mexico, Central America and South America, plus Spain and the Dominican Republic. This test fits 19 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CHE",
-    "GBR",
-    "SWE"
+    "PRI"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Spanish is official: 231 stakes, 1,572,287 members."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "The Doctrine and Covenants was published in German in April 1876."
+     "fact": "Spanish is official: 81 stakes, 624,203 members."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 4,
      "gem": false,
-     "fact": "The Doctrine and Covenants was published in Danish in February 1852."
+     "fact": "Spanish is official: 118 stakes, 668,000 members."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
-     "gem": true,
-     "fact": "The German Doctrine and Covenants of April 1876 was issued at Bern, headquarters of the Swiss Mission."
+     "gem": false,
+     "fact": "Spanish is official: 80 stakes, 506,000 members."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
-     "gem": true,
-     "fact": "Welsh translations of the Doctrine and Covenants, Book of Mormon and Pearl of Great Price were published at Rhydybont in 1851-52."
+     "gem": false,
+     "fact": "Spanish is official: 33 stakes, 236,000 members."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
+     "gem": false,
+     "fact": "Spanish is official: 32 stakes, 223,090 members."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish is official: 44 stakes, 279,046 members."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish is official: 51 stakes, 297,143 members."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 10 stakes, 58,373 members."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 22 stakes, 156,358 members."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 17 stakes, 72,000 members."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 31 stakes, 197,073 members."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 12 stakes, 107,000 members."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 7 stakes, 64,000 members."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 11 stakes, 106,345 members."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 22 stakes, 132,399 members."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 18 stakes, 112,449 members."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish is official: 33 stakes, 179,389 members."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 1,
      "gem": true,
-     "fact": "The Doctrine and Covenants was published in Swedish in 1888."
+     "fact": "Spanish is official: 5 stakes, 27,000 members."
     }
    ]
   },
   {
    "id": "sites-gathering-settlements-pre-1910",
    "bank": "sites",
-   "display_text": "Pin a country or territory where Latter-day Saints built their own gathering settlement before 1910.",
-   "text_original": "Before 1910 the Saints built their own gathering settlements in several lands, from Utah towns to Pacific villages set apart for members. Pin a country or territory where Latter-day Saints founded a gathering settlement before 1910.",
-   "accepts": "country_or_territory",
-   "topic": "emigration",
-   "era": "1847-1910",
-   "citation": "Global Histories chronologies: Canada, Mexico, French Polynesia, Samoa, American Samoa; Church History Topics: Colonies in Mexico",
+   "display_text": "Pin a country with more than 500,000 Church members.",
+   "text_original": "Pin a country with more than 500,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/united-states/us-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/canada/ca-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mexico/mx-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/american-samoa/as-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=eng"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/mexico?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Gathering was not only to Utah. Saints founded Cardston in Canada in 1887 and colonies in Chihuahua, Mexico from 1885. In the Pacific, members built Tiona in French Polynesia, Mapusaga in American Samoa (1903) and Sauniatu in Samoa (1904) as gathering places.",
-   "stamp": null,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026. Argentina is just above the line.",
+   "summary": "Half a million members is a high bar. 7 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ASM"
+    "ARG"
    ],
    "gem_forced": false,
    "answers": [
     {
      "code": "USA",
-     "name": "United States",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "Salt Lake City and hundreds of Utah settlements, from 1847."
+     "fact": "6,930,000 members at year-end 2025."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "Charles Ora Card founded Cardston, Alberta in 1887."
+     "fact": "1,573,360 members at year-end 2025."
     },
     {
      "code": "MEX",
      "name": "Mexico",
      "commonness": 4,
      "gem": false,
-     "fact": "Colonies in Chihuahua from 1885, including Colonia Juarez."
+     "fact": "1,572,287 members at year-end 2025."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 3,
+     "gem": false,
+     "fact": "905,082 members at year-end 2025."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 2,
      "gem": false,
-     "fact": "Tiona gathering communities on Tubuai and Tahiti in the 1860s-70s."
+     "fact": "624,203 members at year-end 2025."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 2,
      "gem": false,
-     "fact": "Land for the Sauniatu gathering place was cleared in November 1904."
+     "fact": "668,000 members at year-end 2025."
     },
     {
-     "code": "ASM",
-     "name": "American Samoa",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 1,
      "gem": true,
-     "fact": "Mapusaga was dedicated as a gathering place on May 30, 1903."
+     "fact": "506,000 members at year-end 2025."
     }
    ]
   }

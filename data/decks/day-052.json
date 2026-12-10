@@ -29,371 +29,416 @@
    "answers": []
   },
   {
-   "id": "pioneer-mckay-world-tour-1921",
-   "bank": "pioneer",
-   "display_text": "Pin a country or territory in East Asia, the Pacific or the Middle East that David O. McKay toured in 1920-21.",
-   "text_original": "In 1920 and 1921, apostle David O. McKay and Hugh J. Cannon toured the Church's missions around the world. Pin a present-day country or territory in East Asia, the Pacific or the Middle East that they visited.",
+   "id": "temples-asia-pacific-by-1990",
+   "bank": "sites-temples",
+   "display_text": "Pin a French-speaking country or territory that has a temple.",
+   "text_original": "Pin a French-speaking country or territory that has a temple.",
    "accepts": "country_or_territory",
-   "topic": "church leadership",
-   "era": "1920s",
-   "citation": "Saints vol. 3 ch. 14; Saints vol. 3 ch. 15; Global Histories (Tonga, South Korea, Australia)",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and territories where French is an official language",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng",
-    "https://rsc.byu.edu/pioneers-pacific/apostle-oceania-elder-david-o-mckays-1921-trip-around-pacific"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_French_is_an_official_language"
    ],
    "difficulty": 2,
-   "note": "Palestine is split today, so Israel and Palestine both count. Hawaii counts as the United States.",
-   "summary": "David O. McKay and Hugh J. Cannon left Salt Lake City in December 1920 to survey the Church's missions. They went from Japan, Korea and China to Hawaii, Tahiti, New Zealand, Fiji, Tonga, both Samoas and Australia, then through Asia to Egypt, Palestine, Syria and Turkey. McKay's report urged better Church schools and more visits by general authorities.",
+   "note": "Dedicated temples as of 26 Oct 2026. Counts where French is an official language. Territories count.",
+   "summary": "French is an official language on four continents, from Europe to Africa, the Caribbean and the Pacific. Every answer has a dedicated temple as of 26 Oct 2026; 7 fit, and Ivory Coast is the rarest pick (Abidjan Ivory Coast Temple, 2025).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ASM",
-    "EGY",
-    "FJI",
-    "PSE",
-    "PYF",
-    "SYR",
-    "TUR"
+    "CIV"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "CHN",
-     "name": "China",
+     "code": "FRA",
+     "name": "France",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Paris France Temple (2017). French is the national language."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "McKay dedicated the land for future missionary work there."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "First stop, home to about 130 Saints (saints-v3:14)."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 4,
-     "gem": false,
-     "fact": "First apostle to visit; spoke at the Maori Saints' conference near Huntly."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 4,
-     "gem": false,
-     "fact": "They visited the Saints and the Laie school in Hawaii."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "First apostle to visit Australia, 1921."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Part of the Palestine stop."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Passed through Korea in January 1921 (Global Histories)."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "June 1921: McKay blessed the land and people in Nuku'alofa."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Met the Saints in Samoa in May 1921 (saints-v3:15)."
-    },
-    {
-     "code": "ASM",
-     "name": "American Samoa",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Visited the Church school at Mapusaga, American Samoa (BYU RSC)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Visited on the way to Palestine."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Visited after Samoa (saints-v3:15)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Part of the Palestine stop."
+     "fact": "Cardston Alberta Temple (1923). French is official with English."
     },
     {
      "code": "PYF",
      "name": "French Polynesia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "They traveled from Hawaii to Tahiti."
+     "commonness": 4,
+     "gem": false,
+     "fact": "Papeete Tahiti Temple (1983). French is the official language."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Saints v3:15 lists Syria among his 1921 stops, after Egypt and Palestine."
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bern Switzerland Temple (1955). French is one of four national languages."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). French is the official language."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 2,
+     "gem": false,
+     "fact": "Port-au-Prince Haiti Temple (2019). French is official with Haitian Creole."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 1,
      "gem": true,
-     "fact": "Met about thirty Armenian Saints in Aintab."
+     "fact": "Abidjan Ivory Coast Temple (2025). French is the official language."
     }
    ]
   },
   {
-   "id": "temples-asia-pacific-by-1990",
-   "bank": "sites-temples",
-   "display_text": "Pin an Asia-Pacific country that had a dedicated temple before 1990.",
-   "text_original": "A country in Asia or the Pacific that had a dedicated temple by 1990.",
+   "id": "pioneer-mckay-world-tour-1921",
+   "bank": "pioneer",
+   "display_text": "Pin a country with more than 10 Church missions.",
+   "text_original": "Pin a country with more than 10 Church missions.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1958-1985",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/brazil?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/mexico?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/peru?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Hamilton New Zealand (1958) was the first temple in the Pacific and Tokyo Japan (1980) the first in Asia. A burst followed in 1983 to 1985: Apia, Nuku'alofa, Sydney, Manila, Taipei and Seoul. Papeete Tahiti (1983) is excluded as a territory.",
+   "note": "Mission counts at year-end 2025, as of 26 Oct 2026; later changes may not show.",
+   "summary": "Missions follow where missionaries serve in numbers. 8 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "KOR",
-    "TWN"
+    "NGA"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "Tokyo Japan (1980)."
+     "fact": "120 missions, 6,930,000 members, year-end 2025."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Hamilton New Zealand (1958)."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "Sydney Australia (1984)."
+     "fact": "37 missions, 1,573,360 members, year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "34 missions, 1,572,287 members, year-end 2025."
     },
     {
      "code": "PHL",
      "name": "Philippines",
      "commonness": 4,
      "gem": false,
-     "fact": "Manila Philippines (1984)."
+     "fact": "26 missions, 905,082 members, year-end 2025."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Nuku'alofa Tonga (1983)."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Apia Samoa (1983)."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 3,
-     "gem": true,
-     "fact": "Seoul Korea (1985)."
+     "gem": false,
+     "fact": "14 missions, 506,000 members, year-end 2025."
     },
     {
-     "code": "TWN",
-     "name": "Taiwan",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
+     "gem": false,
+     "fact": "11 missions, 624,203 members, year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "15 missions, 668,000 members, year-end 2025."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 1,
      "gem": true,
-     "fact": "Taipei Taiwan (1984)."
+     "fact": "11 missions, 274,043 members, year-end 2025."
     }
    ]
   },
   {
    "id": "ha-hinckley-africa-1998",
    "bank": "sites-history",
-   "display_text": "Pin an African country President Hinckley visited on his landmark February 1998 trip.",
-   "text_original": "A country President Gordon B. Hinckley visited on his February 1998 trip to Africa.",
+   "display_text": "Pin an African country where English is official.",
+   "text_original": "Pin an African country where English is official.",
    "accepts": "country",
-   "topic": "church leaders",
-   "era": "1998",
-   "citation": "Church History Department, Global Histories country chronologies, read 3 Nov 2026",
+   "topic": "scripture translation",
+   "era": "1830",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ghana/gh-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nigeria/ng-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/kenya/ke-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/zimbabwe/zw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cape-verde/cv-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "In February 1998 Gordon B. Hinckley made a historic trip to Africa, the first visit by a Church President to several of its nations. In Accra, Ghana, before 6,700 members, he announced the first temple in West Africa.",
+   "difficulty": 1,
+   "note": "English is official or co-official. Mauritius counts: its Constitution makes English the Assembly language.",
+   "summary": "The Book of Mormon first appeared in English in 1830. English is official in about two dozen African countries, from South Africa and Nigeria to Gambia, Eswatini and Mauritius.",
    "stamp": null,
    "gems": [
-    "CPV"
+    "GMB",
+    "MUS",
+    "SWZ"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
      "code": "GHA",
      "name": "Ghana",
      "commonness": 5,
      "gem": false,
-     "fact": "February 16, 1998, Accra: told 6,700 members the first temple in West Africa would be built in Accra."
+     "fact": "English (1830) is official here."
     },
     {
      "code": "NGA",
      "name": "Nigeria",
      "commonness": 5,
      "gem": false,
-     "fact": "February 14-15, 1998, Port Harcourt: first President of the Church to visit Nigeria."
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "CMR",
+     "name": "Cameroon",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) is official here."
     },
     {
      "code": "KEN",
      "name": "Kenya",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "BDI",
+     "name": "Burundi",
      "commonness": 3,
      "gem": false,
-     "fact": "February 17, 1998, Nairobi: nearly 900 members from five African nations gathered to hear him."
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "NAM",
+     "name": "Namibia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "LSO",
+     "name": "Lesotho",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "SLE",
+     "name": "Sierra Leone",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "SSD",
+     "name": "South Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "SYC",
+     "name": "Seychelles",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
     },
     {
      "code": "ZWE",
      "name": "Zimbabwe",
-     "commonness": 3,
+     "commonness": 2,
      "gem": false,
-     "fact": "February 18, 1998, Harare: spoke to about 1,500 Latter-day Saints and government officials."
+     "fact": "English (1830) is official here."
     },
     {
-     "code": "CPV",
-     "name": "Cape Verde",
-     "commonness": 2,
+     "code": "GMB",
+     "name": "The Gambia",
+     "commonness": 1,
      "gem": true,
-     "fact": "February 22, 1998, Praia: nearly 800 members heard the first Church President to visit the republic."
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "MUS",
+     "name": "Mauritius",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "SWZ",
+     "name": "Eswatini",
+     "commonness": 1,
+     "gem": true,
+     "fact": "English (1830) is official here."
     }
    ]
   },
   {
    "id": "hp-pioneer-commemorations",
    "bank": "sites-history",
-   "display_text": "Pin a land outside the USA where Saints threw a pioneer celebration: Pioneer Day, the 1997 jubilee, Sea Trek.",
-   "text_original": "A country or territory outside the United States where Latter-day Saints held a celebration honoring the pioneers or pioneer emigrants.",
+   "display_text": "Pin a country touching the Indian Ocean with more than 20,000 Church members.",
+   "text_original": "Pin a country touching the Indian Ocean with more than 20,000 Church members.",
    "accepts": "country",
-   "topic": "pioneer heritage",
-   "era": "1981-2025",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guam/gu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/micronesia/fm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/haiti/ht-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/Indian_Ocean",
+    "https://en.wikipedia.org/wiki/Andaman_Sea",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Latter-day Saints around the world celebrate the pioneer story. Guam and Micronesia held Pioneer Day events, Ukraine and Haiti marked the 1997 sesquicentennial, and Denmark, Sweden and Norway honored their own emigrant pioneers with statues, Sea Trek 2001 and a 2025 anniversary.",
-   "stamp": null,
+   "difficulty": 3,
+   "note": "Thailand counts through its Andaman Sea coast. Year-end 2025.",
+   "summary": "Six countries on the Indian Ocean have more than 20,000 Church members at year-end 2025, from Australia's 165,272 to Madagascar's 20,395.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FSM",
-    "GUM",
-    "HTI"
+    "THA"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "In 2000 statues were unveiled honoring Danish emigrants, and in 2001 eight sailing ships left Esbjerg to commemorate the European Saints who emigrated."
+     "fact": "Indian Ocean coast: 165,272 members, 40 stakes."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 4,
      "gem": false,
-     "fact": "In 2001 members in Goteborg commemorated Scandinavian pioneers who emigrated, as part of Sea Trek 2001."
+     "fact": "Indian Ocean coast: 79,000 members, 18 stakes."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 3,
      "gem": false,
-     "fact": "In 2025 Norwegian Saints honored their pioneer legacy during the 200-year anniversary of Norwegian emigration to the United States."
+     "fact": "Indian Ocean coast: 24,547 members, 4 stakes."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 3,
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
      "gem": false,
-     "fact": "In 1997 Saints in Donetsk and Kyiv observed the Pioneer Sesquicentennial with a handcart carried across eastern Europe."
+     "fact": "Indian Ocean coast: 20,395 members, 5 stakes."
     },
     {
-     "code": "FSM",
-     "name": "Micronesia",
+     "code": "MOZ",
+     "name": "Mozambique",
      "commonness": 2,
-     "gem": true,
-     "fact": "In 1986 the Saints in Pohnpei held a special Pioneer Day celebration marking 10 years of the Church in Micronesia."
+     "gem": false,
+     "fact": "Indian Ocean coast: 39,282 members, 10 stakes."
     },
     {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 2,
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 1,
      "gem": true,
-     "fact": "In 1981 local members organized a marathon to celebrate Pioneer Day; 66 runners took part."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1997, for the 150th anniversary of the pioneers entering the Salt Lake Valley, over 300 members cleaned Champ de Mars in Port-au-Prince."
+     "fact": "Indian Ocean coast: 24,825 members, 4 stakes."
     }
    ]
   }

@@ -4,370 +4,626 @@
   {
    "id": "history-dedicator-monson",
    "bank": "history2",
-   "display_text": "Pin a country with a temple standing today that Thomas S. Monson dedicated or rededicated.",
-   "text_original": "A country where Thomas S. Monson dedicated or rededicated a temple now in use (as of October 2026).",
+   "display_text": "Pin an African country with a Church stake.",
+   "text_original": "Pin an African country with a Church stake.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1955-2026",
-   "citation": "ChurchofJesusChristTemples.org chronological list (dedicated-by column), read 26 Oct 2026",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Thomas S. Monson, President of the Church from 2008 to 2018, dedicated temples around the world. They include Buenos Aires Argentina (1986), Panama City Panama and Curitiba Brazil (2008), Kyiv Ukraine and Cebu City Philippines (2010), and Calgary Alberta (2012). He also rededicated older temples such as Mexico City (2008) and Laie Hawaii (2010).",
+   "difficulty": 1,
+   "note": "Stake counts at year-end 2025, as of 26 Oct 2026.",
+   "summary": "More than twenty African countries now have a stake. 22 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PAN",
-    "UKR"
+    "BWA"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 5,
      "gem": false,
-     "fact": "Laie Hawaii (rededicated 2010); Ogden Utah (rededicated 2014); Atlanta Georgia (rededicated 2011); and others."
+     "fact": "80 stakes, 274,043 members, year-end 2025."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 4,
      "gem": false,
-     "fact": "Curitiba Brazil (2008)."
+     "fact": "44 stakes, 160,000 members, year-end 2025."
     },
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 4,
      "gem": false,
-     "fact": "Mexico City Mexico (rededicated 2008); Tampico Mexico (2000); Villahermosa Mexico (2000); and others."
+     "fact": "31 stakes, 123,000 members, year-end 2025."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "18 stakes, 79,000 members, year-end 2025."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 3,
      "gem": false,
-     "fact": "Buenos Aires Argentina (1986)."
+     "fact": "23 stakes, 71,182 members, year-end 2025."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 3,
      "gem": false,
-     "fact": "Vancouver British Columbia (2010); Calgary Alberta (2012)."
+     "fact": "4 stakes, 24,547 members, year-end 2025."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "SLE",
+     "name": "Sierra Leone",
      "commonness": 3,
      "gem": false,
-     "fact": "Cebu City Philippines (2010)."
+     "fact": "11 stakes, 42,000 members, year-end 2025."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 3,
+     "gem": false,
+     "fact": "4 stakes, 26,304 members, year-end 2025."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 3,
+     "gem": false,
+     "fact": "12 stakes, 52,430 members, year-end 2025."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 8,779 members, year-end 2025."
+    },
+    {
+     "code": "BEN",
+     "name": "Benin",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 8,286 members, year-end 2025."
+    },
+    {
+     "code": "CMR",
+     "name": "Cameroon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 3,673 members, year-end 2025."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "5 stakes, 15,482 members, year-end 2025."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "4 stakes, 18,030 members, year-end 2025."
+    },
+    {
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "7 stakes, 26,000 members, year-end 2025."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "5 stakes, 20,395 members, year-end 2025."
+    },
+    {
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 2,
+     "gem": false,
+     "fact": "10 stakes, 39,282 members, year-end 2025."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 7,857 members, year-end 2025."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "3 stakes, 8,349 members, year-end 2025."
+    },
+    {
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 6,259 members, year-end 2025."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 7,823 members, year-end 2025."
+    },
+    {
+     "code": "BWA",
+     "name": "Botswana",
      "commonness": 1,
      "gem": true,
-     "fact": "Panama City Panama (2008)."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Kyiv Ukraine (2010)."
+     "fact": "1 stakes, 5,465 members, year-end 2025."
     }
    ]
   },
   {
    "id": "temples-asia-dedicated",
    "bank": "draft",
-   "display_text": "Pin an Asian country or territory with a dedicated temple.",
-   "text_original": "Pin an Asian country or territory with at least one dedicated temple (as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1980-2026",
-   "citation": "temple list, 26 Oct 2026",
+   "display_text": "Pin a present-day country on the Persian Gulf, near ancient Elam.",
+   "text_original": "Pin a present-day country on the Persian Gulf, near ancient Elam.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Acts 2:9",
+   "citation": "Acts 2:9",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Persian_Gulf",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Asia's first temple was dedicated in Tokyo, Japan, in 1980. Manila, Taipei and Seoul followed by 1985, and Hong Kong in 1996. After a long gap, Bangkok, Thailand (2023) and Phnom Penh, Cambodia (2026) got their first temples.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Oman counts through its Musandam exclave on the Strait of Hormuz.",
+   "summary": "Elamites were among the pilgrims at Pentecost. Elam lay at the head of the Persian Gulf, which today has eight countries along its shore.",
+   "stamp": null,
    "gems": [
-    "KHM"
+    "BHR",
+    "OMN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Tokyo, 1980, Asia's first."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "IRN",
+     "name": "Iran",
      "commonness": 4,
      "gem": false,
-     "fact": "Manila, 1984."
+     "fact": "Elam lay on its southwest coast."
     },
     {
-     "code": "HKG",
-     "name": "Hong Kong",
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Its east coast faces the Gulf."
+    },
+    {
+     "code": "ARE",
+     "name": "United Arab Emirates",
      "commonness": 3,
      "gem": false,
-     "fact": "Hong Kong China temple, 1996."
+     "fact": "Abu Dhabi and Dubai lie on the Gulf."
     },
     {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 3,
      "gem": false,
-     "fact": "Seoul, 1985."
+     "fact": "It has a short coast at Basra."
     },
     {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Taipei, 1984."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "KWT",
+     "name": "Kuwait",
      "commonness": 2,
      "gem": false,
-     "fact": "Bangkok, 2023."
+     "fact": "The whole country sits on the head of the Gulf."
     },
     {
-     "code": "KHM",
-     "name": "Cambodia",
+     "code": "QAT",
+     "name": "Qatar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The peninsula juts into the Gulf."
+    },
+    {
+     "code": "BHR",
+     "name": "Bahrain",
      "commonness": 1,
      "gem": true,
-     "fact": "Phnom Penh, 2026."
+     "fact": "The island nation lies in the Gulf."
+    },
+    {
+     "code": "OMN",
+     "name": "Oman",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Its Musandam exclave touches the Gulf."
     }
    ]
   },
   {
    "id": "bible-israel-enemies",
    "bank": "bible",
-   "display_text": "Pin a present-day country holding the homeland of a nation Israel fought in the Old Testament.",
-   "text_original": "A present-day country holding the homeland of a nation Israel fought in the Old Testament",
+   "display_text": "Pin a European country that has a temple.",
+   "text_original": "Pin a European country that has a temple.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Judges; Samuel; Kings",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Europe",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng",
-    "https://en.wikipedia.org/wiki/Midian"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Europe"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Ancient Israel was surrounded by rival nations, and the Old Testament records wars with many of them. The Philistines held coastal cities now in Israel, Moab, Ammon and Edom lay east of the Jordan, Gideon fought the Midianites, and Aramean kings ruled from Damascus. In the end the great empires of Assyria and Babylon, based in today's Iraq, conquered Israel and Judah.",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Europe has dedicated temples from Portugal to Ukraine and from Italy to Finland. Every answer has a dedicated temple as of 26 Oct 2026; 12 fit, and Ukraine is the rarest pick (Kyiv Ukraine Temple, 2010).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "SAU"
+    "UKR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "Pharaoh Shishak attacked Judah (1 Kings 14:25)."
+     "fact": "London England Temple (1958). In Europe."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "Assyria and Babylon, centred in Iraq, conquered Israel and Judah."
+     "fact": "Freiberg Germany Temple (1985). In Europe."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 4,
      "gem": false,
-     "fact": "Philistine cities such as Ashdod, Ashkelon and Gath lie in Israel."
+     "fact": "Madrid Spain Temple (1999). In Europe."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "FRA",
+     "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "Moab, Ammon and Edom all lay east of the Jordan."
+     "fact": "Paris France Temple (2017). In Europe."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 3,
      "gem": false,
-     "fact": "Aramean kings of Damascus fought Israel for generations (1 Kings 20)."
+     "fact": "Bern Switzerland Temple (1955). In Europe."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Rome Italy Temple (2019). In Europe."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple (2002). In Europe."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Stockholm Sweden Temple (1985). In Europe."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 2,
      "gem": false,
-     "fact": "Gaza was a Philistine city; it lies in the Gaza Strip."
+     "fact": "Copenhagen Denmark Temple (2004). In Europe."
     },
     {
-     "code": "SAU",
-     "name": "Saudi Arabia",
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Helsinki Finland Temple (2006). In Europe."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Lisbon Portugal Temple (2019). In Europe."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
      "commonness": 1,
      "gem": true,
-     "fact": "Gideon fought the Midianites, whose homeland was in north-west Arabia (Judges 7)."
+     "fact": "Kyiv Ukraine Temple (2010). In Europe."
     }
    ]
   },
   {
    "id": "saints-v3-33-mexican-mission-1947",
    "bank": "draft",
-   "display_text": "Pin a country that Saints names as added to the Mexican Mission in the 1940s.",
-   "text_original": "Saints vol. 3 ch. 33: in the 1940s the Mexican Mission's boundaries were enlarged to take in these countries. Pin one.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1946-1947",
-   "citation": "Saints vol. 3 ch. 33",
+   "display_text": "Pin a country or territory whose official language got a full Book of Mormon in the 1880s.",
+   "text_original": "Pin a country or territory whose official language got a full Book of Mormon in the 1880s.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1880s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/33-our-fathers-hand?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": "The prompt is about the mission's boundaries. Saints vol. 4 ch. 4 dates some missionary arrivals later.",
-   "summary": "In the 1940s the Church enlarged the Mexican Mission so that it also covered Guatemala, Costa Rica, El Salvador, Honduras, Nicaragua and Panama. Soon after the change, the first missionaries arrived in Guatemala City. Missionaries reached some of the other countries later.",
+   "difficulty": 1,
+   "note": "Full means the first complete translation. Spanish was complete in 1886, Maori in 1889.",
+   "summary": "Spanish selections came in 1875 and the complete Spanish Book of Mormon followed in 1886. Maori, official in New Zealand, was complete in 1889. Every Spanish-speaking country scores, plus New Zealand.",
    "stamp": null,
    "gems": [
-    "CRI",
-    "HND",
-    "NIC",
-    "PAN",
-    "SLV"
+    "GNQ",
+    "PRI"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "First missionaries arrived in Guatemala City soon after the change."
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
     },
     {
      "code": "CRI",
      "name": "Costa Rica",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Maori (full 1889) is official here."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "CUB",
+     "name": "Cuba",
      "commonness": 2,
-     "gem": true,
-     "fact": "Added to the mission's boundaries."
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
     },
     {
      "code": "HND",
      "name": "Honduras",
      "commonness": 2,
-     "gem": true,
-     "fact": "Added to the mission's boundaries."
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
     },
     {
      "code": "NIC",
      "name": "Nicaragua",
      "commonness": 2,
-     "gem": true,
-     "fact": "Added to the mission's boundaries."
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
     },
     {
      "code": "PAN",
      "name": "Panama",
      "commonness": 2,
-     "gem": true,
-     "fact": "Added to the mission's boundaries."
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
     },
     {
      "code": "SLV",
      "name": "El Salvador",
      "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 1,
      "gem": true,
-     "fact": "Added to the mission's boundaries."
+     "fact": "Spanish (full 1886) is official here."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Spanish (full 1886) is official alongside English."
     }
    ]
   },
   {
    "id": "bible-jesus-regions",
    "bank": "bible",
-   "display_text": "Pin a present-day country holding a region Jesus entered, or that sent crowds to him, in the Gospels.",
-   "text_original": "A present-day country holding a region Jesus entered, or one that crowds came from to see him, in the Gospels",
+   "display_text": "Pin a country touching the Pacific Ocean with more than 50 Church stakes.",
+   "text_original": "Pin a country touching the Pacific Ocean with more than 50 Church stakes.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Matthew 2; Mark 3:7-8; 5:20; 7:24-31; 10:1",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/10?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/5?lang=eng",
-    "https://en.wikipedia.org/wiki/Decapolis"
+    "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Jesus centered his ministry around Nazareth and Capernaum in Galilee, in today's Israel. As a young child he was taken into Egypt when Joseph and Mary fled there (Matthew 2:14). Later he went into the region of Tyre and Sidon in Lebanon and through the Decapolis, a group of cities now in Jordan and Syria, and crowds came from those lands to hear him (Mark 3:7-8; 7:24-31).",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Americas west coast plus the Philippines: the Church's biggest areas face the Pacific. This test fits 7 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "LBN",
-    "SYR"
+    "CAN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "Nazareth and Capernaum, centres of his ministry, are in Israel; crowds came from Galilee and Idumea (Mark 3:7-8)."
+     "fact": "Touches the Pacific Ocean: 1742 stakes, 6,930,000 members."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 4,
      "gem": false,
-     "fact": "Joseph and Mary fled with the child Jesus into Egypt (Matthew 2:14)."
+     "fact": "Touches the Pacific Ocean: 231 stakes, 1,572,287 members."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 141 stakes, 905,082 members."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
      "commonness": 3,
      "gem": false,
-     "fact": "He taught beyond the Jordan, and Gerasa, Gadara and Philadelphia (Amman) were Decapolis cities (Mark 3:8; 10:1)."
+     "fact": "Touches the Pacific Ocean: 118 stakes, 668,000 members."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 2,
      "gem": false,
-     "fact": "Jesus entered Jericho (Luke 19:1), in the West Bank."
+     "fact": "Touches the Pacific Ocean: 81 stakes, 624,203 members."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Jesus went into the region of Tyre and Sidon, and crowds came from there to see him (Mark 3:8; 7:24)."
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 51 stakes, 297,143 members."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 1,
      "gem": true,
-     "fact": "Jesus passed through the Decapolis (Mark 7:31); Canatha, Dion and Raphana on Pliny's list of its cities are in Syria."
+     "fact": "Touches the Pacific Ocean: 56 stakes, 212,000 members."
     }
    ]
   }

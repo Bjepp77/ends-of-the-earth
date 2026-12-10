@@ -2,405 +2,531 @@
  "day": 40,
  "prompts": [
   {
-   "id": "nt-angels-and-visions",
-   "bank": "nt",
-   "display_text": "Pin a country where an angel, vision or dream came on land to someone living in New Testament times (not the Transfiguration)",
-   "text_original": "A present-day country holding a place on land where an angel appeared, or the Lord gave a vision or dream, to someone living in New Testament times, in the Gospels, Acts or Revelation (not the Transfiguration)",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Luke 1:11, 26; 2:8-9; Matthew 2:12-19; Acts 9:3-12; 10:3-17; 16:9; 18:9; Revelation 1:9-10",
+   "id": "ot-sennacherib-invasion",
+   "bank": "ot",
+   "display_text": "Pin a North American country or territory that has a temple.",
+   "text_original": "Pin a North American country or territory that has a temple.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia North America",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/North_America"
    ],
-   "difficulty": 2,
-   "note": "Bethlehem is in the West Bank (Palestine); Israel also counts.",
-   "summary": "Heavenly messengers appear all through the New Testament. Gabriel came to Zacharias and Mary, angels sang to shepherds near Bethlehem, and an angel guided Joseph in Egypt. Saul met the Lord near Damascus, Paul saw the man of Macedonia at Troas, the Lord comforted him at Corinth, and John saw his Revelation on Patmos.",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026. Territories count.",
+   "summary": "North America includes Canada, the US, Mexico, Central America and the Caribbean. Every answer has a dedicated temple as of 26 Oct 2026; 12 fit, and Haiti is the rarest pick (Port-au-Prince Haiti Temple, 2019).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "GRC",
-    "TUR"
+    "HTI"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Gabriel came to Zacharias in the temple and to Mary in Nazareth; Peter saw a vision at Joppa (Luke 1:11, 26; Acts 10:9-17)."
+     "fact": "Mexico City Mexico Temple (1983). In North America."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "St. George Utah Temple (1877). In North America."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "An angel appeared to shepherds near Bethlehem, where the wise men were also warned in a dream (Luke 2:8-9; Matthew 2:12)."
+     "fact": "Cardston Alberta Temple (1923). In North America."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 4,
+     "gem": false,
+     "fact": "San José Costa Rica Temple (2000). In North America."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). In North America."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "An angel of the Lord appeared in a dream to Joseph in Egypt after Herod died (Matthew 2:19)."
+     "fact": "Santo Domingo Dominican Republic Temple (2000). In North America."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 3,
      "gem": false,
-     "fact": "Saul saw a light near Damascus, and Ananias saw the Lord in a vision there (Acts 9:3-12)."
+     "fact": "Tegucigalpa Honduras Temple (2013). In North America."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 2,
-     "gem": true,
-     "fact": "The Lord spoke to Paul in a vision at Corinth, and John received the Revelation on Patmos (Acts 18:9; Revelation 1:9-10)."
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). In North America."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 2,
+     "gem": false,
+     "fact": "Managua Nicaragua Temple (2026). In North America."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Juan Puerto Rico Temple (2023). In North America."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple (2011). In North America."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 1,
      "gem": true,
-     "fact": "At Troas Paul saw a vision of a man of Macedonia pleading for help (Acts 16:8-9)."
+     "fact": "Port-au-Prince Haiti Temple (2019). In North America."
     }
    ]
   },
   {
    "id": "global-hinckley-south-america-1996-97",
    "bank": "global",
-   "display_text": "Pin a South American country President Hinckley visited on his November 1996 or August 1997 tours",
-   "text_original": "President Gordon B. Hinckley made two sweeping South American tours: six countries in November 1996 and four more in August 1997, where his addresses in Paraguay and Ecuador were believed to be the first by a Church President. A country he visited on either tour.",
+   "display_text": "Pin a country outside the US with more than 100,000 Church members.",
+   "text_original": "Pin a country outside the US with more than 100,000 Church members.",
    "accepts": "country",
-   "topic": "church leadership",
-   "era": "1996-1997",
-   "citation": "Ensign, Feb. 1997 and Nov. 1997, News of the Church",
+   "topic": "membership",
+   "era": "more than 100,000 members",
+   "citation": "Church Newsroom country statistics, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/ensign/1997/02/news-of-the-church/president-hinckley-visits-south-america-florida-washington-d-c?lang=eng",
-    "https://www.churchofjesuschrist.org/study/ensign/1997/11/news-of-the-church/president-hinckley-focuses-on-new-converts-and-families-in-south-american-visits?lang=eng",
-    "https://www.deseret.com/1996/11/16/20770887/prophet-visits-south-america/",
-    "https://www.thechurchnews.com/1997/8/23/23251842/rapid-pace-across-south-america/"
+    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": "Guyana, Suriname and French Guiana were not visited on either tour.",
-   "summary": "In November 1996 President Gordon B. Hinckley spoke to more than 218,000 Saints in Colombia, Peru, Bolivia, Chile, Argentina and Brazil. In August 1997 he returned for Uruguay, Paraguay, Ecuador and Venezuela; his talks in Paraguay and Ecuador were believed to be the first by a Church President there.",
+   "difficulty": 1,
+   "note": "Year-end 2025 membership figures.",
+   "summary": "About 25 countries outside the United States each have more than 100,000 members, led by Brazil and Mexico at about 1.57 million each.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PRY",
-    "URY"
+    "SLV"
    ],
    "gem_forced": false,
    "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "1,573,360 members at year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "1,572,287 members at year-end 2025."
+    },
     {
      "code": "ARG",
      "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "November 1996: he addressed about 50,000 members in Buenos Aires."
+     "fact": "506,000 members at year-end 2025."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "November 1996: he spoke in Porto Alegre, Sao Paulo, Recife and Manaus, and broke ground for the Recife temple."
+     "fact": "165,272 members at year-end 2025."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
+     "gem": false,
+     "fact": "212,000 members at year-end 2025."
     },
     {
      "code": "CHL",
      "name": "Chile",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "November 1996: he spoke to about 48,000 members in two stadium sessions in Santiago."
+     "fact": "624,203 members at year-end 2025."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "190,066 members at year-end 2025."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "297,143 members at year-end 2025."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "132,000 members at year-end 2025."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "121,000 members at year-end 2025."
     },
     {
      "code": "PER",
      "name": "Peru",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "November 1996: he held two conferences in Lima attended by about 28,000 members."
+     "fact": "668,000 members at year-end 2025."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "905,082 members at year-end 2025."
     },
     {
      "code": "BOL",
      "name": "Bolivia",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "November 1996: he broke ground for a temple in Cochabamba in heavy rain."
+     "fact": "236,000 members at year-end 2025."
     },
     {
      "code": "COL",
      "name": "Colombia",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "November 1996: he toured the Bogota temple site and addressed about 7,000 members."
+     "fact": "223,090 members at year-end 2025."
     },
     {
      "code": "ECU",
      "name": "Ecuador",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "August 11-12, 1997: he toured the Guayaquil temple site and addressed members in Guayaquil and Quito."
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 3,
+     "gem": false,
+     "fact": "123,000 members at year-end 2025."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "274,043 members at year-end 2025."
     },
     {
      "code": "VEN",
      "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "179,389 members at year-end 2025."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 2,
      "gem": false,
-     "fact": "August 13, 1997: he spoke to missionaries in Caracas and to 10,000 members in Valencia."
+     "fact": "160,000 members at year-end 2025."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "156,358 members at year-end 2025."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "197,073 members at year-end 2025."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "107,000 members at year-end 2025."
     },
     {
      "code": "PRY",
      "name": "Paraguay",
-     "commonness": 1,
-     "gem": true,
-     "fact": "August 10, 1997: he spoke to about 7,000 members in a stadium in Asuncion."
+     "commonness": 2,
+     "gem": false,
+     "fact": "106,345 members at year-end 2025."
     },
     {
      "code": "URY",
      "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "112,449 members at year-end 2025."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
      "commonness": 1,
      "gem": true,
-     "fact": "August 9, 1997: he addressed more than 11,000 members at a regional conference in Montevideo."
+     "fact": "132,399 members at year-end 2025."
     }
    ]
   },
   {
-   "id": "ot-sennacherib-invasion",
-   "bank": "ot",
-   "display_text": "Pin a country holding a place in the story of Sennacherib's invasion of Judah, 2 Kings 18:13-19:37",
-   "text_original": "A present-day country holding a place named in the story of Sennacherib's invasion of Judah in 2 Kings 18:13-19:37: Lachish, Samaria, the conquered cities his envoys boasted of (Hamath, Arpad, Gozan, Haran, Rezeph), Egypt and Tirhakah king of the Nile land of Cush, Nineveh, and the land of Armenia where his killers fled",
+   "id": "nt-angels-and-visions",
+   "bank": "nt",
+   "display_text": "Pin a country on the Mekong River whose official language has a Book of Mormon.",
+   "text_original": "Pin a country on the Mekong River whose official language has a Book of Mormon.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "2 Kings 18:13-19:37",
+   "topic": "scripture translation",
+   "era": "1965 to 2019",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hamath?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/ararat?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 3,
-   "note": "Cush lay mostly in Sudan, reaching into southern Egypt; modern Ethiopia is not counted. Samaria is in the West Bank.",
-   "summary": "In Hezekiah's fourteenth year Sennacherib of Assyria took Judah's fenced cities and besieged Lachish. His officer Rabshakeh mocked trust in Egypt and listed the gods of conquered cities. Hezekiah prayed, Isaiah prophesied, and the angel of the Lord smote the Assyrian camp; Sennacherib returned to Nineveh, where his sons slew him (2 Kgs 18-19).",
+   "difficulty": 1,
+   "note": "Each language counts from its first edition. Myanmar is the newest, with Burmese in 2019.",
+   "summary": "The Mekong runs through China, Myanmar, Laos, Thailand, Cambodia and Vietnam. Each has an official language with a Book of Mormon: Chinese (1965), Thai (1976), Vietnamese (1980), Khmer and Lao (1982) and Burmese (2019).",
    "stamp": null,
    "gems": [
-    "ARM",
-    "SDN"
+    "MMR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "THA",
+     "name": "Thailand",
      "commonness": 5,
      "gem": false,
-     "fact": "Sennacherib took the fenced cities of Judah and camped at Lachish, then sent his army against Jerusalem (2 Kgs 18:13-17)."
+     "fact": "Thai (1976) is official here."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "CHN",
+     "name": "China",
      "commonness": 4,
      "gem": false,
-     "fact": "Rabshakeh mocked Judah's trust in Egypt, that bruised reed (2 Kgs 18:21)."
+     "fact": "Chinese (1965) is official here."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "VNM",
+     "name": "Vietnam",
      "commonness": 4,
      "gem": false,
-     "fact": "After the angel smote the camp, Sennacherib went home and dwelt at Nineveh (2 Kgs 19:35-36)."
+     "fact": "Vietnamese (selections 1980) is official here."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "KHM",
+     "name": "Cambodia",
      "commonness": 3,
      "gem": false,
-     "fact": "His envoys asked where the gods of Hamath and Arpad were, and named Gozan and Rezeph among lands Assyria destroyed (2 Kgs 18:34; 19:12)."
+     "fact": "Khmer (selections 1982) is official here."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "LAO",
+     "name": "Laos",
      "commonness": 2,
      "gem": false,
-     "fact": "Sennacherib boasted he had come up with his chariots to the sides of Lebanon to cut its cedars (2 Kgs 19:23)."
+     "fact": "Lao (selections 1982) is official here."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "They also asked whether any god had delivered Samaria (2 Kgs 18:34)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Haran is among the places they boasted of destroying (2 Kgs 19:12); Bible Dictionary Haran places it near the source of the Euphrates."
-    },
-    {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "MMR",
+     "name": "Myanmar",
      "commonness": 1,
      "gem": true,
-     "fact": "His sons Adrammelech and Sharezer smote him and escaped into the land of Armenia (2 Kgs 19:37); Bible Dictionary Ararat: the district the Assyrians called Urartu, now called Armenia."
-    },
-    {
-     "code": "SDN",
-     "name": "Sudan",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Tirhakah king of Ethiopia marched out to fight him (2 Kgs 19:9); Bible Ethiopia was the Nile land south of Egypt."
+     "fact": "Burmese (2019) is official here."
     }
    ]
   },
   {
    "id": "global-former-soviet-dedications-1990-93",
    "bank": "global",
-   "display_text": "Pin a former Soviet republic that an Apostle opened to missionaries with a prayer, 1990-1993.",
-   "text_original": "As the Soviet Union opened and then broke apart, Apostles dedicated or rededicated several of its former republics for the preaching of the gospel. A former Soviet republic, in its present-day borders, that an Apostle dedicated or rededicated between 1990 and 1993.",
+   "display_text": "Pin a West African country with a Church stake.",
+   "text_original": "Pin a West African country with a Church stake.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1990-1993",
-   "citation": "Global Histories chronologies (Estonia, Russia, Armenia, Ukraine, Latvia, Lithuania, Belarus); Church News 1993",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/estonia/ee-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/russia/ru-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/armenia/ar-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/latvia/lv-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/lithuania/lt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belarus/by-chronology?lang=eng",
-    "https://www.thechurchnews.com/1993/6/12/23258270/4-european-lands-dedicated",
-    "https://thechurchnews.com/2001/6/9/23244192/moldova-is-dedicated-in-picturesque-setting",
-    "https://churchofjesuschrist.org/study/ensign/2003/11/news-of-the-church/elder-nelson-dedicates-kazakhstan-kyrgyz-republic",
-    "https://www.thechurchnews.com/2006/11/25/23233961/gospel-taking-root-in-republic-of-georgia/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/sierra-leone?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": "Georgia (1999), Moldova (2001), Kazakhstan and Kyrgyzstan (2003) were dedicated later, so they do not count.",
-   "summary": "Between 1990 and 1993, as the Soviet Union opened and then dissolved, five Apostles dedicated or rededicated seven of its former republics. Elder Russell M. Nelson prayed over Estonia and Russia in April 1990 and Belarus in 1993; Elders Oaks, Packer, Faust and Ballard dedicated Armenia, Ukraine, Latvia and Lithuania.",
-   "stamp": null,
+   "difficulty": 3,
+   "note": "Stake counts at year-end 2025, as of 26 Oct 2026. Cape Verde is counted as West Africa.",
+   "summary": "Eight West African countries have a stake. 8 countries fit this test using the Church's year-end 2025 figures.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BLR"
+    "TGO"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "RUS",
-     "name": "Russia",
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 5,
      "gem": false,
-     "fact": "Elder Russell M. Nelson rededicated Russia in Leningrad's Summer Garden, April 26, 1990."
+     "fact": "80 stakes, 274,043 members, year-end 2025."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 4,
      "gem": false,
-     "fact": "Elder Boyd K. Packer dedicated Ukraine in Kyiv, September 12, 1991."
+     "fact": "31 stakes, 123,000 members, year-end 2025."
     },
     {
-     "code": "EST",
-     "name": "Estonia",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 3,
      "gem": false,
-     "fact": "Elder Russell M. Nelson dedicated Estonia near Tallinn, April 25, 1990."
+     "fact": "23 stakes, 71,182 members, year-end 2025."
     },
     {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "SLE",
+     "name": "Sierra Leone",
+     "commonness": 3,
+     "gem": false,
+     "fact": "11 stakes, 42,000 members, year-end 2025."
+    },
+    {
+     "code": "BEN",
+     "name": "Benin",
      "commonness": 2,
      "gem": false,
-     "fact": "Elder Dallin H. Oaks offered the prayer dedicating Armenia in Yerevan, June 24, 1991."
+     "fact": "2 stakes, 8,286 members, year-end 2025."
     },
     {
-     "code": "LTU",
-     "name": "Lithuania",
+     "code": "CPV",
+     "name": "Cape Verde",
      "commonness": 2,
      "gem": false,
-     "fact": "Elder M. Russell Ballard dedicated Lithuania in Vilnius, February 20, 1993."
+     "fact": "4 stakes, 18,030 members, year-end 2025."
     },
     {
-     "code": "LVA",
-     "name": "Latvia",
+     "code": "LBR",
+     "name": "Liberia",
      "commonness": 2,
      "gem": false,
-     "fact": "Elder James E. Faust dedicated Latvia at Jurmala, March 17, 1993."
+     "fact": "7 stakes, 26,000 members, year-end 2025."
     },
     {
-     "code": "BLR",
-     "name": "Belarus",
+     "code": "TGO",
+     "name": "Togo",
      "commonness": 1,
      "gem": true,
-     "fact": "Elder Russell M. Nelson dedicated Belarus in Yanka Kupala Park, Minsk, May 11, 1993."
+     "fact": "3 stakes, 8,349 members, year-end 2025."
     }
    ]
   },
   {
    "id": "temples-baltic-sea",
    "bank": "temples",
-   "display_text": "Pin a country on the Baltic Sea that has a temple at any stage (as of October 2026).",
-   "text_original": "A country with a Baltic Sea coastline that has a temple at any stage (as of October 2026).",
+   "display_text": "Pin a present-day country holding a place in the story of Moses.",
+   "text_original": "Pin a present-day country holding a place in the story of Moses.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1985-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology",
+   "topic": "Bible",
+   "era": "Exodus",
+   "citation": "Exodus 2-3; Numbers 20-21; Deuteronomy 34",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://en.wikipedia.org/wiki/Baltic_Sea"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/3?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=eng",
+    "https://en.wikipedia.org/wiki/Midian",
+    "https://en.wikipedia.org/wiki/Kadesh_Barnea"
    ],
-   "difficulty": 3,
+   "difficulty": 1,
    "note": null,
-   "summary": "Nine countries ring the Baltic Sea. Five of them have a temple at some stage as of October 2026: Sweden, Finland, Denmark and Germany with dedicated temples, and Russia with one announced. Poland, Estonia, Latvia and Lithuania have no temple yet.",
-   "stamp": "as of 26 Oct 2026",
+   "summary": "Moses was born in Egypt, fled to Midian, led the tribes through Sinai and died looking at the promised land from Mount Nebo. Six present-day countries hold places the story clearly involves, from Arabia to Bashan.",
+   "stamp": null,
    "gems": [
-    "RUS"
+    "SAU"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 5,
      "gem": false,
-     "fact": "Freiberg, Frankfurt; Hamburg announced; Baltic coast at Kiel and Rostock."
+     "fact": "Moses was born in Egypt, faced Pharaoh and led the way across Sinai."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Stockholm Sweden Temple (1985)."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 3,
      "gem": false,
-     "fact": "Copenhagen Denmark Temple (2004)."
+     "fact": "The wilderness years included Zin, Arad and Hormah in the Negev (Numbers 20-21)."
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 3,
      "gem": false,
-     "fact": "Helsinki Finland Temple (2006)."
+     "fact": "Moses died on Mount Nebo in Moab, east of the Dead Sea (Deuteronomy 34)."
     },
     {
-     "code": "RUS",
-     "name": "Russia",
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "From Nebo he saw Jericho, and he told the tribes to build an altar on Mount Ebal."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The tribes beat King Og at Edrei in Bashan, today's Daraa (Numbers 21:33-35)."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
      "commonness": 1,
      "gem": true,
-     "fact": "Temple announced for Russia; Baltic coast at St Petersburg and Kaliningrad."
+     "fact": "He fled to Midian, in northwest Arabia, and married Zipporah (Exodus 2-3)."
     }
    ]
   }

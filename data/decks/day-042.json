@@ -4,478 +4,599 @@
   {
    "id": "temples-borders-peru",
    "bank": "temples",
-   "display_text": "Pin a country that borders Peru and has at least one dedicated temple (as of October 2026).",
-   "text_original": "A country that shares a land border with Peru and has at least one dedicated temple (as of October 2026).",
+   "display_text": "Pin a South American country that got its first stake in the 1970s.",
+   "text_original": "Pin a South American country that got its first stake in the 1970s.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1978-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
+   "topic": "church growth",
+   "era": "1970s",
+   "citation": "Wikipedia country articles; Church News first stakes list",
    "source_urls": [
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://en.wikipedia.org/wiki/Peru"
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Peru",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Chile",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Colombia",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Venezuela",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Ecuador",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Bolivia",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Paraguay",
+    "https://www.thechurchnews.com/2010/2/11/23228851/first-stakes/"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Peru borders five countries, and every one of them has a dedicated temple: Ecuador, Colombia, Brazil, Bolivia and Chile. Peru itself has four dedicated temples, led by Lima (1986). Bolivia is the least obvious neighbour, with its one temple in Cochabamba.",
+   "difficulty": 2,
+   "note": "Stakes as of 26 Oct 2026. First stake means the first one organized in that country.",
+   "summary": "After the first South American stakes of the 1960s in Brazil, Argentina and Uruguay, the 1970s brought a first stake to seven more countries, from Lima in 1970 to Asuncion and Santa Cruz in 1979.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BOL"
+    "COL"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "São Paulo Brazil Temple 1978 and eleven more."
-    },
     {
      "code": "CHL",
      "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Santiago Chile Temple 1983, Concepción 2018, Antofagasta 2025."
+     "fact": "Santiago Huelen Stake, 19 Nov 1972."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
      "gem": false,
-     "fact": "Bogotá 1999 and Barranquilla 2018."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guayaquil 1999 and Quito 2022."
+     "fact": "Limatambo Stake, Lima, 22 Feb 1970."
     },
     {
      "code": "BOL",
      "name": "Bolivia",
      "commonness": 2,
+     "gem": false,
+     "fact": "Santa Cruz La Colorada Stake, 14 Jan 1979."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Guayaquil El Salado Stake, 4 Jun 1978."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asuncion Stake, 25 Feb 1979."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Stake, 15 May 1977."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 1,
      "gem": true,
-     "fact": "Cochabamba Bolivia Temple dedicated 2000."
+     "fact": "Bogota Stake, 23 Jan 1977."
     }
    ]
   },
   {
    "id": "people-presidents-missions-abroad",
    "bank": "people",
-   "display_text": "Pin a country outside the US where a future President of the Church served as a missionary or led a mission.",
-   "text_original": "A country outside today's United States where a President of the Church had served as a full-time missionary or presided over a mission before becoming Church President.",
+   "display_text": "Pin a landlocked country with more than 1 Church stake.",
+   "text_original": "Pin a landlocked country with more than 1 Church stake.",
    "accepts": "country",
-   "topic": "Church history",
-   "era": "1839-1962",
-   "citation": "Presidents of the Church Student Manual, chapters 2-9 and 13-15; Thomas S. Monson biography on churchofjesuschrist.org/learn, read 4 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-15?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/thomas-s-monson?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_landlocked_countries",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Ten of the Church's presidents served in the British Isles before their calls, from Brigham Young in 1839 to Gordon B. Hinckley in the 1930s. Others went farther: Lorenzo Snow to Italy and Switzerland, John Taylor to France and Germany, Heber J. Grant to Japan, and Thomas S. Monson to Canada as a mission president. Joseph F. Smith also served in Hawaii, then an independent kingdom.",
-   "stamp": null,
-   "gems": [
-    "CAN",
-    "CHE",
-    "JPN"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Brigham Young, John Taylor, Wilford Woodruff, Lorenzo Snow, Joseph F. Smith, Heber J. Grant, George Albert Smith, David O. McKay (Scotland), Ezra Taft Benson and Gordon B. Hinckley all served there."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "John Taylor's 1849-52 mission covered France and Germany."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "John Taylor (1849-52) and Lorenzo Snow taught there."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Lorenzo Snow opened the Italian Mission, 1849-52."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Thomas S. Monson presided over the Canadian Mission in Toronto, 1959-62."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Lorenzo Snow directed missionary work in Switzerland during his Italian mission."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Heber J. Grant opened and presided over the Japanese Mission, 1901-03."
-    }
-   ]
-  },
-  {
-   "id": "global-landlocked-any-stake",
-   "bank": "global",
-   "display_text": "Pin a landlocked country (no sea coast) where the Church has at least one stake as of October 2026.",
-   "text_original": "A landlocked country (no sea coast) where the Church has at least one stake as of October 2026.",
-   "accepts": "country",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026; Uganda stake from its Global Histories overview",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/bolivia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/paraguay?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/switzerland?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/austria?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/hungary?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/czech-republic?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/mongolia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/zambia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/malawi?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/botswana?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uganda/ug-overview?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/uganda?lang=eng",
-    "https://en.wikipedia.org/wiki/List_of_landlocked_countries"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Twelve landlocked countries have stakes. Bolivia leads with 33, then Zimbabwe (12), Paraguay (11) and Switzerland (5). Austria, Mongolia, Malawi and Uganda have 2 or more; Hungary, the Czech Republic, Zambia and Botswana have one each. Landlocked Nepal, Laos, Ethiopia, Rwanda, Armenia and Slovakia have congregations but no stake yet.",
+   "difficulty": 3,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Start with Bolivia and Paraguay, then think of Switzerland and Austria, Mongolia and the African highlands. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BWA",
-    "CZE"
+    "MNG"
    ],
    "gem_forced": false,
    "answers": [
     {
      "code": "BOL",
      "name": "Bolivia",
-     "commonness": 5,
+     "commonness": 4,
      "gem": false,
-     "fact": "33 stakes; about 236,000 members."
+     "fact": "Landlocked: 33 stakes, 236,000 members."
     },
     {
      "code": "CHE",
      "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "5 stakes."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 4,
-     "gem": false,
-     "fact": "11 stakes."
+     "fact": "Landlocked: 5 stakes, 9,630 members."
     },
     {
      "code": "AUT",
      "name": "Austria",
      "commonness": 3,
      "gem": false,
-     "fact": "2 stakes."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 3,
-     "gem": false,
-     "fact": "4 stakes."
+     "fact": "Landlocked: 2 stakes, 4,753 members."
     },
     {
      "code": "ZWE",
      "name": "Zimbabwe",
      "commonness": 3,
      "gem": false,
-     "fact": "12 stakes."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake."
-    },
-    {
-     "code": "MNG",
-     "name": "Mongolia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 stakes."
+     "fact": "Landlocked: 12 stakes, 52,430 members."
     },
     {
      "code": "MWI",
      "name": "Malawi",
      "commonness": 2,
      "gem": false,
-     "fact": "2 stakes."
+     "fact": "Landlocked: 2 stakes, 7,857 members."
     },
     {
-     "code": "ZMB",
-     "name": "Zambia",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "1 stake."
+     "fact": "Landlocked: 11 stakes, 106,345 members."
     },
     {
-     "code": "BWA",
-     "name": "Botswana",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake."
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Landlocked: 4 stakes, 26,304 members."
     },
     {
-     "code": "CZE",
-     "name": "Czech Republic",
+     "code": "MNG",
+     "name": "Mongolia",
      "commonness": 1,
      "gem": true,
-     "fact": "1 stake."
+     "fact": "Landlocked: 2 stakes, 13,250 members."
+    }
+   ]
+  },
+  {
+   "id": "global-landlocked-any-stake",
+   "bank": "global",
+   "display_text": "Pin a country whose official language first got a Book of Mormon since 2010.",
+   "text_original": "Pin a country whose official language first got a Book of Mormon since 2010.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "2010s and 2020s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Each language counts from its first edition.",
+   "summary": "Slovak and Malay (2013), Nepali (2017), Georgian (2018), Burmese (2019), Macedonian (2021), Kinyarwanda (2023) and Tshiluba (2024) are the newest languages. Malay is official in several countries.",
+   "stamp": null,
+   "gems": [
+    "BRN",
+    "MKD",
+    "SWZ"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MYS",
+     "name": "Malaysia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Malay (2013) is official here."
+    },
+    {
+     "code": "NPL",
+     "name": "Nepal",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Nepali (2017) is official here."
+    },
+    {
+     "code": "GEO",
+     "name": "Georgia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Georgian (2018) is official here."
+    },
+    {
+     "code": "SVK",
+     "name": "Slovakia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Slovak (2013) is official here."
+    },
+    {
+     "code": "MMR",
+     "name": "Myanmar",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Burmese (2019) is official here."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Malay (2013) is a national language here."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Swati is one of 12 official languages of South Africa; edition came in 2024."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tshiluba (2024) is official here."
+    },
+    {
+     "code": "MLT",
+     "name": "Malta",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Maltese is official in Malta; the Maltese edition came in 2024."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Chichewa is Malawi national language; Chewa edition came in 2023."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kinyarwanda (2023) is official here."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Chewa (2023) is one of 16 official languages of Zimbabwe. Edition came in 2023."
+    },
+    {
+     "code": "BRN",
+     "name": "Brunei",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Malay (2013) is official here."
+    },
+    {
+     "code": "MKD",
+     "name": "North Macedonia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Macedonian (2021) is official here."
+    },
+    {
+     "code": "SWZ",
+     "name": "Eswatini",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Swati is official in Eswatini; Swati edition came in 2024."
     }
    ]
   },
   {
    "id": "global-english-official-50k",
    "bank": "global",
-   "display_text": "Pin a country where English is an official or de facto official language and the Church has over 50,000 members (end of 2025).",
-   "text_original": "A country where English is an official or de facto official language and the Church had more than 50,000 members at the end of 2025 (latest figures as of October 2026).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (membership, 31 Dec 2025); Wikipedia country infoboxes (official languages)",
+   "display_text": "Pin a country or territory whose first temple was dedicated this century.",
+   "text_original": "Pin a country or territory whose first temple was dedicated this century.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "2000 onward",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/united-states?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/canada?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/united-kingdom?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/australia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/new-zealand?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/south-africa?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/samoa?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/tonga?lang=eng",
-    "https://en.wikipedia.org/wiki/United_States",
-    "https://en.wikipedia.org/wiki/Canada",
-    "https://en.wikipedia.org/wiki/United_Kingdom",
-    "https://en.wikipedia.org/wiki/Australia",
-    "https://en.wikipedia.org/wiki/New_Zealand",
-    "https://en.wikipedia.org/wiki/Philippines",
-    "https://en.wikipedia.org/wiki/Nigeria",
-    "https://en.wikipedia.org/wiki/Ghana",
-    "https://en.wikipedia.org/wiki/South_Africa",
-    "https://en.wikipedia.org/wiki/Zimbabwe",
-    "https://en.wikipedia.org/wiki/Samoa",
-    "https://en.wikipedia.org/wiki/Tonga"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "English-speaking countries hold much of the Church's membership: the United States, Canada, the United Kingdom, Australia and New Zealand, plus the Philippines, Nigeria and Ghana. South Africa, Zimbabwe, Samoa and Tonga also list English among their official languages; each had over 50,000 members at the end of 2025. English is only de facto official in the UK and Australia. Papua New Guinea (46,583) falls short.",
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Dedications through 26 Oct 2026 only.",
+   "summary": "Dozens of countries got their first temple in this century. 30 places fit, with first dedications from Apr 2000 to Oct 2026.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ZWE"
+    "GUM",
+    "NIC"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "English; 6,929,770 members."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "FRA",
+     "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "English (de facto official); 165,272 members."
+     "fact": "Paris France Temple, dedicated May 2017."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "ITA",
+     "name": "Italy",
      "commonness": 4,
      "gem": false,
-     "fact": "English and French; 211,581 members."
+     "fact": "Rome Italy Temple, dedicated Mar 2019."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 3,
      "gem": false,
-     "fact": "English (de facto official); 190,066 members."
+     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 3,
      "gem": false,
-     "fact": "Filipino and English; 905,082 members."
+     "fact": "Kinshasa Democratic Republic of the Congo Temple, dedicated Apr 2019."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 3,
+     "gem": false,
+     "fact": "San Jose Costa Rica Temple, dedicated Jun 2000."
     },
     {
      "code": "GHA",
      "name": "Ghana",
      "commonness": 3,
      "gem": false,
-     "fact": "English; 122,978 members."
+     "fact": "Accra Ghana Temple, dedicated Jan 2004."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nairobi Kenya Temple, dedicated May 2025."
     },
     {
      "code": "NGA",
      "name": "Nigeria",
      "commonness": 3,
      "gem": false,
-     "fact": "English; 274,043 members."
+     "fact": "Aba Nigeria Temple, dedicated Aug 2005."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "PRI",
+     "name": "Puerto Rico",
      "commonness": 3,
      "gem": false,
-     "fact": "English, Maori and NZ Sign Language; 120,992 members."
+     "fact": "San Juan Puerto Rico Temple, dedicated Jan 2023."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 2,
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 3,
      "gem": false,
-     "fact": "Tongan and English; 69,594 members."
+     "fact": "Lisbon Portugal Temple, dedicated Sep 2019."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 2,
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 3,
      "gem": false,
-     "fact": "Samoan and English; 90,706 members."
+     "fact": "Bangkok Thailand Temple, dedicated Oct 2023."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 2,
      "gem": false,
-     "fact": "English is one of 12 official languages; 78,689 members."
+     "fact": "Abidjan Ivory Coast Temple, dedicated May 2025."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Praia Cape Verde Temple, dedicated Jun 2022."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Santo Domingo Dominican Republic Temple, dedicated Sep 2000."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Suva Fiji Temple, dedicated Jun 2000."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple, dedicated Mar 2013."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Port-au-Prince Haiti Temple, dedicated Sep 2019."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Phnom Penh Cambodia Temple, dedicated Aug 2026."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Panama City Panama Temple, dedicated Aug 2008."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple, dedicated Aug 2011."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kyiv Ukraine Temple, dedicated Aug 2010."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
     },
     {
      "code": "ZWE",
      "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Harare Zimbabwe Temple, dedicated Mar 2026."
+    },
+    {
+     "code": "GUM",
+     "name": "Guam",
      "commonness": 1,
      "gem": true,
-     "fact": "English is among 16 official languages; 52,430 members."
+     "fact": "Yigo Guam Temple, dedicated May 2022."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Managua Nicaragua Temple, dedicated Oct 2026."
     }
    ]
   },
   {
    "id": "bible-ezra-nehemiah-lands",
    "bank": "bible",
-   "display_text": "Pin a country that holds a place or a people named in the books of Ezra or Nehemiah.",
-   "text_original": "A present-day country that holds a place or people named in Ezra or Nehemiah",
+   "display_text": "Pin a present-day country with a Mediterranean coast whose people were at Pentecost.",
+   "text_original": "Pin a present-day country with a Mediterranean coast whose people were at Pentecost.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Ezra 1; 3:7; Nehemiah 1:1; 2:10, 19; 3:2; 4:2; 9:9",
+   "era": "Acts 2, the day of Pentecost",
+   "citation": "Acts 2:5-11",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/geshem?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng",
+    "https://en.wikipedia.org/wiki/Mediterranean_Sea"
    ],
-   "difficulty": 3,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Ezra and Nehemiah tell of exiles returning from Babylon to rebuild Jerusalem. Nehemiah left the Persian palace at Shushan, cedar came from Lebanon by way of Tyre and Sidon, and the builders were mocked by Sanballat of Samaria, Tobiah the Ammonite and Geshem the Arabian (Nehemiah 2:19).",
+   "difficulty": 1,
+   "note": "Palestine scores through Gaza's coast and the West Bank, which are Judea today.",
+   "summary": "Visitors from Egypt, Libya, Crete, Rome, Asia and Judea heard the apostles at Pentecost. Each of those lands has a Mediterranean shore today.",
    "stamp": null,
    "gems": [
-    "SAU"
+    "LBY"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "Both books are about rebuilding Jerusalem's temple and walls (Ezra 1:3; Nehemiah 2:17)."
+     "fact": "Egypt is named in Acts 2:10."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 4,
      "gem": false,
-     "fact": "The exiles returned from Babylon under Cyrus's decree (Ezra 1:11)."
+     "fact": "Judea was home to the Jews who gathered in Jerusalem."
     },
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Visitors from Rome are named in Acts 2:10."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 3,
      "gem": false,
-     "fact": "Nehemiah was cupbearer at Shushan the palace when he heard of Jerusalem's ruin (Nehemiah 1:1)."
+     "fact": "Cretans were among the hearers, and Crete is Greek today."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Pamphylia and Asia lie on Turkey's Mediterranean and Aegean coasts."
     },
     {
      "code": "PSE",
      "name": "Palestine",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Men of Jericho built part of the wall, and Sanballat mocked from Samaria (Nehemiah 3:2; 4:2)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
      "commonness": 2,
      "gem": false,
-     "fact": "The Levites' prayer recalls the signs against Pharaoh in Egypt (Nehemiah 9:9)."
+     "fact": "Judea includes the West Bank, and Gaza has a Mediterranean shore."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Tobiah the Ammonite, an enemy of the wall, came from Ammon east of the Jordan (Nehemiah 2:10)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Cedar came by sea from Lebanon through Zidon and Tyre for the temple (Ezra 3:7)."
-    },
-    {
-     "code": "SAU",
-     "name": "Saudi Arabia",
+     "code": "LBY",
+     "name": "Libya",
      "commonness": 1,
      "gem": true,
-     "fact": "Geshem the Arabian joined the scoffers against Nehemiah (Nehemiah 2:19)."
+     "fact": "Jews from the parts of Libya about Cyrene were present."
     }
    ]
   }

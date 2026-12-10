@@ -1,8 +1,8 @@
 // Menu drawer and its panels (§22). Numbers come from panels.js and rules.js; this file only draws.
-import * as R from './rules.js?v=6a4545d269';
-import * as P from './panels.js?v=6a4545d269';
-import { TIER_COLORS, longDate, promptText } from './game.js?v=6a4545d269';
-import { menuObject, previewFor } from './menu-art.js?v=6a4545d269';
+import * as R from './rules.js?v=bc4c9af468';
+import * as P from './panels.js?v=bc4c9af468';
+import { TIER_COLORS, longDate, promptText } from './game.js?v=bc4c9af468';
+import { menuObject, previewFor } from './menu-art.js?v=bc4c9af468';
 
 const SHORT_MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 const DAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];

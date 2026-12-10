@@ -4,211 +4,118 @@
   {
    "id": "saints-v4-20-temples-announced-1980",
    "bank": "draft",
-   "display_text": "Pin a country or territory that Saints names as having a temple announced or being built about 1980.",
-   "text_original": "Saints vol. 4 ch. 20 (about 1980): new temples were announced or under construction in these places. Pin one.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "about 1980",
-   "citation": "Saints vol. 4 ch. 20",
+   "display_text": "Pin an African country that got its first stake in the 2010s.",
+   "text_original": "Pin an African country that got its first stake in the 2010s.",
+   "accepts": "country",
+   "topic": "church growth",
+   "era": "2010s",
+   "citation": "Church News; Newsroom; Wikipedia country articles",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/20-marvelous-and-wonderful-way?lang=eng"
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Uganda",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Zambia",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Botswana",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Sierra_Leone",
+    "https://www.thechurchnews.com/2012/11/17/23224968/botswana-stake-first-for-the-country/",
+    "https://churchofjesuschrist.org/church/news/historic-milestone-sierra-leone-stake-marks-churchs-3000th"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Around 1980 the Church announced or began building temples in many places outside the United States. Tokyo's temple was dedicated in 1980, and temples followed in Santiago, Mexico City, Apia, Papeete and Nuku'alofa in 1983, Sydney in 1984 and Buenos Aires in 1986. Several new US temples were also underway.",
+   "difficulty": 3,
+   "note": "Stakes as of 26 Oct 2026. First stake means the first one organized in that country. Togo date rests on one source.",
+   "summary": "Nine African countries got a first stake between 2010 and 2018, from Kampala in January 2010 to Luanda in December 2018. Malawi, Tanzania and Cameroon followed after 2020.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PYF"
+    "CPV"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Mexico City temple followed in 1983."
-    },
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Several new US temples were also underway."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "UGA",
+     "name": "Uganda",
      "commonness": 4,
      "gem": false,
-     "fact": "Tokyo temple was dedicated in 1980."
+     "fact": "Kampala Uganda Stake, 17 Jan 2010."
     },
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "SLE",
+     "name": "Sierra Leone",
      "commonness": 3,
      "gem": false,
-     "fact": "Buenos Aires temple followed in 1986."
+     "fact": "Freetown Stake, 2 Dec 2012, the 3,000th stake."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "ZMB",
+     "name": "Zambia",
      "commonness": 3,
      "gem": false,
-     "fact": "Sydney temple followed in 1984."
+     "fact": "Lusaka Zambia Stake, 15 Mar 2015."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
+     "code": "AGO",
+     "name": "Angola",
+     "commonness": 2,
      "gem": false,
-     "fact": "Santiago temple followed in 1983."
+     "fact": "Luanda Angola Stake, 2 Dec 2018."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
+     "code": "BEN",
+     "name": "Benin",
+     "commonness": 2,
      "gem": false,
-     "fact": "Nuku'alofa temple followed in 1983."
+     "fact": "Cotonou Benin Stake, 24 Apr 2016."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
+     "code": "BWA",
+     "name": "Botswana",
+     "commonness": 2,
      "gem": false,
-     "fact": "Apia temple followed in 1983."
+     "fact": "Gaborone stake, 4 Nov 2012."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Maputo Mozambique Stake, 15 Feb 2015."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Lome Togo Stake, 8 Dec 2013."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
      "commonness": 1,
      "gem": true,
-     "fact": "Listed as Tahiti; Papeete temple followed in 1983."
+     "fact": "Praia Cape Verde Stake, 2012."
     }
    ]
   },
   {
    "id": "temples-three-plus-outside-americas",
    "bank": "draft",
-   "display_text": "Pin a country outside the Americas with three or more temples, counting announced and under construction.",
-   "text_original": "Counting dedicated, under construction and announced temples, pin a country outside the Americas with three or more (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2026",
-   "citation": "temple list, 26 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 3,
-   "note": "Counts from the 26 Oct 2026 temple list. Next below the line: Mozambique (2).",
-   "summary": "Outside the Americas, the Philippines led with 14 temples dedicated, under construction or announced as of October 2026. Nigeria and Australia had 7 each, Nigeria's being the most in Africa, and the United Kingdom's 4 were the most in Europe.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "COD"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
-     "gem": false,
-     "fact": "14 in all, the most outside the Americas."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "7 in all."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "5 in all."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "7 in all, the most in Africa."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 3,
-     "gem": false,
-     "fact": "4 in all: London, Preston, Birmingham and Edinburgh."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "3 in all."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "3 in all."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 2,
-     "gem": false,
-     "fact": "3 in all: Frankfurt, Freiberg and Hamburg."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 2,
-     "gem": false,
-     "fact": "3 in all."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "4 in all."
-    }
-   ]
-  },
-  {
-   "id": "bible-patriarch-places",
-   "bank": "bible",
-   "display_text": "Pin a present-day country where Abraham or Jacob lived or travelled.",
-   "text_original": "A present-day country where Abraham or Jacob lived or travelled",
+   "display_text": "Pin a present-day country that shares its title with a land in the King James Old Testament.",
+   "text_original": "Pin a present-day country that shares its title with a land in the King James Old Testament.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Genesis 11-49",
+   "era": "King James Old Testament",
+   "citation": "King James Bible: Gen 12, Deut 1:7, 2 Sam 8:5, 2 Kgs 19:37, Esth 1:1, Ezek 30:5, Joel 3:4, Zech 9:13",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng",
-    "https://en.wikipedia.org/wiki/Ur",
-    "https://en.wikipedia.org/wiki/Harran",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/1?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/30?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/zech/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/1?lang=eng"
    ],
    "difficulty": 1,
-   "note": null,
-   "summary": "Abraham's family set out from Ur, traditionally placed in southern Iraq, and stayed for a time at Haran in today's Turkey, where Jacob later served Laban for twenty years (Genesis 11:31; 29-31). Abraham lived at Beersheba and went down to Egypt during a famine. Jacob wrestled at Peniel by the Jabbok in Jordan, and he died in Egypt in the land of Goshen.",
+   "note": "King James 'Ethiopia' is Cush, and 'Palestine' is Philistia; the title matches today's country name.",
+   "summary": "Several countries still carry a land title the King James Old Testament uses: Egypt, Israel, Syria, Lebanon, Ethiopia, Greece, Armenia, Libya, India and Palestine.",
    "stamp": null,
    "gems": [
-    "JOR",
-    "SYR"
+    "ARM",
+    "IND"
    ],
    "gem_forced": false,
    "answers": [
@@ -217,195 +124,312 @@
      "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "Abraham went down to Egypt in a famine, and Jacob died in Goshen (Genesis 12:10; 46-49)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Abraham's family set out from Ur of the Chaldees (Genesis 11:31), traditionally identified with the ancient city of Ur in southern Iraq."
+     "fact": "Egypt appears throughout Genesis and Exodus."
     },
     {
      "code": "ISR",
      "name": "Israel",
      "commonness": 5,
      "gem": false,
-     "fact": "Abraham lived at Beersheba, and Jacob offered sacrifices there (Genesis 21:33; 46:1)."
+     "fact": "Israel is the land of Jacob's sons."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Deuteronomy 1:7 sends Israel toward Lebanon."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "2 Samuel 8:5 tells of the Syrians of Damascus."
+    },
+    {
+     "code": "ETH",
+     "name": "Ethiopia",
      "commonness": 3,
      "gem": false,
-     "fact": "Abraham settled for a time in Haran, and Jacob served Laban there twenty years (Genesis 11:31; 29-31)."
+     "fact": "Esther 1:1 reaches from India to Ethiopia."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Zechariah 9:13 says 'O Greece'."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Ezekiel 30:5 lists Libya among Egypt's allies."
     },
     {
      "code": "PSE",
      "name": "Palestine",
      "commonness": 2,
      "gem": false,
-     "fact": "Abraham lived at Hebron (Genesis 13:18), in the West Bank."
+     "fact": "Joel 3:4 says 'the coasts of Palestine'."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "ARM",
+     "name": "Armenia",
      "commonness": 1,
      "gem": true,
-     "fact": "Jacob wrestled at Peniel by the Jabbok, in Jordan (Genesis 32:22-30)."
+     "fact": "Sennacherib's sons fled to the land of Armenia (2 Kings 19:37)."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "IND",
+     "name": "India",
      "commonness": 1,
      "gem": true,
-     "fact": "Abraham chased the captors of Lot to Hobah, north of Damascus (Genesis 14:15)."
+     "fact": "Esther 1:1 says Ahasuerus ruled from India."
+    }
+   ]
+  },
+  {
+   "id": "bible-patriarch-places",
+   "bank": "bible",
+   "display_text": "Pin a country or territory whose official language first got a Book of Mormon in the 1930s.",
+   "text_original": "Pin a country or territory whose official language first got a Book of Mormon in the 1930s.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1930s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Macau counts via Portuguese. Equatorial Guinea counts via Portuguese.",
+   "summary": "Czech arrived in 1933 and Portuguese in 1939, the years when missions in Czechoslovakia and Brazil grew. Portuguese is official in nine countries and Macau, so one language fills most of this map.",
+   "stamp": null,
+   "gems": [
+    "MAC"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Czech (1933) is official here."
+    },
+    {
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "GNB",
+     "name": "Guinea-Bissau",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "STP",
+     "name": "São Tomé and Príncipe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "TLS",
+     "name": "East Timor",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "MAC",
+     "name": "Macau",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Portuguese (1939) is official here."
     }
    ]
   },
   {
    "id": "saints-v4-10-pacific-church-schools",
    "bank": "draft",
-   "display_text": "Pin a Pacific country or territory that Saints names as having Church schools in the early 1970s.",
-   "text_original": "Saints vol. 4 ch. 10: in the early 1970s the Church ran schools in these Pacific countries and territories. Pin one.",
-   "accepts": "country_or_territory",
-   "topic": "education",
-   "era": "early 1970s",
-   "citation": "Saints vol. 4 ch. 10",
+   "display_text": "Pin a South American country with more than 200,000 Church members.",
+   "text_original": "Pin a South American country with more than 200,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "more than 200,000 members",
+   "citation": "Church Newsroom country statistics, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/10-time-is-crucial?lang=eng"
+    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "In the early 1970s the Church ran schools in several Pacific countries and territories. The best known were the Church College of New Zealand and Liahona High School in Tonga. Others were in Samoa, American Samoa, Tahiti in French Polynesia, and Fiji.",
-   "stamp": null,
+   "note": "Year-end 2025 membership figures.",
+   "summary": "Seven South American countries top 200,000 members, from Brazil at about 1.57 million to Bolivia at 236,000.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ASM"
+    "BOL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 4,
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
      "gem": false,
-     "fact": "Church College of New Zealand was the best known."
+     "fact": "1,573,360 members at year-end 2025."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Liahona High School is the best known."
+     "fact": "506,000 members at year-end 2025."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Called Western Samoa at the time."
+     "fact": "624,203 members at year-end 2025."
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "668,000 members at year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 3,
      "gem": false,
-     "fact": "Named in the chapter's list of school locations."
+     "fact": "279,046 members at year-end 2025."
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 2,
      "gem": false,
-     "fact": "Listed as Tahiti."
+     "fact": "223,090 members at year-end 2025."
     },
     {
-     "code": "ASM",
-     "name": "American Samoa",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 1,
      "gem": true,
-     "fact": "Listed separately from Western Samoa."
+     "fact": "236,000 members at year-end 2025."
     }
    ]
   },
   {
    "id": "saints-v4-29-early-seventies",
    "bank": "draft",
-   "display_text": "Pin a country that Saints names as the home of an early Seventy from outside the US.",
-   "text_original": "Saints vol. 4 ch. 29 names early Seventies from outside the United States. Pin a home country it names.",
+   "display_text": "Pin a Central American country that has a temple.",
+   "text_original": "Pin a Central American country that has a temple.",
    "accepts": "country",
-   "topic": "church leadership",
-   "era": "1970s-1990s",
-   "citation": "Saints vol. 4 ch. 29",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Central America",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Central_America"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Saints vol. 4 ch. 29 names some early Seventies called from outside the United States. They included Angel Abrea of Argentina, Helio da Rocha Camargo and Helvecio Martins of Brazil, Yoshihiko Kikuchi of Japan, Han In Sang of South Korea and Augusto A. Lim of the Philippines. Others came from Chile, Guatemala and Mexico.",
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026. Mexico counts as North America.",
+   "summary": "Central America is the land bridge from Guatemala to Panama. Every answer has a dedicated temple as of 26 Oct 2026; 6 fit, and Nicaragua is the rarest pick (Managua Nicaragua Temple, 2026).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "GTM",
-    "KOR",
-    "PHL"
+    "NIC"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Helio da Rocha Camargo and Helvecio Martins."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Horacio A. Tenorio."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Angel Abrea."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Eduardo Ayala."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Yoshihiko Kikuchi."
-    },
     {
      "code": "GTM",
      "name": "Guatemala",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Carlos H. Amado."
+     "commonness": 5,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). In Central America."
     },
     {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Han In Sang."
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 4,
+     "gem": false,
+     "fact": "San José Costa Rica Temple (2000). In Central America."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple (2013). In Central America."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). In Central America."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
      "commonness": 2,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple (2011). In Central America."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
      "gem": true,
-     "fact": "Augusto A. Lim."
+     "fact": "Managua Nicaragua Temple (2026). In Central America."
     }
    ]
   }

@@ -4,463 +4,524 @@
   {
    "id": "history-temples-dedicated-2004-08",
    "bank": "history2",
-   "display_text": "Pin a country where a new temple was dedicated from 2004 to 2008 (not rededications).",
-   "text_original": "A country where a new temple was dedicated from 2004 through 2008 (not counting rededications).",
+   "display_text": "Pin a country with a temple and more than 100 million people.",
+   "text_original": "Pin a country with a temple and more than 100 million people.",
    "accepts": "country",
    "topic": "temples",
-   "era": "2004-2008",
-   "citation": "ChurchofJesusChristTemples.org chronological list (original dedication dates) and the Church temple list, read 26 Oct 2026",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and dependencies by population",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "From 2004 through 2008 new temples reached Africa, Europe and Central America. Africa gained Accra Ghana (2004) and Aba Nigeria (2005), and Europe gained Copenhagen Denmark (2004) and Helsinki Finland (2006). Panama City (2008) was Panama's first temple, and the United States added temples such as Manhattan New York and Rexburg Idaho.",
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026. Populations from Wikipedia's list.",
+   "summary": "Only seven countries with temples have more than 100 million people. Every answer has a dedicated temple as of 26 Oct 2026; 7 fit, and Democratic Republic of the Congo is the rarest pick (Kinshasa Democratic Republic of the Congo Temple, 2019).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FIN"
+    "COD"
    ],
    "gem_forced": false,
    "answers": [
     {
      "code": "USA",
-     "name": "United States",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "Manhattan New York (2004); San Antonio Texas and Newport Beach California (2005); Sacramento California (2006); Rexburg Idaho and Twin Falls Idaho (2008)."
+     "fact": "St. George Utah Temple (1877). About 342 million people."
     },
     {
      "code": "BRA",
      "name": "Brazil",
      "commonness": 4,
      "gem": false,
-     "fact": "Curitiba Brazil (2008)."
+     "fact": "São Paulo Brazil Temple (1978). About 214 million people."
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Mexico City Mexico Temple (1983). About 131 million people."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
      "commonness": 3,
      "gem": false,
-     "fact": "Accra Ghana (2004)."
+     "fact": "Tokyo Japan Temple (1980). About 122 million people."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 2,
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 3,
      "gem": false,
-     "fact": "Copenhagen Denmark (2004)."
+     "fact": "Manila Philippines Temple (1984). About 115 million people."
     },
     {
      "code": "NGA",
      "name": "Nigeria",
      "commonness": 2,
      "gem": false,
-     "fact": "Aba Nigeria (2005)."
+     "fact": "Aba Nigeria Temple (2005). About 224 million people."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Panama City Panama (2008)."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 1,
      "gem": true,
-     "fact": "Helsinki Finland (2006)."
+     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). About 116 million people."
     }
    ]
   },
   {
    "id": "temples-first-1996-2009",
    "bank": "draft",
-   "display_text": "Pin a country or territory whose first temple was dedicated from 1996 to 2009.",
-   "text_original": "Pin a country or territory whose first temple was dedicated between 1996 and 2009.",
+   "display_text": "Pin a temple country or territory whose official language got a Book of Mormon in the 1850s.",
+   "text_original": "Pin a temple country or territory whose official language got a Book of Mormon in the 1850s.",
    "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1996-2009",
-   "citation": "temple list, 26 Oct 2026",
+   "topic": "scripture translation",
+   "era": "1850s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list; temples chronology",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory",
     "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Between 1996 and 2009 many countries got their first temple, including Hong Kong (1996), Spain (1999), Ghana (2004) and Nigeria (2005). The year 2000 alone brought first temples to Bolivia, Costa Rica, Fiji, Venezuela and the Dominican Republic.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Temples dedicated by 26 Oct 2026. Welsh counts for the UK and Hawaiian for the US.",
+   "summary": "Danish, Welsh, French, German and Italian arrived in 1851 and 1852, the first five translations. Hawaiian followed in 1855. Germany, France and Denmark now have temples, and so do French-speaking Haiti and French Polynesia.",
+   "stamp": null,
    "gems": [
-    "FIN"
+    "PYF"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Madrid, 1999."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Accra, 2004."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Aba, 2005."
-    },
-    {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Bogota, 1999."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Guayaquil, 1999."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Hong Kong China temple, 1996."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Cochabamba, 2000."
-    },
-    {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Jose, 2000."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Copenhagen, 2004."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Santo Domingo, 2000."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Suva, 2000."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Hague, 2002."
-    },
-    {
-     "code": "PAN",
-     "name": "Panama",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Panama City, 2008."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Asuncion, 2002."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Montevideo, 2001."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Caracas, 2000."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Helsinki, 2006."
-    }
-   ]
-  },
-  {
-   "id": "saints-v3-36-mckay-europe-1952",
-   "bank": "draft",
-   "display_text": "Pin a country that Saints names on David O. McKay's 1952 European tour.",
-   "text_original": "Saints vol. 3 ch. 36: David O. McKay's six-week European tour in 1952 took in these countries. Pin one.",
-   "accepts": "country",
-   "topic": "church leadership",
-   "era": "1952",
-   "citation": "Saints vol. 3 ch. 36",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "In 1952 President David O. McKay made a six-week tour of Europe, visiting Great Britain, the Netherlands, Denmark, Sweden, Norway, Finland, Switzerland, France and Germany. In Switzerland he chose a site for the first temple in Europe, which was dedicated near Bern in 1955.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "FIN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 5,
      "gem": false,
-     "fact": "Listed as Great Britain."
+     "fact": "German (1852) is official here; temple dedicated 1985."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 5,
+     "gem": false,
+     "fact": "French (1852) is official here; temple dedicated 2017."
     },
     {
      "code": "CHE",
      "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "Where he chose a site for Europe's first temple."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
-     "gem": false,
-     "fact": "One of the tour stops."
+     "fact": "German (1852) and French (1852) and Italian (1852) is official here; temple dedicated 1955."
     },
     {
      "code": "DNK",
      "name": "Denmark",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "One of the tour stops."
+     "fact": "Danish (1851) is official here; temple dedicated 2004."
     },
     {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
      "gem": false,
-     "fact": "One of the tour stops."
+     "fact": "Italian (1852) is official here; temple dedicated 2019."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 3,
      "gem": false,
-     "fact": "One of the tour stops."
+     "fact": "French (1852) is official here; temple dedicated 1923."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 3,
      "gem": false,
-     "fact": "One of the tour stops."
+     "fact": "French (1852) is official here; temple dedicated 2019."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 2,
      "gem": false,
-     "fact": "One of the tour stops."
+     "fact": "French (1852) is official here; temple dedicated 2025."
     },
     {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here; temple dedicated 2019."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Welsh (1852) is official here; temple dedicated 1958."
+    },
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Hawaiian (1855) is official here; temple dedicated 1836."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
      "commonness": 1,
      "gem": true,
-     "fact": "One of the tour stops."
+     "fact": "French (1852) is official here; temple dedicated 1983."
+    }
+   ]
+  },
+  {
+   "id": "saints-v3-36-mckay-europe-1952",
+   "bank": "draft",
+   "display_text": "Pin a present-day country on the Black Sea, where Pontus lay in Bible times.",
+   "text_original": "Pin a present-day country on the Black Sea, where Pontus lay in Bible times.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Acts 2, 18 and 1 Peter",
+   "citation": "Acts 2:9; Acts 18:2; 1 Peter 1:1",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Black_Sea",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": "Abkhazia is a partly recognized state and is not a game answer.",
+   "summary": "Pontus, on the Black Sea's southern shore, sent pilgrims to Pentecost and was home to Aquila. Six countries have a Black Sea coast today.",
+   "stamp": null,
+   "gems": [
+    "GEO"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Its southwest coast faces the Black Sea."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Pontus lay on its Black Sea coast."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 4,
+     "gem": false,
+     "fact": "It has a long Black Sea coast, including Crimea."
+    },
+    {
+     "code": "ROU",
+     "name": "Romania",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Constanta lies on its coast."
+    },
+    {
+     "code": "BGR",
+     "name": "Bulgaria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Varna and Burgas lie on its coast."
+    },
+    {
+     "code": "GEO",
+     "name": "Georgia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Batumi and Poti lie on its coast."
     }
    ]
   },
   {
    "id": "membership-200k-500k",
    "bank": "draft",
-   "display_text": "Pin a country with 200,000 to 500,000 Church members (end of 2025).",
-   "text_original": "Pin a country with between 200,000 and 500,000 Church members (end of 2025).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "newsroom country pages, 31 Dec 2025",
+   "display_text": "Pin a country or territory in Oceania with a Church stake.",
+   "text_original": "Pin a country or territory in Oceania with a Church stake.",
+   "accepts": "country_or_territory",
+   "topic": "church growth",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/guatemala",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/ecuador",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/nigeria",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/bolivia",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/colombia",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/canada",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/argentina",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/honduras"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/tonga?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "At the end of 2025 six countries had between 200,000 and 500,000 Church members: Guatemala, Ecuador, Nigeria, Bolivia, Colombia and Canada. Nigeria, with about 274,000, had the most Latter-day Saints in Africa.",
+   "difficulty": 1,
+   "note": "Stake counts at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Stakes span all three Pacific regions of Polynesia, Melanesia and Micronesia. 14 places fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BOL",
-    "COL",
-    "NGA"
+    "NCL"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "40 stakes, 165,272 members, year-end 2025."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
      "commonness": 4,
      "gem": false,
-     "fact": "About 212,000 members."
+     "fact": "28 stakes, 121,000 members, year-end 2025."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 4,
+     "gem": false,
+     "fact": "21 stakes, 70,000 members, year-end 2025."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "20 stakes, 91,000 members, year-end 2025."
+    },
+    {
+     "code": "ASM",
+     "name": "American Samoa",
      "commonness": 3,
      "gem": false,
-     "fact": "About 279,000 members."
+     "fact": "5 stakes, 17,646 members, year-end 2025."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 3,
      "gem": false,
-     "fact": "About 297,000 members."
+     "fact": "4 stakes, 24,847 members, year-end 2025."
     },
     {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "About 236,000 members."
+     "code": "PNG",
+     "name": "Papua New Guinea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "6 stakes, 47,000 members, year-end 2025."
     },
     {
-     "code": "COL",
-     "name": "Colombia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "About 223,000 members."
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "11 stakes, 30,350 members, year-end 2025."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "FSM",
+     "name": "Federated States of Micronesia",
      "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 6,241 members, year-end 2025."
+    },
+    {
+     "code": "GUM",
+     "name": "Guam",
+     "commonness": 2,
+     "gem": false,
+     "fact": "1 stakes, 2,768 members, year-end 2025."
+    },
+    {
+     "code": "KIR",
+     "name": "Kiribati",
+     "commonness": 2,
+     "gem": false,
+     "fact": "4 stakes, 23,585 members, year-end 2025."
+    },
+    {
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 6,927 members, year-end 2025."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 2,
+     "gem": false,
+     "fact": "2 stakes, 14,042 members, year-end 2025."
+    },
+    {
+     "code": "NCL",
+     "name": "New Caledonia",
+     "commonness": 1,
      "gem": true,
-     "fact": "About 274,000 members, the most in Africa."
+     "fact": "1 stakes, 2,585 members, year-end 2025."
     }
    ]
   },
   {
    "id": "bible-prophet-oracles",
    "bank": "bible",
-   "display_text": "Pin a present-day country holding a nation judged in Amos 1-2, Jeremiah 46-51 or Ezekiel 25-29.",
-   "text_original": "A present-day country holding a nation judged in the oracles of Amos 1-2, Jeremiah 46-51 or Ezekiel 25-29",
+   "display_text": "Pin a Latin American country with more than 50,000 Church members.",
+   "text_original": "Pin a Latin American country with more than 50,000 Church members.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Amos 1-2; Jeremiah 46-51; Ezekiel 25-29",
+   "topic": "membership",
+   "era": "over 50,000 members",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/25?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/26?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/28?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/29?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/49?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/50?lang=eng"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Amos, Jeremiah and Ezekiel each delivered oracles, or prophetic messages, warning the nations around Israel of coming judgment. Egypt, Babylon, Damascus, Tyre, Sidon, Moab, Ammon, Edom and the Philistine cities all received warnings, and Amos did not spare Israel itself (Amos 2:6). Jeremiah gave two long chapters to Babylon's fall (Jeremiah 50-51), and Ezekiel gave three to Tyre and Sidon.",
-   "stamp": null,
+   "difficulty": 1,
+   "note": "Latin America means Mexico, Central America, the Caribbean and South America.",
+   "summary": "Uses year-end 2025 Church figures for each country. 18 countries pass the cut-off for this region.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "IRN"
+    "CRI",
+    "PAN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Jeremiah 46 opens with Egypt, and Ezekiel calls Pharaoh a great dragon in the river (Ezekiel 29:3)."
+     "fact": "1,573,360 members at year-end 2025."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "1,572,287 members at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Two long chapters foretell Babylon's fall (Jeremiah 50-51)."
+     "fact": "506,000 members at year-end 2025."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Amos judges Israel itself, and all three prophets judge Philistine cities now in Israel (Amos 1:8; 2:6; Jeremiah 47:5; Ezekiel 25:15-17)."
+     "fact": "624,203 members at year-end 2025."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 4,
+     "gem": false,
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "297,143 members at year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "668,000 members at year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "Ammon, Moab and Edom are judged by all three prophets (Amos 1-2; Jeremiah 48-49; Ezekiel 25)."
+     "fact": "236,000 members at year-end 2025."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "Tyre is judged for selling captives, and Ezekiel gives three chapters to Tyre and Sidon (Amos 1:9; Ezekiel 26-28)."
+     "fact": "223,090 members at year-end 2025."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "156,358 members at year-end 2025."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "197,073 members at year-end 2025."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 3,
+     "gem": false,
+     "fact": "107,000 members at year-end 2025."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "132,399 members at year-end 2025."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 3,
+     "gem": false,
+     "fact": "112,449 members at year-end 2025."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "179,389 members at year-end 2025."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "Amos judges Gaza (Amos 1:6-7), now in the Gaza Strip."
+     "fact": "106,345 members at year-end 2025."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Damascus gets the first oracle in Amos and is told it will grow feeble (Amos 1:3; Jeremiah 49:23-27)."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 1,
      "gem": true,
-     "fact": "Elam, in south-west Iran, is promised scattering (Jeremiah 49:34-39)."
+     "fact": "58,373 members at year-end 2025."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 1,
+     "gem": true,
+     "fact": "64,000 members at year-end 2025."
     }
    ]
   }

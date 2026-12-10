@@ -4,483 +4,526 @@
   {
    "id": "history-temples-two-plus-pending",
    "bank": "history2",
-   "display_text": "Pin a country with two or more temples announced or under construction.",
-   "text_original": "A country with two or more temples announced or under construction (as of October 2026).",
+   "display_text": "Pin a country outside the US with more than one temple.",
+   "text_original": "Pin a country outside the US with more than one temple.",
    "accepts": "country",
    "topic": "temples",
-   "era": "2026",
-   "citation": "Church temple list, 26 Oct 2026",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "As of October 2026, the Church has many temples announced or under construction around the world. The United States leads with 49, followed by Mexico with 13, Brazil with 12, the Philippines with 8, and Peru and Nigeria with 6 each. Countries such as the Democratic Republic of the Congo, Chile, Ghana and Mozambique also have more than one on the way.",
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Seventeen countries outside the US have more than one dedicated temple. Every answer has a dedicated temple as of 26 Oct 2026; 17 fit, and Colombia is the rarest pick (Bogotá Colombia Temple, 1999).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "MOZ"
+    "COL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "49 temples announced or under construction."
-    },
-    {
      "code": "BRA",
      "name": "Brazil",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "12 temples announced or under construction."
+     "fact": "São Paulo Brazil and Recife Brazil temples (first 1978). Outside the US."
     },
     {
      "code": "MEX",
      "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico and Colonia Juárez Chihuahua Mexico temples (first 1983). Outside the US."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "13 temples announced or under construction."
+     "fact": "Cardston Alberta and Toronto Ontario temples (first 1923). Outside the US."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England and Preston England temples (first 1958). Outside the US."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan and Fukuoka Japan temples (first 1980). Outside the US."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines and Cebu City Philippines temples (first 1984). Outside the US."
     },
     {
      "code": "ARG",
      "name": "Argentina",
      "commonness": 3,
      "gem": false,
-     "fact": "2 temples announced or under construction."
+     "fact": "Buenos Aires Argentina and Córdoba Argentina temples (first 1986). Outside the US."
     },
     {
      "code": "AUS",
      "name": "Australia",
      "commonness": 3,
      "gem": false,
-     "fact": "2 temples announced or under construction."
+     "fact": "Sydney Australia and Adelaide Australia temples (first 1984). Outside the US."
     },
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 3,
      "gem": false,
-     "fact": "2 temples announced or under construction."
+     "fact": "Freiberg Germany and Frankfurt Germany temples (first 1985). Outside the US."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 3,
      "gem": false,
-     "fact": "3 temples announced or under construction."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2 temples announced or under construction."
+     "fact": "Guatemala City Guatemala and Quetzaltenango Guatemala temples (first 1984). Outside the US."
     },
     {
      "code": "PER",
      "name": "Peru",
      "commonness": 3,
      "gem": false,
-     "fact": "6 temples announced or under construction."
+     "fact": "Lima Peru and Trujillo Peru temples (first 1986). Outside the US."
     },
     {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "8 temples announced or under construction."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 2,
      "gem": false,
-     "fact": "2 temples announced or under construction."
+     "fact": "Santiago Chile and Concepción Chile temples (first 1983). Outside the US."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 2,
      "gem": false,
-     "fact": "3 temples announced or under construction."
+     "fact": "Guayaquil Ecuador and Quito Ecuador temples (first 1999). Outside the US."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras and San Pedro Sula Honduras temples (first 2013). Outside the US."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Hamilton New Zealand and Auckland New Zealand temples (first 1958). Outside the US."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Johannesburg South Africa and Durban South Africa temples (first 1985). Outside the US."
     },
     {
      "code": "COL",
      "name": "Colombia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 temples announced or under construction."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 temples announced or under construction."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 temples announced or under construction."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "6 temples announced or under construction."
-    },
-    {
-     "code": "MOZ",
-     "name": "Mozambique",
      "commonness": 1,
      "gem": true,
-     "fact": "2 temples announced or under construction."
+     "fact": "Bogotá Colombia and Barranquilla Colombia temples (first 1999). Outside the US."
     }
    ]
   },
   {
    "id": "apostles-born-outside-usa",
    "bank": "draft",
-   "display_text": "Pin a country other than the US where a member of the Quorum of the Twelve was born.",
-   "text_original": "Pin a country other than the United States where a member of the Quorum of the Twelve Apostles was born (through October 2026).",
+   "display_text": "Pin a Central American country whose official language got a Book of Mormon before 1900.",
+   "text_original": "Pin a Central American country whose official language got a Book of Mormon before 1900.",
    "accepts": "country",
-   "topic": "apostles",
-   "era": "1838-2025",
-   "citation": "https://en.wikipedia.org/wiki/List_of_members_of_the_Quorum_of_the_Twelve_Apostles_(LDS_Church)",
+   "topic": "scripture translation",
+   "era": "1800s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://en.wikipedia.org/wiki/List_of_members_of_the_Quorum_of_the_Twelve_Apostles_(LDS_Church)",
-    "https://www.deseret.com/faith/2023/12/14/23993671/how-the-newest-latter-day-saint-apostle-ties-a-church-history-record-for-the-quorum-of-the-twelve",
-    "https://en.wikipedia.org/wiki/John_A._Widtsoe",
-    "https://en.wikipedia.org/wiki/Charles_A._Callis",
-    "https://en.wikipedia.org/wiki/Marion_G._Romney",
-    "https://en.wikipedia.org/wiki/Marriner_W._Merrill",
-    "https://en.wikipedia.org/wiki/G%C3%A9rald_Causs%C3%A9",
-    "https://en.wikipedia.org/wiki/Patrick_Kearon"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": "Uchtdorf's birthplace Ostrava is in today's Czechia, so only CZE is accepted, not SVK.",
-   "summary": "Most members of the Quorum of the Twelve Apostles were born in the United States, but many came from abroad. Six were born in England, from John Taylor to Patrick Kearon, and others came from Canada, Denmark, Norway, Ireland and Mexico. Dieter F. Uchtdorf was born in what is now Czechia, Ulisses Soares was the first from South America, and Gerald Causse of France was called in November 2025.",
-   "stamp": "as of 26 Oct 2026",
+   "difficulty": 1,
+   "note": "Each language counts from its first edition. Belize scores through English.",
+   "summary": "Spanish selections came in 1875 and the full Spanish book in 1886. All six Spanish-speaking Central American countries score, and Belize scores through English, the Book of Mormon's original language (1830).",
+   "stamp": null,
    "gems": [
-    "IRL"
+    "BLZ"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 5,
      "gem": false,
-     "fact": "Six were born in England, from John Taylor to Patrick Kearon."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 4,
      "gem": false,
-     "fact": "Ulisses Soares, the first from South America."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "CZE",
-     "name": "Czechia",
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 4,
      "gem": false,
-     "fact": "Dieter F. Uchtdorf, born in Ostrava, then Czechoslovakia."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 3,
      "gem": false,
-     "fact": "Anthon H. Lund."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Gerald Causse, called in November 2025."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Marion G. Romney, born in Colonia Juarez."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Marriner W. Merrill, born in New Brunswick."
-    },
-    {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 2,
-     "gem": false,
-     "fact": "John A. Widtsoe."
-    },
-    {
-     "code": "IRL",
-     "name": "Ireland",
+     "code": "BLZ",
+     "name": "Belize",
      "commonness": 1,
      "gem": true,
-     "fact": "Charles A. Callis, born in Dublin."
+     "fact": "English (1830) is official here."
     }
    ]
   },
   {
    "id": "saints-v4-35-africa-stakes-2006",
    "bank": "draft",
-   "display_text": "Pin an African country that had a stake by 2006.",
-   "text_original": "Saints vol. 4 ch. 35: by the mid-2000s these African countries had stakes. Pin one.",
-   "accepts": "country",
-   "topic": "church growth",
-   "era": "about 2006",
-   "citation": "Saints vol. 4 ch. 35",
+   "display_text": "Pin a country or territory where French is official that has a Church stake.",
+   "text_original": "Pin a country or territory where French is official that has a Church stake.",
+   "accepts": "country_or_territory",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/35-hand-in-hand?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_where_French_is_an_official_language",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "By the mid-2000s the Church in Africa had grown enough to have stakes in many countries. Saints vol. 4 ch. 35 lists them, starting with the Democratic Republic of the Congo and including Kenya, the Republic of the Congo, Ghana, Cote d'Ivoire, Liberia, Madagascar, Nigeria, South Africa and Zimbabwe.",
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. French is official or co-official; territories count.",
+   "summary": "Canada and France first, then Belgium and Switzerland, then West and Central Africa, Haiti and the Pacific. This test fits 15 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "COG",
-    "LBR",
-    "MDG"
+    "NCL"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "NGA",
-     "name": "Nigeria",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 5,
      "gem": false,
-     "fact": "Named among countries with stakes."
+     "fact": "French is official: 56 stakes, 212,000 members."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Named among countries with stakes."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 4,
      "gem": false,
-     "fact": "Named among countries with stakes."
+     "fact": "French is official: 23 stakes, 71,182 members."
     },
     {
      "code": "COD",
      "name": "Democratic Republic of the Congo",
+     "commonness": 4,
+     "gem": false,
+     "fact": "French is official: 44 stakes, 160,000 members."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
      "commonness": 3,
      "gem": false,
-     "fact": "Named first in the chapter's list."
+     "fact": "French is official: 10 stakes, 40,546 members."
     },
     {
-     "code": "CIV",
-     "name": "Cote d'Ivoire",
-     "commonness": 2,
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 3,
      "gem": false,
-     "fact": "Named among countries with stakes."
+     "fact": "French is official: 5 stakes, 27,550 members."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 2,
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 3,
      "gem": false,
-     "fact": "Named among countries with stakes."
+     "fact": "French is official: 11 stakes, 30,350 members."
     },
     {
-     "code": "ZWE",
-     "name": "Zimbabwe",
+     "code": "BEL",
+     "name": "Belgium",
      "commonness": 2,
      "gem": false,
-     "fact": "Named among countries with stakes."
+     "fact": "French is official: 2 stakes, 7,164 members."
+    },
+    {
+     "code": "BEN",
+     "name": "Benin",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 2 stakes, 8,286 members."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 5 stakes, 9,630 members."
+    },
+    {
+     "code": "CMR",
+     "name": "Cameroon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 1 stake, 3,673 members."
     },
     {
      "code": "COG",
      "name": "Republic of the Congo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named among countries with stakes."
-    },
-    {
-     "code": "LBR",
-     "name": "Liberia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named among countries with stakes."
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 5 stakes, 15,482 members."
     },
     {
      "code": "MDG",
      "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 5 stakes, 20,395 members."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 3 stakes, 8,349 members."
+    },
+    {
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French is official: 2 stakes, 14,042 members."
+    },
+    {
+     "code": "NCL",
+     "name": "New Caledonia",
      "commonness": 1,
      "gem": true,
-     "fact": "Named among countries with stakes."
+     "fact": "French is official: 1 stake, 2,585 members."
     }
    ]
   },
   {
    "id": "bible-pentecost-crowd",
    "bank": "bible",
-   "display_text": "Pin a country holding a land named in the Pentecost crowd (Acts 2:9-11) or Stephen's synagogue (Acts 6:9).",
-   "text_original": "A present-day country holding a land named among Jews from abroad at Pentecost (Acts 2:9-11) or in the synagogue that disputed with Stephen (Acts 6:9)",
+   "display_text": "Pin a present-day country with a mountain from an Old Testament story.",
+   "text_original": "Pin a present-day country with a mountain from an Old Testament story.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Acts 2:9-11; 6:9",
+   "era": "Patriarchs to kings",
+   "citation": "Genesis 8; Exodus 19; Deuteronomy 3, 27, 34; 1 Kings 18",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng",
-    "https://en.wikipedia.org/wiki/Parthian_Empire",
-    "https://en.wikipedia.org/wiki/Cyrenaica",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/6?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/8?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/3?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=eng",
+    "https://en.wikipedia.org/wiki/Mount_Hermon",
+    "https://en.wikipedia.org/wiki/Mount_Nebo"
    ],
-   "difficulty": 3,
+   "difficulty": 1,
    "note": null,
-   "summary": "At Pentecost, Jews from many lands were in Jerusalem when the apostles were filled with the Holy Ghost, and each listener heard them speak in his own language (Acts 2:1-11). The crowd came from lands now in Israel, Iraq, Iran, Turkey, Egypt, Libya, Italy and Greece. About three thousand were baptized that day (Acts 2:41), and men from some of the same lands later disputed with Stephen (Acts 6:9).",
+   "summary": "Noah's ark rested on Ararat, God spoke at Sinai, Moses saw the land from Nebo, and Elijah met Baal's prophets on Carmel. Seven present-day countries hold mountains from the Old Testament.",
    "stamp": null,
    "gems": [
-    "LBY",
-    "PSE"
+    "LBN"
    ],
    "gem_forced": false,
    "answers": [
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Cappadocia, Pontus, Asia, Phrygia and Pamphylia (Acts 2:9-10) and Cilicia (Acts 6:9) are all in Turkey."
-    },
     {
      "code": "EGY",
      "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "Egypt is named among the homelands of the crowd, and Alexandrians disputed with Stephen (Acts 6:9)."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Visitors from Rome heard the apostles at Pentecost (Acts 2:10)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Cretans were in the crowd; Crete belongs to Greece."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Mesopotamia, the land between the rivers, centres on Iraq."
+     "fact": "Tradition places Mount Sinai in Egypt's Sinai Peninsula (Exodus 19)."
     },
     {
      "code": "ISR",
      "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Elijah's contest was on Mount Carmel, and Barak gathered at Mount Tabor (1 Kings 18, Judges 4)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 3,
      "gem": false,
-     "fact": "Judaea is named among the lands of the crowd (Acts 2:9)."
+     "fact": "Moses saw the promised land from Mount Nebo (Deuteronomy 34:1)."
     },
     {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 2,
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 3,
      "gem": false,
-     "fact": "Parthians, Medes and Elamites came from lands in today's Iran."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The parts of Libya about Cyrene are in eastern Libya; Cyrenians also disputed with Stephen (Acts 6:9)."
+     "fact": "The ark rested on the mountains of Ararat, traditionally Mount Ararat (Genesis 8:4)."
     },
     {
      "code": "PSE",
      "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Blessings and curses were set on Mount Gerizim and Mount Ebal near Shechem (Deuteronomy 11:29, 27:12-13)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Israel took the land east of the Jordan up to Mount Hermon, partly in Syria (Deuteronomy 3:8)."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
      "commonness": 1,
      "gem": true,
-     "fact": "Judaea (Acts 2:9) includes the West Bank."
+     "fact": "Mount Hermon, called Sirion by the Sidonians, stands on Lebanon's border (Deuteronomy 3:8-9)."
     }
    ]
   },
   {
    "id": "pioneer-asia-missionary-work-begins-1955-68",
    "bank": "pioneer",
-   "display_text": "Pin an Asian country where organized Latter-day Saint missionary work began between 1955 and 1968.",
-   "text_original": "An Asian country where organized Latter-day Saint missionary work began between 1955 and 1968 (first missionaries arrived, or the country was opened for missionary work).",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1955-1968",
-   "citation": "Global Histories chronologies: Taiwan, South Korea, Philippines, Thailand, Singapore",
+   "display_text": "Pin a country or territory outside the Americas whose first temple was dedicated in the 1980s.",
+   "text_original": "Pin a country or territory outside the Americas whose first temple was dedicated in the 1980s.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "1980s",
+   "citation": "Church temple chronology, as of 26 Oct 2026",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/taiwan/tw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/singapore/sg-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "After the Korean War the Church moved into East and Southeast Asia: South Korea was dedicated in 1955, the first missionaries reached Taiwan in 1956, the Philippines opened in 1961, and Thailand and Singapore received missionaries in 1968. Japan (reopened 1948) and Hong Kong (1949) came earlier. Vietnam was dedicated in 1966, but full-time missionaries only arrived in the 1970s.",
-   "stamp": null,
+   "note": "Only first dedications count. French Polynesia is a territory. Rededications don't count.",
+   "summary": "The 1980s brought the first temples to Asia, the South Pacific, Europe and southern Africa. Tokyo came first in 1980; Sweden's Stockholm Temple followed in 1985.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "SGP"
+    "SWE"
    ],
    "gem_forced": false,
    "answers": [
     {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Sydney Australia Temple, dedicated 20 Sep 1984."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Freiberg Germany Temple, dedicated 29 Jun 1985."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "First temple: Tokyo Japan Temple, dedicated 27 Oct 1980."
+    },
+    {
      "code": "PHL",
      "name": "Philippines",
-     "commonness": 5,
+     "commonness": 4,
      "gem": false,
-     "fact": "Opened for missionary work in April 1961; the first four missionaries began preaching in June 1961."
+     "fact": "First temple: Manila Philippines Temple, dedicated 25 Sep 1984."
     },
     {
      "code": "KOR",
      "name": "South Korea",
-     "commonness": 4,
+     "commonness": 3,
      "gem": false,
-     "fact": "Dedicated in 1955 with its first district; first full-time missionary from Korea called in 1956."
+     "fact": "First temple: Seoul Korea Temple, dedicated 14 Dec 1985."
     },
     {
      "code": "TWN",
      "name": "Taiwan",
      "commonness": 3,
      "gem": false,
-     "fact": "The first four missionaries arrived in Taipei on June 3, 1956."
+     "fact": "First temple: Taipei Taiwan Temple, dedicated 17 Nov 1984."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "First temple: Apia Samoa Temple, dedicated 5 Aug 1983."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "First temple: Johannesburg South Africa Temple, dedicated 24 Aug 1985."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
      "commonness": 2,
      "gem": false,
-     "fact": "The first six missionaries assigned to preach in Thai arrived in Bangkok on February 2, 1968."
+     "fact": "First temple: Papeete Tahiti Temple, dedicated 27 Oct 1983."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "First temple: Nuku'alofa Tonga Temple, dedicated 9 Aug 1983."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 1,
      "gem": true,
-     "fact": "The first full-time missionaries arrived in March 1968."
+     "fact": "First temple: Stockholm Sweden Temple, dedicated 2 Jul 1985."
     }
    ]
   }

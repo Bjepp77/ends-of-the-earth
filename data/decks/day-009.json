@@ -4,22 +4,266 @@
   {
    "id": "temples-dedicated-1983",
    "bank": "draft",
-   "display_text": "Pin a country or territory where a temple was dedicated in 1983.",
-   "text_original": "Pin a country or territory where a temple was dedicated in 1983.",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1983",
-   "citation": "temple list, 26 Oct 2026",
+   "display_text": "Pin an Asian country whose official language got a full Book of Mormon in the 2000s.",
+   "text_original": "Pin an Asian country whose official language got a full Book of Mormon in the 2000s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "2000s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "1983 was a busy year for temple dedications. Temples were dedicated in Mexico City, in Santiago, Chile (the first in Spanish-speaking South America), in Atlanta, and in three Pacific island capitals: Apia, Nuku'alofa and Papeete.",
+   "note": "India scores through Telugu, Tamil and Urdu, scheduled languages. China scores through simplified Chinese.",
+   "summary": "Asian languages with a first complete Book of Mormon in the 2000s: Eastern Armenian, Telugu and simplified Chinese (2000), Khmer and Mongolian (2001), Tamil (2005), Urdu (2007) and Sinhala (2008). They are official in Armenia, India, China, Cambodia, Mongolia, Singapore, Sri Lanka and Pakistan.",
+   "stamp": null,
+   "gems": [
+    "LKA",
+    "MNG"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "IND",
+     "name": "India",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Tamil (selections 1982) and Telugu (selections 1982) are national languages here, among others."
+    },
+    {
+     "code": "ARM",
+     "name": "Armenia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Armenian (Eastern) (2000) is official here."
+    },
+    {
+     "code": "CHN",
+     "name": "China",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Chinese (Simplified) (selections 1983) is official here."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Khmer (selections 1982) is official here."
+    },
+    {
+     "code": "PAK",
+     "name": "Pakistan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Urdu (selections 1988) is a national language here."
+    },
+    {
+     "code": "SGP",
+     "name": "Singapore",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tamil (selections 1982) and Chinese (Simplified) (selections 1983) are official here."
+    },
+    {
+     "code": "LKA",
+     "name": "Sri Lanka",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Tamil (selections 1982) and Sinhala (selections 1983) are official here."
+    },
+    {
+     "code": "MNG",
+     "name": "Mongolia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Mongolian (2001) is official here."
+    }
+   ]
+  },
+  {
+   "id": "temples-oceania-dedicated",
+   "bank": "draft",
+   "display_text": "Pin a European country with more than 20,000 Church members.",
+   "text_original": "Pin a European country with more than 20,000 Church members.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/portugal?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/italy?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Europe has only a few places above 20,000 members. 6 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PYF"
+    "ITA"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "190,066 members at year-end 2025."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "42,000 members at year-end 2025."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "40,546 members at year-end 2025."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "72,000 members at year-end 2025."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 2,
+     "gem": false,
+     "fact": "50,341 members at year-end 2025."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 1,
+     "gem": true,
+     "fact": "30,105 members at year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "scripture-isaiah-2-nephi-17-20",
+   "bank": "scripture",
+   "display_text": "Pin a present-day country where Jesus or an apostle worked a miracle.",
+   "text_original": "Pin a present-day country where Jesus or an apostle worked a miracle.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Gospels and Acts",
+   "citation": "Matthew 15; John 11; Acts 9 to 28",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": null,
+   "summary": "Jesus raised Lazarus at Bethany and healed a woman's daughter near Tyre and Sidon. Later, Peter healed at Lydda, Saul regained sight at Damascus, Paul healed at Lystra, cast out a spirit at Philippi, and healed on Malta.",
+   "stamp": null,
+   "gems": [
+    "JOR",
+    "MLT"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Jesus healed around Galilee, and Peter raised Tabitha at Joppa."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Jesus raised Lazarus at Bethany in the West Bank."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Paul healed a lame man at Lystra and raised Eutychus at Troas."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Paul struck the sorcerer Elymas blind at Paphos."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Paul cast a spirit out of a girl at Philippi."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Jesus healed a woman's daughter in the coasts of Tyre and Sidon."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Ananias restored Saul's sight at Damascus."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Jesus healed crowds in Perea beyond the Jordan (Matt 19:1-2); Gerasa miracle near Decapolis."
+    },
+    {
+     "code": "MLT",
+     "name": "Malta",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Paul healed the father of Publius on Malta."
+    }
+   ]
+  },
+  {
+   "id": "membership-100k-200k",
+   "bank": "draft",
+   "display_text": "Pin a Spanish-speaking country with more than one temple.",
+   "text_original": "Pin a Spanish-speaking country with more than one temple.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and territories where Spanish is an official language",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_Spanish_is_an_official_language"
+   ],
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Eight Spanish-speaking countries have more than one temple. Every answer has a dedicated temple as of 26 Oct 2026; 8 fit, and Honduras is the rarest pick (Tegucigalpa Honduras Temple, 2013).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "HND"
    ],
    "gem_forced": false,
    "answers": [
@@ -28,391 +272,136 @@
      "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Mexico City temple."
+     "fact": "Mexico City Mexico and Colonia Juárez Chihuahua Mexico temples (first 1983). Spanish is official"
     },
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Atlanta Georgia temple."
+     "fact": "Buenos Aires Argentina and Córdoba Argentina temples (first 1986). Spanish is official"
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala and Quetzaltenango Guatemala temples (first 1984). Spanish is official"
     },
     {
      "code": "CHL",
      "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "Santiago temple, the first in Spanish-speaking South America."
+     "fact": "Santiago Chile and Concepción Chile temples (first 1983). Spanish is official"
     },
     {
-     "code": "TON",
-     "name": "Tonga",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 3,
      "gem": false,
-     "fact": "Nuku'alofa temple."
+     "fact": "Lima Peru and Trujillo Peru temples (first 1986). Spanish is official"
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apia temple."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Papeete temple."
-    }
-   ]
-  },
-  {
-   "id": "temples-oceania-dedicated",
-   "bank": "draft",
-   "display_text": "Pin a country or territory in Oceania, not counting Hawaii, with a dedicated temple.",
-   "text_original": "Not counting Hawaii, pin a country or territory in Oceania with a dedicated temple (as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1958-2026",
-   "citation": "temple list, 26 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 2,
-   "note": "A USA pin does not count here, since Hawaii is excluded.",
-   "summary": "Outside Hawaii, the first temple in the Pacific was dedicated in Hamilton, New Zealand, in 1958. In 1983 three island temples were dedicated, in Samoa, Tonga and Tahiti in French Polynesia. Sydney followed in 1984, Suva, Fiji, in 2000, and Yigo, Guam, in 2022.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "GUM"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Hamilton, 1958."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Sydney, 1984."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Nuku'alofa, 1983."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Apia, 1983."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 2,
      "gem": false,
-     "fact": "Suva, 2000."
+     "fact": "Bogotá Colombia and Barranquilla Colombia temples (first 1999). Spanish is official"
     },
     {
-     "code": "PYF",
-     "name": "French Polynesia",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 2,
      "gem": false,
-     "fact": "Papeete, 1983."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Yigo, 2022."
-    }
-   ]
-  },
-  {
-   "id": "scripture-isaiah-2-nephi-17-20",
-   "bank": "scripture",
-   "display_text": "Pin a present-day country holding Damascus, Assyria, Egypt, Carchemish, Galilee or Lebanon (2 Nephi 17-20, Isaiah 7-10).",
-   "text_original": "A country containing a land or city named in the Isaiah chapters 2 Nephi 17-20 (Damascus, Assyria, Egypt, Carchemish, Galilee, Lebanon)",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "about 735-700 BC, quoted about 550 BC",
-   "citation": "2 Nephi 17-20 (Isaiah 7-10)",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/19?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/20?lang=eng",
-    "https://en.wikipedia.org/wiki/Carchemish",
-    "https://en.wikipedia.org/wiki/Hama",
-    "https://en.wikipedia.org/wiki/Arpad,_Syria",
-    "https://en.wikipedia.org/wiki/Nineveh",
-    "https://en.wikipedia.org/wiki/Galilee"
-   ],
-   "difficulty": 3,
-   "note": "Places in the West Bank or Gaza, such as Bethlehem, Hebron, Jericho or Gaza city, count as Palestine, which is not an answer.",
-   "summary": "2 Nephi 17-20 quotes Isaiah 7-10, prophecies from about 735 to 700 BC that Nephi included in his record. The king of Assyria, whose heartland lay in today's northern Iraq, looms over these chapters, alongside places such as Damascus in Syria, Egypt, Galilee, Lebanon and Carchemish on the Euphrates.",
-   "stamp": null,
-   "gems": [
-    "TUR"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Galilee of the nations is named in 2 Nephi 19:1."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 5,
-     "gem": false,
-     "fact": "'The head of Syria is Damascus' (2 Nephi 17:8); Hamath and Arpad (20:9) are also in Syria."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The Lord hisses for 'the fly that is in the uttermost part of Egypt' (2 Nephi 17:18)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The king of Assyria, whose heartland was northern Iraq, runs through these chapters."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 3,
-     "gem": false,
-     "fact": "'Lebanon shall fall by a mighty one' (2 Nephi 20:34)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Carchemish (2 Nephi 20:9) lies on the Euphrates, its ruins mostly on the Turkish side of the border."
-    }
-   ]
-  },
-  {
-   "id": "membership-100k-200k",
-   "bank": "draft",
-   "display_text": "Pin a country with 100,000 to 200,000 Church members (end of 2025).",
-   "text_original": "Pin a country with between 100,000 and 200,000 Church members (end of 2025).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "newsroom country pages, 31 Dec 2025",
-   "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/honduras",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/united-kingdom",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/venezuela",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/australia",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/democratic-republic-of-the-congo",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/dominican-republic",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/el-salvador",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/japan",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/ghana",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/new-zealand",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/uruguay",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/nicaragua",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/paraguay",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/samoa",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/south-korea"
-   ],
-   "difficulty": 3,
-   "note": "Next below the line: Samoa (about 91,000) and South Korea (about 89,000).",
-   "summary": "At the end of 2025 thirteen countries had between 100,000 and 200,000 Church members. They span Latin America, Europe, Africa, Asia and the Pacific, from Honduras (about 197,000) and the United Kingdom (about 190,000) to Ghana, Japan and New Zealand.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "NIC",
-    "PRY"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "About 190,000 members."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "About 165,000 members."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 3,
-     "gem": false,
-     "fact": "About 132,000 members."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "About 121,000 members."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 160,000 members."
-    },
-    {
-     "code": "DOM",
-     "name": "Dominican Republic",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 156,000 members."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 123,000 members."
+     "fact": "Guayaquil Ecuador and Quito Ecuador temples (first 1999). Spanish is official"
     },
     {
      "code": "HND",
      "name": "Honduras",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 197,000 members."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 132,000 members."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 112,000 members."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": false,
-     "fact": "About 179,000 members."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
      "commonness": 1,
      "gem": true,
-     "fact": "About 107,000 members."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 1,
-     "gem": true,
-     "fact": "About 106,000 members."
+     "fact": "Tegucigalpa Honduras and San Pedro Sula Honduras temples (first 2013). Spanish is official"
     }
    ]
   },
   {
    "id": "bible-foreign-king-home",
    "bank": "bible",
-   "display_text": "Pin a present-day country that was home to a foreign king named in the Old Testament.",
-   "text_original": "A present-day country that was home to a foreign king named in the Old Testament",
+   "display_text": "Pin a country President McKay visited on his tour of Latin America and Africa.",
+   "text_original": "Pin a country President McKay visited on his tour of Latin America and Africa.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Kings; Ezra; Daniel",
+   "topic": "church leadership",
+   "era": "1953",
+   "citation": "Newsroom, World Travels of Past Church Presidents",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=eng"
+    "https://newsroom.churchofjesuschrist.org/article/world-travels-of-church-presidents",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng"
    ],
-   "difficulty": 1,
-   "note": "Places in the West Bank or Gaza, such as Bethlehem, Hebron, Jericho or Gaza city, count as Palestine, which is not an answer.",
-   "summary": "The Old Testament names kings from many neighboring lands. Hiram of Tyre supplied cedar for Solomon's temple, Mesha of Moab rebelled against Israel, and Achish of Gath took in David when he fled from Saul (1 Samuel 27:1-4). Later Cyrus, king of Persia, proclaimed that Jews could return to Jerusalem to build the house of the Lord (Ezra 1:1-3).",
-   "stamp": null,
+   "difficulty": 3,
+   "note": "Dec 1953 to Feb 1954. Newsroom lists eight countries; Mexico was not on this tour.",
+   "summary": "From December 1953 to February 1954, David O. McKay toured Central America, South America and southern Africa. He was the first Church president to visit Guatemala and then crossed the Atlantic to South Africa.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "JOR"
+    "GTM"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "Pharaohs from Joseph's day to Necho ruled from Egypt."
+     "fact": "Brazil is on Newsroom's list for this tour."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Nebuchadnezzar and Sennacherib ruled from Iraq."
-    },
-    {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Cyrus and Darius were Persian kings (Ezra 1; 6)."
+     "fact": "Argentina is on Newsroom's list for this tour."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "ZAF",
+     "name": "South Africa",
      "commonness": 4,
      "gem": false,
-     "fact": "Achish, king of Gath, sheltered David (1 Samuel 27)."
+     "fact": "He crossed to South Africa to visit its missions."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "Hiram of Tyre supplied cedar for Solomon's temple (1 Kings 5)."
+     "fact": "Chile is on Newsroom's list for this tour."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 3,
      "gem": false,
-     "fact": "Ben-hadad and Hazael ruled Aram from Damascus."
+     "fact": "Peru is on Newsroom's list for this tour."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 2,
+     "gem": false,
+     "fact": "Panama is on Newsroom's list for this tour."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Uruguay is on Newsroom's list for this tour."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 1,
      "gem": true,
-     "fact": "Mesha, king of Moab, rebelled against Israel (2 Kings 3:4)."
+     "fact": "13 February 1954: the first Church president to visit Guatemala."
     }
    ]
   }

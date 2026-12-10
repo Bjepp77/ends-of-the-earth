@@ -4,25 +4,25 @@
   {
    "id": "place-herefordshire-beacon",
    "bank": "places",
-   "display_text": "Pin the Herefordshire Beacon, where three Apostles decided in 1840 to print the Book of Mormon in England.",
-   "text_original": "Drop a pin on the Herefordshire Beacon in the Malvern Hills, where Wilford Woodruff, Brigham Young and Willard Richards prayed in 1840 and decided to print the Book of Mormon in England.",
+   "display_text": "Pin the BYU Jerusalem Center, which overlooks the Old City of Jerusalem.",
+   "text_original": "Drop a pin on the BYU Jerusalem Center for Near Eastern Studies on Mount Scopus, overlooking the Old City of Jerusalem.",
    "accepts": "place",
    "kind": "abroad",
    "place": {
-    "name": "Herefordshire Beacon (British Camp), Malvern Hills, England",
-    "lat": 52.0582,
-    "lng": -2.3518
+    "name": "BYU Jerusalem Center for Near Eastern Studies, Jerusalem",
+    "lat": 31.7847,
+    "lng": 35.2439
    },
    "topic": "church history sites",
-   "era": "1840",
-   "citation": "Church History Topics, Wilford Woodruff; Global Histories, England, The United Brethren, read 3 Nov 2026",
+   "era": "1988",
+   "citation": "BYU Jerusalem Center; Wikipedia, Brigham Young University Jerusalem Center, read 10 Dec 2026",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/topics/wilford-woodruff?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-02-the-united-brethren?lang=eng"
+    "https://jerusalem.byu.edu/",
+    "https://en.wikipedia.org/wiki/Brigham_Young_University_Jerusalem_Center"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "In May 1840, after hundreds of United Brethren converts were baptized, Wilford Woodruff, Brigham Young and Willard Richards climbed the Herefordshire Beacon to pray and counsel. They decided to publish the Book of Mormon and a hymnbook in England. Converts John Benbow and Thomas Kington put up the money for the printing.",
+   "difficulty": 2,
+   "note": "Scored by distance from the Center on Mount Scopus.",
+   "summary": "Brigham Young University opened its Jerusalem Center on the slope of Mount Scopus in 1988, with arched windows facing the Old City. Students study the Old and New Testaments, the land and the region's peoples there, and a 1989 dedication by Howard W. Hunter is remembered by Latter-day Saints.",
    "stamp": null,
    "gems": [],
    "gem_forced": false,
@@ -31,351 +31,292 @@
   {
    "id": "ha-recognition-after-communism",
    "bank": "sites-history",
-   "display_text": "Pin a former communist country that officially recognized the Church between 1988 and 1996.",
-   "text_original": "A country of the former Soviet bloc where the Church first gained official government recognition or registration between 1988 and 1996.",
+   "display_text": "Pin a South American country whose first temple came under Hinckley.",
+   "text_original": "Pin a South American country whose first temple came under Hinckley.",
    "accepts": "country",
-   "topic": "church growth",
-   "era": "1988-1996",
-   "citation": "Church History Department, Global Histories country chronologies, read 3 Nov 2026",
+   "topic": "temples",
+   "era": "While Gordon B. Hinckley led the Church, South America",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/russia/ru-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ukraine/ua-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/czech-republic/cz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/estonia/ee-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bulgaria/bg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belarus/by-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/latvia/lv-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Before 1989 the Church could barely operate in most communist countries. As those governments fell, the Church won legal recognition one nation at a time, opening the way for missionaries, branches and baptisms.",
+   "difficulty": 3,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Hinckley led the Church from 1995 to 2008.",
+   "summary": "South America's smaller countries received first temples under Hinckley. 6 places fit, with first dedications from Apr 1999 to May 2002.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BLR",
-    "LVA"
+    "URY"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "RUS",
-     "name": "Russia",
-     "commonness": 5,
-     "gem": false,
-     "fact": "May 28, 1991, Moscow: Religious Association of the Church in Russia registered with the government."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 4,
      "gem": false,
-     "fact": "September 17, 1991, Kyiv: the Church's first religious community officially registered."
+     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
     },
     {
-     "code": "BGR",
-     "name": "Bulgaria",
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "July 10, 1991, Sofia: officially recognized by the Bulgarian government."
+     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
     },
     {
-     "code": "CZE",
-     "name": "Czech Republic",
+     "code": "VEN",
+     "name": "Venezuela",
      "commonness": 3,
      "gem": false,
-     "fact": "February 21, 1990: Church received official recognition from the Czechoslovak government."
+     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
     },
     {
-     "code": "EST",
-     "name": "Estonia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "June 29, 1990, Tallinn: official recognition from the Estonian government."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1988, Budapest: after the Church's official legal recognition, the first baptisms took place."
-    },
-    {
-     "code": "BLR",
-     "name": "Belarus",
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
-     "gem": true,
-     "fact": "1994, Minsk: the Church's first religious community officially registered."
+     "gem": false,
+     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
     },
     {
-     "code": "LVA",
-     "name": "Latvia",
-     "commonness": 2,
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 1,
      "gem": true,
-     "fact": "March 20, 1996: the Church was officially recognized in Latvia."
+     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
     }
    ]
   },
   {
    "id": "hp-relief-society-pre-1900",
    "bank": "sites-history",
-   "display_text": "Pin a land outside the USA where sisters organized a Relief Society before 1900.",
-   "text_original": "A country or territory outside the United States where a Relief Society was organized before 1900.",
+   "display_text": "Pin a country on the Gulf of Guinea with more than 10,000 Church members.",
+   "text_original": "Pin a country on the Gulf of Guinea with more than 10,000 Church members.",
    "accepts": "country",
-   "topic": "Relief Society",
-   "era": "1879-1898",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/american-samoa/as-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/Gulf_of_Guinea",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "The Relief Society began in Nauvoo in 1842, and in the late 1800s sisters abroad started their own. New Zealand and Denmark had one in 1879, followed by Norway, French Polynesia, Switzerland, Germany, the Netherlands, Samoa and Australia before 1900.",
-   "stamp": null,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Both Congos count (Wikipedia gulf list).",
+   "summary": "Nigeria, Ghana and Ivory Coast, then the Congos and Liberia. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ASM",
-    "NLD"
+    "COG"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Borders the Gulf of Guinea: 80 stakes, 274,043 members."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 4,
      "gem": false,
-     "fact": "The first Relief Society in Denmark was organized in Copenhagen in 1879, with Johanna Christina Nordstrom as president."
+     "fact": "Borders the Gulf of Guinea: 44 stakes, 160,000 members."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 4,
      "gem": false,
-     "fact": "Thomas A. Shreeve organized the first Relief Society in New Zealand, for the Christchurch Branch, in 1879."
+     "fact": "Borders the Gulf of Guinea: 31 stakes, 123,000 members."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 3,
      "gem": false,
-     "fact": "The first known Relief Society in Australia was organized in the Brisbane Branch in 1898."
+     "fact": "Borders the Gulf of Guinea: 23 stakes, 71,182 members."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The first Relief Society in Switzerland was established in the Bern Branch in 1882."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The first Relief Society in Germany was organized in the Berlin Branch in 1884, with Pauline Kowallis as president."
-    },
-    {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The first Relief Society in Norway was organized in the Christiania Branch in 1880."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "A Relief Society was organized on Anaa in 1881 by Taoto, a local leader."
-    },
-    {
-     "code": "ASM",
-     "name": "American Samoa",
+     "code": "LBR",
+     "name": "Liberia",
      "commonness": 2,
-     "gem": true,
-     "fact": "In 1888 on Aunu‘u the first meetinghouse in Samoa was dedicated and the first Relief Society on the island was created."
+     "gem": false,
+     "fact": "Borders the Gulf of Guinea: 7 stakes, 26,000 members."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 2,
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 1,
      "gem": true,
-     "fact": "The first Relief Society in the Netherlands was organized in Amsterdam in 1888, with Catharina Crezee as president."
+     "fact": "Borders the Gulf of Guinea: 5 stakes, 15,482 members."
     }
    ]
   },
   {
    "id": "hp-persecution-1800s",
    "bank": "sites-history",
-   "display_text": "Pin a country where 1800s missionaries or Saints were jailed, fined, banished or killed for the faith.",
-   "text_original": "A country where 19th-century missionaries or members were jailed, fined, banished, or worse because of their faith.",
+   "display_text": "Pin a present-day country Paul traveled to.",
+   "text_original": "Pin a present-day country Paul traveled to.",
    "accepts": "country",
-   "topic": "persecution",
-   "era": "1851-1899",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "Bible",
+   "era": "Acts, about AD 35 to 62",
+   "citation": "Acts 9 to 28",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/czech-republic/cz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/austria/at-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/serbia/rs-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bulgaria/bg-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Preaching abroad in the 1800s often meant trouble with the law. Missionaries were jailed in Germany and Prague, fined in Sweden, and banished from Austria, Serbia and Bulgaria; John Taylor had to flee France. In French Polynesia in 1852 five Saints were executed after a raid on a Church meeting.",
+   "difficulty": 1,
+   "note": "Israel scores for sites inside Israel. The West Bank and Gaza do not count.",
+   "summary": "Acts follows Paul from Damascus through Cyprus, Asia Minor and Greece, back to the Holy Land, and finally to Malta and Rome. Spain was planned but is never reached in Acts.",
    "stamp": null,
    "gems": [
-    "BGR",
-    "SRB"
+    "LBN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 5,
+     "gem": false,
+     "fact": "He preached at Philippi, Thessalonica, Berea, Athens and Corinth."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Paul reached Rome and lived there two years."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1854 mission president George C. Riser was imprisoned and missionaries were banished from Hamburg."
+     "fact": "He was arrested in Jerusalem and held at Caesarea."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He preached at Antioch in Pisidia, Lystra, Derbe, Ephesus and Troas."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1851 Elder John Taylor, accused of political dissidence, was forced to flee France."
+     "fact": "He and Barnabas preached at Salamis and Paphos."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "MLT",
+     "name": "Malta",
      "commonness": 3,
      "gem": false,
-     "fact": "From 1868 to 1870 elders preaching in Vasteras were sometimes fined by civil authorities."
+     "fact": "Shipwrecked on Malta, he healed the father of Publius."
     },
     {
-     "code": "AUT",
-     "name": "Austria",
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 2,
      "gem": false,
-     "fact": "Because of religious intolerance, Biesinger and Paul Hammer were forced to leave Austria in 1884."
+     "fact": "He met the Lord near Damascus and preached in its synagogues."
     },
     {
-     "code": "CZE",
-     "name": "Czechia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "In 1884 Thomas Biesinger was arrested, imprisoned and expelled from Prague for preaching."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "In 1852 five Saints on Anaa were executed and many imprisoned after French authorities raided a Church meeting."
-    },
-    {
-     "code": "BGR",
-     "name": "Bulgaria",
+     "code": "LBN",
+     "name": "Lebanon",
      "commonness": 1,
      "gem": true,
-     "fact": "Markow and Argir Dimitrov briefly preached in Sofia before local authorities banished them."
-    },
-    {
-     "code": "SRB",
-     "name": "Serbia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "In 1899 Mischa Markow, the first missionary to preach in Serbia, was soon banished."
+     "fact": "He stopped at Tyre and Sidon."
     }
    ]
   },
   {
    "id": "temples-commonwealth-pending",
    "bank": "temples",
-   "display_text": "Pin a Commonwealth country with a temple under construction or announced but none dedicated yet (as of October 2026).",
-   "text_original": "A Commonwealth member country with a temple under construction or announced but none dedicated yet (as of October 2026).",
+   "display_text": "Pin a Latin American country with more than one temple and a Pacific coast.",
+   "text_original": "Pin a Latin American country with more than one temple and a Pacific coast.",
    "accepts": "country",
    "topic": "temples",
-   "era": "2018-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology (dedicated, under construction, announced), read 27 Oct 2026",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Pacific Ocean",
    "source_urls": [
     "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://thecommonwealth.org/our-member-countries"
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Pacific_Ocean"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "Eight Commonwealth members are waiting for a first temple: India, Singapore, Papua New Guinea, Sierra Leone, Kiribati and Vanuatu have temples under construction, while Uganda and Mozambique have theirs announced. Commonwealth members with dedicated temples, such as the United Kingdom, Canada and Nigeria, do not count here.",
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Seven Pacific-coast Latin American countries have more than one temple. Every answer has a dedicated temple as of 26 Oct 2026; 7 fit, and Honduras is the rarest pick (Tegucigalpa Honduras Temple, 2013).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "KIR",
-    "VUT"
+    "HND"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "IND",
-     "name": "India",
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico and Colonia Juárez Chihuahua Mexico temples (first 1983). Pacific coast."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 4,
      "gem": false,
-     "fact": "Bengaluru India Temple under construction."
+     "fact": "Guatemala City Guatemala and Quetzaltenango Guatemala temples (first 1984). Pacific coast."
     },
     {
-     "code": "PNG",
-     "name": "Papua New Guinea",
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Lima Peru and Trujillo Peru temples (first 1986). Pacific coast."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "Port Moresby Papua New Guinea Temple under construction."
+     "fact": "Santiago Chile and Concepción Chile temples (first 1983). Pacific coast."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "Singapore Temple under construction."
+     "fact": "Bogotá Colombia and Barranquilla Colombia temples (first 1999). Pacific coast."
     },
     {
-     "code": "MOZ",
-     "name": "Mozambique",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 2,
      "gem": false,
-     "fact": "Beira and Maputo temples announced; Commonwealth member since 1995."
+     "fact": "Guayaquil Ecuador and Quito Ecuador temples (first 1999). Pacific coast."
     },
     {
-     "code": "SLE",
-     "name": "Sierra Leone",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Freetown Sierra Leone Temple under construction."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kampala Uganda Temple announced."
-    },
-    {
-     "code": "KIR",
-     "name": "Kiribati",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 1,
      "gem": true,
-     "fact": "Tarawa Kiribati Temple under construction."
-    },
-    {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Port Vila Vanuatu Temple under construction."
+     "fact": "Tegucigalpa Honduras and San Pedro Sula Honduras temples (first 2013). Pacific coast."
     }
    ]
   }

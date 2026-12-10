@@ -1,21 +1,21 @@
 // Home, round loop and camp. Numbers come from rules.js, logic from game.js.
-import { loadCountries, createMap } from './map.js?v=6a4545d269';
-import { REFUSAL_TEXT } from './hit.js?v=6a4545d269';
-import * as R from './rules.js?v=6a4545d269';
-import * as G from './game.js?v=6a4545d269';
-import { createStore } from './store.js?v=6a4545d269';
-import { createMenu } from './menu.js?v=6a4545d269';
-import { createSound } from './sound.js?v=6a4545d269';
-import { shareOrCopy } from './share.js?v=6a4545d269';
-import { createTrail } from './trail.js?v=6a4545d269';
-import { createTour } from './tour.js?v=6a4545d269';
-import { createTeaser } from './teaser.js?v=6a4545d269';
-import { createThanks } from './thanks.js?v=6a4545d269';
-import { createSheep } from './sheep.js?v=6a4545d269';
-import { createCounter } from './count.js?v=6a4545d269';
-import { createExpand } from './expand.js?v=6a4545d269';
-import { createQ6 } from './q6.js?v=6a4545d269';
-import { fillLegend, dockStampCard, undockStampCard } from './answer-map.js?v=6a4545d269';
+import { loadCountries, createMap } from './map.js?v=bc4c9af468';
+import { REFUSAL_TEXT } from './hit.js?v=bc4c9af468';
+import * as R from './rules.js?v=bc4c9af468';
+import * as G from './game.js?v=bc4c9af468';
+import { createStore } from './store.js?v=bc4c9af468';
+import { createMenu } from './menu.js?v=bc4c9af468';
+import { createSound } from './sound.js?v=bc4c9af468';
+import { shareOrCopy } from './share.js?v=bc4c9af468';
+import { createTrail } from './trail.js?v=bc4c9af468';
+import { createTour } from './tour.js?v=bc4c9af468';
+import { createTeaser } from './teaser.js?v=bc4c9af468';
+import { createThanks } from './thanks.js?v=bc4c9af468';
+import { createSheep } from './sheep.js?v=bc4c9af468';
+import { createCounter } from './count.js?v=bc4c9af468';
+import { createExpand } from './expand.js?v=bc4c9af468';
+import { createQ6 } from './q6.js?v=bc4c9af468';
+import { fillLegend, dockStampCard, undockStampCard } from './answer-map.js?v=bc4c9af468';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);

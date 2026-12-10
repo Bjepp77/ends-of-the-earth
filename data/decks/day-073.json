@@ -29,366 +29,425 @@
    "answers": []
   },
   {
-   "id": "hd-mission-organized-1850s",
-   "bank": "sites-history",
-   "display_text": "Pin a country where a mission of the Church was opened between 1850 and 1859.",
-   "text_original": "A country where a mission of the Church was organized or opened between 1850 and 1859.",
+   "id": "tc-g7",
+   "bank": "sites-temples",
+   "display_text": "Pin a present-day country on the Red Sea, which Moses crossed.",
+   "text_original": "Pin a present-day country on the Red Sea, which Moses crossed.",
    "accepts": "country",
-   "topic": "missions",
-   "era": "1850-1859",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "Bible",
+   "era": "Exodus",
+   "citation": "Exodus 14; Red Sea (Wikipedia)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/14?lang=eng",
+    "https://en.wikipedia.org/wiki/Red_Sea"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "The 1850s saw the Church open missions far beyond Britain: Scandinavia, France, Italy and Switzerland in 1850, Australia and India in 1851, and South Africa in 1853.",
+   "difficulty": 1,
+   "note": "Gulf of Aqaba counts. West Bank and Gaza have no Red Sea coast, so only Israel scores there.",
+   "summary": "Moses led the people through the sea and Pharaoh's army was lost (Exodus 14). Scholars still debate the exact crossing, but eight present-day countries have a Red Sea coast, counting the Gulf of Aqaba and the strait at its southern mouth.",
    "stamp": null,
    "gems": [
-    "IND"
+    "DJI",
+    "ERI"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "In 1850 Erastus Snow and other Apostles arrived in Copenhagen and organized the Scandinavian Mission."
+     "fact": "Egypt holds the Gulf of Suez shore where tradition places the crossing."
     },
     {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The arrival of John Taylor and his companions in 1850 marked the official opening of the French Mission."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "ISR",
+     "name": "Israel",
      "commonness": 3,
      "gem": false,
-     "fact": "John Murdock and Charles W. Wandell arrived in Sydney in 1851 and established the Australian Mission."
+     "fact": "Israel's only Red Sea coast is Eilat on the Gulf of Aqaba."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1850 Lorenzo Snow assigned Thomas B. H. Stenhouse to Switzerland as part of the mission to Italy and surrounding countries."
+     "fact": "Jordan reaches the Red Sea at Aqaba, Solomon's old port region."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
+     "code": "SAU",
+     "name": "Saudi Arabia",
      "commonness": 3,
      "gem": false,
-     "fact": "Lorenzo Snow was called in 1850 to open a mission in Italy; Jabez Woodard was called to preside over it in November 1850."
+     "fact": "Saudi Arabia has the whole eastern shore of the Red Sea."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In 1852 Jesse C. Haven, Leonard I. Smith and William H. Walker were called to open a mission in South Africa; they reached Cape Town in 1853."
-    },
-    {
-     "code": "IND",
-     "name": "India",
+     "code": "SDN",
+     "name": "Sudan",
      "commonness": 2,
+     "gem": false,
+     "fact": "Sudan has the Red Sea coast at Port Sudan."
+    },
+    {
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Yemen's western coast faces the Red Sea."
+    },
+    {
+     "code": "DJI",
+     "name": "Djibouti",
+     "commonness": 1,
      "gem": true,
-     "fact": "The East India Mission, opened in 1851, had baptized over 300 Europeans and Indians by the time it closed in 1856."
+     "fact": "Djibouti holds the strait at the southern mouth of the Red Sea."
+    },
+    {
+     "code": "ERI",
+     "name": "Eritrea",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Eritrea has a long Red Sea coast around Massawa."
     }
    ]
   },
   {
-   "id": "tc-g7",
-   "bank": "sites-temples",
-   "display_text": "Pin a G7 country. Every one of the seven has a dedicated temple.",
-   "text_original": "A G7 country with at least one dedicated temple (as of November 2026).",
+   "id": "hd-mission-organized-1850s",
+   "bank": "sites-history",
+   "display_text": "Pin a present-day country on the Adriatic, where Paul's ship was driven in the storm.",
+   "text_original": "Pin a present-day country on the Adriatic, where Paul's ship was driven in the storm.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1877-2019",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "Bible",
+   "era": "Acts 27:27",
+   "citation": "Acts 27:27",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng",
+    "https://en.wikipedia.org/wiki/Adriatic_Sea"
    ],
    "difficulty": 1,
-   "note": null,
-   "summary": "All seven G7 members have dedicated temples. The United States, Canada and Britain had theirs before 1960, Germany and Japan in the 1980s, and France and Italy only in 2017 and 2019. Italy was the last G7 country to get one, with the Rome Italy Temple.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "In Acts, Adria meant a wider central sea. Today's Adriatic is named for the same word.",
+   "summary": "Paul's ship was driven up and down in Adria. The Adriatic Sea keeps that word, and six countries have a coast on it today.",
+   "stamp": null,
    "gems": [
-    "DEU",
-    "FRA",
-    "ITA"
+    "BIH"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "First temple: St. George Utah (1877); 110 dedicated in all."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "First temple: Cardston Alberta (1923); 9 dedicated in all."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "First temple: London England (1958); 2 dedicated in all."
-    },
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "First temple: Tokyo Japan (1980); 4 dedicated in all."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": true,
-     "fact": "First temple: Freiberg Germany (1985); 2 dedicated in all."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": true,
-     "fact": "First temple: Paris France (2017); 1 dedicated in all."
-    },
     {
      "code": "ITA",
      "name": "Italy",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Its long east coast faces the Adriatic."
+    },
+    {
+     "code": "HRV",
+     "name": "Croatia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Its famous Dalmatian coast lies here."
+    },
+    {
+     "code": "ALB",
+     "name": "Albania",
      "commonness": 3,
+     "gem": false,
+     "fact": "Durres and Vlore lie on its coast."
+    },
+    {
+     "code": "MNE",
+     "name": "Montenegro",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kotor and Bar lie on its coast."
+    },
+    {
+     "code": "SVN",
+     "name": "Slovenia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "It has a short coast near Koper."
+    },
+    {
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
+     "commonness": 1,
      "gem": true,
-     "fact": "First temple: Rome Italy (2019); 1 dedicated in all."
+     "fact": "It has a small coast at Neum."
     }
    ]
   },
   {
    "id": "global-region-named-first-mission",
    "bank": "global",
-   "display_text": "Pin a country first served by the Scandinavian, South American, Andes or Central American Mission, before it had its own mission.",
-   "text_original": "Several early missions were named for a region rather than a single country and served several lands at once. Pin a country first served by the Scandinavian, South American, Andes or Central American Mission, before it had a mission of its own.",
+   "display_text": "Pin a country that borders more than 7 others and has a Church stake.",
+   "text_original": "Pin a country that borders more than 7 others and has a Church stake.",
    "accepts": "country",
-   "topic": "church growth",
-   "era": "1850-1966",
-   "citation": "Global Histories chronologies: Denmark, Argentina, Sweden, Norway, Peru, Guatemala, Brazil, Costa Rica, Finland, Bolivia, Ecuador, Honduras, Nicaragua, El Salvador, Venezuela",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/argentina/ar-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/peru/pe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/brazil/br-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/finland/fi-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ecuador/ec-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/honduras/hn-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/nicaragua/ni-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/el-salvador/sv-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/venezuela/ve-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 3,
-   "note": null,
-   "summary": "Four regional missions opened the way: the Scandinavian Mission (1850) for Denmark, Norway, Sweden and Finland; the South American Mission (1926) for Argentina and Brazil; the Central American Mission (1952) for Guatemala, Costa Rica, Honduras, Nicaragua, El Salvador and later Venezuela; the Andes Mission (1959) for Peru, Bolivia and Ecuador. Chile's first missionaries in 1956 came under the Argentine Mission.",
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Land neighbours counted as sovereign states.",
+   "summary": "Think of the biggest countries and the crowded heart of Europe: Brazil, Russia, Germany, then central Africa. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BOL",
-    "CRI",
-    "ECU",
-    "FIN",
-    "HND",
-    "NIC",
-    "SLV",
-    "VEN"
+    "AUT",
+    "ZMB"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Reinhold Stoof became president of the newly established South American Mission, headquartered in Buenos Aires, on July 15, 1926."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Erastus Snow organized the Scandinavian Mission in Copenhagen on June 14, 1850."
-    },
     {
      "code": "BRA",
      "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Borders more than 7 countries: 289 stakes, 1,573,360 members."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Borders more than 7 countries: 14 stakes, 42,000 members."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Borders more than 7 countries: 10 stakes, 40,546 members."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
      "commonness": 3,
      "gem": false,
-     "fact": "South American Mission president Reinhold Stoof visited Brazil in December 1927, before the Brazilian Mission was organized in 1935."
+     "fact": "Borders more than 7 countries: 2 stakes, 18,306 members."
     },
     {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 3,
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
      "gem": false,
-     "fact": "The Central American Mission was opened at Guatemala City on November 16, 1952."
+     "fact": "Borders more than 7 countries: 44 stakes, 160,000 members."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 3,
+     "code": "TZA",
+     "name": "Tanzania",
+     "commonness": 2,
      "gem": false,
-     "fact": "Norway was served by the Scandinavian Mission from 1850 until a separate Norwegian Mission was created in 1920."
+     "fact": "Borders more than 7 countries: 1 stake, 6,259 members."
     },
     {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Andes Mission, with headquarters in Lima, was organized November 1, 1959."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Sweden was served by the Scandinavian Mission from the 1850s; the Swedish Mission was not formed until July 1905."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
+     "code": "AUT",
+     "name": "Austria",
+     "commonness": 1,
      "gem": true,
-     "fact": "The Andes Mission, created November 1, 1959, included Bolivia."
+     "fact": "Borders more than 7 countries: 2 stakes, 4,753 members."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 2,
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 1,
      "gem": true,
-     "fact": "Costa Rica was included in the Central American Mission from 1952; its headquarters moved to San Jose in 1965."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Missionaries from the Andes Mission arrived in Ecuador on October 4, 1965."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
-     "commonness": 2,
-     "gem": true,
-     "fact": "The Scandinavian Mission president sent missionaries to Finland on October 2, 1875."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Honduras was served by the Central American Mission, opened at Guatemala City November 16, 1952."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Nicaragua was served by the Central American Mission from its opening on November 16, 1952."
-    },
-    {
-     "code": "SLV",
-     "name": "El Salvador",
-     "commonness": 2,
-     "gem": true,
-     "fact": "El Salvador was served by the Central American Mission from 1952 until its own mission was organized in 1976."
-    },
-    {
-     "code": "VEN",
-     "name": "Venezuela",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Missionaries from the Central American Mission arrived in Venezuela on November 29, 1966."
+     "fact": "Borders more than 7 countries: 1 stake, 7,823 members."
     }
    ]
   },
   {
    "id": "scripture-chinese-scripts",
    "bank": "scripture",
-   "display_text": "Pin a country or territory where Chinese, given the Book of Mormon in 1965 (traditional) and 1999 (simplified), is official.",
-   "text_original": "The Chinese Book of Mormon was printed in Hong Kong in 1965 in traditional characters; a simplified-character edition followed in 1999. Pin a country or territory where Chinese is an official language.",
+   "display_text": "Pin a country or territory whose official language first got a Book of Mormon in the 1870s.",
+   "text_original": "Pin a country or territory whose official language first got a Book of Mormon in the 1870s.",
    "accepts": "country_or_territory",
    "topic": "scripture translation",
-   "era": "1965-2001",
-   "citation": "Global Histories chronologies: Hong Kong, Macau, Taiwan, Singapore",
+   "era": "1870s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hong-kong/hk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/macau/mo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/taiwan/tw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/singapore/sg-chronology?lang=eng",
-    "https://en.wikipedia.org/wiki/Chinese_language"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "After a stalled 1957 effort in Hong Kong, the Chinese Book of Mormon was finished through Hu Wei-i in Taiwan and printed in Hong Kong in December 1965. A simplified-character edition appeared in 2001, and a revised traditional and simplified translation in 2007-08. Chinese is official in China, Taiwan, Hong Kong, Macau and Singapore.",
+   "difficulty": 1,
+   "note": "Spanish counts from its 1875 selections. Puerto Rico and Aland count as territories.",
+   "summary": "Two languages first appeared in the 1870s: Spanish as selections in 1875 (the full book followed in 1886) and Swedish in 1878. That puts almost all of Latin America, Spain and Equatorial Guinea on the map, plus Sweden, Finland and the Aland Islands.",
    "stamp": null,
    "gems": [
-    "MAC"
+    "ALA",
+    "GNQ"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CHN",
-     "name": "China",
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 5,
      "gem": false,
-     "fact": "Chinese is the official language; the simplified-character edition (1999) uses mainland script."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "TWN",
-     "name": "Taiwan",
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Chinese is official; the Chinese Book of Mormon was published in Taipei in 1963 through the efforts of Hu Wei-i."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "HKG",
-     "name": "Hong Kong",
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "Chinese and English are official; the 1965 edition was printed in Hong Kong."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "CUB",
+     "name": "Cuba",
      "commonness": 2,
      "gem": false,
-     "fact": "Mandarin is one of Singapore's four official languages."
+     "fact": "Spanish (selections 1875) is official here."
     },
     {
-     "code": "MAC",
-     "name": "Macau",
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official alongside English."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Spanish (selections 1875) is official here."
+    },
+    {
+     "code": "ALA",
+     "name": "Åland",
      "commonness": 1,
      "gem": true,
-     "fact": "Chinese and Portuguese are official; Macau's chronology records the 1965 edition and the 1999 simplified-character edition."
+     "fact": "Swedish (1878) is official here."
+    },
+    {
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Spanish (selections 1875) is official here."
     }
    ]
   }

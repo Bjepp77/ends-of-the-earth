@@ -2,334 +2,467 @@
  "day": 48,
  "prompts": [
   {
-   "id": "nt-acts-18-cities",
-   "bank": "nt",
-   "display_text": "Pin a country holding a city or town named in Acts 18, from Paul's stay in Corinth to Apollos at Ephesus",
-   "text_original": "A present-day country holding a city or town named in Acts 18, the chapter of Paul's stay in Corinth and his return to Antioch",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "New Testament",
-   "citation": "Acts 18",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Only cities count, not regions, so Syria and North Macedonia do not. Antioch is in Turkey.",
-   "summary": "Acts 18 covers Paul's long stay in Corinth, where he made tents with Aquila and Priscilla, Jews expelled from Rome. He sailed from Cenchrea to Ephesus, landed at Caesarea, and went down to Antioch. Meanwhile Apollos of Alexandria arrived at Ephesus and was taught the way of God more perfectly.",
-   "stamp": null,
-   "gems": [
-    "EGY"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Paul left Athens for Corinth, stayed a year and a half, and shaved his head in Cenchrea (Acts 18:1, 11, 18)."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Claudius had commanded all Jews to leave Rome, so Aquila and Priscilla came to Corinth (Acts 18:2)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Paul landed at Caesarea and went up to salute the church; he hoped to keep the feast at Jerusalem (Acts 18:21-22)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Paul reasoned at Ephesus, then went down to Antioch, today's Antakya (Acts 18:19-22)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Apollos, mighty in the scriptures, was born at Alexandria (Acts 18:24)."
-    }
-   ]
-  },
-  {
    "id": "bom-wentworth-letter-1842",
    "bank": "bom",
-   "display_text": "Pin a country where, Joseph Smith wrote in 1842, the gospel had already been preached (not the East Indies).",
-   "text_original": "A present-day country holding a land the 1842 Wentworth letter names as reached by the restored gospel (leave aside 'the East Indies')",
+   "display_text": "Pin a country in the Church's Africa West Area with an Atlantic coast.",
+   "text_original": "Pin a country in the Church's Africa West Area with an Atlantic coast.",
    "accepts": "country",
-   "topic": "Articles of Faith",
-   "era": "1842",
-   "citation": "Church History, 1 March 1842 (Wentworth letter), Joseph Smith Papers, p. 709 and note 29",
+   "topic": "church growth",
+   "era": "Church areas as of 26 Oct 2026",
+   "citation": "Church Newsroom 2026-2027 area assignments; Wikipedia Area page",
    "source_urls": [
-    "https://www.josephsmithpapers.org/paper-summary/church-history-1-march-1842/4"
+    "https://en.wikipedia.org/wiki/Area_(The_Church_of_Jesus_Christ_of_Latter-day_Saints)",
+    "https://newsroom.churchofjesuschrist.org/article/2026-2027-area-leadership-assignments-church-jesus-christ"
    ],
    "difficulty": 2,
-   "note": "Palestine in the letter is Israel and Palestine today. The East Indies are left out: too vague to pin to one country.",
-   "summary": "In 1842 Joseph Smith sent Chicago editor John Wentworth a history of the Church that ends with the 13 Articles of Faith. It reports the gospel had spread across the United States and the British Isles, and that the standard of truth had been raised in Germany, Palestine, New Holland (Australia) and the East Indies.",
-   "stamp": null,
+   "note": "Area as of 26 Oct 2026. Gambia and Mauritania are assigned to the area but have no official presence.",
+   "summary": "The Church's Africa West Area, based in Accra, runs from Mauritania to Nigeria. Eleven of its countries touch the Atlantic, including Gambia and Mauritania, which have no official Church presence yet.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AUS"
+    "GMB",
+    "GNB",
+    "MRT"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 5,
      "gem": false,
-     "fact": "It names England, Scotland and Wales; the Twelve preached across the British Isles in 1840-41."
+     "fact": "Atlantic coast; Accra is the area headquarters."
     },
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "NGA",
+     "name": "Nigeria",
      "commonness": 5,
      "gem": false,
-     "fact": "The letter says the elders had planted the gospel in almost every state in the Union."
+     "fact": "Gulf of Guinea coast; a Church stronghold in the Africa West Area."
     },
     {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Germany is named; Orson Hyde passed through Munich on his way to Jerusalem."
-    },
-    {
-     "code": "IRL",
-     "name": "Ireland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Ireland is named in the letter; the island is shared today by Ireland and the United Kingdom."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Palestine is named; Orson Hyde dedicated the land at Jerusalem on 24 October 1841."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Palestine in 1842 also covered today's West Bank."
-    },
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "New Holland is named; English convert William James Barratt emigrated there in July 1840."
-    }
-   ]
-  },
-  {
-   "id": "global-nelson-balkans-2010",
-   "bank": "global",
-   "display_text": "Pin a country where Russell M. Nelson offered a prayer dedicating or blessing the land in September 2010",
-   "text_original": "In September 2010 Elder Russell M. Nelson of the Quorum of the Twelve traveled through the former Yugoslavia and offered prayers dedicating or blessing six lands. A country where he offered such a prayer on that trip.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "2010",
-   "citation": "Newsroom, President Nelson timeline",
-   "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/multimedia/file/President-Nelson-Timeline.pdf",
-    "https://thechurchnews.com/archives/2010-09-23/elder-nelson-pronounces-blessings-on-six-balkan-nations-62114"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "In one September 2010 journey Russell M. Nelson, then an Apostle, offered prayers dedicating or blessing six lands of the former Yugoslavia: Croatia, Slovenia, Bosnia and Herzegovina, Montenegro, Kosovo and Macedonia. It was one of many such prayers he offered across Eastern Europe and Central Asia.",
-   "stamp": null,
-   "gems": [
-    "MKD",
-    "XKX"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "HRV",
-     "name": "Croatia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Blessed the land in September 2010."
-    },
-    {
-     "code": "SVN",
-     "name": "Slovenia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Blessed the land in September 2010."
-    },
-    {
-     "code": "BIH",
-     "name": "Bosnia and Herzegovina",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Dedicated for preaching in September 2010."
-    },
-    {
-     "code": "MNE",
-     "name": "Montenegro",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Blessed the land in September 2010."
-    },
-    {
-     "code": "MKD",
-     "name": "North Macedonia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Dedicated in September 2010 from Mount Vodno at Skopje, then called Macedonia."
-    },
-    {
-     "code": "XKX",
-     "name": "Kosovo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Blessed the land in September 2010."
-    }
-   ]
-  },
-  {
-   "id": "hg-first-primary-1912-52",
-   "bank": "sites-history",
-   "display_text": "Pin a country whose first Primary, the Church's organization for children, was organized between 1912 and 1952.",
-   "text_original": "A country where the first Primary (the Church's organization for children) was organized between 1912 and 1952.",
-   "accepts": "country",
-   "topic": "organisation",
-   "era": "1912-1952",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/argentina/ar-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Primary is the Church's children's class; the first one shows families, not just converts, had taken root.",
-   "summary": "Primary is the Church's children's organization. Tonga had one by 1912, England organized the first in Europe in 1916, Denmark's came in 1931, South Africa's in 1932, Argentina's in 1935 and South Korea's in 1952.",
-   "stamp": null,
-   "gems": [
-    "DNK",
-    "KOR",
-    "TON",
-    "ZAF"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 4,
      "gem": false,
-     "fact": "On September 30, 1935, the first Primary in Argentina was organized in the Liniers Branch."
+     "fact": "Gulf of Guinea coast; in Africa West."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 3,
      "gem": false,
-     "fact": "In 1916 a Relief Society president in the Hyde Branch, England, organized the first Primary in Europe."
+     "fact": "Atlantic coast; in Africa West."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "SEN",
+     "name": "Senegal",
      "commonness": 3,
-     "gem": true,
-     "fact": "In November 1931 the first Primary in Denmark was officially organized."
+     "gem": false,
+     "fact": "Atlantic coast at Dakar; in Africa West."
     },
     {
-     "code": "KOR",
-     "name": "South Korea",
+     "code": "SLE",
+     "name": "Sierra Leone",
      "commonness": 3,
-     "gem": true,
-     "fact": "The first Primary in South Korea was organized in 1952."
+     "gem": false,
+     "fact": "Atlantic coast; in Africa West."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": true,
-     "fact": "In 1912 the first Primary and Relief Society in Tonga were organized by missionary sisters."
+     "code": "BEN",
+     "name": "Benin",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Gulf of Guinea coast; in Africa West."
     },
     {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
+     "code": "GIN",
+     "name": "Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atlantic coast at Conakry; in Africa West."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Short Gulf of Guinea coast between Ghana and Benin."
+    },
+    {
+     "code": "GMB",
+     "name": "The Gambia",
+     "commonness": 1,
      "gem": true,
-     "fact": "In 1932 a woman interested in the Church accepted a calling to organize the first Primary in South Africa."
+     "fact": "Atlantic coast; assigned to Africa West, no official presence."
+    },
+    {
+     "code": "GNB",
+     "name": "Guinea-Bissau",
+     "commonness": 1,
+     "gem": true,
+     "fact": "On the Atlantic coast between Senegal and Guinea, inside the Africa West Area."
+    },
+    {
+     "code": "MRT",
+     "name": "Mauritania",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Atlantic coast; assigned to Africa West, no official presence."
     }
    ]
   },
   {
    "id": "nt-evil-spirits-cast-out",
    "bank": "nt",
-   "display_text": "Pin a country where Jesus or a disciple cast out an evil spirit (not the Gadarene swine or the boy after the Transfiguration)",
-   "text_original": "A present-day country holding a town or region where Jesus or one of his disciples, being there, cast out an evil spirit (not the Gadarene swine or the boy healed after the Transfiguration)",
+   "display_text": "Pin a present-day country holding a trading partner of Tyre in Ezekiel's lament.",
+   "text_original": "Pin a present-day country holding a trading partner of Tyre in Ezekiel's lament.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Mark 1:21-26; 7:24-30; Acts 8:5-7; 16:16-18; 19:11-12",
+   "era": "Exile",
+   "citation": "Ezekiel 27",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/19?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/27?lang=eng",
+    "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
    ],
    "difficulty": 3,
-   "note": "Jordan and Syria do not count: the Gadarene site is disputed. Samaria is in the West Bank (Palestine).",
-   "summary": "Jesus showed power over evil spirits from his first sermon at Capernaum, and he healed a Gentile girl near Tyre and Sidon. His servants carried the same power: Philip in Samaria, Paul at Philippi, where he freed a slave girl from a spirit of divination, and at Ephesus, where even cloths from him healed.",
+   "note": null,
+   "summary": "Ezekiel 27 sings a lament over Tyre as a great ship stocked by traders from Javan to Sheba. Thirteen present-day countries hold the places he lists, from linen sellers in Egypt to wine of Helbon and horses of Togarmah.",
    "stamp": null,
    "gems": [
-    "TUR"
+    "ESP",
+    "YEM"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 5,
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 4,
      "gem": false,
-     "fact": "In the synagogue at Capernaum Jesus rebuked an unclean spirit, and cast out devils throughout Galilee (Mark 1:21-26, 39)."
+     "fact": "Tyre was the port itself, with sailors from Zidon and caulkers of Gebal (Ezekiel 27:8-9)."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Fine embroidered linen from Egypt made Tyre's sail (Ezekiel 27:7)."
     },
     {
      "code": "GRC",
      "name": "Greece",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "At Philippi Paul commanded the spirit of divination to come out of a damsel (Acts 16:16-18)."
+     "fact": "Javan, the Greeks, traded slaves and vessels of brass (Ezekiel 27:13)."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Judah and Israel sold wheat, honey, oil and balm (Ezekiel 27:17)."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
      "commonness": 2,
      "gem": false,
-     "fact": "In the borders of Tyre and Sidon Jesus cast the devil out of a Syrophenician woman's daughter (Mark 7:24-30)."
+     "fact": "The isles of Chittim, Cyprus, gave ivory-set benches (Ezekiel 27:6)."
+    },
+    {
+     "code": "IRN",
+     "name": "Iran",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Persia sent soldiers to Tyre's army (Ezekiel 27:10)."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asshur and Chilmad traded in rich wares (Ezekiel 27:23-24)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Minnith in Ammon supplied wheat to Tyre (Ezek 27:17)."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Put, Libya, also sent soldiers (Ezekiel 27:10)."
     },
     {
      "code": "PSE",
      "name": "Palestine",
      "commonness": 2,
      "gem": false,
-     "fact": "Philip, one of the seven, preached in the city of Samaria, and unclean spirits came out of many (Acts 6:5; 8:5-7)."
+     "fact": "Judah's hill country around Hebron and Bethlehem was part of that trade (Ezekiel 27:17)."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Dedan, Arabia and Kedar sold cloths and lambs (Ezekiel 27:15-21)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arvad (Arwad) supplied sailors, and Damascus traded wine of Helbon (Ezekiel 27:8, 18)."
     },
     {
      "code": "TUR",
      "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tubal, Meshech and Togarmah dealt in slaves, copper and horses (Ezekiel 27:13-14)."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 1,
      "gem": true,
-     "fact": "At Ephesus evil spirits went out of the sick through handkerchiefs from Paul (Acts 19:11-12)."
+     "fact": "Tarshish traded silver, iron, tin and lead with Tyre (Ezek 27:12), usually placed in Spain."
+    },
+    {
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Sheba and Raamah brought spices, gems and gold, from southern Arabia (Ezekiel 27:22)."
+    }
+   ]
+  },
+  {
+   "id": "ot-assyria-takes-israel",
+   "bank": "ot",
+   "display_text": "Pin a country whose first temple was dedicated in the 2010s.",
+   "text_original": "Pin a country whose first temple was dedicated in the 2010s.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "2010s",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated.",
+   "summary": "The 2010s brought first temples to France, Italy and Portugal, plus Ukraine, Africa and the Americas. 8 places fit, with first dedications from Aug 2010 to Sep 2019.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "HTI"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paris France Temple, dedicated May 2017."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Rome Italy Temple, dedicated Mar 2019."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Kinshasa Democratic Republic of the Congo Temple, dedicated Apr 2019."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lisbon Portugal Temple, dedicated Sep 2019."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple, dedicated Mar 2013."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Salvador El Salvador Temple, dedicated Aug 2011."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kyiv Ukraine Temple, dedicated Aug 2010."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Port-au-Prince Haiti Temple, dedicated Sep 2019."
+    }
+   ]
+  },
+  {
+   "id": "ot-nehemiah-wall-world",
+   "bank": "ot",
+   "display_text": "Pin a country or territory outside the US with a mission when the Salt Lake Temple opened.",
+   "text_original": "Pin a country or territory outside the US with a mission when the Salt Lake Temple opened.",
+   "accepts": "country_or_territory",
+   "topic": "Church history",
+   "era": "April 1893",
+   "citation": "Wikipedia, List of missions of the Church (By date of formation table, organized and discontinued dates)",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Missions open on 6 Apr 1893 per the source (HQ country counts); the host country of each mission's headquarters decides.",
+   "summary": "The Salt Lake Temple was dedicated in April 1893. Wikipedia's formation table shows which missions were open then; outside the US they were British, Scandinavian, Swiss, Netherlands, Australasian, Samoan, Tahitian and Turkish.",
+   "stamp": null,
+   "gems": [
+    "PYF"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The British Mission, organized in 1837, was open in 1893."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Australasian Mission, organized in 1851, was open in 1893."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Swiss Mission, organized in 1850, was open in 1893."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Scandinavian Mission (later the Danish Mission) was open in 1893, based in Copenhagen."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Netherlands Mission, organized in 1864, was open in 1893."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Turkish Mission, organized in 1884 and discontinued in 1909, was open in 1893."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Samoan Mission, organized in 1888, was open in 1893."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "The Society Islands Mission (later Tahitian), organized in 1892, was open in 1893."
+    }
+   ]
+  },
+  {
+   "id": "nt-acts-18-cities",
+   "bank": "nt",
+   "display_text": "Pin a country bordering Germany whose official language got a Book of Mormon in the 1850s.",
+   "text_original": "Pin a country bordering Germany whose official language got a Book of Mormon in the 1850s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "1850s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 1,
+   "note": "The Netherlands scores 0: Dutch came in 1890. Poland and Czechia came later too.",
+   "summary": "Germany has nine land neighbors. Six have an official language that got a Book of Mormon in the 1850s: Danish (1851), and German, French and Italian (1852), which cover Denmark, Austria, Switzerland, France, Luxembourg and Belgium. Dutch (1890), Czech (1933) and Polish (1981) came later.",
+   "stamp": null,
+   "gems": [
+    "LUX"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Danish (1851) is official here."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 5,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "AUT",
+     "name": "Austria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "German (1852) is official here."
+    },
+    {
+     "code": "BEL",
+     "name": "Belgium",
+     "commonness": 4,
+     "gem": false,
+     "fact": "German (1852) and French (1852) are official here."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "German (1852) and French (1852) are official here, among others."
+    },
+    {
+     "code": "LUX",
+     "name": "Luxembourg",
+     "commonness": 1,
+     "gem": true,
+     "fact": "German (1852) and French (1852) are official here."
     }
    ]
   }

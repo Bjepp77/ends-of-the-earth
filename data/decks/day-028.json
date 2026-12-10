@@ -2,481 +2,597 @@
  "day": 28,
  "prompts": [
   {
-   "id": "scripture-german-official-lands",
-   "bank": "scripture",
-   "display_text": "Pin a country where German, the language of an 1852 Book of Mormon translation, is an official language today.",
-   "text_original": "The German translation of the Book of Mormon was published in Hamburg in 1852, one of the earliest translations. Pin a country where German is an official language today.",
+   "id": "temples-new-1987-98",
+   "bank": "temples",
+   "display_text": "Pin a landlocked country in the Church's Africa South Area.",
+   "text_original": "Pin a landlocked country in the Church's Africa South Area.",
    "accepts": "country",
-   "topic": "scripture translation",
-   "era": "1852",
-   "citation": "Global Histories: Germany chronology (1852)",
+   "topic": "church growth",
+   "era": "Church areas as of 26 Oct 2026",
+   "citation": "Church Newsroom 2026-2027 area assignments; Wikipedia Area page",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://en.wikipedia.org/wiki/German_language"
+    "https://en.wikipedia.org/wiki/Area_(The_Church_of_Jesus_Christ_of_Latter-day_Saints)",
+    "https://newsroom.churchofjesuschrist.org/article/2026-2027-area-leadership-assignments-church-jesus-christ"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "The German Book of Mormon came out in Hamburg in May 1852, with a special edition carrying French and German on facing pages. German is official today in Germany, Austria, Switzerland, Belgium, Luxembourg and Liechtenstein, so that 1852 translation still serves members in six countries.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Area as of 26 Oct 2026.",
+   "summary": "The Church's Africa South Area, based in Johannesburg, reaches from Cape Town to Madagascar. Six of its countries have no coastline, reaching from Lesotho and Eswatini to Zambia.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "LIE"
+    "LSO",
+    "SWZ"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The German Book of Mormon was published in Hamburg on May 25, 1852."
-    },
-    {
-     "code": "AUT",
-     "name": "Austria",
+     "code": "ZMB",
+     "name": "Zambia",
      "commonness": 4,
      "gem": false,
-     "fact": "German is the official language of Austria."
+     "fact": "Landlocked; in Africa South."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 4,
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 3,
      "gem": false,
-     "fact": "German is one of four national languages; the Swiss chronology records the 1852 German edition."
+     "fact": "Landlocked; in Africa South."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
+     "code": "BWA",
+     "name": "Botswana",
      "commonness": 2,
      "gem": false,
-     "fact": "German is one of Belgium's three official languages; its chronology records the 1852 German edition."
+     "fact": "Landlocked; in Africa South."
     },
     {
-     "code": "LUX",
-     "name": "Luxembourg",
+     "code": "MWI",
+     "name": "Malawi",
      "commonness": 2,
      "gem": false,
-     "fact": "German is one of Luxembourg's three official languages."
+     "fact": "Landlocked; in Africa South."
     },
     {
-     "code": "LIE",
-     "name": "Liechtenstein",
+     "code": "LSO",
+     "name": "Lesotho",
      "commonness": 1,
      "gem": true,
-     "fact": "German is the official language of Liechtenstein."
+     "fact": "Landlocked, surrounded by South Africa."
+    },
+    {
+     "code": "SWZ",
+     "name": "Eswatini",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Landlocked; in Africa South."
     }
    ]
   },
   {
    "id": "ot-joel-3-nations",
    "bank": "ot",
-   "display_text": "Pin a country holding a nation judged in Joel 3, such as Tyre or Egypt, or Greece, where Judah's people were sold.",
-   "text_original": "A present-day country holding a land the Lord calls to account in Joel 3 (Tyre, Zidon, the coasts of Palestine, Egypt, Edom), or Greece, where Judah's children were sold",
+   "display_text": "Pin a country outside the US where an apostle born before 1900 was born.",
+   "text_original": "Pin a country outside the US where an apostle born before 1900 was born.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Joel 3:4-8, 19",
+   "topic": "apostles",
+   "era": "1800s",
+   "citation": "Wikipedia biographies of early Twelve members",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/sabeans?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/greece?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_Quorum_of_the_Twelve_Apostles_(LDS_Church)",
+    "https://en.wikipedia.org/wiki/John_Taylor_(Mormon_prophet)",
+    "https://en.wikipedia.org/wiki/Marriner_W._Merrill",
+    "https://en.wikipedia.org/wiki/Anthon_H._Lund",
+    "https://en.wikipedia.org/wiki/John_A._Widtsoe",
+    "https://en.wikipedia.org/wiki/Charles_A._Callis",
+    "https://en.wikipedia.org/wiki/Marion_G._Romney",
+    "https://en.wikipedia.org/wiki/James_E._Talmage"
    ],
    "difficulty": 3,
-   "note": "Joel 3 judges Tyre, Zidon, Philistia, Egypt and Edom.",
-   "summary": "Joel 3 rebukes Tyre, Zidon and the Philistine coast for selling the children of Judah to the Grecians, and says Judah will in turn sell their children to the Sabeans, an Arab tribe. It also foretells desolation for Egypt and Edom, while Judah and Jerusalem endure forever (Joel 3:19-20).",
-   "stamp": null,
+   "note": "Birthplaces mapped to today's countries. Any apostle born before 1900, living or not; as of 26 Oct 2026.",
+   "summary": "Ten apostles born in the 1800s came from outside the United States: six countries in all. Most were converts who gathered to Utah, but Marion G. Romney was born in the Mormon colonies of northern Mexico in 1897.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "GRC"
+    "IRL"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "Egypt shall be a desolation (Joel 3:19)."
+     "fact": "John Taylor (1808), Cannon, Teasdale, Penrose and Talmage were all born in England."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The coasts of Palestine, the Philistine shore, held Ashkelon and Ashdod (Joel 3:4)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tyre and Zidon are rebuked for selling the children of Judah (Joel 3:4)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "Edom shall be a desolate wilderness (Joel 3:19)."
+     "fact": "Anthon H. Lund was born in Aalborg in 1844."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 3,
      "gem": false,
-     "fact": "The Philistine coast of Joel 3:4 also held Gaza, now in the Gaza Strip."
+     "fact": "Marion G. Romney was born in Colonia Juarez, Chihuahua, in 1897."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 2,
+     "gem": false,
+     "fact": "Marriner W. Merrill was born in Sackville, New Brunswick, in 1832."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 2,
+     "gem": false,
+     "fact": "John A. Widtsoe was born on the island of Froya in 1872."
+    },
+    {
+     "code": "IRL",
+     "name": "Ireland",
+     "commonness": 1,
      "gem": true,
-     "fact": "Judah's children were sold unto the Grecians (Joel 3:6)."
+     "fact": "Charles A. Callis was born in Dublin in 1865."
     }
    ]
   },
   {
    "id": "global-hinckley-1998-travels",
    "bank": "global",
-   "display_text": "Pin a country outside the United States that Gordon B. Hinckley visited in 1998",
-   "text_original": "In 1998 President Gordon B. Hinckley traveled about 77,000 miles to meet Saints around the world. A country outside the United States that he visited that year.",
-   "accepts": "country",
-   "topic": "church leadership",
-   "era": "1998",
-   "citation": "Church News 1998-12-26",
-   "source_urls": [
-    "https://www.thechurchnews.com/1998/12/26/23249519/travels-of-the-prophet-pres-hinckley-traveled-77-000-miles-during-1998"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Gordon B. Hinckley logged about 77,000 miles in 1998. In February he toured West, East and Southern Africa, announcing a temple in Accra and stopping in Cape Verde and the Canary Islands. He also visited northern Mexico, western Europe including Preston, England, 13 Canadian stops, and in November Nicaragua and Honduras.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "CPV"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Halifax in February, then 12 more stops from 31 July to 8 August."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 5,
-     "gem": false,
-     "fact": "In March he visited 10 cities in northern Mexico."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Preston, England, June 7-10."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Geneva, on the June European trip."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Frankfurt, on the June European trip."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Paris, June 4."
-    },
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 3,
-     "gem": false,
-     "fact": "In Accra on February 16 he announced a temple for Ghana."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Port Harcourt, February."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Johannesburg, Durban and Cape Town, February."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Las Palmas in the Canary Islands, February 13."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Pedro Sula and Tegucigalpa, November."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Nairobi, February."
-    },
-    {
-     "code": "NIC",
-     "name": "Nicaragua",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Managua, November 19."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Harare, February."
-    },
-    {
-     "code": "CPV",
-     "name": "Cape Verde",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Praia, February 22."
-    }
-   ]
-  },
-  {
-   "id": "temples-new-1987-98",
-   "bank": "temples",
-   "display_text": "Pin a country or territory where a new temple was dedicated from 1987 through 1998 (not counting rededications).",
-   "text_original": "Pin a country or territory where a new temple was dedicated from 1987 through 1998 (not counting rededications).",
-   "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "1987-1998",
-   "citation": "ChurchofJesusChristTemples.org temple chronology, read 27 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Only five countries and territories saw a new temple dedicated from 1987 through 1998: Frankfurt in 1987, Toronto in 1990, Hong Kong in 1996 and Preston, England, in 1998, plus nine in the United States. The wave of smaller temples began with Monticello, Utah, in 1998.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "HKG"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States of America",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Bountiful Utah, 1995; Las Vegas Nevada, 1989; Monticello Utah, 1998; and 6 more."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Toronto Ontario, 1990."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Frankfurt Germany, 1987."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Preston England, 1998."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Hong Kong China, 1996."
-    }
-   ]
-  },
-  {
-   "id": "scripture-french-africa-1852",
-   "bank": "scripture",
-   "display_text": "Pin an African country where French, given a Book of Mormon translation in 1852, is an official language as of October 2026.",
-   "text_original": "The first French Book of Mormon was published in 1852, during John Taylor's mission to France. Today French is an official language across much of Africa. Pin an African country where French is an official language as of October 2026.",
+   "display_text": "Pin a country whose official language got a full Book of Mormon in the 1980s.",
+   "text_original": "Pin a country whose official language got a full Book of Mormon in the 1980s.",
    "accepts": "country",
    "topic": "scripture translation",
-   "era": "1852-2026",
-   "citation": "Global Histories: France chronology (1852); official-language status is general knowledge",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/d-r-congo/cd-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ivory-coast/ci-chronology?lang=eng",
-    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_French_is_an_official_language"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 1,
-   "note": null,
-   "summary": "The French Book of Mormon was first published in 1852, within two years of John Taylor opening France. That early translation now reaches far beyond France: French is an official or working language in about twenty African countries, from Senegal and Ivory Coast to the Democratic Republic of the Congo and Madagascar.",
+   "note": "Full means a complete translation, not selections.",
+   "summary": "The 1980s brought complete editions in Fijian, Russian, Catalan, Polish, Icelandic, Hindi, Arabic, Vietnamese and Greek, among others. Arabic alone brings in more than twenty countries, from Egypt to the Gulf.",
    "stamp": null,
    "gems": [
-    "BDI",
-    "CAF",
     "COM",
     "DJI",
-    "GNQ",
-    "SYC"
+    "MRT"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CIV",
-     "name": "Ivory Coast",
+     "code": "IND",
+     "name": "India",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Hindi (full 1982) is official here."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Russian (full 1981) is official here."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "French is the official language."
+     "fact": "Arabic (full 1986) is official here."
     },
     {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
+     "code": "PER",
+     "name": "Peru",
      "commonness": 4,
      "gem": false,
-     "fact": "French is the official language; the largest French-speaking country in Africa."
+     "fact": "Aymara (full 1986) is official here."
     },
     {
-     "code": "BEN",
-     "name": "Benin",
+     "code": "POL",
+     "name": "Poland",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Polish (full 1981) is official here."
+    },
+    {
+     "code": "ARE",
+     "name": "United Arab Emirates",
      "commonness": 3,
      "gem": false,
-     "fact": "French is the official language."
+     "fact": "Arabic (full 1986) is official here."
     },
     {
-     "code": "CMR",
-     "name": "Cameroon",
+     "code": "BLR",
+     "name": "Belarus",
      "commonness": 3,
      "gem": false,
-     "fact": "French and English are official."
+     "fact": "Russian (full 1981) is official here."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "French is the official language."
+     "fact": "Aymara (full 1986) is official here."
     },
     {
-     "code": "MDG",
-     "name": "Madagascar",
+     "code": "DZA",
+     "name": "Algeria",
      "commonness": 3,
      "gem": false,
-     "fact": "French and Malagasy are official."
+     "fact": "Arabic (full 1986) is official here."
     },
     {
-     "code": "SEN",
-     "name": "Senegal",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 3,
      "gem": false,
-     "fact": "French is the official language."
+     "fact": "Fijian (full 1980) is official here."
     },
     {
-     "code": "TGO",
-     "name": "Togo",
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 3,
      "gem": false,
-     "fact": "French is the official language."
+     "fact": "Greek (full 1987) is official here."
     },
     {
-     "code": "GAB",
-     "name": "Gabon",
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Q'eqchi' (full 1983) is a national language here."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "ISL",
+     "name": "Iceland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Icelandic (full 1981) is official here."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "KAZ",
+     "name": "Kazakhstan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Russian (full 1981) is official alongside Kazakh."
+    },
+    {
+     "code": "KWT",
+     "name": "Kuwait",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "VNM",
+     "name": "Vietnam",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Vietnamese (full 1982) is official here."
+    },
+    {
+     "code": "AND",
+     "name": "Andorra",
      "commonness": 2,
      "gem": false,
-     "fact": "French is the official language."
+     "fact": "Catalan (full 1981) is official here."
     },
     {
-     "code": "GIN",
-     "name": "Guinea",
+     "code": "BHR",
+     "name": "Bahrain",
      "commonness": 2,
      "gem": false,
-     "fact": "French is the official language."
+     "fact": "Arabic (full 1986) is official here."
     },
     {
-     "code": "RWA",
-     "name": "Rwanda",
+     "code": "CYP",
+     "name": "Cyprus",
      "commonness": 2,
      "gem": false,
-     "fact": "French is one of four official languages."
+     "fact": "Greek (full 1987) is official here."
+    },
+    {
+     "code": "KGZ",
+     "name": "Kyrgyzstan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Russian (full 1981) is official alongside Kyrgyz."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "MAR",
+     "name": "Morocco",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "OMN",
+     "name": "Oman",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "QAT",
+     "name": "Qatar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "SDN",
+     "name": "Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "SOM",
+     "name": "Somalia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
     },
     {
      "code": "TCD",
      "name": "Chad",
      "commonness": 2,
      "gem": false,
-     "fact": "French and Arabic are official."
+     "fact": "Arabic (full 1986) is official alongside French."
     },
     {
-     "code": "BDI",
-     "name": "Burundi",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French is one of the official languages."
+     "code": "TUN",
+     "name": "Tunisia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
     },
     {
-     "code": "CAF",
-     "name": "Central African Republic",
-     "commonness": 1,
-     "gem": true,
-     "fact": "French and Sango are official."
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Arabic (full 1986) is official here."
     },
     {
      "code": "COM",
      "name": "Comoros",
      "commonness": 1,
      "gem": true,
-     "fact": "French, Arabic and Comorian are official."
+     "fact": "Arabic (full 1986) is official here."
     },
     {
      "code": "DJI",
      "name": "Djibouti",
      "commonness": 1,
      "gem": true,
-     "fact": "French and Arabic are official."
+     "fact": "Arabic (full 1986) is official here."
     },
     {
-     "code": "GNQ",
-     "name": "Equatorial Guinea",
+     "code": "MRT",
+     "name": "Mauritania",
      "commonness": 1,
      "gem": true,
-     "fact": "French is an official language alongside Spanish and Portuguese."
+     "fact": "Arabic (full 1986) is official here."
+    }
+   ]
+  },
+  {
+   "id": "scripture-german-official-lands",
+   "bank": "scripture",
+   "display_text": "Pin a present-day country where someone saw an angel or vision in the New Testament.",
+   "text_original": "Pin a present-day country where someone saw an angel or vision in the New Testament.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Gospels and Acts",
+   "citation": "Luke 1 to 2; Matthew 2; Acts 9 to 18; Revelation 1",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=eng"
+   ],
+   "difficulty": 2,
+   "note": null,
+   "summary": "An angel spoke to Mary and to shepherds near Bethlehem, Joseph was told in a dream in Egypt to return, Paul saw the Lord near Damascus, a man of Macedonia called him from Troas, and John saw visions on Patmos.",
+   "stamp": null,
+   "gems": [
+    "SYR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mary saw Gabriel at Nazareth, and Peter and Cornelius had visions at Joppa and Caesarea."
     },
     {
-     "code": "SYC",
-     "name": "Seychelles",
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Shepherds near Bethlehem saw the angel."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Joseph was told in a dream in Egypt to return."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 3,
+     "gem": false,
+     "fact": "John saw his visions on Patmos, and Paul was told in a vision at Corinth to keep speaking."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Paul saw the man of Macedonia in a vision at Troas."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 1,
      "gem": true,
-     "fact": "French, English and Seychellois Creole are official."
+     "fact": "Saul saw the Lord near Damascus, and Ananias had a vision there."
+    }
+   ]
+  },
+  {
+   "id": "scripture-french-africa-1852",
+   "bank": "scripture",
+   "display_text": "Pin a country or territory on the Pacific Ocean whose first temple came under Kimball.",
+   "text_original": "Pin a country or territory on the Pacific Ocean whose first temple came under Kimball.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Spencer W. Kimball, Pacific coast",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Kimball led the Church 30 Dec 1973 to 5 Nov 1985.",
+   "summary": "Ten Pacific-coast places had a first temple dedicated under President Spencer W. Kimball (Dec 1973 to Nov 1985), from Japan in 1980 to Guatemala in 1984.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "PYF"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Mexico City Mexico Temple, dedicated Dec 1983."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sydney Australia Temple, dedicated Sep 1984."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple, dedicated Oct 1980."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Santiago Chile Temple, dedicated Sep 1983."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Manila Philippines Temple, dedicated Sep 1984."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple, dedicated Dec 1984."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple, dedicated Nov 1984."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Apia Samoa Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Papeete Tahiti Temple, dedicated Oct 1983."
     }
    ]
   }

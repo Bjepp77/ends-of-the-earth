@@ -4,428 +4,438 @@
   {
    "id": "temples-ten-plus-any-status",
    "bank": "draft",
-   "display_text": "Pin a country with ten or more temples, counting announced and under construction.",
-   "text_original": "Counting dedicated, under construction and announced temples, pin a country with ten or more (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2026",
-   "citation": "temple list, 26 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Counting temples dedicated, under construction and announced, the United States had 158 as of October 2026. Mexico (27), Brazil (24), the Philippines (14), Canada (11) and Peru (10) were the only other countries with ten or more.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "PER"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "158 in all."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "24 in all."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "27 in all."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 3,
-     "gem": false,
-     "fact": "11 in all."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "14 in all."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 2,
-     "gem": true,
-     "fact": "10 in all."
-    }
-   ]
-  },
-  {
-   "id": "history-temples-construction-africa",
-   "bank": "history2",
-   "display_text": "Pin an African country with a temple under construction, not yet dedicated.",
-   "text_original": "Pin an African country with a temple under construction but not yet dedicated (as of October 2026).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2026",
-   "citation": "Church temple list and ChurchofJesusChristTemples.org (temples under construction), read 26 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "As of October 2026, temples are under construction across Africa, including Freetown Sierra Leone, Cape Town South Africa, Kumasi Ghana, Antananarivo Madagascar, Brazzaville Republic of the Congo and Lubumbashi Democratic Republic of the Congo. Nigeria has two underway, at Benin City and Lagos. They will join dedicated temples such as Johannesburg (1985), Accra (2004), Kinshasa (2019) and Nairobi (2025).",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "COG",
-    "MDG",
-    "SLE"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Kumasi Ghana (under construction)."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Benin City Nigeria; Lagos Nigeria (under construction)."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Cape Town South Africa (under construction)."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Lubumbashi Democratic Republic of the Congo (under construction)."
-    },
-    {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Brazzaville Republic of the Congo (under construction)."
-    },
-    {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Antananarivo Madagascar (under construction)."
-    },
-    {
-     "code": "SLE",
-     "name": "Sierra Leone",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Freetown Sierra Leone (under construction)."
-    }
-   ]
-  },
-  {
-   "id": "bible-med-and-acts",
-   "bank": "bible",
-   "display_text": "Pin a present-day Mediterranean country that appears in Acts.",
-   "text_original": "A present-day country on the Mediterranean that appears in Acts",
+   "display_text": "Pin a present-day country holding a land in Zechariah's burden against the nations.",
+   "text_original": "Pin a present-day country holding a land in Zechariah's burden against the nations.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Acts",
+   "era": "Prophets",
+   "citation": "Zechariah 9-10",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://en.wikipedia.org/wiki/Gaza_City"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/zech/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/zech/10?lang=eng"
    ],
-   "difficulty": 1,
+   "difficulty": 3,
    "note": null,
-   "summary": "Acts follows the gospel outward along the Mediterranean coast. Peter worked at Joppa, believers gathered at Damascus and Antioch, men of Cyrene took part in the early Church, and Paul preached in Cyprus, Ephesus, Athens and Corinth. Paul's ship called at Tyre and Sidon, and after a shipwreck on Malta the book ends with him in Rome.",
+   "summary": "Zechariah 9 opens with a burden that sweeps from Hadrach and Damascus down the coast through Tyre and the Philistine cities, and later reaches Greece, Egypt, Assyria and Gilead. Eight present-day countries hold these places.",
    "stamp": null,
    "gems": [
-    "LBN",
-    "LBY",
-    "PSE"
+    "GRC"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Athens and Corinth feature in Acts 17-18."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Acts ends with Paul in Rome."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "Barnabas and Paul preached across Cyprus."
+     "fact": "The scattered will return from Egypt (Zechariah 10:10)."
     },
     {
      "code": "ISR",
      "name": "Israel",
      "commonness": 4,
      "gem": false,
-     "fact": "Joppa and Caesarea are on Israel's coast."
+     "fact": "Ashkelon, Ekron and Ashdod fall in the burden (Zechariah 9:5-6)."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Ephesus and Antioch are major Acts cities."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 3,
      "gem": false,
-     "fact": "Egypt is named at Pentecost and Apollos came from Alexandria."
-    },
-    {
-     "code": "MLT",
-     "name": "Malta",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Paul was shipwrecked on Malta."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Damascus, scene of Paul's conversion, is in Syria."
+     "fact": "The people are gathered from Assyria (Zechariah 10:10)."
     },
     {
      "code": "LBN",
      "name": "Lebanon",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Paul's ship called at Tyre and Sidon."
-    },
-    {
-     "code": "LBY",
-     "name": "Libya",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Men of Cyrene appear in Acts 2, 6, 11 and 13."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tyre and Zidon are named (Zechariah 9:2-4)."
     },
     {
      "code": "PSE",
      "name": "Palestine",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Gaza sees it and is sorely pained (Zechariah 9:5)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The burden rests on Hadrach and Damascus, and Hamath borders it (Zechariah 9:1-2)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "They return to the land of Gilead (Zechariah 10:10)."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 1,
      "gem": true,
-     "fact": "Philip was sent to the road from Jerusalem down to Gaza (Acts 8:26), a city now in the Gaza Strip."
+     "fact": "The sons of Zion are raised against Greece (Zechariah 9:13)."
+    }
+   ]
+  },
+  {
+   "id": "history-temples-construction-africa",
+   "bank": "history2",
+   "display_text": "Pin a country or territory outside the Americas with a mission when stakes began abroad.",
+   "text_original": "Pin a country or territory outside the Americas with a mission when stakes began abroad.",
+   "accepts": "country_or_territory",
+   "topic": "Church history",
+   "era": "1958",
+   "citation": "Wikipedia, List of missions (LDS Church), By date of formation table",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_missions_(LDS_Church)"
+   ],
+   "difficulty": 3,
+   "note": "Missions open in mid-1958; HQ country counts. The Southern Far East Mission was based in Hong Kong.",
+   "summary": "The Church's first stake outside North America formed in Auckland, New Zealand in 1958. Wikipedia's formation table shows which missions were open that year, including the new Far East missions in Japan and Hong Kong.",
+   "stamp": null,
+   "gems": [
+    "HKG"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "The British Mission was open."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Australian and South Australian Missions were open."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The Northern Far East Mission (Tokyo), organized 1955, was open."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The New Zealand Mission was open."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Swiss Mission was open."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The West and East German Missions were open."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Danish Mission was open."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The French Mission was open."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Norwegian Mission was open."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Swedish Mission was open."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Samoan Mission was open."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The South African Mission was open."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Finnish Mission, organized 1947, was open."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Netherlands Mission was still on the table."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tahitian Mission was open."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Tongan Mission was open."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 1,
+     "gem": true,
+     "fact": "The Southern Far East Mission, organized 1955, was run from Hong Kong."
+    }
+   ]
+  },
+  {
+   "id": "bible-med-and-acts",
+   "bank": "bible",
+   "display_text": "Pin an African country touching the Atlantic Ocean with more than 10 Church stakes.",
+   "text_original": "Pin an African country touching the Atlantic Ocean with more than 10 Church stakes.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_bordering_the_Atlantic_Ocean",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 2,
+   "note": "Year-end 2025. Congo-Kinshasa counts through its short Atlantic coast.",
+   "summary": "Twenty-three African countries touch the Atlantic Ocean. Six have more than 10 Church stakes at year-end 2025, led by Nigeria's 80.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "SLE"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Atlantic coast: 80 stakes, 274,043 members."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Atlantic coast: 31 stakes, 123,000 members."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Atlantic coast: 18 stakes, 79,000 members."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atlantic coast: 23 stakes, 71,182 members."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Atlantic coast: 44 stakes, 160,000 members."
+    },
+    {
+     "code": "SLE",
+     "name": "Sierra Leone",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Atlantic coast: 11 stakes, 42,000 members."
     }
    ]
   },
   {
    "id": "scripture-first-translations-1851-1852",
    "bank": "scripture",
-   "display_text": "Pin a country that is home to Danish, French, German, Italian or Welsh, the first Book of Mormon translations.",
-   "text_original": "The first five Book of Mormon translations (1851-1852) were Danish, French, German, Italian and Welsh. Pin the home country of one",
+   "display_text": "Pin a country with a temple that has both a Pacific and a Caribbean coast.",
+   "text_original": "Pin a country with a temple that has both a Pacific and a Caribbean coast.",
    "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1851-1852",
-   "citation": "Encyclopedia of Mormonism, Book of Mormon Translations; BYU RSC",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Caribbean Sea; Wikipedia Pacific Ocean",
    "source_urls": [
-    "https://scripturecentral.org/archive/articles/encyclopedia-entry/book-ofmormontranslations",
-    "https://rsc.byu.edu/coming-forth-book-mormon/every-nation-kindred-tongue-people",
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://rsc.byu.edu/descriptive-bibliography-mormon-church-volume-2/entries-500-599",
-    "https://rsc.byu.edu/descriptive-bibliography-mormon-church-volume-2/entries-600-699"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Caribbean_Sea",
+    "https://en.wikipedia.org/wiki/Pacific_Ocean"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "The first Book of Mormon translations came out in 1851 and 1852, as missionaries carried the gospel through Europe. Danish came first, in 1851, under Erastus Snow; French, German, Italian and Welsh followed in 1852. The Italian edition was printed in London under Lorenzo Snow's direction.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Dedicated temples as of 26 Oct 2026. Honduras counts through the Gulf of Fonseca.",
+   "summary": "Seven countries stretch from the Pacific to the Caribbean Sea, from Mexico down to Colombia. Every answer has a dedicated temple as of 26 Oct 2026; 7 fit, and Nicaragua is the rarest pick (Managua Nicaragua Temple, 2026).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "GBR"
+    "NIC"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "A team working in Hamburg finished the German translation in 1852."
+     "fact": "Mexico City Mexico Temple (1983). Pacific coast, Caribbean coast."
     },
     {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The French edition appeared in 1852 from the mission John Taylor opened in Paris."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 4,
      "gem": false,
-     "fact": "Danish came first, in 1851, produced under Erastus Snow for the Scandinavian Mission."
+     "fact": "Bogotá Colombia Temple (1999). Pacific coast, Caribbean coast."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). Pacific coast, Caribbean coast."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 3,
      "gem": false,
-     "fact": "The 1852 Italian edition was printed in London under Lorenzo Snow's direction."
+     "fact": "San José Costa Rica Temple (2000). Pacific coast, Caribbean coast."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple (2013). Gulf of Fonseca, Caribbean coast."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
      "commonness": 2,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). Pacific coast, Caribbean coast."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
      "gem": true,
-     "fact": "Welsh, spoken in Wales, got its edition in 1852 under John S. Davis."
+     "fact": "Managua Nicaragua Temple (2026). Pacific coast, Caribbean coast."
     }
    ]
   },
   {
    "id": "scripture-translations-1887-1910",
    "bank": "scripture",
-   "display_text": "Pin a country or territory where Maori, Dutch, Samoan, Tahitian, Turkish or Japanese is official or Indigenous.",
-   "text_original": "A country or territory where Maori, Dutch, Samoan, Tahitian, Turkish or Japanese (Book of Mormon translations 1889-1909) is official or Indigenous",
+   "display_text": "Pin a country or territory with an official Polynesian language that has a Book of Mormon.",
+   "text_original": "Pin a country or territory with an official Polynesian language that has a Book of Mormon.",
    "accepts": "country_or_territory",
-   "topic": "scripture geography",
-   "era": "1889-1909",
-   "citation": "Church News translation list",
+   "topic": "scripture translation",
+   "era": "all eras",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Between 1889 and 1909 the Book of Mormon reached six new languages: Maori (1889), Dutch (1890), Samoan (1903), Tahitian (1904), Turkish (1906) and Japanese (1909). Dutch also serves Belgium's Flanders, Suriname and several Caribbean islands.",
+   "difficulty": 1,
+   "note": "Hawaiian is official in Hawaii, which counts for the United States. Tahitian is not official in French Polynesia.",
+   "summary": "Polynesian languages with the Book of Mormon are Hawaiian (1855), Maori (1889), Samoan (1903), Tongan (1946), Rarotongan (1965) and Niuean (selections, 1981). They are official in New Zealand, Samoa, American Samoa, Tonga, the Cook Islands, Niue and Hawaii.",
    "stamp": null,
    "gems": [
-    "ABW",
-    "CUW",
-    "CYP",
-    "SUR",
-    "SXM"
+    "NIU"
    ],
    "gem_forced": false,
    "answers": [
-    {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The Japanese Book of Mormon appeared in 1909."
-    },
     {
      "code": "NZL",
      "name": "New Zealand",
      "commonness": 5,
      "gem": false,
-     "fact": "The Maori Book of Mormon appeared in 1889."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The Dutch Book of Mormon appeared in 1890."
+     "fact": "Maori (1889) is official here."
     },
     {
      "code": "WSM",
      "name": "Samoa",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Samoan (1903) is official here."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
      "commonness": 4,
      "gem": false,
-     "fact": "The Samoan Book of Mormon appeared in 1903."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Tahitian Book of Mormon appeared in 1904."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 3,
-     "gem": false,
-     "fact": "A Turkish Book of Mormon appeared in 1906."
+     "fact": "Tongan (1946) is official here."
     },
     {
      "code": "ASM",
      "name": "American Samoa",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "Samoan, translated 1903, is spoken and official in American Samoa."
+     "fact": "Samoan (1903) is official here."
     },
     {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 2,
+     "code": "COK",
+     "name": "Cook Islands",
+     "commonness": 3,
      "gem": false,
-     "fact": "Dutch, translated 1890, is official in Belgium's Flanders."
+     "fact": "Rarotongan (Cook Islands Maori) (1965) is official here."
     },
     {
-     "code": "ABW",
-     "name": "Aruba",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Dutch, translated 1890, is official in Aruba."
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hawaiian (1855) is official in Hawaii."
     },
     {
-     "code": "CUW",
-     "name": "Curacao",
+     "code": "NIU",
+     "name": "Niue",
      "commonness": 1,
      "gem": true,
-     "fact": "Dutch, translated 1890, is official in Curacao."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Turkish, translated 1906, is one of Cyprus's two official languages."
-    },
-    {
-     "code": "SUR",
-     "name": "Suriname",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Dutch, translated 1890, is Suriname's official language."
-    },
-    {
-     "code": "SXM",
-     "name": "Sint Maarten",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Dutch, translated 1890, is official in Sint Maarten."
+     "fact": "Niuean (selections 1981) is official here."
     }
    ]
   }

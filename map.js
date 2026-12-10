@@ -1,7 +1,7 @@
 // Map screen: MapLibre with no tiles, glyphs or sprites. Everything drawn from countries.json.
-import { buildIndex, hitTest, refusalFor, nearbyEdges, squareSizeAtZoomZero } from './hit.js?v=6a4545d269';
-import { rng } from './trail.js?v=6a4545d269';
-import { createAnswerMap } from './answer-map.js?v=6a4545d269';
+import { buildIndex, hitTest, refusalFor, nearbyEdges, squareSizeAtZoomZero } from './hit.js?v=bc4c9af468';
+import { rng } from './trail.js?v=bc4c9af468';
+import { createAnswerMap, revealPadding } from './answer-map.js?v=bc4c9af468';
 
 const maplibregl = window.maplibregl;
 
@@ -472,9 +472,7 @@ export function createMap({ container, data, onPin = () => {}, onCloseCall = () 
     if (!f) return;
     if (!frame) { focus(code, paint); return; }
     map.resize(); // the reveal layout may have just changed the map's size
-    const box = container.getBoundingClientRect();
-    const edge = Math.min(80, Math.round(box.height / 8));
-    const padding = { top: edge, left: edge, right: edge, bottom: Math.max(edge, Math.round(box.bottom - coverTop) + 8) };
+    const padding = revealPadding(container, coverTop);
     focus(code, paint);
     const [w, s, e, n] = f.bbox;
     if (e - w > 300) map.flyTo({ center: f.label, zoom: 2, offset: [0, (padding.top - padding.bottom) / 2], duration: 800 }); // offset, not padding: padding would persist
@@ -485,9 +483,7 @@ export function createMap({ container, data, onPin = () => {}, onCloseCall = () 
   // Own source and layers, added on top at first use.
   function revealPlace(pinLngLat, place, coverTop = Infinity) {
     map.resize();
-    const box = container.getBoundingClientRect();
-    const edge = Math.min(80, Math.round(box.height / 8));
-    const padding = { top: edge, left: edge, right: edge, bottom: Math.max(edge, Math.round(box.bottom - coverTop) + 8) };
+    const padding = revealPadding(container, coverTop);
     let lng = place.lng;
     if (pinLngLat) while (lng - pinLngLat.lng > 180) lng -= 360;
     if (pinLngLat) while (pinLngLat.lng - lng > 180) lng += 360; // the short way round

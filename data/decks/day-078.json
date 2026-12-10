@@ -29,274 +29,352 @@
    "answers": []
   },
   {
-   "id": "bible-kings-built-cities",
-   "bank": "bible",
-   "display_text": "Pin a country with a city the Bible says a king built, rebuilt or fortified, Jerusalem aside.",
-   "text_original": "A present-day country with a city the Bible says a king built, rebuilt or fortified, Jerusalem aside",
+   "id": "tb-port-names",
+   "bank": "sites-temples",
+   "display_text": "Pin a South American country whose first temple was dedicated after 1980.",
+   "text_original": "Pin a South American country whose first temple was dedicated after 1980.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Exodus 1:11; 1 Kings 9:15; 12:25; 16:24; 2 Chronicles 8:4; Daniel 4:30",
+   "topic": "temples",
+   "era": "After 1980, South America",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/12?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/4?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 1,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Kings in the Bible were builders. Nebuchadnezzar boasted of the Babylon he built, Pharaoh forced Israel to raise Pithom and Raamses, and Solomon fortified Hazor, Megiddo and Gezer (1 Kings 9:15). Omri bought a hill and built Samaria on it, Jeroboam built Shechem and Penuel, and Solomon reached as far as Tadmor, the later Palmyra in Syria.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated.",
+   "summary": "Nine South American countries had a first temple after 1980. Brazil's came in 1978, so it is the one that misses.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "JOR",
-    "SYR"
+    "URY"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Pharaoh made the Israelites build the treasure cities Pithom and Raamses (Exodus 1:11)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Nebuchadnezzar boasted of great Babylon that he had built for the house of the kingdom (Daniel 4:30)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Solomon built Hazor, Megiddo and Gezer (1 Kings 9:15)."
+     "fact": "Buenos Aires Argentina Temple, dedicated Jan 1986."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Santiago Chile Temple, dedicated Sep 1983."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "Omri built Samaria on a hill he bought for two talents of silver, and Jeroboam built Shechem (1 Kings 16:24; 12:25)."
+     "fact": "Bogota Colombia Temple, dedicated Apr 1999."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Jeroboam went out from Shechem and built Penuel east of the Jordan (1 Kings 12:25)."
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lima Peru Temple, dedicated Jan 1986."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 2,
+     "gem": false,
+     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Guayaquil Ecuador Temple, dedicated Aug 1999."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 1,
      "gem": true,
-     "fact": "Solomon built Tadmor in the wilderness and store cities in Hamath (2 Chronicles 8:4)."
+     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
     }
    ]
   },
   {
    "id": "he-church-schools-1948-69",
    "bank": "sites-history",
-   "display_text": "Pin a country where the Church built or opened a Church-run school or college between 1948 and 1969.",
-   "text_original": "A country where the Church opened or built a Church-run school or college for members' children between 1948 and 1969.",
+   "display_text": "Pin a Southeast Asian country whose official language got a Book of Mormon before 2000.",
+   "text_original": "Pin a Southeast Asian country whose official language got a Book of Mormon before 2000.",
    "accepts": "country",
-   "topic": "education",
-   "era": "1948-1969",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "scripture translation",
+   "era": "before 2000",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/mexico/mx-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/chile/cl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/fiji/fj-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": "Chile closed its last Church school in 1981; the Church College of New Zealand closed in 2009.",
-   "summary": "After World War II the Church built schools where public education was scarce: Liahona College in Tonga (1948-52), the Church College of New Zealand (dedicated 1958), Benemerito de las Americas in Mexico (ground broken 1963), schools in Chile (1964), the Escuela Mormona de Bolivia (1968) and a primary school in Suva (1969).",
+   "note": "Each language counts from its first edition. Brunei, Malaysia and Myanmar come after 2000.",
+   "summary": "Eleven countries make up Southeast Asia. Eight had an official language with a Book of Mormon before 2000, from English in the Philippines and Singapore to Thai (1976), Indonesian (1977), Vietnamese (1980), Khmer and Lao (1982) and Portuguese in Timor-Leste (1939). Malay (2013) and Burmese (2019) came later.",
    "stamp": null,
    "gems": [
-    "BOL",
-    "FJI"
+    "LAO",
+    "TLS"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "MEX",
-     "name": "Mexico",
+     "code": "IDN",
+     "name": "Indonesia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Indonesian (1977) is official here."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "English (1830) and Tagalog (Filipino) (selections 1987) are official here."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
      "commonness": 4,
      "gem": false,
-     "fact": "November 4, 1963: ground was broken for Benemerito de las Americas, the flagship of a system of Church schools in Mexico."
+     "fact": "Khmer (selections 1982) is official here."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
+     "code": "SGP",
+     "name": "Singapore",
      "commonness": 4,
      "gem": false,
-     "fact": "1958: President David O. McKay dedicated the Church College of New Zealand at Hamilton, begun in 1950."
+     "fact": "English (1830) and Chinese (1965) are official here, among others."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Thai (1976) is official here."
+    },
+    {
+     "code": "VNM",
+     "name": "Vietnam",
      "commonness": 3,
      "gem": false,
-     "fact": "1964: the Church's educational association opened Church-run schools in La Cisterna and Vina del Mar."
+     "fact": "Vietnamese (selections 1980) is official here."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1948-52: Liahona College, later Liahona High School, was built to replace the Makeke School."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
+     "code": "LAO",
+     "name": "Laos",
+     "commonness": 1,
      "gem": true,
-     "fact": "1968: the Escuela Mormona de Bolivia, a Church-sponsored elementary school, opened in La Paz."
+     "fact": "Lao (selections 1982) is official here."
     },
     {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 2,
+     "code": "TLS",
+     "name": "East Timor",
+     "commonness": 1,
      "gem": true,
-     "fact": "February 3, 1969: the Latter-day Saint Primary School in Suva was officially opened."
+     "fact": "Portuguese (1939) is official here."
     }
    ]
   },
   {
    "id": "hc-caribbean-dedications-1978-97",
    "bank": "sites-history",
-   "display_text": "Pin a Caribbean island nation that was dedicated for the preaching of the gospel between 1978 and 1997.",
-   "text_original": "A Caribbean island nation dedicated for the preaching of the gospel between 1978 and 1997.",
+   "display_text": "Pin a country President McKay visited on his 1952 tour of Europe.",
+   "text_original": "Pin a country President McKay visited on his 1952 tour of Europe.",
    "accepts": "country",
-   "topic": "dedications",
-   "era": "1978-1997",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "church leadership",
+   "era": "1952",
+   "citation": "Newsroom, World Travels of Past Church Presidents",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/dominican-republic/do-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/jamaica/jm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/haiti/ht-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/trinidad-tobago/tt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bahamas/bs-chronology?lang=eng"
+    "https://newsroom.churchofjesuschrist.org/article/world-travels-of-church-presidents",
+    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=eng",
+    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "Months after the 1978 revelation, M. Russell Ballard, then a Seventy, dedicated Jamaica and the Dominican Republic in December 1978. Thomas S. Monson dedicated Haiti in 1983, Elder Ballard returned as an Apostle for Trinidad and Tobago in 1990, and Neal A. Maxwell dedicated the Bahamas in 1997.",
-   "stamp": null,
+   "note": "May to July 1952; Scotland and England both count as the United Kingdom.",
+   "summary": "From May to July 1952, David O. McKay toured the Church's European missions, the first of three major trips of his presidency. Switzerland, one of the stops, would get Europe's first temple, which he dedicated in 1955.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "BHS",
-    "TTO"
+    "FIN"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "DOM",
-     "name": "Dominican Republic",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 5,
      "gem": false,
-     "fact": "In December 1978 Elder M. Russell Ballard of the Quorum of the Seventy dedicated the Dominican Republic for the preaching of the gospel."
+     "fact": "Scotland and England were the first stops."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "CHE",
+     "name": "Switzerland",
      "commonness": 4,
      "gem": false,
-     "fact": "In 1983 Elder Thomas S. Monson of the Quorum of the Twelve dedicated Haiti for the preaching of the gospel."
+     "fact": "The tour stop linked to Europe's first temple, near Bern."
     },
     {
-     "code": "JAM",
-     "name": "Jamaica",
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 4,
      "gem": false,
-     "fact": "In December 1978 Elder M. Russell Ballard, then a member of the Quorum of the Seventy, dedicated Jamaica for the preaching of the gospel."
+     "fact": "He dedicated chapels in Berlin and Hanover in June 1952."
     },
     {
-     "code": "BHS",
-     "name": "Bahamas",
-     "commonness": 2,
-     "gem": true,
-     "fact": "In 1997 Elder Neal A. Maxwell of the Quorum of the Twelve dedicated the Bahamas for the preaching of the restored gospel."
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paris, July 1952: the first Church president to visit France."
     },
     {
-     "code": "TTO",
-     "name": "Trinidad and Tobago",
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Denmark is on Newsroom's list for this tour."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Netherlands is on Newsroom's list for this tour."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Sweden is on Newsroom's list for this tour."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
      "commonness": 2,
+     "gem": false,
+     "fact": "Norway is on Newsroom's list for this tour."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 1,
      "gem": true,
-     "fact": "In 1990 Elder M. Russell Ballard of the Quorum of the Twelve dedicated the republic for the preaching of the gospel."
+     "fact": "Finland closed the tour on Newsroom's list."
     }
    ]
   },
   {
-   "id": "tb-port-names",
-   "bank": "sites-temples",
-   "display_text": "Pin a country with a temple named for a Port, Porto or Puerto city.",
-   "text_original": "A country with a temple (any stage, as of November 2026) named for a city whose name contains Port, Porto or Puerto.",
+   "id": "bible-kings-built-cities",
+   "bank": "bible",
+   "display_text": "Pin a country outside the Americas with more than 20 Church stakes.",
+   "text_original": "Pin a country outside the Americas with more than 20 Church stakes.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "2000-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology cross-checked with the Church's official temple list, read 3 Nov 2026",
+   "topic": "church growth",
+   "era": "over 20 stakes",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
    ],
    "difficulty": 2,
    "note": null,
-   "summary": "Several temples are named for port cities with \"port\" in the name. They stretch from Haiti and Brazil to the South Pacific.",
+   "summary": "Uses year-end 2025 Church figures for each country. 10 countries pass the cut-off for this region.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CHL",
-    "VUT"
+    "JPN",
+    "TON"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "Porto Alegre Brazil (dedicated 2000)."
+     "fact": "40 stakes at year-end 2025."
     },
     {
-     "code": "HTI",
-     "name": "Haiti",
+     "code": "GBR",
+     "name": "United Kingdom",
      "commonness": 4,
      "gem": false,
-     "fact": "Port-au-Prince Haiti (dedicated 2019)."
+     "fact": "41 stakes at year-end 2025."
     },
     {
-     "code": "PNG",
-     "name": "Papua New Guinea",
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "31 stakes at year-end 2025."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "80 stakes at year-end 2025."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "28 stakes at year-end 2025."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "141 stakes at year-end 2025."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "Port Moresby Papua New Guinea (under construction)."
+     "fact": "44 stakes at year-end 2025."
     },
     {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 3,
+     "code": "CIV",
+     "name": "Ivory Coast",
+     "commonness": 2,
      "gem": false,
-     "fact": "Porto Portugal (announced)."
+     "fact": "23 stakes at year-end 2025."
     },
     {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 2,
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 1,
      "gem": true,
-     "fact": "Puerto Montt Chile (announced)."
+     "fact": "22 stakes at year-end 2025."
     },
     {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 2,
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 1,
      "gem": true,
-     "fact": "Port Vila Vanuatu (under construction)."
+     "fact": "21 stakes at year-end 2025."
     }
    ]
   }

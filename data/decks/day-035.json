@@ -2,490 +2,418 @@
  "day": 35,
  "prompts": [
   {
-   "id": "pioneer-ballard-south-america-1925",
+   "id": "pioneer-europe-first-baptisms-1849-51",
    "bank": "pioneer",
-   "display_text": "Pin an independent South American country in the land Melvin J. Ballard opened to missionaries with a prayer of dedication in 1925",
-   "text_original": "On Christmas Day 1925 in Buenos Aires, apostle Melvin J. Ballard dedicated all of South America for the preaching of the gospel. Pin any independent country of South America.",
+   "display_text": "Pin a South American country with more than 10 Church stakes.",
+   "text_original": "Pin a South American country with more than 10 Church stakes.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1925",
-   "citation": "Global Histories chronologies (Argentina, Brazil, Chile, Colombia, Bolivia, Uruguay, Venezuela)",
+   "topic": "membership",
+   "era": "more than 10 stakes",
+   "citation": "Church Newsroom country statistics, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/argentina/ar-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/brazil/br-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/chile/cl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/colombia/co-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bolivia/bo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uruguay/uy-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/venezuela/ve-chronology?lang=eng"
+    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": "The prayer covered the whole continent, so every South American country counts. French Guiana is part of France and does not.",
-   "summary": "In late 1925 Elder Melvin J. Ballard of the Quorum of the Twelve Apostles arrived in Buenos Aires to open a South American mission. On December 25 he dedicated the whole continent for the preaching of the gospel. Global Histories chronologies across the continent record that 1925 prayer as the start of Church growth in South America.",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Year-end 2025 stake counts.",
+   "summary": "Ten South American countries have more than 10 stakes, from Brazil at 289 to Paraguay at 11.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "GUY",
-    "SUR"
+    "URY"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Ballard offered the prayer in Buenos Aires in December 1925."
-    },
-    {
      "code": "BRA",
      "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "289 stakes at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Global Histories (Brazil) lists the 1925 dedication of South America."
+     "fact": "80 stakes at year-end 2025."
     },
     {
      "code": "CHL",
      "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "81 stakes at year-end 2025."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
+     "gem": false,
+     "fact": "118 stakes at year-end 2025."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "Global Histories (Chile) lists the 1925 dedication of South America."
+     "fact": "33 stakes at year-end 2025."
     },
     {
      "code": "COL",
      "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "Global Histories (Colombia) lists the 1925 dedication."
+     "fact": "32 stakes at year-end 2025."
     },
     {
-     "code": "PER",
-     "name": "Peru",
+     "code": "ECU",
+     "name": "Ecuador",
      "commonness": 3,
      "gem": false,
-     "fact": "part of South America, all of which Ballard dedicated in 1925."
+     "fact": "44 stakes at year-end 2025."
     },
     {
      "code": "VEN",
      "name": "Venezuela",
      "commonness": 3,
      "gem": false,
-     "fact": "Global Histories (Venezuela) lists the 1925 dedication."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Global Histories (Bolivia) lists the 1925 dedication."
-    },
-    {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 2,
-     "gem": false,
-     "fact": "part of South America, all of which Ballard dedicated in 1925."
+     "fact": "33 stakes at year-end 2025."
     },
     {
      "code": "PRY",
      "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "part of South America, all of which Ballard dedicated in 1925."
+     "fact": "11 stakes at year-end 2025."
     },
     {
      "code": "URY",
      "name": "Uruguay",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Global Histories (Uruguay) lists the 1925 dedication."
-    },
-    {
-     "code": "GUY",
-     "name": "Guyana",
      "commonness": 1,
      "gem": true,
-     "fact": "part of South America, all of which Ballard dedicated in 1925."
-    },
-    {
-     "code": "SUR",
-     "name": "Suriname",
-     "commonness": 1,
-     "gem": true,
-     "fact": "part of South America, all of which Ballard dedicated in 1925."
+     "fact": "18 stakes at year-end 2025."
     }
    ]
   },
   {
    "id": "ot-ezra-return-and-temple",
    "bank": "ot",
-   "display_text": "Pin a country holding a place or people named in the book of Ezra, from Cyrus's Persia to Joppa",
-   "text_original": "A present-day country holding a place or people named in the book of Ezra: Cyrus king of Persia, the captives in Babylon, cedar from Lebanon floated to Joppa, the adversaries in Samaria, the roll found at Achmetha in Media, and the peoples Ezra warned against marrying (including Hittites, Ammonites, Moabites and Egyptians)",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Ezra 1-10",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/6?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hittites?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Samaria is in the West Bank (Palestine); Joppa (Jaffa) is in Israel. Jerusalem is scored as Israel, as in the other Bible prompts.",
-   "summary": "Cyrus of Persia let the Jews in Babylon return and rebuild the temple. They paid Zidon and Tyre for cedar from Lebanon, shipped to Joppa, and pressed on despite adversaries who wrote from Samaria to the Persian king. Darius found Cyrus's decree at Achmetha and the temple was finished; later Ezra came to teach the law (Ezra 1-10).",
-   "stamp": null,
-   "gems": [
-    "SYR",
-    "TUR"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "IRN",
-     "name": "Iran",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Cyrus king of Persia proclaimed the return, and his decree was found at Achmetha in the province of the Medes (Ezra 1:1-2; 6:2); the Elamites were among Samaria's settlers who wrote against the Jews (Ezra 4:9)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The captives went up from Babylon unto Jerusalem (Ezra 1:11)."
-    },
-    {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 4,
-     "gem": false,
-     "fact": "They rebuilt the house of God at Jerusalem, and cedar was brought by sea to Joppa (Ezra 3:7-8)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Meat, drink and oil went to them of Zidon and Tyre for cedar trees from Lebanon (Ezra 3:7)."
-    },
-    {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Egyptians are also in Ezra's list of peoples whose abominations Israel had joined (Ezra 9:1)."
-    },
-    {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Ezra mourned that the people had mingled with Ammonites and Moabites (Ezra 9:1)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The adversaries wrote to Artaxerxes, and his answer went to Rehum and those dwelling in Samaria (Ezra 4:17)."
-    },
-    {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Ezra 9:1 names the Hittites; the Bible Dictionary places them north of Palestine, from the Orontes to the Euphrates."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Ezra 9:1 names the Hittites; the Bible Dictionary places them north of Palestine, from the Orontes to the Euphrates."
-    }
-   ]
-  },
-  {
-   "id": "pioneer-pacific-missionaries-called-home-1940",
-   "bank": "pioneer",
-   "display_text": "Pin a South Pacific country or territory whose foreign missionaries were called home early in World War II.",
-   "text_original": "As World War II spread, the Church called foreign missionaries home from its South Pacific missions in 1940 and early 1941, and local Saints led the branches. Pin a country or territory where a Global Histories chronology records this.",
-   "accepts": "country_or_territory",
-   "topic": "missionary work",
-   "era": "1940-1941",
-   "citation": "Global Histories chronologies (Australia, New Zealand, Tonga, Samoa, French Polynesia)",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/tonga/to-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/samoa/ws-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/french-polynesia/pf-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Hawaii does not count; it received evacuated missionaries. The Samoan Mission covered Samoa and American Samoa, so both count.",
-   "summary": "In 1940 the Church withdrew foreign missionaries from its South Pacific missions, and Australia's were gone by January 1941. Local members became branch presidents, mission Relief Society leaders and missionaries. Some evacuated elders were sent on to Hawaii.",
-   "stamp": null,
-   "gems": [
-    "ASM",
-    "PYF",
-    "WSM"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Overseas missionaries had been evacuated by January 1941."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 4,
-     "gem": false,
-     "fact": "In 1940 leaders told all missionaries in New Zealand to return home."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1940: foreign missionaries evacuated; Emile C. Dunn stayed as mission president."
-    },
-    {
-     "code": "ASM",
-     "name": "American Samoa",
-     "commonness": 2,
-     "gem": true,
-     "fact": "The Samoa chronology's 1940-45 entry covers the Samoan Islands: missionaries were called home and Samoan Saints led."
-    },
-    {
-     "code": "PYF",
-     "name": "French Polynesia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "The Tahitian Mission was closed on November 19, 1940; local members led the branches."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 2,
-     "gem": true,
-     "fact": "1940: missionaries of the Samoan Mission called home; Samoan Saints led."
-    }
-   ]
-  },
-  {
-   "id": "temples-un-joined-1970-on",
-   "bank": "temples",
-   "display_text": "Pin a country that joined the United Nations in 1970 or later and has a temple at any stage (October 2026).",
-   "text_original": "A country with a temple at any stage (as of October 2026) that joined the United Nations in 1970 or later.",
+   "display_text": "Pin a NATO member that has a temple.",
+   "text_original": "Pin a NATO member that has a temple.",
    "accepts": "country",
    "topic": "temples",
-   "era": "1970-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology; UN member states list",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Member states of NATO",
    "source_urls": [
     "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.un.org/en/about-us/member-states"
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Member_states_of_NATO"
    ],
-   "difficulty": 2,
-   "note": "Germany joined the United Nations in 1973 and Switzerland in 2002; many others joined at independence.",
-   "summary": "Most countries with temples were UN members by the 1960s, but some joined late: Germany in 1973, South Korea in 1991, Switzerland only in 2002. Pacific and African nations that gained independence after 1970, such as Fiji, Samoa, Tonga, Cabo Verde, Zimbabwe, Vanuatu and Kiribati, also have temples at some stage as of October 2026.",
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "NATO members with temples run from the founding allies of 1949 to Finland (2023) and Sweden (2024). Every answer has a dedicated temple as of 26 Oct 2026; 12 fit, and Finland is the rarest pick (Helsinki Finland Temple, 2006).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AGO",
-    "ARE",
-    "KIR",
-    "MOZ"
+    "FIN"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "St. George Utah Temple (1877). NATO member since 1949."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "Joined the UN in 2002; Bern Switzerland Temple."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Both German states joined the UN in 1973; Freiberg and Frankfurt temples."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Joined 1970; Suva Fiji Temple."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Joined the UN in 1991; Seoul Korea Temple."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Joined 1999; Nuku'alofa Tonga Temple."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Joined 1976; Apia Samoa Temple."
-    },
-    {
-     "code": "CPV",
-     "name": "Cabo Verde",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Joined 1975; Praia Cape Verde Temple."
-    },
-    {
-     "code": "PNG",
-     "name": "Papua New Guinea",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Joined 1975; Port Moresby temple under construction."
-    },
-    {
-     "code": "VUT",
-     "name": "Vanuatu",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Joined 1981; Port Vila temple under construction."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Joined 1980; Harare Zimbabwe Temple."
-    },
-    {
-     "code": "AGO",
-     "name": "Angola",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Joined 1976; Luanda temple announced."
-    },
-    {
-     "code": "ARE",
-     "name": "United Arab Emirates",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Joined 1971; Dubai temple announced."
-    },
-    {
-     "code": "KIR",
-     "name": "Kiribati",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Joined 1999; Tarawa temple under construction."
-    },
-    {
-     "code": "MOZ",
-     "name": "Mozambique",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Joined 1975; temples announced for Maputo and Beira."
-    }
-   ]
-  },
-  {
-   "id": "pioneer-europe-first-baptisms-1849-51",
-   "bank": "pioneer",
-   "display_text": "Pin a European country where the first Latter-day Saint converts were baptized between 1849 and 1851.",
-   "text_original": "Between 1849 and 1851, apostles and other missionaries sent from Utah and Britain baptized the first Latter-day Saint converts in several European countries. Pin a country where, according to the Church Global Histories, the first converts were baptized in those years.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1849-1851",
-   "citation": "Global Histories chronologies (Europe)",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/france/fr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/italy/it-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "The Netherlands (1861), Belgium (1888) and Austria (1883) had their first baptisms later, so they do not count.",
-   "summary": "Within three years of reaching the Salt Lake Valley, the Church sent apostles to open Europe beyond Britain. Erastus Snow led the Scandinavian work from Copenhagen, Lorenzo Snow opened Italy and Switzerland, and John Taylor went to France. Between 1849 and 1851 the first converts were baptized from Le Havre to Copenhagen, Schleswig and the Westman Islands.",
-   "stamp": null,
-   "gems": [
-    "ISL"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Fifteen people, including Ole and Marie Monster, became the first converts baptized in Denmark, August 12, 1850."
+     "fact": "Cardston Alberta Temple (1923). NATO member since 1949."
     },
     {
      "code": "FRA",
      "name": "France",
      "commonness": 4,
      "gem": false,
-     "fact": "Augustus Saint d'Anna, the first known convert in France, was baptized at Le Havre on July 30, 1849."
+     "fact": "Paris France Temple (2017). NATO member since 1949."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England Temple (1958). NATO member since 1949."
     },
     {
      "code": "DEU",
      "name": "Germany",
      "commonness": 3,
      "gem": false,
-     "fact": "George P. Dykes baptized Anna Hoth and her daughter Oline at Schleswig, September 15, 1851, the first recorded baptisms in present-day Germany."
+     "fact": "Freiberg Germany Temple (1985). NATO member since 1955."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Madrid Spain Temple (1999). NATO member since 1982."
     },
     {
      "code": "ITA",
      "name": "Italy",
      "commonness": 3,
      "gem": false,
-     "fact": "Jean Antoine Bosc was baptized by Lorenzo Snow on October 27, 1850, the first convert baptized in Italy."
+     "fact": "Rome Italy Temple (2019). NATO member since 1949."
     },
     {
      "code": "SWE",
      "name": "Sweden",
      "commonness": 3,
      "gem": false,
-     "fact": "John E. Forsgren baptized 21 converts in Gavle and Stockholm, June-September 1850."
+     "fact": "Stockholm Sweden Temple (1985). NATO member since 2024."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 2,
      "gem": false,
-     "fact": "The first converts in Switzerland were baptized in Geneva in March 1851."
+     "fact": "Copenhagen Denmark Temple (2004). NATO member since 1949."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
+     "code": "NLD",
+     "name": "Netherlands",
      "commonness": 2,
      "gem": false,
-     "fact": "Hans F. Petersen baptized John Olsen and Peter Adamsen at Risor, November 26, 1851, the first baptisms in Norway."
+     "fact": "The Hague Netherlands Temple (2002). NATO member since 1949."
     },
     {
-     "code": "ISL",
-     "name": "Iceland",
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Lisbon Portugal Temple (2019). NATO member since 1949."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 1,
      "gem": true,
-     "fact": "Benedikt Hansson and Ragnhildur Stefansdottir became the first converts baptized in Iceland, May 1851."
+     "fact": "Helsinki Finland Temple (2006). NATO member since 2023."
+    }
+   ]
+  },
+  {
+   "id": "pioneer-pacific-missionaries-called-home-1940",
+   "bank": "pioneer",
+   "display_text": "Pin a country or territory President Hinckley visited on his 2005 trip around the world.",
+   "text_original": "Pin a country or territory President Hinckley visited on his 2005 trip around the world.",
+   "accepts": "country_or_territory",
+   "topic": "church leadership",
+   "era": "2005",
+   "citation": "Liahona, Dec 2005; Newsroom world travels of Church presidents",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/liahona/2005/12/news-of-the-church/president-hinckley-travels-the-world?lang=eng",
+    "https://newsroom.churchofjesuschrist.org/article/world-travels-of-church-presidents"
+   ],
+   "difficulty": 2,
+   "note": "July to August 2005. Hong Kong is a territory and counts. as of 26 Oct 2026.",
+   "summary": "In July and August 2005 Gordon B. Hinckley, aged 95, flew around the world, meeting members in seven cities and dedicating the Aba Nigeria Temple. Some stops were as short as a refuelling stop on an airport apron.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "RUS"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Seoul: a regional conference marking 50 years of the Church in Korea."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He dedicated the Aba Nigeria Temple."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hong Kong: he met members and dedicated a Church office building."
+    },
+    {
+     "code": "IND",
+     "name": "India",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Delhi: a brief stop with a small group of members."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Taipei: he met members and dedicated a Church office building."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Nairobi: a brief stop with a small group of members."
+    },
+    {
+     "code": "RUS",
+     "name": "Russia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Vladivostok: he greeted 200 members at the airport while refuelling."
+    }
+   ]
+  },
+  {
+   "id": "pioneer-ballard-south-america-1925",
+   "bank": "pioneer",
+   "display_text": "Pin a country in the Americas whose first temple was dedicated in the 2000s.",
+   "text_original": "Pin a country in the Americas whose first temple was dedicated in the 2000s.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "2000s, in the Americas",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 3,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated.",
+   "summary": "Smaller temples filled in Latin America during the 2000s. 7 places fit, with first dedications from Apr 2000 to Aug 2008.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "PAN"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Cochabamba Bolivia Temple, dedicated Apr 2000."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 4,
+     "gem": false,
+     "fact": "San Jose Costa Rica Temple, dedicated Jun 2000."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple, dedicated Aug 2000."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Santo Domingo Dominican Republic Temple, dedicated Sep 2000."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Asuncion Paraguay Temple, dedicated May 2002."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Montevideo Uruguay Temple, dedicated Mar 2001."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Panama City Panama Temple, dedicated Aug 2008."
+    }
+   ]
+  },
+  {
+   "id": "temples-un-joined-1970-on",
+   "bank": "temples",
+   "display_text": "Pin a present-day country where Jesus lived or traveled.",
+   "text_original": "Pin a present-day country where Jesus lived or traveled.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Gospels, about 6 BC to AD 33",
+   "citation": "Matthew 2, 15; Mark 7",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/5?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": "Caesarea Philippi lies in the Golan Heights, which Syria claims. Israel, Palestine and Syria all score.",
+   "summary": "Jesus was born in Bethlehem, spent part of his childhood in Egypt, and grew up at Nazareth. He taught around Galilee, Samaria and Judea, in the region of Tyre and Sidon, and in the Decapolis east of the Jordan.",
+   "stamp": null,
+   "gems": [
+    "SYR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "He grew up at Nazareth and taught around the Sea of Galilee."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Joseph took the child Jesus to Egypt to escape Herod."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He was born at Bethlehem and was in Samaria and Jericho."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He was baptized at Bethany beyond the Jordan and visited the Decapolis."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He went to the coasts of Tyre and Sidon and healed a woman's daughter."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 1,
+     "gem": true,
+     "fact": "He went to the villages of Caesarea Philippi, in the Golan Heights."
     }
    ]
   }

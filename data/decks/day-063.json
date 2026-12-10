@@ -31,336 +31,300 @@
   {
    "id": "temples-capital-europe",
    "bank": "sites-temples",
-   "display_text": "Pin a European country whose capital city lends its name to a dedicated temple.",
-   "text_original": "A European country with a dedicated temple named for its capital city (as of November 2026).",
+   "display_text": "Pin a country that borders Tanzania and has a Church stake.",
+   "text_original": "Pin a country that borders Tanzania and has a Church stake.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1955-2019",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://en.wikipedia.org/wiki/Tanzania",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Many European temples carry the name of a national capital, from Bern (1955) and London (1958) to Rome and Lisbon (2019). Bern is the Swiss federal city, which serves as its capital. The Hague Netherlands Temple does not count, since Amsterdam is the Dutch capital.",
+   "difficulty": 3,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Think of Tanzania's eight neighbours: Kenya and Uganda, then Congo, Zambia, Malawi and Mozambique. This test fits 6 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FIN"
+    "MWI"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 5,
      "gem": false,
-     "fact": "London England (dedicated 1958)."
+     "fact": "Borders Tanzania: 4 stakes, 24,547 members."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Rome Italy (dedicated 2019)."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "UGA",
+     "name": "Uganda",
      "commonness": 4,
      "gem": false,
-     "fact": "Bern Switzerland (dedicated 1955)."
+     "fact": "Borders Tanzania: 4 stakes, 26,304 members."
     },
     {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Madrid Spain (dedicated 1999)."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Paris France (dedicated 2017)."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 3,
      "gem": false,
-     "fact": "Copenhagen Denmark (dedicated 2004)."
+     "fact": "Borders Tanzania: 44 stakes, 160,000 members."
     },
     {
-     "code": "PRT",
-     "name": "Portugal",
+     "code": "MOZ",
+     "name": "Mozambique",
      "commonness": 3,
      "gem": false,
-     "fact": "Lisbon Portugal (dedicated 2019)."
+     "fact": "Borders Tanzania: 10 stakes, 39,282 members."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Stockholm Sweden (dedicated 1985)."
-    },
-    {
-     "code": "UKR",
-     "name": "Ukraine",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Kyiv Ukraine (dedicated 2010)."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
+     "code": "ZMB",
+     "name": "Zambia",
      "commonness": 2,
-     "gem": true,
-     "fact": "Helsinki Finland (dedicated 2006)."
-    }
-   ]
-  },
-  {
-   "id": "hd-mission-president-1860-1879",
-   "bank": "sites-history",
-   "display_text": "Pin a country with a mission president called between 1860 and 1879.",
-   "text_original": "A country whose mission had a mission president called between 1860 and 1879.",
-   "accepts": "country",
-   "topic": "missions",
-   "era": "1860-1879",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Between 1860 and 1879 the Church called presidents over several European missions: Joseph Weiler over the new Netherlands Mission (1864), Karl G. Maeser over the Swiss and German Mission (1868), and a string of native presidents over the Scandinavian Mission (1870, 1873, 1875).",
-   "stamp": null,
-   "gems": [
-    "CHE",
-    "NOR",
-    "SWE"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 4,
      "gem": false,
-     "fact": "Karl G. Maeser was appointed president of the Swiss and German Mission on June 12, 1868."
+     "fact": "Borders Tanzania: 1 stake, 7,823 members."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Christian Gries Larsen was called in 1873 to preside over the Scandinavian Mission from Copenhagen."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The Netherlands Mission was formed on November 1, 1864, with Joseph Weiler as president; Sieberen van Dijk followed in 1871."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 1,
      "gem": true,
-     "fact": "The Swiss and German Mission, organized in 1868 under Karl G. Maeser, was headquartered at Bern."
-    },
-    {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 3,
-     "gem": true,
-     "fact": "In 1870 the first native of Norway was called to preside over the Scandinavian Mission."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 3,
-     "gem": true,
-     "fact": "In 1875 Nils C. Flygare, president of the Scandinavian Mission, called the Sundstrom brothers from Stockholm to Finland."
+     "fact": "Borders Tanzania: 2 stakes, 7,857 members."
     }
    ]
   },
   {
    "id": "tc-commonwealth-dedicated",
    "bank": "sites-temples",
-   "display_text": "Pin a Commonwealth member country that has a dedicated temple.",
-   "text_original": "A Commonwealth of Nations member with at least one dedicated temple (as of November 2026).",
+   "display_text": "Pin a North American country with more than 20 Church stakes.",
+   "text_original": "Pin a North American country with more than 20 Church stakes.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1923-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "more than 20 stakes",
+   "citation": "Church Newsroom country statistics, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://thecommonwealth.org/our-member-countries"
+    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Eleven Commonwealth members have dedicated temples, from Cardston Alberta (1923) to Nairobi Kenya (2025). They include the big four of Britain, Canada, Australia and New Zealand, four African members and three Pacific island nations. Members like Papua New Guinea, Kiribati and Sierra Leone have temples under construction.",
+   "difficulty": 1,
+   "note": "Central America and the Caribbean count as North America. Year-end 2025.",
+   "summary": "Seven North American countries have more than 20 stakes, from the United States at 1,742 to El Salvador and the Dominican Republic at 22.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FJI",
-    "KEN"
+    "SLV"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "AUS",
-     "name": "Australia",
-     "commonness": 4,
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
      "gem": false,
-     "fact": "5 dedicated; first was Sydney Australia (1984)."
+     "fact": "231 stakes at year-end 2025."
+    },
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "1742 stakes at year-end 2025."
     },
     {
      "code": "CAN",
      "name": "Canada",
      "commonness": 4,
      "gem": false,
-     "fact": "9 dedicated; first was Cardston Alberta (1923)."
+     "fact": "56 stakes at year-end 2025."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 4,
      "gem": false,
-     "fact": "2 dedicated; first was London England (1958)."
+     "fact": "51 stakes at year-end 2025."
     },
     {
-     "code": "GHA",
-     "name": "Ghana",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 3,
      "gem": false,
-     "fact": "1 dedicated; first was Accra Ghana (2004)."
+     "fact": "31 stakes at year-end 2025."
     },
     {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1 dedicated; first was Aba Nigeria (2005)."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2 dedicated; first was Hamilton New Zealand (1958)."
-    },
-    {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1 dedicated; first was Nuku'alofa Tonga (1983)."
-    },
-    {
-     "code": "WSM",
-     "name": "Samoa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "1 dedicated; first was Apia Samoa (1983)."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "2 dedicated; first was Johannesburg South Africa (1985)."
-    },
-    {
-     "code": "FJI",
-     "name": "Fiji",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 2,
-     "gem": true,
-     "fact": "1 dedicated; first was Suva Fiji (2000)."
+     "gem": false,
+     "fact": "22 stakes at year-end 2025."
     },
     {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 2,
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 1,
      "gem": true,
-     "fact": "1 dedicated; first was Nairobi Kenya (2025)."
+     "fact": "22 stakes at year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "hd-mission-president-1860-1879",
+   "bank": "sites-history",
+   "display_text": "Pin a European country whose official language got a full Book of Mormon in the 2000s.",
+   "text_original": "Pin a European country whose official language got a full Book of Mormon in the 2000s.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "2000s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Counts a language's first complete translation. Serbian appears as 2007 or 2008 in Church sources; both are in the 2000s.",
+   "summary": "Estonian, Latvian and Lithuanian all came in 2000, Slovene in 2002 and Serbian in 2007 or 2008. Serbian is also official in Bosnia and Herzegovina and Kosovo, which puts seven European countries on the map.",
+   "stamp": null,
+   "gems": [
+    "BIH",
+    "XKX"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "EST",
+     "name": "Estonia",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Estonian (2000) is official here."
+    },
+    {
+     "code": "LTU",
+     "name": "Lithuania",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Lithuanian (2000) is official here."
+    },
+    {
+     "code": "LVA",
+     "name": "Latvia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Latvian (2000) is official here."
+    },
+    {
+     "code": "SRB",
+     "name": "Serbia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Serbian (2008) is official here."
+    },
+    {
+     "code": "SVN",
+     "name": "Slovenia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Slovene (2002) is official here."
+    },
+    {
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Serbian (2008) is official here."
+    },
+    {
+     "code": "XKX",
+     "name": "Kosovo",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Serbian (2008) is official here."
     }
    ]
   },
   {
    "id": "bible-israel-battlefields",
    "bank": "bible",
-   "display_text": "Pin a country with a battlefield where the Bible records Israel or Judah fighting.",
-   "text_original": "A present-day country with a battlefield where the Bible records Israel or Judah fighting",
+   "display_text": "Pin a present-day country called today what the New Testament called its land.",
+   "text_original": "Pin a present-day country called today what the New Testament called its land.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Joshua 6; 8; 10; 11:8; Numbers 21:33; 1 Samuel 11; 14; 17; 31; 1 Kings 22; 2 Kings 23:29",
+   "era": "New Testament lands",
+   "citation": "Matthew 2; Acts 2; 13; 15; 20; 27; Romans 15",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/6?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/22?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/edrei?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=eng"
    ],
    "difficulty": 2,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Israel's famous battles cluster in a small area. David met Goliath in the valley of Elah and Saul died on Gilboa, both in Israel, while Jericho, Ai and Michmash lie in the West Bank. East of the Jordan Ahab fell at Ramoth-gilead, Israel beat Og at Edrei in Syria, and Joshua pursued fleeing kings all the way to Sidon (Joshua 11:8).",
+   "note": "Same name and same land today. Israel scores for sites inside Israel; the West Bank and Gaza do not count.",
+   "summary": "Eight lands in the New Testament are still the English name of a country: Egypt, Syria, Cyprus, Greece, Italy, Libya, Spain and Israel. Malta (Melita) and Ethiopia (Ethiopians) are not the same word.",
    "stamp": null,
    "gems": [
-    "LBN"
+    "ESP"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "David fought Goliath in the valley of Elah, Saul fell on Mount Gilboa and Josiah died at Megiddo (1 Samuel 17; 31; 2 Kings 23:29)."
+     "fact": "Joseph took the child Jesus into Egypt."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 4,
      "gem": false,
-     "fact": "Jericho, Ai, Gibeon and Jonathan's fight at Michmash all lie in the West Bank (Joshua 6; 8; 10; 1 Samuel 14)."
+     "fact": "Paul came into Greece and stayed three months."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 3,
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
      "gem": false,
-     "fact": "Ahab fell at Ramoth-gilead and Saul rescued Jabesh-gilead, both east of the Jordan (1 Kings 22; 1 Samuel 11)."
+     "fact": "Joseph returned to the land of Israel."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paul's ship was bound for Italy."
     },
     {
      "code": "SYR",
      "name": "Syria",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "Israel defeated Og king of Bashan at Edrei, today's Daraa in southern Syria (Numbers 21:33)."
+     "fact": "Paul and Silas went through Syria and Cilicia."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "CYP",
+     "name": "Cyprus",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Barnabas and Saul sailed to Cyprus."
+    },
+    {
+     "code": "LBY",
+     "name": "Libya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Jews from the parts of Libya about Cyrene were at Pentecost."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 1,
      "gem": true,
-     "fact": "Joshua chased the northern kings as far as great Zidon after the battle at the waters of Merom (Joshua 11:8)."
+     "fact": "Paul planned to journey into Spain."
     }
    ]
   }

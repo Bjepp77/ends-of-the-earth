@@ -4,26 +4,25 @@
   {
    "id": "place-gadfield-elm-chapel",
    "bank": "places",
-   "display_text": "Pin the Gadfield Elm Chapel, where Wilford Woodruff preached in 1840.",
-   "text_original": "Drop a pin on the Gadfield Elm Chapel in rural England, the United Brethren meetinghouse where Wilford Woodruff preached in 1840.",
+   "display_text": "Pin Liverpool's Pier Head, where most European converts sailed for Zion.",
+   "text_original": "Drop a pin on the Pier Head at Liverpool, the port where most European converts boarded ships to gather to Zion.",
    "accepts": "place",
    "kind": "abroad",
    "place": {
-    "name": "Gadfield Elm Chapel, near Pendock, England",
-    "lat": 51.9814,
-    "lng": -2.3144
+    "name": "Pier Head, Liverpool, England",
+    "lat": 53.4049,
+    "lng": -2.9958
    },
    "topic": "church history sites",
-   "era": "1840",
-   "citation": "Global Histories: England, The United Brethren; Church UK Gadfield Elm Chapel page, read 3 Nov 2026",
+   "era": "1840-1890",
+   "citation": "Saints by Sea (BYU Library), port of Liverpool; Church History Topics, Emigration, read 10 Dec 2026",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-02-the-united-brethren?lang=eng",
-    "https://uk.churchofjesuschrist.org/gadfield-elm-chapel",
-    "https://news-uk.churchofjesuschrist.org/article/history-of-the-mormon-church-in-the-british-isles"
+    "https://saintsbysea.lib.byu.edu/",
+    "https://www.churchofjesuschrist.org/study/history/topics/emigration?lang=eng"
    ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "In 1840 Wilford Woodruff met John and Jane Benbow and preached to their congregation, the United Brethren, at Gadfield Elm on March 17. Many were baptized, and their leaders deeded the chapel to the Church, making it the first Church-owned meetinghouse in Europe. It is the oldest Latter-day Saint chapel still standing.",
+   "difficulty": 2,
+   "note": "Scored by distance from the Pier Head on the River Mersey.",
+   "summary": "From 1840 to 1890 the Church organized tens of thousands of European converts to sail from Liverpool, most of them from the docks by the Pier Head on the River Mersey. Church agents chartered whole ships, and companies crossed the Atlantic to New Orleans, then New York, before heading west.",
    "stamp": null,
    "gems": [],
    "gem_forced": false,
@@ -32,298 +31,498 @@
   {
    "id": "tc-borders-argentina",
    "bank": "sites-temples",
-   "display_text": "Pin a neighbour of Argentina that has a dedicated temple.",
-   "text_original": "A country that shares a land border with Argentina and has a dedicated temple (as of November 2026).",
+   "display_text": "Pin an African country whose official language got a Book of Mormon under Brigham Young.",
+   "text_original": "Pin an African country whose official language got a Book of Mormon under Brigham Young.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1978-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "scripture translation",
+   "era": "1847 to 1877",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "All five of Argentina's neighbours have at least one dedicated temple. Brazil and Chile have several; Bolivia, Paraguay and Uruguay each have one. Argentina itself has five.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "BOL",
-    "PRY",
-    "URY"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 5,
-     "gem": false,
-     "fact": "12 dedicated, first was São Paulo Brazil (1978)."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 4,
-     "gem": false,
-     "fact": "3 dedicated, first was Santiago Chile (1983)."
-    },
-    {
-     "code": "BOL",
-     "name": "Bolivia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "1 dedicated, first was Cochabamba Bolivia (2000)."
-    },
-    {
-     "code": "PRY",
-     "name": "Paraguay",
-     "commonness": 2,
-     "gem": true,
-     "fact": "1 dedicated, first was Asunción Paraguay (2002)."
-    },
-    {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 2,
-     "gem": true,
-     "fact": "1 dedicated, first was Montevideo Uruguay (2001)."
-    }
-   ]
-  },
-  {
-   "id": "hd-first-branch-pre-1850",
-   "bank": "sites-history",
-   "display_text": "Pin a country where the Church organized its first branch there before 1850.",
-   "text_original": "A country (by today's borders) where the Church's first branch was organized before 1850.",
-   "accepts": "country",
-   "topic": "branches",
-   "era": "1830-1849",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/canada/ca-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/ireland/ie-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": "GBR also covers the Overton Branch in Wales (1840) and the Paisley Branch in Scotland (1840).",
-   "summary": "Before 1850 the Church had organized branches in only a handful of lands outside the United States: Upper Canada in 1832, Preston, England in 1837, Ireland in 1840, Darmstadt in 1843 and Montefiores, Australia in 1844.",
+   "note": "Each language counts from its first edition. Equatorial Guinea scores through Spanish (1875) and French.",
+   "summary": "Brigham Young led the Church from 1847 to 1877. In that time the Book of Mormon appeared in Danish, German, French, Italian and Welsh (1851 and 1852), Hawaiian (1855) and Spanish selections (1875). In Africa only French and Spanish match: French is official in 21 countries, and Equatorial Guinea also has Spanish.",
    "stamp": null,
    "gems": [
-    "AUS"
+    "COM",
+    "GNQ",
+    "SYC"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 5,
      "gem": false,
-     "fact": "In 1832 a small group of believers in Ernestown, Upper Canada, established a branch."
+     "fact": "French (1852) is official here."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "CMR",
+     "name": "Cameroon",
      "commonness": 5,
      "gem": false,
-     "fact": "The first branch in England was created in Preston on August 6, 1837."
+     "fact": "French (1852) is official here."
     },
     {
-     "code": "DEU",
-     "name": "Germany",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 4,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 4,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "SEN",
+     "name": "Senegal",
+     "commonness": 4,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "BDI",
+     "name": "Burundi",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1843 Johann Greenig, a German convert baptized in the United States, reported establishing the first branch in Germany at Darmstadt."
+     "fact": "French (1852) is official here."
     },
     {
-     "code": "IRL",
-     "name": "Ireland",
+     "code": "BEN",
+     "name": "Benin",
      "commonness": 3,
      "gem": false,
-     "fact": "In 1840 the first missionary to Ireland organized the few converts into the first branch in Ireland."
+     "fact": "French (1852) is official here."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "BFA",
+     "name": "Burkina Faso",
+     "commonness": 3,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 3,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "CAF",
+     "name": "Central African Republic",
      "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "DJI",
+     "name": "Djibouti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "GAB",
+     "name": "Gabon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "GIN",
+     "name": "Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "MLI",
+     "name": "Mali",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "NER",
+     "name": "Niger",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "TCD",
+     "name": "Chad",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "COM",
+     "name": "Comoros",
+     "commonness": 1,
      "gem": true,
-     "fact": "The first branch in Australia was organized at Montefiores in 1844 by Andrew Anderson."
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) and Spanish (selections 1875) are official here."
+    },
+    {
+     "code": "SYC",
+     "name": "Seychelles",
+     "commonness": 1,
+     "gem": true,
+     "fact": "French (1852) is official here."
     }
    ]
   },
   {
    "id": "temples-english-africa",
    "bank": "sites-temples",
-   "display_text": "Pin an English-speaking African country with a temple, from announced to dedicated.",
-   "text_original": "An African country where English is an official language, with a temple at any stage (as of November 2026).",
+   "display_text": "Pin an African country with more than 10,000 Church members.",
+   "text_original": "Pin an African country with more than 10,000 Church members.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1985-2026",
-   "citation": "ChurchofJesusChristTemples.org chronology and ChurchofJesusChrist.org temple list, read 3 Nov 2026",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025 (31 Dec 2025)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/nigeria?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/democratic-republic-of-the-congo?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/ghana?lang=eng",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics/zimbabwe?lang=eng"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Johannesburg South Africa (1985) was the first temple in Africa, followed by Accra Ghana and Aba Nigeria in 2004 and 2005. Nairobi and Harare were dedicated in 2025 and 2026. Freetown is under construction and Monrovia and Kampala are announced as of November 2026.",
+   "difficulty": 3,
+   "note": "Church figures at year-end 2025, as of 26 Oct 2026.",
+   "summary": "Africa's Church has grown to more than a dozen countries above 10,000 members. 14 countries fit this test using the Church's year-end 2025 figures.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "LBR"
+    "COG"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 5,
-     "gem": false,
-     "fact": "First dedicated: Accra Ghana (2004); 3 temple(s) in all, as of November 2026."
-    },
     {
      "code": "NGA",
      "name": "Nigeria",
      "commonness": 5,
      "gem": false,
-     "fact": "First dedicated: Aba Nigeria (2005); 7 temple(s) in all, as of November 2026."
+     "fact": "274,043 members at year-end 2025."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 4,
+     "gem": false,
+     "fact": "160,000 members at year-end 2025."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 4,
+     "gem": false,
+     "fact": "123,000 members at year-end 2025."
     },
     {
      "code": "ZAF",
      "name": "South Africa",
-     "commonness": 5,
-     "gem": false,
-     "fact": "First dedicated: Johannesburg South Africa (1985); 3 temple(s) in all, as of November 2026."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
      "commonness": 4,
      "gem": false,
-     "fact": "First dedicated: Nairobi Kenya (2025); 1 temple(s) in all, as of November 2026."
+     "fact": "79,000 members at year-end 2025."
     },
     {
-     "code": "SLE",
-     "name": "Sierra Leone",
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 3,
      "gem": false,
-     "fact": "Freetown Sierra Leone (under construction), as of November 2026."
-    },
-    {
-     "code": "UGA",
-     "name": "Uganda",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Kampala Uganda (announced), as of November 2026."
+     "fact": "71,182 members at year-end 2025."
     },
     {
      "code": "ZWE",
      "name": "Zimbabwe",
      "commonness": 3,
      "gem": false,
-     "fact": "First dedicated: Harare Zimbabwe (2026); 1 temple(s) in all, as of November 2026."
+     "fact": "52,430 members at year-end 2025."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "18,030 members at year-end 2025."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "24,547 members at year-end 2025."
     },
     {
      "code": "LBR",
      "name": "Liberia",
      "commonness": 2,
+     "gem": false,
+     "fact": "26,000 members at year-end 2025."
+    },
+    {
+     "code": "MDG",
+     "name": "Madagascar",
+     "commonness": 2,
+     "gem": false,
+     "fact": "20,395 members at year-end 2025."
+    },
+    {
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 2,
+     "gem": false,
+     "fact": "39,282 members at year-end 2025."
+    },
+    {
+     "code": "SLE",
+     "name": "Sierra Leone",
+     "commonness": 2,
+     "gem": false,
+     "fact": "42,000 members at year-end 2025."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "26,304 members at year-end 2025."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 1,
      "gem": true,
-     "fact": "Monrovia Liberia (announced), as of November 2026."
+     "fact": "15,482 members at year-end 2025."
+    }
+   ]
+  },
+  {
+   "id": "hd-first-branch-pre-1850",
+   "bank": "sites-history",
+   "display_text": "Pin a present-day country Paul crossed by land.",
+   "text_original": "Pin a present-day country Paul crossed by land.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Acts, about AD 35 to 62",
+   "citation": "Acts 9; 13; 15; 16; 20; 28",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng"
+   ],
+   "difficulty": 3,
+   "note": null,
+   "summary": "Paul walked or rode through Damascus country, Phoenicia and Samaria, the isle of Cyprus, Galatia and Phrygia, Macedonia and Greece, and up the road from Puteoli to Rome.",
+   "stamp": null,
+   "gems": [
+    "PSE"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He went through Macedonia down to Greece."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He traveled to and from Jerusalem and Caesarea."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 4,
+     "gem": false,
+     "fact": "He crossed Galatia, Phrygia and Pamphylia on his journeys."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Brethren met him at Appii Forum on the road to Rome."
+    },
+    {
+     "code": "CYP",
+     "name": "Cyprus",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He and Barnabas went through the isle to Paphos."
+    },
+    {
+     "code": "LBN",
+     "name": "Lebanon",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He and Barnabas passed through Phenice on the way to Jerusalem."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "He went to Damascus by road."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 1,
+     "gem": true,
+     "fact": "They also passed through Samaria."
     }
    ]
   },
   {
    "id": "bible-sent-by-god",
    "bank": "bible",
-   "display_text": "Pin a country with a place the Bible says God or an angel sent a prophet or an apostle to.",
-   "text_original": "A present-day country with a place God or an angel sent a prophet or apostle to",
+   "display_text": "Pin a country outside the US whose first temple was dedicated in the 2000s.",
+   "text_original": "Pin a country outside the US whose first temple was dedicated in the 2000s.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old and New Testament",
-   "citation": "Exodus 3:10; 1 Kings 17:3-9; 2 Kings 2:2; Jonah 1:2; Acts 8:26; 9:11; 10; 16:9-10; 23:11; Deuteronomy 32:49",
+   "topic": "temples",
+   "era": "the 2000s",
+   "citation": "Church temples chronology, first dedicated temple per country (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/23?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/32?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
-   "difficulty": 1,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "The Bible is full of divine sending. Moses was sent to Pharaoh, Jonah to Nineveh, and Elijah first to the brook Nebo east of the Jordan and then to a widow at Zarephath near Sidon (1 Kings 17). In Acts an angel sent Philip to the Gaza road, the Lord sent Ananias to Damascus, a vision called Paul to Macedonia, and Paul was promised Rome (Acts 23:11).",
-   "stamp": null,
+   "difficulty": 2,
+   "note": "Only the first dedication counts.",
+   "summary": "Counts the first temple ever dedicated in each country, with rededications ignored. 13 places fit this prompt, from Bolivia to Panama.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "JOR"
+    "FIN",
+    "URY"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "At the burning bush the Lord sent Moses to Pharaoh in Egypt (Exodus 3:10)."
-    },
-    {
-     "code": "IRQ",
-     "name": "Iraq",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The Lord told Jonah to go to Nineveh, that great city (Jonah 1:2)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 4,
      "gem": false,
-     "fact": "The Lord sent Elijah to a widow at Zarephath near Zidon (1 Kings 17:9)."
+     "fact": "Accra Ghana Temple, dedicated 2004, was its first."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Aba Nigeria Temple, dedicated 2005, was its first."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 3,
      "gem": false,
-     "fact": "A vision of a man of Macedonia called Paul over to Europe (Acts 16:9-10)."
+     "fact": "Cochabamba Bolivia Temple, dedicated 2000, was its first."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "CRI",
+     "name": "Costa Rica",
      "commonness": 3,
      "gem": false,
-     "fact": "An angel told Cornelius to send for Peter, and Peter went to Caesarea (Acts 10)."
+     "fact": "San Jose Costa Rica Temple, dedicated 2000, was its first."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "DNK",
+     "name": "Denmark",
      "commonness": 3,
      "gem": false,
-     "fact": "An angel sent Philip to the road toward Gaza, and the Lord sent Elijah to Bethel (Acts 8:26; 2 Kings 2:2)."
+     "fact": "Copenhagen Denmark Temple, dedicated 2004, was its first."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "The Lord sent Ananias to the street called Straight in Damascus to find Saul (Acts 9:11)."
+     "fact": "Santo Domingo Dominican Republic Temple, dedicated 2000, was its first."
     },
     {
-     "code": "ITA",
-     "name": "Italy",
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Suva Fiji Temple, dedicated 2000, was its first."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 3,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple, dedicated 2002, was its first."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple, dedicated 2008, was its first."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple, dedicated 2000, was its first."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
      "commonness": 2,
      "gem": false,
-     "fact": "The Lord told Paul he must also bear witness at Rome (Acts 23:11)."
+     "fact": "Asuncion Paraguay Temple, dedicated 2002, was its first."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 1,
      "gem": true,
-     "fact": "The Lord told Moses to go up Mount Nebo in the land of Moab (Deuteronomy 32:49)."
+     "fact": "Helsinki Finland Temple, dedicated 2006, was its first."
+    },
+    {
+     "code": "URY",
+     "name": "Uruguay",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Montevideo Uruguay Temple, dedicated 2001, was its first."
     }
    ]
   }

@@ -4,499 +4,558 @@
   {
    "id": "history-dedicator-uchtdorf",
    "bank": "history2",
-   "display_text": "Pin a country with a temple standing today that Dieter F. Uchtdorf dedicated or rededicated.",
-   "text_original": "A country where Dieter F. Uchtdorf dedicated or rededicated a temple now in use (as of October 2026).",
+   "display_text": "Pin a country that borders DR Congo whose official language got a Book of Mormon before 1950.",
+   "text_original": "Pin a country that borders DR Congo whose official language got a Book of Mormon before 1950.",
    "accepts": "country",
-   "topic": "temples",
-   "era": "1955-2026",
-   "citation": "ChurchofJesusChristTemples.org chronological list (dedicated-by column), read 26 Oct 2026",
+   "topic": "scripture translation",
+   "era": "before 1950",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Dieter F. Uchtdorf has dedicated or rededicated temples on several continents. New temples he dedicated include Quetzaltenango Guatemala (2011), Manaus Brazil (2012), Tegucigalpa Honduras (2013), and Tijuana Mexico, Córdoba Argentina and Trujillo Peru (2015). He also rededicated Frankfurt Germany (2019) and Hamilton New Zealand (2022) after renovation.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "GTM",
-    "HND"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Fort Lauderdale Florida (2014); Fort Collins Colorado (2016); Tucson Arizona (2017); and others."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Manaus Brazil (2012)."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Tijuana Mexico (2015)."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Córdoba Argentina (2015)."
-    },
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Frankfurt Germany (rededicated 2019)."
-    },
-    {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Hamilton New Zealand (rededicated 2022)."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Trujillo Peru (2015)."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Quetzaltenango Guatemala (2011)."
-    },
-    {
-     "code": "HND",
-     "name": "Honduras",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Tegucigalpa Honduras (2013)."
-    }
-   ]
-  },
-  {
-   "id": "history-temples-dedicated-2019",
-   "bank": "history2",
-   "display_text": "Pin a country where a new temple was dedicated in 2019 (not rededications).",
-   "text_original": "A country where a temple was dedicated in 2019 (not counting rededications).",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "2019",
-   "citation": "Church temple list (original dedication dates), 26 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "2019 brought first temples to several countries. Rome Italy, Kinshasa Democratic Republic of the Congo, Port-au-Prince Haiti and Lisbon Portugal were each the first in their nations, and Fortaleza Brazil and Arequipa Peru were also dedicated that year. Russell M. Nelson, then President of the Church, dedicated the Rome temple.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "HTI"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Fortaleza Brazil dedicated in 2019."
-    },
-    {
-     "code": "ITA",
-     "name": "Italy",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Rome Italy dedicated in 2019."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Arequipa Peru dedicated in 2019."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Kinshasa Democratic Republic of the Congo dedicated in 2019."
-    },
-    {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lisbon Portugal dedicated in 2019."
-    },
-    {
-     "code": "HTI",
-     "name": "Haiti",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Port-au-Prince Haiti dedicated in 2019."
-    }
-   ]
-  },
-  {
-   "id": "scripture-south-southeast-asia-languages",
-   "bank": "scripture",
-   "display_text": "Pin a South or Southeast Asian country with some Book of Mormon text in an official or national language.",
-   "text_original": "A country in South or Southeast Asia where an official or national language has Book of Mormon text",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1976-2019",
-   "citation": "Church News translation list",
-   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
     "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/Urdu",
-    "https://www.constituteproject.org/constitution/East_Timor_2002"
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Many languages of South and Southeast Asia have Book of Mormon text, from Thai (1976) and Indonesian (1977) to Nepali (2017) and Burmese (2019). The Philippines alone has eight languages, including Tagalog, Cebuano and Ilokano, and India has Hindi, Telugu, Tamil, Bengali and Urdu.",
+   "difficulty": 1,
+   "note": "Each language counts from its first edition. Angola scores through Portuguese (1939).",
+   "summary": "DR Congo has nine neighbours. English (1830) is official in Uganda, Tanzania, Zambia, Rwanda, Burundi and South Sudan, French (1852) in Burundi, Rwanda, Central African Republic and Congo, and Portuguese (1939) in Angola.",
    "stamp": null,
    "gems": [
-    "BGD",
-    "BRN",
-    "SGP",
-    "TLS"
+    "AGO",
+    "CAF"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Tagalog, Cebuano, Ilokano and five more Philippine languages have Book of Mormon text."
-    },
-    {
-     "code": "IDN",
-     "name": "Indonesia",
+     "code": "TZA",
+     "name": "Tanzania",
      "commonness": 4,
      "gem": false,
-     "fact": "The Indonesian Book of Mormon appeared in 1977."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Hindi, Telugu, Tamil, Bengali and Urdu all have Book of Mormon text."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 4,
-     "gem": false,
-     "fact": "The Thai Book of Mormon appeared in 1976."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Cambodian selections came in 1982 and the full text in 2001."
-    },
-    {
-     "code": "VNM",
-     "name": "Vietnam",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Vietnamese selections came in 1980 and the full text in 1982."
-    },
-    {
-     "code": "LAO",
-     "name": "Laos",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Lao selections came in 1982 and the full text in 2012."
-    },
-    {
-     "code": "LKA",
-     "name": "Sri Lanka",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Sinhala (full 2008) and Tamil (full 2005) both have the Book of Mormon."
-    },
-    {
-     "code": "MMR",
-     "name": "Myanmar",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Burmese Book of Mormon appeared in 2019."
-    },
-    {
-     "code": "MYS",
-     "name": "Malaysia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Malay Book of Mormon appeared in 2013."
-    },
-    {
-     "code": "NPL",
-     "name": "Nepal",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Nepali Book of Mormon appeared in 2017."
-    },
-    {
-     "code": "PAK",
-     "name": "Pakistan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Urdu selections came in 1988 and the full text in 2007."
-    },
-    {
-     "code": "BGD",
-     "name": "Bangladesh",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Bengali selections appeared in 1985."
-    },
-    {
-     "code": "BRN",
-     "name": "Brunei",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Malay, translated 2013, is Brunei's official language."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Malay (2013) and Tamil (2005) are official in Singapore."
-    },
-    {
-     "code": "TLS",
-     "name": "Timor-Leste",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Portuguese, an official language of Timor-Leste, has a full Book of Mormon."
-    }
-   ]
-  },
-  {
-   "id": "saints-v4-27-africa-1990s",
-   "bank": "draft",
-   "display_text": "Pin an African country the gospel had reached by the early 1990s, as listed in the book Saints, volume 4.",
-   "text_original": "Saints vol. 4 ch. 27 names these African countries as places the restored gospel had reached by the early 1990s. Pin one.",
-   "accepts": "country",
-   "topic": "missionary work",
-   "era": "1978-1993",
-   "citation": "Saints vol. 4 ch. 27",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/27-the-hand-of-friendship?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "After the 1978 revelation, the restored gospel spread quickly across Africa. Nigeria, Ghana, South Africa and Zimbabwe were the first places of strong growth, and by the early 1990s Saints vol. 4 lists many more, from Liberia and Cameroon to Kenya and Madagascar. Missionaries reached Zaire, now the Democratic Republic of the Congo, in 1986.",
-   "stamp": null,
-   "gems": [
-    "BWA",
-    "CAF",
-    "CMR",
-    "COG",
-    "ETH",
-    "LSO",
-    "MUS",
-    "MWI",
-    "NAM",
-    "SWZ",
-    "TZA"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "GHA",
-     "name": "Ghana",
-     "commonness": 5,
-     "gem": false,
-     "fact": "One of the four early African strongholds after the 1978 priesthood revelation."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Saints names it with Ghana, South Africa and Zimbabwe as where the Church grew first after the 1978 priesthood revelation."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Saints had been there since the 1850s; growth surged after 1978."
-    },
-    {
-     "code": "COD",
-     "name": "Democratic Republic of the Congo",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Called Zaire then; missionaries arrived in 1986."
-    },
-    {
-     "code": "KEN",
-     "name": "Kenya",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Part of the East African spread named in the chapter."
-    },
-    {
-     "code": "ZWE",
-     "name": "Zimbabwe",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Listed with Nigeria, Ghana and South Africa as the first places of growth."
-    },
-    {
-     "code": "CIV",
-     "name": "Cote d'Ivoire",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named in the post-1978 spread across West Africa."
-    },
-    {
-     "code": "LBR",
-     "name": "Liberia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Among the dozen-plus countries the gospel reached after 1978."
-    },
-    {
-     "code": "MDG",
-     "name": "Madagascar",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The island nation appears in the chapter's list."
-    },
-    {
-     "code": "SLE",
-     "name": "Sierra Leone",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Named in the same post-1978 list of new African countries."
+     "fact": "English (1830) is official here."
     },
     {
      "code": "UGA",
      "name": "Uganda",
-     "commonness": 2,
+     "commonness": 4,
      "gem": false,
-     "fact": "Part of the East African spread named in the chapter."
+     "fact": "English (1830) is official here."
     },
     {
-     "code": "BWA",
-     "name": "Botswana",
+     "code": "RWA",
+     "name": "Rwanda",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "ZMB",
+     "name": "Zambia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "BDI",
+     "name": "Burundi",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) and French (1852) are official here."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "French (1852) is official here."
+    },
+    {
+     "code": "SSD",
+     "name": "South Sudan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "English (1830) is official here."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
      "commonness": 1,
      "gem": true,
-     "fact": "Named among southern African countries reached after 1978."
+     "fact": "Portuguese (1939) is official here."
     },
     {
      "code": "CAF",
      "name": "Central African Republic",
      "commonness": 1,
      "gem": true,
-     "fact": "The chapter says the Church had recently extended there."
+     "fact": "French (1852) is official here."
+    }
+   ]
+  },
+  {
+   "id": "history-temples-dedicated-2019",
+   "bank": "history2",
+   "display_text": "Pin a country or territory outside the Americas that has a temple.",
+   "text_original": "Pin a country or territory outside the Americas that has a temple.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Americas",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Americas"
+   ],
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026. Territories count.",
+   "summary": "More than half of the countries with temples are outside the Americas, across Europe, Africa, Asia and Oceania. Every answer has a dedicated temple as of 26 Oct 2026; 34 fit, and Ivory Coast is the rarest pick (Abidjan Ivory Coast Temple, 2025).",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "CIV",
+    "PRT"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 5,
+     "gem": false,
+     "fact": "London England Temple (1958). Outside the Americas."
     },
     {
-     "code": "CMR",
-     "name": "Cameroon",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named in the chapter's list of newer African countries."
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Manila Philippines Temple (1984). Outside the Americas."
     },
     {
-     "code": "COG",
-     "name": "Republic of the Congo",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named separately from Zaire in the chapter's list."
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sydney Australia Temple (1984). Outside the Americas."
     },
     {
-     "code": "ETH",
-     "name": "Ethiopia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The chapter says the Church had recently extended there."
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Freiberg Germany Temple (1985). Outside the Americas."
     },
     {
-     "code": "LSO",
-     "name": "Lesotho",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named among southern African countries reached after 1978."
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Madrid Spain Temple (1999). Outside the Americas."
     },
     {
-     "code": "MUS",
-     "name": "Mauritius",
-     "commonness": 1,
-     "gem": true,
-     "fact": "A small Indian Ocean island nation named in the list."
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paris France Temple (2017). Outside the Americas."
     },
     {
-     "code": "MWI",
-     "name": "Malawi",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The chapter says the Church had recently extended there."
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Rome Italy Temple (2019). Outside the Americas."
     },
     {
-     "code": "NAM",
-     "name": "Namibia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Named among southern African countries reached after 1978."
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple (1980). Outside the Americas."
     },
     {
-     "code": "SWZ",
-     "name": "Eswatini",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Listed under its old name, Swaziland."
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Hamilton New Zealand Temple (1958). Outside the Americas."
     },
     {
-     "code": "TZA",
-     "name": "Tanzania",
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple (1985). Outside the Americas."
+    },
+    {
+     "code": "CHE",
+     "name": "Switzerland",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bern Switzerland Temple (1955). Outside the Americas."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Accra Ghana Temple (2004). Outside the Americas."
+    },
+    {
+     "code": "HKG",
+     "name": "Hong Kong",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Hong Kong China Temple (1996). Outside the Americas."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Seoul Korea Temple (1985). Outside the Americas."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Aba Nigeria Temple (2005). Outside the Americas."
+    },
+    {
+     "code": "PYF",
+     "name": "French Polynesia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Papeete Tahiti Temple (1983). Outside the Americas."
+    },
+    {
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Stockholm Sweden Temple (1985). Outside the Americas."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Bangkok Thailand Temple (2023). Outside the Americas."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple (1983). Outside the Americas."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple (1984). Outside the Americas."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple (1983). Outside the Americas."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). Outside the Americas."
+    },
+    {
+     "code": "CPV",
+     "name": "Cape Verde",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Praia Cape Verde Temple (2022). Outside the Americas."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Copenhagen Denmark Temple (2004). Outside the Americas."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Helsinki Finland Temple (2006). Outside the Americas."
+    },
+    {
+     "code": "FJI",
+     "name": "Fiji",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Suva Fiji Temple (2000). Outside the Americas."
+    },
+    {
+     "code": "GUM",
+     "name": "Guam",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Yigo Guam Temple (2022). Outside the Americas."
+    },
+    {
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Nairobi Kenya Temple (2025). Outside the Americas."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Phnom Penh Cambodia Temple (2026). Outside the Americas."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple (2002). Outside the Americas."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kyiv Ukraine Temple (2010). Outside the Americas."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Harare Zimbabwe Temple (2026). Outside the Americas."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 1,
      "gem": true,
-     "fact": "The chapter says the Church had recently extended there."
+     "fact": "Abidjan Ivory Coast Temple (2025). Outside the Americas."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Lisbon Portugal Temple (2019). Outside the Americas."
+    }
+   ]
+  },
+  {
+   "id": "scripture-south-southeast-asia-languages",
+   "bank": "scripture",
+   "display_text": "Pin a present-day country with a wilderness from an Old Testament story.",
+   "text_original": "Pin a present-day country with a wilderness from an Old Testament story.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Patriarchs to kings",
+   "citation": "Genesis 21; Exodus 3, 15-19; Deuteronomy 2; 1 Samuel 23; 1 Kings 19; 2 Chronicles 8",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/3?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/2?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/8?lang=eng"
+   ],
+   "difficulty": 1,
+   "note": null,
+   "summary": "Hagar, Moses, David and Elijah all met God in the wilderness. Six present-day countries hold wildernesses from the Old Testament, from Sinai to the desert beside Moab and the edge of Damascus.",
+   "stamp": null,
+   "gems": [
+    "JOR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 4,
+     "gem": false,
+     "fact": "The tribes crossed the wildernesses of Shur, Sin and Sinai (Exodus 15-19)."
+    },
+    {
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Hagar and Elijah wandered the wilderness of Beersheba (Genesis 21:14, 1 Kings 19:4)."
+    },
+    {
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 3,
+     "gem": false,
+     "fact": "David hid in the wilderness of Ziph and Maon (1 Samuel 23)."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Moses led Jethro's flock to the backside of the desert in Midian (Exodus 3:1)."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Elijah was sent to the wilderness of Damascus, and Solomon built Tadmor in the wilderness (1 Kings 19:15, 2 Chronicles 8:4)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "The tribes passed the wilderness of Kedemoth near Heshbon (Deuteronomy 2:26)."
+    }
+   ]
+  },
+  {
+   "id": "saints-v4-27-africa-1990s",
+   "bank": "draft",
+   "display_text": "Pin a country or territory touching the Caribbean Sea with a Church stake.",
+   "text_original": "Pin a country or territory touching the Caribbean Sea with a Church stake.",
+   "accepts": "country_or_territory",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Caribbean_Sea",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 1,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Territories count.",
+   "summary": "Mexico and Central America, then Colombia and Venezuela, then the island nations. This test fits 13 places using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "TTO"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 231 stakes, 1,572,287 members."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 32 stakes, 223,090 members."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 51 stakes, 297,143 members."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 31 stakes, 197,073 members."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 33 stakes, 179,389 members."
+    },
+    {
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 10 stakes, 58,373 members."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 22 stakes, 156,358 members."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 5 stakes, 27,550 members."
+    },
+    {
+     "code": "JAM",
+     "name": "Jamaica",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 1 stake, 7,856 members."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 12 stakes, 107,000 members."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 7 stakes, 64,000 members."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Caribbean Sea: 5 stakes, 27,000 members."
+    },
+    {
+     "code": "TTO",
+     "name": "Trinidad and Tobago",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Touches the Caribbean Sea: 1 stake, 3,458 members."
     }
    ]
   },
   {
    "id": "saints-v4-12-first-stakes-mckay",
    "bank": "history2",
-   "display_text": "Pin a country that the book Saints says had its first stake before McKay's presidency ended in 1970.",
-   "text_original": "Saints vol. 4 ch. 12: by 1970, at the end of David O. McKay's presidency, these countries had their first stakes. Pin one.",
+   "display_text": "Pin a Latin American country with more than 100,000 Church members.",
+   "text_original": "Pin a Latin American country with more than 100,000 Church members.",
    "accepts": "country",
-   "topic": "church growth",
-   "era": "1951-1970",
-   "citation": "Saints vol. 4 ch. 12",
+   "topic": "membership",
+   "era": "more than 100,000 members",
+   "citation": "Church Newsroom country statistics, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=eng"
+    "https://newsroom.churchofjesuschrist.org/facts-and-statistics",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "When David O. McKay became President of the Church in 1951 there were 184 stakes, and by 1970 there were 500. During his presidency the first stakes were organized in Mexico, Brazil, Argentina, Uruguay, Guatemala, Tonga and Western Samoa. Brazil's São Paulo Stake, created in 1966, was the first in South America.",
+   "difficulty": 1,
+   "note": "Latin America means Mexico, Central America, the Caribbean and South America. Year-end 2025.",
+   "summary": "Sixteen Latin American countries have more than 100,000 members, from Brazil and Mexico at about 1.57 million to Paraguay at 106,345.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
     "URY"
@@ -506,51 +565,114 @@
     {
      "code": "BRA",
      "name": "Brazil",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "Named; the Sao Paulo Stake (1966) was the first in South America."
+     "fact": "1,573,360 members at year-end 2025."
     },
     {
      "code": "MEX",
      "name": "Mexico",
-     "commonness": 4,
+     "commonness": 5,
      "gem": false,
-     "fact": "Named as having its first stakes by 1970."
+     "fact": "1,572,287 members at year-end 2025."
     },
     {
      "code": "ARG",
      "name": "Argentina",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "Named as having its first stakes by 1970."
+     "fact": "506,000 members at year-end 2025."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 4,
+     "gem": false,
+     "fact": "624,203 members at year-end 2025."
     },
     {
      "code": "GTM",
      "name": "Guatemala",
-     "commonness": 2,
+     "commonness": 4,
      "gem": false,
-     "fact": "Named as having its first stakes by 1970."
+     "fact": "297,143 members at year-end 2025."
     },
     {
-     "code": "TON",
-     "name": "Tonga",
-     "commonness": 2,
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
      "gem": false,
-     "fact": "Named as having its first stakes by 1970."
+     "fact": "668,000 members at year-end 2025."
     },
     {
-     "code": "WSM",
-     "name": "Samoa",
+     "code": "BOL",
+     "name": "Bolivia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "236,000 members at year-end 2025."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "223,090 members at year-end 2025."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 3,
+     "gem": false,
+     "fact": "156,358 members at year-end 2025."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "279,046 members at year-end 2025."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "197,073 members at year-end 2025."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 3,
+     "gem": false,
+     "fact": "179,389 members at year-end 2025."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
      "commonness": 2,
      "gem": false,
-     "fact": "Named as Western Samoa, with its first stakes by 1970."
+     "fact": "107,000 members at year-end 2025."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "106,345 members at year-end 2025."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "132,399 members at year-end 2025."
     },
     {
      "code": "URY",
      "name": "Uruguay",
      "commonness": 1,
      "gem": true,
-     "fact": "Named as having its first stakes by 1970."
+     "fact": "112,449 members at year-end 2025."
     }
    ]
   }

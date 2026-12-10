@@ -4,426 +4,408 @@
   {
    "id": "congregations-500-plus",
    "bank": "draft",
-   "display_text": "Pin a country with 500 or more Church congregations (wards and branches, end of 2025).",
-   "text_original": "Pin a country with 500 or more Church congregations (wards and branches, end of 2025).",
-   "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "newsroom country pages, 31 Dec 2025",
-   "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/united-states",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/brazil",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/mexico",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/philippines",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/nigeria",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/peru",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/argentina",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/chile",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/canada"
-   ],
-   "difficulty": 2,
-   "note": "Next below the line: Guatemala (441) and DR Congo (431).",
-   "summary": "At the end of 2025 the United States had about 14,600 Church congregations (wards and branches). Brazil, Mexico and the Philippines followed, and Nigeria had about 880, many of them small. Canada just made the 500 mark with 501.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "ARG",
-    "CHL",
-    "NGA",
-    "PER"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "About 14,600 congregations."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 4,
-     "gem": false,
-     "fact": "About 2,000 congregations."
-    },
-    {
-     "code": "CAN",
-     "name": "Canada",
-     "commonness": 4,
-     "gem": false,
-     "fact": "501 congregations, just over the line."
-    },
-    {
-     "code": "MEX",
-     "name": "Mexico",
-     "commonness": 4,
-     "gem": false,
-     "fact": "About 1,900 congregations."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 3,
-     "gem": false,
-     "fact": "About 1,370 congregations."
-    },
-    {
-     "code": "ARG",
-     "name": "Argentina",
-     "commonness": 2,
-     "gem": true,
-     "fact": "About 740 congregations."
-    },
-    {
-     "code": "CHL",
-     "name": "Chile",
-     "commonness": 2,
-     "gem": true,
-     "fact": "About 580 congregations."
-    },
-    {
-     "code": "NGA",
-     "name": "Nigeria",
-     "commonness": 2,
-     "gem": true,
-     "fact": "About 880 congregations, many of them small."
-    },
-    {
-     "code": "PER",
-     "name": "Peru",
-     "commonness": 2,
-     "gem": true,
-     "fact": "About 810 congregations."
-    }
-   ]
-  },
-  {
-   "id": "pioneer-benson-postwar-relief-1946",
-   "bank": "pioneer",
-   "display_text": "Pin a country where Saints vol. 3 or Global Histories record Ezra Taft Benson's 1946 postwar relief visit.",
-   "text_original": "In 1946 apostle Ezra Taft Benson presided over the European Mission and traveled widely to deliver Church relief and reorganize branches after World War II. Pin a country where Saints vol. 3 chapter 32 or the Global Histories place him that year.",
-   "accepts": "country",
-   "topic": "humanitarian aid",
-   "era": "1940s",
-   "citation": "Saints vol. 3 ch. 32; Global Histories chronologies",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/austria/at-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/belgium/be-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/denmark/dk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/finland/fi-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/germany/de-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/netherlands/nl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/poland/pl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng"
-   ],
-   "difficulty": 2,
-   "note": "Norway, France and Czechoslovakia got 1946 aid, but no record places Benson there, so they do not count.",
-   "summary": "Ezra Taft Benson arrived in Europe early in 1946 to oversee Church relief for Saints hit by World War II. He traveled from London to Germany, Austria, the Low Countries, Scandinavia and Switzerland, and won visas to reach Saints in Poland. He also rededicated Finland for missionary work.",
-   "stamp": null,
-   "gems": [
-    "FIN"
-   ],
-   "gem_forced": false,
-   "answers": [
-    {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Directed about 2,500 tons of Church aid; visited the Berlin mission home."
-    },
-    {
-     "code": "AUT",
-     "name": "Austria",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Reorganized the Austrian District in March 1946; saw Vienna."
-    },
-    {
-     "code": "CHE",
-     "name": "Switzerland",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Oversaw food and clothing distribution, spring 1946."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Saw the ruins of war from London, mission headquarters (saints-v3:32)."
-    },
-    {
-     "code": "NLD",
-     "name": "Netherlands",
-     "commonness": 3,
-     "gem": false,
-     "fact": "Organized relief distribution in Rotterdam, May 1946."
-    },
-    {
-     "code": "BEL",
-     "name": "Belgium",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Visited Antwerp and Liege, April 1946."
-    },
-    {
-     "code": "DNK",
-     "name": "Denmark",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Visited Copenhagen branches, February 1946."
-    },
-    {
-     "code": "POL",
-     "name": "Poland",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Reached Zelwagi in August 1946 after a long struggle for visas."
-    },
-    {
-     "code": "SWE",
-     "name": "Sweden",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Saints vol. 3 says he saw Stockholm on his travels."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Rededicated Finland for preaching at Larsmo, July 16, 1946."
-    }
-   ]
-  },
-  {
-   "id": "ot-joshua-tribal-allotments",
-   "bank": "ot",
-   "display_text": "Pin a country holding land allotted to a tribe of Israel in Joshua 13-19",
-   "text_original": "A present-day country holding land allotted to a tribe of Israel in Joshua 13-19, from Bashan and Gilead east of the Jordan to Asher's border at great Zidon and Judah's border at the river of Egypt",
+   "display_text": "Pin a present-day country holding a people in Joel's vision of the nations judged.",
+   "text_original": "Pin a present-day country holding a people in Joel's vision of the nations judged.",
    "accepts": "country",
    "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Joshua 13-19",
+   "era": "Prophets",
+   "citation": "Joel 3",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/15?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/19?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/edrei?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/egypt-river-of?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng"
    ],
-   "difficulty": 2,
-   "note": "Jericho, Bethel and Hebron are in the West Bank (Palestine); much of Judah and the northern tribes lie in Israel.",
-   "summary": "After the conquest, Joshua divided the land by lot. Reuben, Gad and half of Manasseh took Gilead and Bashan east of the Jordan, while the other tribes took Canaan, with Asher's coast stretching toward Zidon and Tyre and Judah's south border reaching the river of Egypt (Josh 13-19).",
+   "difficulty": 3,
+   "note": null,
+   "summary": "Joel sees the nations gathered for judgment and names Tyre, Zidon and the coasts of Palestine, Egypt and Edom, and those who bought Judah's children, the Greeks and the Sabeans. Seven present-day countries hold these peoples.",
    "stamp": null,
    "gems": [
-    "EGY"
+    "GRC"
    ],
    "gem_forced": false,
    "answers": [
+    {
+     "code": "EGY",
+     "name": "Egypt",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Egypt shall be a desolation (Joel 3:19)."
+    },
     {
      "code": "ISR",
      "name": "Israel",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Most tribes, including Naphtali, Zebulun, Issachar and much of Judah, were given land west of the Jordan (Josh 15-19)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
      "commonness": 4,
      "gem": false,
-     "fact": "Benjamin, Ephraim and Judah held land now in the West Bank, such as Jericho, Bethel and Hebron (Josh 15:54; 16:1; 18:21-22)."
+     "fact": "Joel 3:4 names the coasts of Palestine, the Philistine plain; Jehoshaphat is in Joel 3:2."
     },
     {
      "code": "JOR",
      "name": "Jordan",
      "commonness": 3,
      "gem": false,
-     "fact": "Reuben, Gad and half of Manasseh received Gilead and the plains east of the Jordan (Josh 13:8-25)."
+     "fact": "Edom shall be a desolation (Joel 3:19)."
     },
     {
      "code": "LBN",
      "name": "Lebanon",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "Asher's border reached to great Zidon and the strong city Tyre (Josh 19:28-29)."
+     "fact": "Tyre and Zidon are charged with selling Judah's treasures (Joel 3:4-5)."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
-     "commonness": 2,
+     "code": "PSE",
+     "name": "Palestine",
+     "commonness": 3,
      "gem": false,
-     "fact": "Half of Manasseh received all Bashan, the kingdom of Og with Edrei and Ashtaroth (Josh 13:12, 29-31)."
+     "fact": "The coasts of Palestine in Joel 3:4 include the Gaza coast."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "YEM",
+     "name": "Yemen",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Judah's children were sold to the Sabeans, a people far off (Joel 3:8)."
+    },
+    {
+     "code": "GRC",
+     "name": "Greece",
      "commonness": 1,
      "gem": true,
-     "fact": "Judah's south border went out unto the river of Egypt, the Wady el Arish in northern Sinai (Josh 15:4, 47; Bible Dictionary)."
+     "fact": "Judah's children were sold to the Grecians (Joel 3:6)."
+    }
+   ]
+  },
+  {
+   "id": "pioneer-benson-postwar-relief-1946",
+   "bank": "pioneer",
+   "display_text": "Pin a European country whose first temple was dedicated this century.",
+   "text_original": "Pin a European country whose first temple was dedicated this century.",
+   "accepts": "country",
+   "topic": "temples",
+   "era": "Europe, 2000 onward",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
+   "source_urls": [
+    "https://churchofjesuschristtemples.org/temples/chronology/"
+   ],
+   "difficulty": 2,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Spain (1999), Germany, Sweden, Switzerland and the UK are older.",
+   "summary": "Europe's first temples came in the 1950s to 1990s in Switzerland, Britain, Germany, Sweden and Spain; the rest are newer. 7 places fit, with first dedications from Sep 2002 to Sep 2019.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "UKR"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paris France Temple, dedicated May 2017."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Rome Italy Temple, dedicated Mar 2019."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lisbon Portugal Temple, dedicated Sep 2019."
+    },
+    {
+     "code": "DNK",
+     "name": "Denmark",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Copenhagen Denmark Temple, dedicated May 2004."
+    },
+    {
+     "code": "FIN",
+     "name": "Finland",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Helsinki Finland Temple, dedicated Oct 2006."
+    },
+    {
+     "code": "NLD",
+     "name": "Netherlands",
+     "commonness": 2,
+     "gem": false,
+     "fact": "The Hague Netherlands Temple, dedicated Sep 2002."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Kyiv Ukraine Temple, dedicated Aug 2010."
+    }
+   ]
+  },
+  {
+   "id": "ot-joshua-tribal-allotments",
+   "bank": "ot",
+   "display_text": "Pin a Balkan country whose official language has a Book of Mormon.",
+   "text_original": "Pin a Balkan country whose official language has a Book of Mormon.",
+   "accepts": "country",
+   "topic": "scripture translation",
+   "era": "before 2000",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
+   ],
+   "difficulty": 2,
+   "note": "Each language counts from its first edition. Montenegro has no listed language.",
+   "summary": "Greek and Croatian selections came in 1979, Bulgarian in 1980, Romanian in 1981, Albanian in 1999, Slovene in 2002 and Serbian in 2008. Bosnia scores through Croatian, and North Macedonia and Kosovo through Albanian.",
+   "stamp": null,
+   "gems": [
+    "MKD",
+    "SVN",
+    "XKX"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "GRC",
+     "name": "Greece",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Greek (selections 1979) is official here."
+    },
+    {
+     "code": "BGR",
+     "name": "Bulgaria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Bulgarian (selections 1980) is official here."
+    },
+    {
+     "code": "ROU",
+     "name": "Romania",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Romanian (selections 1981) is official here."
+    },
+    {
+     "code": "HRV",
+     "name": "Croatia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Croatian (1979) is official here."
+    },
+    {
+     "code": "ALB",
+     "name": "Albania",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Albanian (1999) is official here."
+    },
+    {
+     "code": "BIH",
+     "name": "Bosnia and Herzegovina",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Croatian (1979) is official here."
+    },
+    {
+     "code": "SRB",
+     "name": "Serbia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Serbian (2008) is official here."
+    },
+    {
+     "code": "MKD",
+     "name": "North Macedonia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Albanian (1999) is official here."
+    },
+    {
+     "code": "SVN",
+     "name": "Slovenia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Slovene (2002) is official here."
+    },
+    {
+     "code": "XKX",
+     "name": "Kosovo",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Albanian (1999) is official here."
     }
    ]
   },
   {
    "id": "sites-return-after-century",
    "bank": "sites",
-   "display_text": "Pin a country where missionaries first came in the 1850s and no missionaries returned for more than 100 years.",
-   "text_original": "Missionaries first came to some lands in the 1850s, then left, and no missionaries returned for more than a hundred years. Pin a country where missionaries first came in the 1850s and no missionaries returned for more than 100 years.",
+   "display_text": "Pin a country outside the US with more than 50 Church stakes.",
+   "text_original": "Pin a country outside the US with more than 50 Church stakes.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1850s-1970s",
-   "citation": "Global Histories chronologies: Thailand, Chile, Jamaica, Malaysia, Singapore; Newsroom facts and statistics: Sri Lanka, Malta",
+   "topic": "church growth",
+   "era": "over 50 stakes",
+   "citation": "Church Facts and Statistics country pages, year-end 2025",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/chile/cl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/jamaica/jm-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/malaysia/my-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/singapore/sg-chronology?lang=eng",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/sri-lanka",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/malta"
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng"
    ],
-   "difficulty": 3,
+   "difficulty": 2,
    "note": null,
-   "summary": "The 1850s saw missionaries sent far afield, often with little result. Thailand, Chile, Jamaica, Malaysia, Singapore, Sri Lanka and Malta each waited more than a century for missionaries to return. Italy (1850 to 1867, then 1966), Hong Kong (1853 to 1949) and India, with sporadic missions, had shorter gaps and are not counted.",
-   "stamp": null,
+   "summary": "Uses year-end 2025 Church figures for each country. 9 countries pass the cut-off for this region.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "LKA",
-    "MLT",
-    "MYS"
+    "GTM"
    ],
    "gem_forced": false,
    "answers": [
     {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "289 stakes at year-end 2025."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 5,
+     "gem": false,
+     "fact": "231 stakes at year-end 2025."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 4,
+     "gem": false,
+     "fact": "80 stakes at year-end 2025."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
+     "gem": false,
+     "fact": "56 stakes at year-end 2025."
+    },
+    {
      "code": "CHL",
      "name": "Chile",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "Parley P. Pratt visited in 1851-52; missionary work began in June 1956."
+     "fact": "81 stakes at year-end 2025."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
      "gem": false,
-     "fact": "Elam Luddington preached in Bangkok in 1854; missionaries returned in February 1968."
+     "fact": "80 stakes at year-end 2025."
     },
     {
-     "code": "JAM",
-     "name": "Jamaica",
-     "commonness": 2,
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 4,
      "gem": false,
-     "fact": "Missionaries arrived in January 1853; the land was dedicated in December 1978."
+     "fact": "118 stakes at year-end 2025."
     },
     {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 2,
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
      "gem": false,
-     "fact": "Elam Luddington briefly visited Singapore in March 1854 en route to Siam; missionaries arrived in March 1968."
+     "fact": "141 stakes at year-end 2025."
     },
     {
-     "code": "LKA",
-     "name": "Sri Lanka",
+     "code": "GTM",
+     "name": "Guatemala",
      "commonness": 1,
      "gem": true,
-     "fact": "Missionaries reached Ceylon in May 1853; the next missionaries came in August 1975."
-    },
-    {
-     "code": "MLT",
-     "name": "Malta",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Lorenzo Snow began preaching in Malta in February 1852; the government admitted missionaries in January 1980."
-    },
-    {
-     "code": "MYS",
-     "name": "Malaysia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Luddington visited Penang and Malacca in 1854; the first baptism came in 1971."
+     "fact": "51 stakes at year-end 2025."
     }
    ]
   },
   {
    "id": "pioneer-latin-america-first-branch-1925-50",
    "bank": "pioneer",
-   "display_text": "Pin a Latin American country whose first branch of the Church was organized between 1925 and 1950.",
-   "text_original": "A Latin American country whose first branch of the Church was organized between 1925 and 1950.",
+   "display_text": "Pin a North American country with more than 10 Church stakes.",
+   "text_original": "Pin a North American country with more than 10 Church stakes.",
    "accepts": "country",
-   "topic": "church growth",
-   "era": "1925-1950",
-   "citation": "Global Histories chronologies: Argentina, Brazil, Uruguay, Paraguay, Guatemala, Costa Rica, Panama",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/argentina/ar-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/brazil/br-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/uruguay/uy-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/paraguay/py-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/panama/pa-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/North_America",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 2,
-   "note": null,
-   "summary": "Mexico had branches from the 1870s, but the rest of Latin America came later: the first branches were organized in Argentina (1925), Brazil (1930), Uruguay (1944), Panama (1941), Paraguay (1948), and Guatemala and Costa Rica (1950). Chile, Peru and the rest of Central America followed in the 1950s.",
+   "difficulty": 1,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Mexico, Canada and the USA first, then the Central American isthmus and the Dominican Republic. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "CRI",
-    "PAN"
+    "SLV"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ARG",
-     "name": "Argentina",
+     "code": "USA",
+     "name": "United States of America",
      "commonness": 5,
      "gem": false,
-     "fact": "The Liniers Branch in Buenos Aires, the first in Argentina, was created in 1925."
-    },
-    {
-     "code": "BRA",
-     "name": "Brazil",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The first branch was organized in Joinville on July 6, 1930."
+     "fact": "North American: 1742 stakes, 6,930,000 members."
     },
     {
      "code": "GTM",
      "name": "Guatemala",
-     "commonness": 3,
+     "commonness": 4,
      "gem": false,
-     "fact": "The Guatemala City Branch was organized on June 12, 1950."
+     "fact": "North American: 51 stakes, 297,143 members."
     },
     {
-     "code": "URY",
-     "name": "Uruguay",
-     "commonness": 3,
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
      "gem": false,
-     "fact": "The Montevideo Uruguay Branch was created on June 25, 1944."
+     "fact": "North American: 231 stakes, 1,572,287 members."
     },
     {
-     "code": "PRY",
-     "name": "Paraguay",
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "North American: 56 stakes, 212,000 members."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 2,
      "gem": false,
-     "fact": "The first branch was organized in Asuncion on July 26, 1948."
+     "fact": "North American: 22 stakes, 156,358 members."
     },
     {
-     "code": "CRI",
-     "name": "Costa Rica",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The first branch in Costa Rica was organized in San Jose on August 25, 1950."
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "North American: 31 stakes, 197,073 members."
     },
     {
-     "code": "PAN",
-     "name": "Panama",
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "North American: 12 stakes, 107,000 members."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
      "commonness": 1,
      "gem": true,
-     "fact": "The Canal Zone Branch, mostly American expatriates, was organized at Fort Clayton on May 18, 1941."
+     "fact": "North American: 22 stakes, 132,399 members."
     }
    ]
   }

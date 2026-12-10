@@ -4,518 +4,500 @@
   {
    "id": "people-first-presidency-twelve-birth-countries",
    "bank": "people",
-   "display_text": "Pin the country, by today's borders, where a current Apostle was born.",
-   "text_original": "Pin a country where a member of the First Presidency or the Quorum of the Twelve Apostles serving as of October 2026 was born.",
-   "accepts": "country",
-   "topic": "apostles",
-   "era": "2026",
-   "citation": "Church leader biographies, read 27 Oct 2026",
+   "display_text": "Pin a country or territory with a temple that touches the Caribbean Sea.",
+   "text_original": "Pin a country or territory with a temple that touches the Caribbean Sea.",
+   "accepts": "country_or_territory",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia Caribbean Sea",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/quorum-of-the-twelve-apostles?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/dallin-h-oaks?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/henry-b-eyring?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/david-a-bednar?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/gerrit-w-gong?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/clark-g-gilbert?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/ronald-a-rasband?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/ulisses-soares?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/patrick-kearon?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/dieter-f-uchtdorf?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/gerald-j-causse?lang=eng",
-    "https://history.churchofjesuschrist.org/chd/individual/d-todd-christofferson-1945",
-    "https://history.churchofjesuschrist.org/chd/individual/gary-e-stevenson-1955",
-    "https://history.churchofjesuschrist.org/chd/individual/quentin-l-cook-1940",
-    "https://www.churchofjesuschrist.org/learn/quorum-of-the-twelve-apostles?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/first-presidency?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/Caribbean_Sea"
    ],
    "difficulty": 2,
-   "note": "Elder Uchtdorf's birthplace, Ostrava, is in today's Czech Republic.",
-   "summary": "As of October 2026, President Dallin H. Oaks leads the Church, and the senior councils include leaders born outside the United States: Elder Uchtdorf in Ostrava (then Czechoslovakia), Elder Kearon in England, Elder Causse in France and Elder Soares in Brazil.",
+   "note": "Dedicated temples as of 26 Oct 2026. Territories count.",
+   "summary": "The Caribbean Sea washes Mexico's Yucatan, Central America, northern South America and the islands. Every answer has a dedicated temple as of 26 Oct 2026; 11 fit, and Nicaragua is the rarest pick (Managua Nicaragua Temple, 2026).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "FRA"
+    "NIC"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "President Oaks (Provo, Utah), President Eyring (Princeton, New Jersey), Elders Bednar, Gong, Gilbert, Rasband and others."
+     "fact": "Mexico City Mexico Temple (1983). Gulf of Mexico and Yucatan coast."
     },
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 4,
      "gem": false,
-     "fact": "Elder Ulisses Soares, born in Sao Paulo in 1958."
+     "fact": "Bogotá Colombia Temple (1999). Caribbean coast at Cartagena."
     },
     {
-     "code": "CZE",
-     "name": "Czech Republic",
+     "code": "CRI",
+     "name": "Costa Rica",
+     "commonness": 4,
+     "gem": false,
+     "fact": "San José Costa Rica Temple (2000). Caribbean coast at Limon."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). Caribbean coast on the Gulf of Honduras."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "Elder Dieter F. Uchtdorf, born in 1940 in Ostrava, then Czechoslovakia."
+     "fact": "Santo Domingo Dominican Republic Temple (2000). Caribbean coast in the south."
     },
     {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 3,
      "gem": false,
-     "fact": "Elder Patrick Kearon, born in Carlisle, England, in 1961."
+     "fact": "Tegucigalpa Honduras Temple (2013). Long Caribbean coast."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Panama Temple (2008). Caribbean coast at Colon."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 2,
+     "gem": false,
+     "fact": "Port-au-Prince Haiti Temple (2019). Caribbean coast on the Gulf of Gonave."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Juan Puerto Rico Temple (2023). Caribbean coast on the south."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple (2000). Long Caribbean coast."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 1,
      "gem": true,
-     "fact": "Elder Gerald Causse, born in Bordeaux in 1963."
+     "fact": "Managua Nicaragua Temple (2026). Caribbean (Mosquito) coast."
     }
    ]
   },
   {
    "id": "nt-old-testament-outsiders",
    "bank": "nt",
-   "display_text": "Pin a country home to an Old Testament outsider the New Testament mentions (not Balaam, the queen of the south or Sodom)",
-   "text_original": "A present-day country that was home to an Old Testament person or people from outside Abraham's family whom the New Testament mentions (not Balaam, the queen of the south or Sodom)",
-   "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Luke 4:26-27; Matthew 1:5-6; 12:41; Hebrews 7:1; 11:31; Romans 9:17; Galatians 4:24-25; 2 Timothy 3:8; 2 Samuel 11:3",
+   "display_text": "Pin a Pacific country or territory whose official language got a Book of Mormon in the 1980s.",
+   "text_original": "Pin a Pacific country or territory whose official language got a Book of Mormon in the 1980s.",
+   "accepts": "country_or_territory",
+   "topic": "scripture translation",
+   "era": "1980s",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/12?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/heb/7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/heb/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/4?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/3?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/salem?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hittites?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=eng"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 3,
-   "note": "Jericho is in the West Bank (PSE). Balaam's Pethor and the queen of the south's Sheba are disputed sites and are not counted.",
-   "summary": "The New Testament keeps pointing to outsiders in Israel's story. Jesus praised Naaman of Syria, a widow of Sidon and the repentant Ninevites. Ruth of Moab and Rahab of Jericho appear in his genealogy, Melchizedek king of Salem in Hebrews, and Paul names Pharaoh, Hagar and the magicians of Egypt.",
+   "note": "Micronesia is not scored: its local languages are official only at state level.",
+   "summary": "Pacific tongues arrived in the 1980s: Fijian (1980), Niuean (1981), Hindi (1982), Marshallese (1984), Bislama (1985), Palauan and Kiribati (1988) and Chamorro (1989). Territories such as Guam and the Northern Mariana Islands count too.",
    "stamp": null,
    "gems": [
-    "TUR"
+    "MNP",
+    "NIU"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 5,
      "gem": false,
-     "fact": "Paul names Pharaoh, Agar (Hagar the Egyptian), and the magicians Jannes and Jambres who withstood Moses (Romans 9:17; Galatians 4:24; 2 Timothy 3:8)."
+     "fact": "Fijian (1980) is official here."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "MHL",
+     "name": "Marshall Islands",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Marshallese (selections 1984) is official here."
+    },
+    {
+     "code": "PLW",
+     "name": "Palau",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Palauan (selections 1988) is official here."
+    },
+    {
+     "code": "GUM",
+     "name": "Guam",
      "commonness": 3,
      "gem": false,
-     "fact": "Jesus said the men of Nineveh, who repented at Jonah's preaching, would rise in judgment (Matthew 12:41)."
+     "fact": "Chamorro (selections 1989) is official here."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "KIR",
+     "name": "Kiribati",
      "commonness": 3,
      "gem": false,
-     "fact": "Jesus recalled that Naaman the Syrian, of all the lepers, was cleansed (Luke 4:27)."
+     "fact": "Kiribati (Gilbertese) (selections 1988) is official here."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
-     "commonness": 2,
+     "code": "VUT",
+     "name": "Vanuatu",
+     "commonness": 3,
      "gem": false,
-     "fact": "Melchisedec was king of Salem, which the Bible Dictionary identifies with Jerusalem (Hebrews 7:1)."
+     "fact": "Bislama (selections 1985) is official here."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Ruth, a woman of Moab (Ruth 1:4), is named in Jesus' genealogy; Moab lay east of the Dead Sea (Matthew 1:5)."
-    },
-    {
-     "code": "LBN",
-     "name": "Lebanon",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Jesus recalled Elijah being sent to a widow of Sarepta, a city of Sidon (Luke 4:26)."
-    },
-    {
-     "code": "PSE",
-     "name": "Palestine",
-     "commonness": 2,
-     "gem": false,
-     "fact": "By faith Rahab of Jericho, a Canaanite, perished not with them that believed not (Hebrews 11:31; Joshua 2)."
-    },
-    {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "MNP",
+     "name": "Northern Mariana Islands",
      "commonness": 1,
      "gem": true,
-     "fact": "Matthew 1:6 names Urias, Uriah the Hittite (2 Sam 11:3); the Bible Dictionary places the Hittites from the Orontes to the Euphrates, with an empire into Asia Minor."
-    }
-   ]
-  },
-  {
-   "id": "global-asia-10k-30k",
-   "bank": "global",
-   "display_text": "Pin an Asian country or territory, not Russia, with 10,000 to 30,000 Church members (end of 2025).",
-   "text_original": "An Asian country or territory (Russia excluded) where the Church had between 10,000 and 30,000 members at the end of 2025 (latest figures as of October 2026).",
-   "accepts": "country_or_territory",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "Church facts and statistics country pages (31 Dec 2025)",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/hong-kong?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/thailand?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/cambodia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/india?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/mongolia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/malaysia?lang=eng"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Six Asian countries or territories had between 10,000 and 30,000 members at the end of 2025: Hong Kong (24,930), Thailand (24,825), Cambodia (18,070), India (15,664), Mongolia (13,250) and Malaysia (11,769). Indonesia (7,655) and Singapore (3,262) were below the band; the Philippines, Japan, South Korea and Taiwan were far above it. Russia (18,306), counted as European in this game, is excluded.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "MNG",
-    "MYS"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 4,
-     "gem": false,
-     "fact": "24,930 members, 1 mission."
+     "fact": "Chamorro (selections 1989) is official here."
     },
     {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 4,
-     "gem": false,
-     "fact": "24,825 members, 2 missions."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 3,
-     "gem": false,
-     "fact": "15,664 members, 2 missions."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 3,
-     "gem": false,
-     "fact": "18,070 members, 2 missions."
-    },
-    {
-     "code": "MNG",
-     "name": "Mongolia",
-     "commonness": 2,
+     "code": "NIU",
+     "name": "Niue",
+     "commonness": 1,
      "gem": true,
-     "fact": "13,250 members, 1 mission."
-    },
-    {
-     "code": "MYS",
-     "name": "Malaysia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "11,769 members."
+     "fact": "Niuean (selections 1981) is official here."
     }
    ]
   },
   {
    "id": "nt-fled-for-safety",
    "bank": "nt",
-   "display_text": "Pin a country where Jesus's family or his disciples fled or were sent to escape danger, in Matthew or Acts",
-   "text_original": "A present-day country holding a place where Jesus's family or his followers fled, or were sent, to escape danger, in Matthew or Acts",
+   "display_text": "Pin a present-day country on Abraham's travels from Ur.",
+   "text_original": "Pin a present-day country on Abraham's travels from Ur.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "New Testament",
-   "citation": "Matthew 2:13-23; Acts 8:1; 9:30; 11:19; 14:6; 17:10-15; 23:23; 20:3",
+   "topic": "scripture geography",
+   "era": "Abraham 1 to 2",
+   "citation": "Abraham 2",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/23?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/macedonia?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=eng"
    ],
-   "difficulty": 2,
-   "note": "Antioch of Syria is today Antakya in Turkey, so it counts for Turkey, not Syria. Samaria is in the West Bank (Palestine).",
-   "summary": "Danger kept scattering the faithful, and the gospel went with them. Joseph took Jesus into Egypt to escape Herod. After Stephen was stoned, disciples fled through Judea and Samaria and on to Phenice, Cyprus and Antioch. Paul was later rushed by night to Tarsus, Berea, Athens and Caesarea.",
+   "difficulty": 3,
+   "note": null,
+   "summary": "Abraham left Ur of the Chaldees, stopped at Haran, and went to Canaan and then toward Egypt in a famine. A Church study note traces the way through Damascus, Jerash, the Jordan River and Shechem.",
    "stamp": null,
    "gems": [
-    "LBN"
+    "SYR"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "EGY",
-     "name": "Egypt",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Joseph took the young child and Mary by night into Egypt to escape Herod (Matthew 2:13-14)."
-    },
-    {
      "code": "ISR",
      "name": "Israel",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Bethel, Hai and the land of Canaan lie largely here."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 4,
      "gem": false,
-     "fact": "Joseph turned aside into Galilee; the brethren sent Saul to Caesarea, and soldiers took Paul there by night (Matthew 2:22; Acts 9:30; 23:23)."
+     "fact": "Abraham went there to escape the famine."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
-     "commonness": 3,
+     "code": "IRQ",
+     "name": "Iraq",
+     "commonness": 4,
      "gem": false,
-     "fact": "Saul was sent to Tarsus; scattered disciples reached Antioch; Paul and Barnabas fled to Lystra and Derbe (Acts 9:30; 11:19; 14:6)."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Disciples scattered by the persecution over Stephen travelled as far as Cyprus (Acts 11:19)."
-    },
-    {
-     "code": "GRC",
-     "name": "Greece",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The brethren sent Paul and Silas away by night to Berea, then brought Paul to Athens (Acts 17:10-15)."
+     "fact": "Ur of the Chaldees lay in southern Iraq."
     },
     {
      "code": "PSE",
      "name": "Palestine",
-     "commonness": 2,
+     "commonness": 3,
      "gem": false,
-     "fact": "After Stephen's death the church was scattered through Judea and Samaria (Acts 8:1)."
+     "fact": "Sechem (Shechem), where Abraham built an altar, lies in the West Bank."
     },
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Haran, where Terah settled, is in southeast Turkey."
+    },
+    {
+     "code": "SYR",
+     "name": "Syria",
      "commonness": 1,
      "gem": true,
-     "fact": "The scattered disciples also reached Phenice, the Phoenician coast of today's Lebanon (Acts 11:19)."
+     "fact": "The study note places Abraham's route through Damascus."
+    }
+   ]
+  },
+  {
+   "id": "global-asia-10k-30k",
+   "bank": "global",
+   "display_text": "Pin a country touching the Pacific Ocean with more than 10 Church stakes.",
+   "text_original": "Pin a country touching the Pacific Ocean with more than 10 Church stakes.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
+   ],
+   "difficulty": 1,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026.",
+   "summary": "Walk the Pacific coasts of the Americas, then Asia and Oceania. This test fits 19 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
+   "gems": [
+    "TWN"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 1742 stakes, 6,930,000 members."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 231 stakes, 1,572,287 members."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 141 stakes, 905,082 members."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 81 stakes, 624,203 members."
+    },
+    {
+     "code": "COL",
+     "name": "Colombia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 32 stakes, 223,090 members."
+    },
+    {
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 44 stakes, 279,046 members."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 51 stakes, 297,143 members."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 118 stakes, 668,000 members."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 40 stakes, 165,272 members."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 56 stakes, 212,000 members."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 31 stakes, 197,073 members."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 22 stakes, 132,000 members."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 12 stakes, 89,092 members."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 12 stakes, 107,000 members."
+    },
+    {
+     "code": "NZL",
+     "name": "New Zealand",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 28 stakes, 121,000 members."
+    },
+    {
+     "code": "SLV",
+     "name": "El Salvador",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 22 stakes, 132,399 members."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 21 stakes, 70,000 members."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Touches the Pacific Ocean: 20 stakes, 91,000 members."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Touches the Pacific Ocean: 16 stakes, 63,425 members."
     }
    ]
   },
   {
    "id": "scripture-published-in-country-1900s",
    "bank": "scripture",
-   "display_text": "Pin a country or territory where a Book of Mormon translation was published inside that place during the 1900s.",
-   "text_original": "Many Book of Mormon translations in the 1900s were printed in Salt Lake City, but the Church's country chronologies place some first editions inside the country itself (Tokyo 1909, Sao Paulo 1940, Hong Kong 1965, Barcelona 1981 and others). Pin a country or territory where a Book of Mormon translation was published within the country or territory during the 1900s.",
+   "display_text": "Pin a country or territory outside the Americas whose first temple came under Kimball.",
+   "text_original": "Pin a country or territory outside the Americas whose first temple came under Kimball.",
    "accepts": "country_or_territory",
-   "topic": "scripture translation",
-   "era": "1900-1999",
-   "citation": "Global Histories chronologies (place given with each entry)",
+   "topic": "temples",
+   "era": "While Spencer W. Kimball led the Church, outside the Americas",
+   "citation": "Church temples chronology, dedication dates (as of 26 Oct 2026)",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/japan/jp-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/brazil/br-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hong-kong/hk-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/spain/es-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/iceland/is-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guatemala/gt-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/philippines/ph-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/albania/al-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/czech-republic/cz-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/finland/fi-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/norway/no-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/cook-islands/ck-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/croatia/hr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/poland/pl-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/hungary/hu-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/bulgaria/bg-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/thailand/th-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/switzerland/ch-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/taiwan/tw-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/macau/mo-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/guam/gu-chronology?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "In the 1900s the Church printed many translations in Salt Lake City, but a good number appeared in the country itself: Japanese in Tokyo (1909), Portuguese in Sao Paulo (1940), Chinese in Hong Kong (1965), Thai in Bangkok (1976), Catalan in Barcelona and Icelandic in Reykjavik (both 1981). Local printing usually marked a maturing Church presence.",
-   "stamp": null,
+   "note": "As of 26 Oct 2026. First means first dedicated, not rededicated. Kimball led the Church from 1973 to 1985.",
+   "summary": "Outside the Americas, Kimball's years opened Asia, the Pacific, Europe and Africa. 10 places fit, with first dedications from Oct 1980 to Aug 1985.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ALB",
-    "BGR",
-    "COK",
-    "GUM",
-    "HRV",
-    "ISL",
-    "MAC"
+    "SWE"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "BRA",
-     "name": "Brazil",
+     "code": "AUS",
+     "name": "Australia",
      "commonness": 4,
      "gem": false,
-     "fact": "The Portuguese Book of Mormon was published in Sao Paulo in March 1940."
+     "fact": "Sydney Australia Temple, dedicated Sep 1984."
     },
     {
      "code": "JPN",
      "name": "Japan",
      "commonness": 4,
      "gem": false,
-     "fact": "The first Japanese copies were printed and bound in Tokyo in October 1909."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The complete Korean translation was published in South Korea in 1967."
+     "fact": "Tokyo Japan Temple, dedicated Oct 1980."
     },
     {
      "code": "PHL",
      "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines Temple, dedicated Sep 1984."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
      "commonness": 3,
      "gem": false,
-     "fact": "Tagalog, Cebuano and Pangasinan editions were published in the Philippines in 1998."
+     "fact": "Freiberg Germany Temple, dedicated Jun 1985."
+    },
+    {
+     "code": "TON",
+     "name": "Tonga",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Nuku'alofa Tonga Temple, dedicated Aug 1983."
+    },
+    {
+     "code": "WSM",
+     "name": "Samoa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Apia Samoa Temple, dedicated Aug 1983."
     },
     {
      "code": "ZAF",
      "name": "South Africa",
      "commonness": 3,
      "gem": false,
-     "fact": "Afrikaans (1972) and Zulu selections (1987) were published in South Africa."
+     "fact": "Johannesburg South Africa Temple, dedicated Aug 1985."
     },
     {
-     "code": "CHE",
-     "name": "Switzerland",
+     "code": "PYF",
+     "name": "French Polynesia",
      "commonness": 2,
      "gem": false,
-     "fact": "The Swiss Mission published new Italian editions in Switzerland in 1951-65."
-    },
-    {
-     "code": "CZE",
-     "name": "Czech Republic",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Czech Book of Mormon was published in Czechoslovakia in 1933."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Catalan Book of Mormon was published in Barcelona in 1981."
-    },
-    {
-     "code": "FIN",
-     "name": "Finland",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Finnish Book of Mormon was published in Finland in 1954."
-    },
-    {
-     "code": "GTM",
-     "name": "Guatemala",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The K'ekchi Book of Mormon was published in Guatemala in 1983."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Chinese Book of Mormon was printed in Hong Kong in December 1965."
-    },
-    {
-     "code": "HUN",
-     "name": "Hungary",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Hungarian Book of Mormon was published in Hungary in December 1991."
-    },
-    {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Norwegian Book of Mormon was published in Norway on July 1, 1950."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 2,
-     "gem": false,
-     "fact": "The Thai Book of Mormon was published in Bangkok in October 1976."
+     "fact": "Papeete Tahiti Temple, dedicated Oct 1983."
     },
     {
      "code": "TWN",
      "name": "Taiwan",
      "commonness": 2,
      "gem": false,
-     "fact": "The Chinese Book of Mormon was published in Taipei on November 2, 1963, through the efforts of Hu Wei-i."
+     "fact": "Taipei Taiwan Temple, dedicated Nov 1984."
     },
     {
-     "code": "ALB",
-     "name": "Albania",
+     "code": "SWE",
+     "name": "Sweden",
      "commonness": 1,
      "gem": true,
-     "fact": "The Albanian Book of Mormon became available in Tirana in November 1999."
-    },
-    {
-     "code": "BGR",
-     "name": "Bulgaria",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Bulgarian Book of Mormon was published in Bulgaria in 1999."
-    },
-    {
-     "code": "COK",
-     "name": "Cook Islands",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Cook Islands Maori translation was published in Rarotonga in 1966."
-    },
-    {
-     "code": "GUM",
-     "name": "Guam",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Selections from the Book of Mormon in CHamoru, translated by Maria Salas Calvo, were made available in book form in Guam in 1989."
-    },
-    {
-     "code": "HRV",
-     "name": "Croatia",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Serbo-Croatian Book of Mormon was published in Croatia in 1979."
-    },
-    {
-     "code": "ISL",
-     "name": "Iceland",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Icelandic Book of Mormon was published in Reykjavik on September 18, 1977."
-    },
-    {
-     "code": "MAC",
-     "name": "Macau",
-     "commonness": 1,
-     "gem": true,
-     "fact": "The Book of Mormon in simplified Chinese characters was published in Macau on December 20, 1999."
+     "fact": "Stockholm Sweden Temple, dedicated Jul 1985."
     }
    ]
   }

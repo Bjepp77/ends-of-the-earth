@@ -4,374 +4,491 @@
   {
    "id": "history-temples-dedicated-2022-23",
    "bank": "history2",
-   "display_text": "Pin a country or territory where a new temple was dedicated in 2022 or 2023 (not rededications).",
-   "text_original": "A country or territory where a new temple was dedicated in 2022 or 2023 (not counting rededications).",
+   "display_text": "Pin a country or territory whose official language got a Book of Mormon under Heber J. Grant.",
+   "text_original": "Pin a country or territory whose official language got a Book of Mormon under Heber J. Grant.",
    "accepts": "country_or_territory",
-   "topic": "temples",
-   "era": "2022-2023",
-   "citation": "ChurchofJesusChristTemples.org chronological list (original dedication dates) and the Church temple list, read 26 Oct 2026",
+   "topic": "scripture translation",
+   "era": "1918 to 1945",
+   "citation": "Church translations list; Church News 27 Feb 2022; Wikipedia official languages list",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/temples/chronology/",
-    "https://www.thechurchnews.com/temples/2023/12/30/24010574/temples-in-2023-part-2-dedications-most-in-more-than-20-years/"
+    "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/scriptures/book-of-mormon?lang=eng",
+    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
+    "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "In 2022 and 2023 temples reached several lands for the first time. Yigo Guam and Praia Cape Verde (2022) and San Juan Puerto Rico and Bangkok Thailand (2023) were each the first in their lands. Brazil added Rio de Janeiro, Belém and Brasília, and Quito Ecuador and Okinawa Japan were also dedicated.",
-   "stamp": "as of 26 Oct 2026",
+   "note": "Armenia scores 0: its Eastern Armenian edition came in 2000, not 1937.",
+   "summary": "Heber J. Grant led the Church from 1918 to 1945. Three languages first appeared then: Czech (1933), Western Armenian (1937) and Portuguese (1939). Portuguese is official on four continents, so the key runs from Brazil and Portugal to Angola, Mozambique, Timor-Leste and Macau.",
+   "stamp": null,
    "gems": [
-    "CPV",
-    "GUM"
+    "GNB",
+    "STP"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "USA",
-     "name": "United States",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Moses Lake Washington, McAllen Texas, Bentonville Arkansas and 4 more (2023)."
-    },
-    {
      "code": "BRA",
      "name": "Brazil",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "CZE",
+     "name": "Czech Republic",
+     "commonness": 5,
+     "gem": false,
+     "fact": "Czech (1933) is official here."
+    },
+    {
+     "code": "AGO",
+     "name": "Angola",
      "commonness": 4,
      "gem": false,
-     "fact": "Rio de Janeiro Brazil and Belém Brazil (2022); Brasília Brazil (2023)."
+     "fact": "Portuguese (1939) is official here."
     },
     {
-     "code": "JPN",
-     "name": "Japan",
-     "commonness": 3,
+     "code": "MOZ",
+     "name": "Mozambique",
+     "commonness": 4,
      "gem": false,
-     "fact": "Okinawa Japan (2023)."
+     "fact": "Portuguese (1939) is official here."
     },
     {
-     "code": "ECU",
-     "name": "Ecuador",
-     "commonness": 2,
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 4,
      "gem": false,
-     "fact": "Quito Ecuador (2022)."
-    },
-    {
-     "code": "PRI",
-     "name": "Puerto Rico",
-     "commonness": 2,
-     "gem": false,
-     "fact": "San Juan Puerto Rico (2023)."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Bangkok Thailand (2023)."
+     "fact": "Portuguese (1939) is official here."
     },
     {
      "code": "CPV",
      "name": "Cape Verde",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Praia Cape Verde (2022)."
+     "commonness": 3,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
     },
     {
-     "code": "GUM",
-     "name": "Guam",
+     "code": "GNQ",
+     "name": "Equatorial Guinea",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "MAC",
+     "name": "Macau",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "TLS",
+     "name": "East Timor",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "GNB",
+     "name": "Guinea-Bissau",
      "commonness": 1,
      "gem": true,
-     "fact": "Yigo Guam (2022)."
+     "fact": "Portuguese (1939) is official here."
+    },
+    {
+     "code": "STP",
+     "name": "São Tomé and Príncipe",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Portuguese (1939) is official here."
     }
    ]
   },
   {
    "id": "scripture-west-central-asia-languages",
    "bank": "scripture",
-   "display_text": "Pin a country where Turkish, Armenian, Persian, Georgian or Mongolian is official.",
-   "text_original": "A country where Turkish, Armenian, Persian, Georgian or Mongolian, each with a Book of Mormon edition, is official",
-   "accepts": "country",
-   "topic": "scripture geography",
-   "era": "1906-2019",
-   "citation": "Church News translation list",
+   "display_text": "Pin a country or territory that got its first stake in the 1980s.",
+   "text_original": "Pin a country or territory that got its first stake in the 1980s.",
+   "accepts": "country_or_territory",
+   "topic": "church growth",
+   "era": "1980s",
+   "citation": "Church News first stakes list (2010); Church growth blog first-stake list (2011); Wikipedia country articles",
    "source_urls": [
-    "https://www.thechurchnews.com/global/2022-02-27/book-of-mormon-translations-maps-where-115-languages-spoken-244064",
-    "https://en.wikipedia.org/wiki/Eastern_Armenian",
-    "https://en.wikipedia.org/wiki/Dari"
+    "https://www.thechurchnews.com/2010/2/11/23228851/first-stakes/",
+    "https://ldschurchgrowth.blogspot.com/2011/06/list-of-countries-with-lds-stakes-and.html",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Spain",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Nigeria"
    ],
    "difficulty": 2,
-   "note": null,
-   "summary": "A Turkish Book of Mormon appeared as early as 1906. Armenian followed in 1937 (Western) and 2000 (Eastern), Mongolian in 2001, the full Persian text in 2015 and Georgian in 2019. Persian also serves Afghanistan, where its Dari variety is an official language.",
-   "stamp": null,
+   "note": "Stakes as of 26 Oct 2026. First stake means the first one organized in that country or territory.",
+   "summary": "The 1980s added nine first stakes: Vienna and San Juan in 1980, Managua, Lisbon and Milan in 1981, Madrid, Suva, Santo Domingo, and Aba in Nigeria in 1988.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "AFG",
-    "CYP"
+    "AUT"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "ARM",
-     "name": "Armenia",
+     "code": "ESP",
+     "name": "Spain",
      "commonness": 4,
      "gem": false,
-     "fact": "Western Armenian came in 1937 and Eastern Armenian, the standard spoken in Armenia, in 2000."
+     "fact": "Madrid Spain Stake, 14 Mar 1982."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "ITA",
+     "name": "Italy",
      "commonness": 4,
      "gem": false,
-     "fact": "A Turkish Book of Mormon appeared in 1906."
+     "fact": "Milan Italy Stake, 7 Jun 1981."
     },
     {
-     "code": "GEO",
-     "name": "Georgia",
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Aba Nigeria Stake, 15 May 1988."
+    },
+    {
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "The Georgian Book of Mormon appeared in 2019."
+     "fact": "Santo Domingo Stake, 23 Mar 1986."
     },
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "FJI",
+     "name": "Fiji",
      "commonness": 3,
      "gem": false,
-     "fact": "Persian selections came in 1983 and the full text in 2015."
+     "fact": "Suva Fiji Stake, 12 Jun 1983."
     },
     {
-     "code": "MNG",
-     "name": "Mongolia",
+     "code": "PRT",
+     "name": "Portugal",
      "commonness": 3,
      "gem": false,
-     "fact": "The Mongolian Book of Mormon appeared in 2001."
+     "fact": "Lisbon Portugal Stake, 10 Jun 1981."
     },
     {
-     "code": "AFG",
-     "name": "Afghanistan",
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Managua Nicaragua Stake, 22 Mar 1981."
+    },
+    {
+     "code": "PRI",
+     "name": "Puerto Rico",
+     "commonness": 2,
+     "gem": false,
+     "fact": "San Juan Puerto Rico Stake, 14 Dec 1980."
+    },
+    {
+     "code": "AUT",
+     "name": "Austria",
      "commonness": 1,
      "gem": true,
-     "fact": "Dari, Afghanistan's variety of Persian (full Book of Mormon 2015), is an official language."
-    },
-    {
-     "code": "CYP",
-     "name": "Cyprus",
-     "commonness": 1,
-     "gem": true,
-     "fact": "Turkish, translated 1906, is one of Cyprus's official languages."
+     "fact": "Vienna Austria Stake, 20 Apr 1980."
     }
    ]
   },
   {
    "id": "membership-europe-40k",
    "bank": "draft",
-   "display_text": "Pin a European country with 40,000+ Church members (end of 2025).",
-   "text_original": "Pin a European country with 40,000 or more Church members (end of 2025).",
+   "display_text": "Pin a G20 member with more than one temple.",
+   "text_original": "Pin a G20 member with more than one temple.",
    "accepts": "country",
-   "topic": "membership",
-   "era": "2025",
-   "citation": "newsroom country pages, 31 Dec 2025",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia G20",
    "source_urls": [
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/united-kingdom",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/spain",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/portugal",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/germany",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/france",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/italy"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/G20"
    ],
-   "difficulty": 3,
-   "note": "Next below the line: Italy (about 30,000).",
-   "summary": "The United Kingdom had the most Church members in Europe at the end of 2025, about 190,000. Spain (about 72,000), Portugal (about 50,000), Germany (about 42,000) and France (about 40,500) followed.",
+   "difficulty": 1,
+   "note": "Dedicated temples as of 26 Oct 2026.",
+   "summary": "Ten G20 members have more than one temple; France, Italy and Korea have one. Every answer has a dedicated temple as of 26 Oct 2026; 10 fit, and Germany is the rarest pick (Freiberg Germany Temple, 1985).",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "PRT"
+    "DEU"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
+    {
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "St. George Utah and Logan Utah temples (first 1877). G20 member."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "São Paulo Brazil and Recife Brazil temples (first 1978). G20 member."
+    },
+    {
+     "code": "MEX",
+     "name": "Mexico",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Mexico City Mexico and Colonia Juárez Chihuahua Mexico temples (first 1983). G20 member."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Cardston Alberta and Toronto Ontario temples (first 1923). G20 member."
+    },
     {
      "code": "GBR",
      "name": "United Kingdom",
-     "commonness": 5,
+     "commonness": 3,
      "gem": false,
-     "fact": "About 190,000 members."
+     "fact": "London England and Preston England temples (first 1958). G20 member."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tokyo Japan and Fukuoka Japan temples (first 1980). G20 member."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Buenos Aires Argentina and Córdoba Argentina temples (first 1986). G20 member."
+    },
+    {
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Sydney Australia and Adelaide Australia temples (first 1984). G20 member."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Johannesburg South Africa and Durban South Africa temples (first 1985). G20 member."
     },
     {
      "code": "DEU",
      "name": "Germany",
-     "commonness": 3,
-     "gem": false,
-     "fact": "About 42,000 members."
-    },
-    {
-     "code": "ESP",
-     "name": "Spain",
-     "commonness": 3,
-     "gem": false,
-     "fact": "About 72,000 members."
-    },
-    {
-     "code": "FRA",
-     "name": "France",
-     "commonness": 3,
-     "gem": false,
-     "fact": "About 40,500 members, just over the line."
-    },
-    {
-     "code": "PRT",
-     "name": "Portugal",
-     "commonness": 2,
+     "commonness": 1,
      "gem": true,
-     "fact": "About 50,000 members."
+     "fact": "Freiberg Germany and Frankfurt Germany temples (first 1985). G20 member."
     }
    ]
   },
   {
    "id": "saints-v3-26-evacuation-order-1939",
    "bank": "draft",
-   "display_text": "Pin a country that lost one of the 5 missions emptied by the August 24, 1939 evacuation order, or was one of its 4 named refuges.",
-   "text_original": "Saints vol. 3 ch. 26: on August 24, 1939, the First Presidency ordered missionaries out of five European missions and into the nearest neutral country. Pin a country named in that order, as a mission left or a refuge.",
+   "display_text": "Pin a present-day country holding a capital city from the Old Testament.",
+   "text_original": "Pin a present-day country holding a capital city from the Old Testament.",
    "accepts": "country",
-   "topic": "missionary work",
-   "era": "1939",
-   "citation": "Saints vol. 3 ch. 26; Saints vol. 3 ch. 15",
+   "topic": "Bible",
+   "era": "Patriarchs to exile",
+   "citation": "Genesis 36; 2 Samuel 12; 1 Kings 16; Isaiah 7, 19; Esther 1",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=eng"
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/36?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/16?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/19?lang=eng",
+    "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/1?lang=eng",
+    "https://en.wikipedia.org/wiki/Nineveh",
+    "https://en.wikipedia.org/wiki/Bozrah"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "note": null,
-   "summary": "On August 24, 1939, as war threatened Europe, the First Presidency ordered missionaries out of the West German, East German, British, French and Czechoslovak Missions. They were sent to nearby neutral countries such as Denmark, Sweden, Norway and the Netherlands. Norman Seibold searched Germany for missing elders and brought the last of them to Copenhagen.",
+   "summary": "Old Testament stories run through the capitals of kings and kingdoms: Babylon, Nineveh, Shushan, Damascus, Samaria, Rabbah and Memphis. Eight present-day countries hold these capital cities.",
    "stamp": null,
    "gems": [
-    "CZE"
+    "PSE"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "DEU",
-     "name": "Germany",
-     "commonness": 5,
-     "gem": false,
-     "fact": "The West German and East German Missions were evacuated; Norman Seibold searched Germany for missing elders."
-    },
-    {
-     "code": "GBR",
-     "name": "United Kingdom",
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 4,
      "gem": false,
-     "fact": "The British Mission was on the evacuation list."
+     "fact": "Babylon and Nineveh, capitals of Babylon and Assyria, lie in Iraq."
     },
     {
-     "code": "DNK",
-     "name": "Denmark",
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Jerusalem was David's capital, and Hazor headed the northern kings (Joshua 11:10)."
+    },
+    {
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 3,
      "gem": false,
-     "fact": "Neutral refuge; Seibold brought the last German-mission elders to Copenhagen. In 1923 Reed Smoot had petitioned Denmark to readmit missionaries (ch. 15)."
+     "fact": "Pharaoh's cities Zoan, Noph (Memphis) and No (Thebes) are in Egypt (Isaiah 19:13, Ezekiel 30:14-16)."
     },
     {
-     "code": "FRA",
-     "name": "France",
+     "code": "IRN",
+     "name": "Iran",
      "commonness": 3,
      "gem": false,
-     "fact": "The French Mission was on the evacuation list."
+     "fact": "Shushan (Susa) was the capital of Ahasuerus (Esther 1:2)."
     },
     {
-     "code": "SWE",
-     "name": "Sweden",
+     "code": "LBN",
+     "name": "Lebanon",
      "commonness": 3,
      "gem": false,
-     "fact": "Neutral refuge in 1939. In 1923 Reed Smoot had petitioned Sweden to readmit missionaries (ch. 15)."
+     "fact": "Tyre and Sidon were royal city-states (Ezekiel 28)."
     },
     {
-     "code": "NLD",
-     "name": "Netherlands",
+     "code": "SYR",
+     "name": "Syria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Damascus was the capital of Aram, and Hamath had its own kingdom (Isaiah 7:8, 2 Samuel 8:9)."
+    },
+    {
+     "code": "JOR",
+     "name": "Jordan",
      "commonness": 2,
      "gem": false,
-     "fact": "Neutral refuge, though it soon barred noncitizens from entering."
+     "fact": "Rabbah of Ammon, now Amman, and Bozrah of Edom were royal cities (2 Samuel 12:26, Genesis 36:33)."
     },
     {
-     "code": "NOR",
-     "name": "Norway",
-     "commonness": 2,
-     "gem": false,
-     "fact": "Neutral refuge in 1939. In 1923 Reed Smoot met the king of Norway to seek missionaries' return (ch. 15)."
-    },
-    {
-     "code": "CZE",
-     "name": "Czechia",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 1,
      "gem": true,
-     "fact": "The Czechoslovak Mission was on the evacuation list."
+     "fact": "Samaria, built by Omri, was capital of the northern kingdom (1 Kings 16:24)."
     }
    ]
   },
   {
    "id": "bible-rivers-beyond-jordan",
    "bank": "bible",
-   "display_text": "Pin a present-day country where a river or brook named in the Bible flows, the Jordan, Euphrates and Nile aside.",
-   "text_original": "A present-day country where a river or brook named in the Bible flows, the Jordan, Euphrates and Nile aside",
+   "display_text": "Pin a country that borders exactly three others and has a Church stake.",
+   "text_original": "Pin a country that borders exactly three others and has a Church stake.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old and New Testament",
-   "citation": "Genesis 2:14; 2 Kings 5:12; 2 Kings 17:6; Numbers 21:13, 24; Judges 5:21; Daniel 8:2; Ezekiel 1:1; John 18:1",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/2?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/nt/john/18?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/hiddekel?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/kidron?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_land_borders",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
    "difficulty": 2,
-   "note": "Places in the West Bank or Gaza, such as Bethlehem, Hebron, Jericho or Gaza city, count as Palestine, which is not an answer.",
-   "summary": "Beyond the Jordan, Euphrates and Nile, the Bible names many smaller rivers. The Tigris (Hiddekel) rises in Turkey and runs through Iraq, where Ezekiel saw visions by the Chebar. Naaman boasted of the Abana and Pharpar at Damascus, Israel crossed the Arnon and Jabbok in Jordan, Sisera's army drowned in the Kishon, and Daniel stood by the Ulai in Shushan.",
-   "stamp": null,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Land neighbours counted as sovereign states.",
+   "summary": "Count neighbours: Mexico, Chile, Venezuela, Paraguay, then Honduras, Ghana, Togo and Finland. This test fits 13 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "IRN"
+    "IDN",
+    "KHM",
+    "MWI",
+    "TGO"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Hiddekel, the Tigris of Genesis 2:14, and the river Chebar of Ezekiel 1:1 run through Iraq."
+     "fact": "Borders exactly three countries: 231 stakes, 1,572,287 members."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 4,
      "gem": false,
-     "fact": "Naaman's rivers Abana and Pharpar flow at Damascus, and the Habor of 2 Kings 17:6 is the Khabur."
+     "fact": "Borders exactly three countries: 81 stakes, 624,203 members."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "GHA",
+     "name": "Ghana",
      "commonness": 3,
      "gem": false,
-     "fact": "The river Kishon, where Sisera's army was swept away, drains the Jezreel Valley (Judges 5:21), and Jesus crossed the brook Cedron at Jerusalem (John 18:1)."
+     "fact": "Borders exactly three countries: 31 stakes, 123,000 members."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "HND",
+     "name": "Honduras",
      "commonness": 3,
      "gem": false,
-     "fact": "The Arnon and the Jabbok of Numbers 21:13, 24 are Jordanian rivers today."
+     "fact": "Borders exactly three countries: 31 stakes, 197,073 members."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "VEN",
+     "name": "Venezuela",
      "commonness": 3,
      "gem": false,
-     "fact": "The Tigris (Hiddekel) rises in the mountains of eastern Turkey (Genesis 2:14)."
+     "fact": "Borders exactly three countries: 33 stakes, 179,389 members."
     },
     {
-     "code": "IRN",
-     "name": "Iran",
+     "code": "FIN",
+     "name": "Finland",
      "commonness": 2,
+     "gem": false,
+     "fact": "Borders exactly three countries: 3 stakes, 5,024 members."
+    },
+    {
+     "code": "LBR",
+     "name": "Liberia",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Borders exactly three countries: 7 stakes, 26,000 members."
+    },
+    {
+     "code": "NOR",
+     "name": "Norway",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Borders exactly three countries: 2 stakes, 4,547 members."
+    },
+    {
+     "code": "PRY",
+     "name": "Paraguay",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Borders exactly three countries: 11 stakes, 106,345 members."
+    },
+    {
+     "code": "IDN",
+     "name": "Indonesia",
+     "commonness": 1,
      "gem": true,
-     "fact": "Daniel saw his vision by the river Ulai at Shushan (Daniel 8:2)."
+     "fact": "Borders Malaysia, Papua New Guinea and Timor-Leste. 2 stakes, 7,655 members."
+    },
+    {
+     "code": "KHM",
+     "name": "Cambodia",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Borders exactly three countries: 2 stakes, 18,070 members."
+    },
+    {
+     "code": "MWI",
+     "name": "Malawi",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Borders exactly three countries: 2 stakes, 7,857 members."
+    },
+    {
+     "code": "TGO",
+     "name": "Togo",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Borders exactly three countries: 3 stakes, 8,349 members."
     }
    ]
   }

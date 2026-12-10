@@ -29,361 +29,516 @@
    "answers": []
   },
   {
-   "id": "global-asia-any-stake",
-   "bank": "global",
-   "display_text": "Pin an Asian country or territory where the Church has at least one stake as of October 2026 (Russia counts as Europe).",
-   "text_original": "An Asian country or territory where the Church has at least one stake (as of October 2026). Russia is counted as Europe.",
-   "accepts": "country_or_territory",
-   "topic": "church growth",
-   "era": "2026",
-   "citation": "Church facts and statistics country pages (figures of 31 Dec 2025), read 4 Nov 2026",
+   "id": "temples-eleven-year-wait",
+   "bank": "temples",
+   "display_text": "Pin a country the Equator crosses by land that has a Church stake.",
+   "text_original": "Pin a country the Equator crosses by land that has a Church stake.",
+   "accepts": "country",
+   "topic": "membership",
+   "era": "Year-end 2025 figures (as of 26 Oct 2026)",
+   "citation": "Church Facts and Statistics country pages, year-end 2025; Wikipedia geography lists",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/philippines?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/japan?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/mongolia?lang=eng",
-    "https://www.churchofjesuschrist.org/learn/facts-statistics/bahrain?lang=eng",
-    "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/united-arab-emirates"
+    "https://en.wikipedia.org/wiki/Equator",
+    "https://www.churchofjesuschrist.org/learn/facts-statistics?lang=eng",
+    "https://en.wikipedia.org/wiki/Membership_statistics_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints"
    ],
-   "difficulty": 1,
-   "note": null,
-   "summary": "Stakes in Asia range from the Philippines, with more than 140, to single stakes in Singapore, Bahrain and the United Arab Emirates. Japan, Taiwan, South Korea, Hong Kong, Thailand, India, Cambodia, Indonesia and Mongolia complete the list. Mainland China, Vietnam, Malaysia and Pakistan have congregations but no stake.",
+   "difficulty": 2,
+   "note": "Church figures for year-end 2025, as of 26 Oct 2026. Kiribati is crossed at sea only, so it is not scored.",
+   "summary": "Trace the line across Ecuador, Colombia and Brazil, then Central Africa, East Africa and Indonesia. This test fits 8 countries using the Church's year-end 2025 figures and Wikipedia's geography facts.",
    "stamp": "as of 26 Oct 2026",
    "gems": [
-    "ARE",
-    "BHR"
+    "COG"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "JPN",
-     "name": "Japan",
+     "code": "BRA",
+     "name": "Brazil",
      "commonness": 5,
      "gem": false,
-     "fact": "22 stakes."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 5,
-     "gem": false,
-     "fact": "141 stakes, by far the most in Asia."
-    },
-    {
-     "code": "KOR",
-     "name": "South Korea",
-     "commonness": 4,
-     "gem": false,
-     "fact": "12 stakes."
-    },
-    {
-     "code": "TWN",
-     "name": "Taiwan",
-     "commonness": 4,
-     "gem": false,
-     "fact": "16 stakes."
-    },
-    {
-     "code": "HKG",
-     "name": "Hong Kong",
-     "commonness": 3,
-     "gem": false,
-     "fact": "4 stakes."
-    },
-    {
-     "code": "THA",
-     "name": "Thailand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "4 stakes."
-    },
-    {
-     "code": "IDN",
-     "name": "Indonesia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 stakes."
-    },
-    {
-     "code": "IND",
-     "name": "India",
-     "commonness": 2,
-     "gem": false,
-     "fact": "4 stakes."
-    },
-    {
-     "code": "KHM",
-     "name": "Cambodia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 stakes."
-    },
-    {
-     "code": "MNG",
-     "name": "Mongolia",
-     "commonness": 2,
-     "gem": false,
-     "fact": "2 stakes."
-    },
-    {
-     "code": "SGP",
-     "name": "Singapore",
-     "commonness": 2,
-     "gem": false,
-     "fact": "1 stake."
-    },
-    {
-     "code": "ARE",
-     "name": "United Arab Emirates",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake; about 2,000 members in 6 congregations."
-    },
-    {
-     "code": "BHR",
-     "name": "Bahrain",
-     "commonness": 1,
-     "gem": true,
-     "fact": "1 stake, serving members across the Gulf."
-    }
-   ]
-  },
-  {
-   "id": "temples-eleven-year-wait",
-   "bank": "temples",
-   "display_text": "Pin a country with a temple that was dedicated 11 or more years after it was announced.",
-   "text_original": "Pin a country with a temple that was dedicated 11 or more years after it was announced.",
-   "accepts": "country",
-   "topic": "temples",
-   "era": "1847-2026",
-   "citation": "ChurchofJesusChristTemples.org temple milestones, read 27 Oct 2026",
-   "source_urls": [
-    "https://www.churchofjesuschrist.org/temples/list?lang=eng",
-    "https://churchofjesuschristtemples.org/statistics/milestones/"
-   ],
-   "difficulty": 3,
-   "note": null,
-   "summary": "Most temples are dedicated a few years after they are announced, but some wait more than a decade because of land, permits or unrest. Guayaquil and Bogota were announced in the early 1980s and dedicated in 1999, and Kyiv took 12 years.",
-   "stamp": "as of 26 Oct 2026",
-   "gems": [
-    "COL",
-    "ECU",
-    "UKR"
-   ],
-   "gem_forced": true,
-   "answers": [
-    {
-     "code": "USA",
-     "name": "United States of America",
-     "commonness": 5,
-     "gem": false,
-     "fact": "Los Angeles California, announced 1937, dedicated 1956; Manti Utah, announced 1875, dedicated 1888; Salt Lake, announced 1847, dedicated 1893."
-    },
-    {
-     "code": "PHL",
-     "name": "Philippines",
-     "commonness": 4,
-     "gem": false,
-     "fact": "Urdaneta Philippines, announced 2010, dedicated 2024."
+     "fact": "Equator crosses it: 289 stakes, 1,573,360 members."
     },
     {
      "code": "COL",
      "name": "Colombia",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Bogotá Colombia, announced 1984, dedicated 1999."
+     "commonness": 4,
+     "gem": false,
+     "fact": "Equator crosses it: 32 stakes, 223,090 members."
     },
     {
      "code": "ECU",
      "name": "Ecuador",
-     "commonness": 2,
-     "gem": true,
-     "fact": "Guayaquil Ecuador, announced 1982, dedicated 1999."
+     "commonness": 4,
+     "gem": false,
+     "fact": "Equator crosses it: 44 stakes, 279,046 members."
     },
     {
-     "code": "UKR",
-     "name": "Ukraine",
+     "code": "KEN",
+     "name": "Kenya",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Equator crosses it: 4 stakes, 24,547 members."
+    },
+    {
+     "code": "IDN",
+     "name": "Indonesia",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Equator crosses it: 2 stakes, 7,655 members."
+    },
+    {
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 2,
+     "gem": false,
+     "fact": "Equator crosses it: 44 stakes, 160,000 members."
+    },
+    {
+     "code": "UGA",
+     "name": "Uganda",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Equator crosses it: 4 stakes, 26,304 members."
+    },
+    {
+     "code": "COG",
+     "name": "Republic of the Congo",
+     "commonness": 1,
      "gem": true,
-     "fact": "Kyiv Ukraine, announced 1998, dedicated 2010."
+     "fact": "The Equator crosses it just north of Brazzaville. 5 stakes, 15,482 members."
     }
    ]
   },
   {
    "id": "hd-first-branch-outside-europe-pre-1860",
    "bank": "sites-history",
-   "display_text": "Pin a country outside Europe where a branch of the Church was organized before 1860.",
-   "text_original": "A country outside Europe (and not the United States) where a branch of the Church was organized before 1860.",
+   "display_text": "Pin a country in the Americas where the first mission was headquartered in the 1980s.",
+   "text_original": "Pin a country in the Americas where the first mission was headquartered in the 1980s.",
    "accepts": "country",
-   "topic": "branches",
-   "era": "1832-1859",
-   "citation": "Global Histories (churchofjesuschrist.org), country chronologies and overviews, read 3 Nov 2026",
+   "topic": "missionary work",
+   "era": "1980s",
+   "citation": "Wikipedia list of missions; Church Global Histories",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/history/global-histories/canada/ca-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/india/in-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/south-africa/za-chronology?lang=eng",
-    "https://www.churchofjesuschrist.org/study/history/global-histories/new-zealand/nz-chronology?lang=eng"
+    "https://en.wikipedia.org/wiki/List_of_missions_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints",
+    "https://www.churchofjesuschrist.org/study/history/global-histories",
+    "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Barbados"
    ],
-   "difficulty": 2,
-   "note": "Hawaii had branches in the 1850s but was an independent kingdom then; it is excluded here to keep the USA off the list.",
-   "summary": "Before 1860 the Church had organized branches on five continents: Upper Canada (1832), Australia (1844), Calcutta (1851), Cape Colony (1853) and New Zealand (1855).",
+   "difficulty": 3,
+   "note": "Dates are for the first mission with headquarters in the country.",
+   "summary": "Seven countries in Central America and the Caribbean first hosted a mission headquarters in the 1980s, from Tegucigalpa in 1980 to Managua and Panama City in 1989.",
    "stamp": null,
    "gems": [
-    "IND"
+    "BRB"
    ],
-   "gem_forced": true,
+   "gem_forced": false,
    "answers": [
     {
-     "code": "CAN",
-     "name": "Canada",
+     "code": "DOM",
+     "name": "Dominican Republic",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Santo Domingo mission, 1980 or 1981."
+    },
+    {
+     "code": "JAM",
+     "name": "Jamaica",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Jamaica Kingston Mission, 1985."
+    },
+    {
+     "code": "PAN",
+     "name": "Panama",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Panama City Mission, 1989."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Honduras Tegucigalpa Mission began 1980."
+    },
+    {
+     "code": "HTI",
+     "name": "Haiti",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Haiti Port-au-Prince Mission, 1984."
+    },
+    {
+     "code": "NIC",
+     "name": "Nicaragua",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Nicaragua Managua Mission, 1989."
+    },
+    {
+     "code": "BRB",
+     "name": "Barbados",
+     "commonness": 1,
+     "gem": true,
+     "fact": "West Indies Mission headquartered there, 1983 or 1984."
+    }
+   ]
+  },
+  {
+   "id": "global-asia-any-stake",
+   "bank": "global",
+   "display_text": "Pin a present-day country that Stephen's speech to the council recalls.",
+   "text_original": "Pin a present-day country that Stephen's speech to the council recalls.",
+   "accepts": "country",
+   "topic": "Bible",
+   "era": "Acts 7, about AD 34",
+   "citation": "Acts 7",
+   "source_urls": [
+    "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng",
+    "https://en.wikipedia.org/wiki/Midian"
+   ],
+   "difficulty": 3,
+   "note": "Madian (Midian) is placed in northwest Arabia, now Saudi Arabia. Judea and Sychem are split between Israel and Palestine.",
+   "summary": "Stephen retold Israel's history to the council: Abraham in Mesopotamia and Haran, Joseph in Egypt, Jacob's burial at Sychem, Moses in Madian and at Sinai, and Babylon.",
+   "stamp": null,
+   "gems": [
+    "SAU"
+   ],
+   "gem_forced": false,
+   "answers": [
+    {
+     "code": "EGY",
+     "name": "Egypt",
      "commonness": 5,
      "gem": false,
-     "fact": "A small group of believers in Ernestown, Upper Canada, established a branch in 1832."
+     "fact": "Joseph, Moses and the children of Israel lived in Egypt."
     },
     {
-     "code": "AUS",
-     "name": "Australia",
+     "code": "ISR",
+     "name": "Israel",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Abraham was told to go to the land of Canaan."
+    },
+    {
+     "code": "IRQ",
+     "name": "Iraq",
      "commonness": 3,
      "gem": false,
-     "fact": "The first branch in Australia was organized at Montefiores in 1844."
+     "fact": "The God of glory appeared to Abraham in Mesopotamia and Ur of the Chaldees."
     },
     {
-     "code": "NZL",
-     "name": "New Zealand",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Karori Branch became the first branch organized in New Zealand in April 1855."
-    },
-    {
-     "code": "ZAF",
-     "name": "South Africa",
-     "commonness": 3,
-     "gem": false,
-     "fact": "The Mowbray Branch, the first branch in Africa, was organized on August 16, 1853."
-    },
-    {
-     "code": "IND",
-     "name": "India",
+     "code": "PSE",
+     "name": "Palestine",
      "commonness": 2,
+     "gem": false,
+     "fact": "Jacob and his sons were buried at Sychem (Shechem), near Nablus."
+    },
+    {
+     "code": "TUR",
+     "name": "Turkey",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Abraham dwelt in Charran (Haran) before moving on."
+    },
+    {
+     "code": "SAU",
+     "name": "Saudi Arabia",
+     "commonness": 1,
      "gem": true,
-     "fact": "A branch was organized in Calcutta in 1851; by 1852 it reached over 300 people."
+     "fact": "Moses fled to the land of Madian (Midian), in northwest Arabia."
     }
    ]
   },
   {
    "id": "bible-products-and-materials",
    "bank": "bible",
-   "display_text": "Pin a country the Bible names as the source of a product or material, Ophir, Sheba and Tarshish aside.",
-   "text_original": "A present-day country the Bible names as the source of a product or material, Ophir, Sheba and Tarshish aside",
+   "display_text": "Pin a country with a temple and more than 10 million people.",
+   "text_original": "Pin a country with a temple and more than 10 million people.",
    "accepts": "country",
-   "topic": "Bible",
-   "era": "Old Testament",
-   "citation": "Numbers 13:23; Deuteronomy 34:3; Joshua 7:21; 1 Kings 5:6; 10:28; Job 28:19; Jeremiah 8:22; Ezekiel 27:6-23 (Minnith, Haran)",
+   "topic": "temples",
+   "era": "Temples as of 26 Oct 2026",
+   "citation": "Church temple chronology and list; Wikipedia List of countries and dependencies by population",
    "source_urls": [
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/7?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/job/28?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/27?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/chittim?lang=eng",
-    "https://www.churchofjesuschrist.org/study/scriptures/bd/javan?lang=eng"
+    "https://churchofjesuschristtemples.org/temples/chronology/",
+    "https://www.churchofjesuschrist.org/temples/list",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
    ],
    "difficulty": 1,
-   "note": "Site is in the West Bank or Gaza; a player may reasonably pin ISR as well.",
-   "summary": "Bible trade is easy to map. Cedars came from Lebanon, horses and linen from Egypt, balm from Gilead in Jordan, and the spies' grapes from Eshcol near Hebron (Numbers 13:23). Ezekiel 27 lists Tyre's partners: wine of Helbon near Damascus, lambs of Kedar in Arabia, ivory from Chittim, horses from Haran and brass from Javan, the Greeks.",
-   "stamp": null,
+   "note": "Dedicated temples as of 26 Oct 2026. Populations from Wikipedia.",
+   "summary": "Most temple lands have more than 10 million people; the small islands and a handful of small states do not. Every answer has a dedicated temple as of 26 Oct 2026; 38 fit, and Ivory Coast is the rarest pick (Abidjan Ivory Coast Temple, 2025).",
+   "stamp": "as of 26 Oct 2026",
    "gems": [
-    "SDN",
-    "TUR"
+    "CIV",
+    "NLD",
+    "PRT"
    ],
    "gem_forced": false,
    "answers": [
     {
-     "code": "LBN",
-     "name": "Lebanon",
+     "code": "MEX",
+     "name": "Mexico",
      "commonness": 5,
      "gem": false,
-     "fact": "Solomon asked Hiram for cedar trees out of Lebanon for the temple (1 Kings 5:6)."
+     "fact": "Mexico City Mexico Temple (1983). About 131 million people."
     },
     {
-     "code": "EGY",
-     "name": "Egypt",
+     "code": "USA",
+     "name": "United States of America",
+     "commonness": 5,
+     "gem": false,
+     "fact": "St. George Utah Temple (1877). About 342 million people."
+    },
+    {
+     "code": "ARG",
+     "name": "Argentina",
      "commonness": 4,
      "gem": false,
-     "fact": "Solomon's horses and linen yarn came out of Egypt (1 Kings 10:28)."
+     "fact": "Buenos Aires Argentina Temple (1986). About 46 million people."
     },
     {
-     "code": "ISR",
-     "name": "Israel",
+     "code": "AUS",
+     "name": "Australia",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Sydney Australia Temple (1984). About 28 million people."
+    },
+    {
+     "code": "BRA",
+     "name": "Brazil",
+     "commonness": 4,
+     "gem": false,
+     "fact": "São Paulo Brazil Temple (1978). About 214 million people."
+    },
+    {
+     "code": "CAN",
+     "name": "Canada",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Cardston Alberta Temple (1923). About 42 million people."
+    },
+    {
+     "code": "DEU",
+     "name": "Germany",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Freiberg Germany Temple (1985). About 83 million people."
+    },
+    {
+     "code": "FRA",
+     "name": "France",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Paris France Temple (2017). About 69 million people."
+    },
+    {
+     "code": "GBR",
+     "name": "United Kingdom",
+     "commonness": 4,
+     "gem": false,
+     "fact": "London England Temple (1958). About 68 million people."
+    },
+    {
+     "code": "GTM",
+     "name": "Guatemala",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Guatemala City Guatemala Temple (1984). About 18 million people."
+    },
+    {
+     "code": "JPN",
+     "name": "Japan",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Tokyo Japan Temple (1980). About 122 million people."
+    },
+    {
+     "code": "PHL",
+     "name": "Philippines",
+     "commonness": 4,
+     "gem": false,
+     "fact": "Manila Philippines Temple (1984). About 115 million people."
+    },
+    {
+     "code": "CHL",
+     "name": "Chile",
      "commonness": 3,
      "gem": false,
-     "fact": "Judah traded wheat, honey, oil and balm with Tyre (Ezekiel 27:17)."
+     "fact": "Santiago Chile Temple (1983). About 20 million people."
     },
     {
-     "code": "JOR",
-     "name": "Jordan",
+     "code": "COL",
+     "name": "Colombia",
      "commonness": 3,
      "gem": false,
-     "fact": "Jeremiah asked if there was no balm in Gilead, and Judah traded wheat of Minnith, in Ammon, with Tyre (Jeremiah 8:22; Ezekiel 27:17)."
+     "fact": "Bogotá Colombia Temple (1999). About 53 million people."
     },
     {
-     "code": "PSE",
-     "name": "Palestine",
+     "code": "DOM",
+     "name": "Dominican Republic",
      "commonness": 3,
      "gem": false,
-     "fact": "The spies cut a cluster of grapes at Eshcol near Hebron, and Jericho was the city of palm trees (Numbers 13:23; Deuteronomy 34:3)."
+     "fact": "Santo Domingo Dominican Republic Temple (2000). About 10.8 million people."
     },
     {
-     "code": "CYP",
-     "name": "Cyprus",
+     "code": "ECU",
+     "name": "Ecuador",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Guayaquil Ecuador Temple (1999). About 18 million people."
+    },
+    {
+     "code": "ESP",
+     "name": "Spain",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Madrid Spain Temple (1999). About 50 million people."
+    },
+    {
+     "code": "GHA",
+     "name": "Ghana",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Accra Ghana Temple (2004). About 34 million people."
+    },
+    {
+     "code": "HND",
+     "name": "Honduras",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Tegucigalpa Honduras Temple (2013). About 10.2 million people."
+    },
+    {
+     "code": "ITA",
+     "name": "Italy",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Rome Italy Temple (2019). About 59 million people."
+    },
+    {
+     "code": "KOR",
+     "name": "South Korea",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Seoul Korea Temple (1985). About 51 million people."
+    },
+    {
+     "code": "NGA",
+     "name": "Nigeria",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Aba Nigeria Temple (2005). About 224 million people."
+    },
+    {
+     "code": "PER",
+     "name": "Peru",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Lima Peru Temple (1986). About 34 million people."
+    },
+    {
+     "code": "ZAF",
+     "name": "South Africa",
+     "commonness": 3,
+     "gem": false,
+     "fact": "Johannesburg South Africa Temple (1985). About 64 million people."
+    },
+    {
+     "code": "BOL",
+     "name": "Bolivia",
      "commonness": 2,
      "gem": false,
-     "fact": "Tyre's benches of ivory were brought from the isles of Chittim, the Bible's Cyprus (Ezekiel 27:6)."
+     "fact": "Cochabamba Bolivia Temple (2000). About 11 million people."
     },
     {
-     "code": "GRC",
-     "name": "Greece",
+     "code": "COD",
+     "name": "Democratic Republic of the Congo",
      "commonness": 2,
      "gem": false,
-     "fact": "Javan traded slaves and vessels of brass with Tyre (Ezekiel 27:13)."
+     "fact": "Kinshasa Democratic Republic of the Congo Temple (2019). About 116 million people."
     },
     {
-     "code": "IRQ",
-     "name": "Iraq",
+     "code": "HTI",
+     "name": "Haiti",
      "commonness": 2,
      "gem": false,
-     "fact": "Achan hid a goodly Babylonish garment under his tent (Joshua 7:21)."
+     "fact": "Port-au-Prince Haiti Temple (2019). About 11.9 million people."
     },
     {
-     "code": "SAU",
-     "name": "Saudi Arabia",
+     "code": "KEN",
+     "name": "Kenya",
      "commonness": 2,
      "gem": false,
-     "fact": "Arabia and the princes of Kedar brought lambs, rams and goats (Ezekiel 27:21)."
+     "fact": "Nairobi Kenya Temple (2025). About 54 million people."
     },
     {
-     "code": "SYR",
-     "name": "Syria",
+     "code": "KHM",
+     "name": "Cambodia",
      "commonness": 2,
      "gem": false,
-     "fact": "Damascus traded the wine of Helbon and white wool with Tyre (Ezekiel 27:18)."
+     "fact": "Phnom Penh Cambodia Temple (2026). About 18 million people."
     },
     {
-     "code": "SDN",
-     "name": "Sudan",
+     "code": "SWE",
+     "name": "Sweden",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Stockholm Sweden Temple (1985). About 10.6 million people."
+    },
+    {
+     "code": "THA",
+     "name": "Thailand",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Bangkok Thailand Temple (2023). About 70 million people."
+    },
+    {
+     "code": "TWN",
+     "name": "Taiwan",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Taipei Taiwan Temple (1984). About 23 million people."
+    },
+    {
+     "code": "UKR",
+     "name": "Ukraine",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Kyiv Ukraine Temple (2010). About 28 million people."
+    },
+    {
+     "code": "VEN",
+     "name": "Venezuela",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Caracas Venezuela Temple (2000). About 29 million people."
+    },
+    {
+     "code": "ZWE",
+     "name": "Zimbabwe",
+     "commonness": 2,
+     "gem": false,
+     "fact": "Harare Zimbabwe Temple (2026). About 16 million people."
+    },
+    {
+     "code": "CIV",
+     "name": "Ivory Coast",
      "commonness": 1,
      "gem": true,
-     "fact": "Job says wisdom cannot be bought with the topaz of Ethiopia, the Nile lands of Cush (Job 28:19)."
+     "fact": "Abidjan Ivory Coast Temple (2025). About 33 million people."
     },
     {
-     "code": "TUR",
-     "name": "Turkey",
+     "code": "NLD",
+     "name": "Netherlands",
      "commonness": 1,
      "gem": true,
-     "fact": "Haran, in southeastern Turkey today, was among the merchants that traded with Tyre (Ezekiel 27:23)."
+     "fact": "The Hague Netherlands Temple (2002). About 18 million people."
+    },
+    {
+     "code": "PRT",
+     "name": "Portugal",
+     "commonness": 1,
+     "gem": true,
+     "fact": "Lisbon Portugal Temple (2019). About 11.4 million people."
     }
    ]
   }
